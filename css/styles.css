@@ -4323,13 +4323,7 @@ img.u-pull-left {
     padding    : 0 0 var(--vspace-5);
 }
 
-/* The hero text replaced the template's big intro line, so the darker
- * band now sits only below the buttons, where the "Hi there" box
- * overlaps it, instead of cutting through the hero. */
-.s-intro__bg {
-    top    : auto;
-    height : var(--vspace-4);
-}
+
 
 .s-intro__name {
     font-family    : var(--font-2);
@@ -4424,10 +4418,6 @@ img.u-pull-left {
 @media screen and (max-width: 600px) {
     .s-intro__hero {
         padding-bottom : var(--vspace-3);
-    }
-
-    .s-intro__bg {
-        height : var(--vspace-2);
     }
 
     .s-intro__showreel {
