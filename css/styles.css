@@ -4368,7 +4368,7 @@ img.u-pull-left {
     position   : relative;
     z-index    : 1;
     max-width  : 960px;
-    margin     : 0 auto var(--vspace-3);
+    margin     : 0 auto calc(var(--vspace-3) * 2);
     text-align : center;
 }
 
@@ -4416,6 +4416,10 @@ img.u-pull-left {
 @media screen and (max-width: 600px) {
     .s-intro__hero {
         padding-bottom : var(--vspace-2);
+    }
+
+    .s-intro__showreel {
+        margin-bottom : var(--vspace-2);
     }
 
     .video-block {
