@@ -3978,6 +3978,36 @@ img.u-pull-left {
     position      : relative;
 }
 
+/* quotes from recommendation letters, no slider and no photos
+ */
+.testimonials-outer {
+    margin-top : var(--vspace-4);
+    text-align : center;
+}
+
+.testimonials-outer .testimonials {
+    margin-top : var(--vspace-1);
+    text-align : left;
+}
+
+.testimonials__item {
+    margin-top    : 0;
+    margin-bottom : var(--vspace-1);
+    border        : 0 none;
+}
+
+.testimonials__item::before {
+    display : none;
+}
+
+.testimonials__item p {
+    margin-bottom : var(--vspace-0_5);
+    font-size     : var(--text-size);
+    line-height   : var(--vspace-1);
+    font-style    : normal;
+    color         : white;
+}
+
 .testimonial-slider__avatar {
     width         : var(--vspace-1_75);
     height        : var(--vspace-1_75);
