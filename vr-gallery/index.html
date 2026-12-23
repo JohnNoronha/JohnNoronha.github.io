@@ -12,48 +12,67 @@
 <meta property="og:image" content="https://www.joao-noronha.com/images/vr-gallery-feature.jpg">
 <meta name="description" content="Walk through a virtual museum with drawings, light-painting photographs and animations by João Noronha, in the browser or in VR.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Play:wght@400;700&display=swap">
 <style>
-:root{color-scheme:dark;--ink:#f3f1ec;--lamp:#57e04a}
+/* same colours, font and buttons as the portfolio (css/styles.css) */
+:root{color-scheme:dark;--accent:hsl(41,100%,50%);--accent-dark:hsl(41,100%,45%);--body:#101112;--muted:#b9b9b9}
 *{box-sizing:border-box}
-html,body{margin:0;height:100%;background:#060707;color:var(--ink);font:16px/1.5 "Helvetica Neue",Arial,sans-serif;overflow:hidden}
+html,body{margin:0;height:100%;background:var(--body);color:#fff;font:17px/1.6 Play,sans-serif;overflow:hidden}
 canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;outline:none}
-#menu{position:fixed;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(20px,5vw,64px);overflow:auto;background:linear-gradient(to top,rgba(4,6,5,.94),rgba(4,6,5,.55) 55%,rgba(4,6,5,.1))}
-#menu[hidden],[hidden]{display:none!important}
-h1{margin:0;font-size:clamp(44px,9vw,112px);line-height:.95;font-weight:800;letter-spacing:-.03em}
-.by{margin:.5em 0 1.4em;font-size:clamp(17px,2vw,22px)}
+#menu{position:fixed;inset:0;display:flex;flex-direction:column;overflow:auto;background:linear-gradient(to top,rgba(16,17,18,.97),rgba(16,17,18,.72) 60%,rgba(16,17,18,.35))}
+[hidden]{display:none!important}
+#bar{flex:none;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;padding:10px clamp(20px,5vw,64px);background:var(--body);border-bottom:1px solid #2c2c2d}
+#bar img{display:block;width:42px;height:42px}
+#intro{margin-top:auto;padding:32px clamp(20px,5vw,64px) clamp(24px,5vw,56px)}
+#kicker{margin:0;color:var(--accent);font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.3em}
+h1{margin:.1em 0 0;font-size:clamp(42px,7vw,88px);line-height:1.1;font-weight:700}
+#by{margin:.4em 0 1.5em;font-size:clamp(17px,2vw,21px)}
 .row{display:flex;flex-wrap:wrap;gap:12px}
-#back{align-self:flex-start;margin-bottom:auto;padding:12px 0;color:var(--ink);font-weight:700}
-#back:focus-visible{outline:3px solid #fff;outline-offset:3px}
-button{font:inherit;font-weight:700;min-height:48px;padding:0 24px;border:2px solid var(--ink);background:none;color:var(--ink);border-radius:4px;cursor:pointer}
-button.main{background:var(--lamp);border-color:var(--lamp);color:#071006}
-button:hover{filter:brightness(1.15)}button:focus-visible{outline:3px solid #fff;outline-offset:3px}
-button:disabled{opacity:.75;cursor:progress}
-#help{margin:22px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px 26px;color:#d2d0ca;font-size:15px}
-#help b{color:var(--ink)}
-#note{margin:14px 0 0;color:#d2d0ca;font-size:15px;max-width:64ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 32px;border:1px solid #fff;border-radius:3px;background:none;color:#fff;font:700 12px/1.3 Play,sans-serif;text-transform:uppercase;letter-spacing:.3em;text-decoration:none;cursor:pointer;transition:all .3s}
+.btn:hover{background:#fff;color:#000}
+.btn.main{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.main:hover{background:var(--accent-dark);border-color:var(--accent-dark)}
+.btn:focus-visible,#bar a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.btn:disabled{opacity:.75;cursor:progress}
+#bar .btn{min-height:46px;padding:0 20px}
+#help{margin:26px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px 26px;color:var(--muted);font-size:15px}
+#help b{color:var(--accent)}
+#note{margin:14px 0 0;color:var(--muted);font-size:15px;max-width:64ch}
 #dot{position:fixed;left:50%;top:50%;width:5px;height:5px;margin:-2.5px;border-radius:50%;background:#fff;opacity:.65;pointer-events:none}
 #stick{position:fixed;left:26px;bottom:26px;width:124px;height:124px;border-radius:50%;border:2px solid #ffffff70;background:#0005;pointer-events:none}
-#stick i{position:absolute;left:36px;top:36px;width:48px;height:48px;border-radius:50%;background:#ffffffb0}
-#pause{position:fixed;right:16px;top:16px;min-width:48px;padding:0 14px;background:#0008}
+#stick i{position:absolute;left:36px;top:36px;width:48px;height:48px;border-radius:50%;background:var(--accent)}
+#pause{position:fixed;right:16px;top:16px;min-height:48px;padding:0 18px;background:#101112cc}
+#pause:hover{background:#fff}
+#exit{position:fixed;left:16px;top:16px;padding:8px 14px;border-radius:3px;background:#101112cc;font-size:14px;pointer-events:none}
+#exit b{color:var(--accent)}
+@media (max-width:600px){#intro .btn{flex:1 1 auto}.btn{padding:0 20px;letter-spacing:.2em}}
 </style>
 <script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
 </head>
 <body>
 <canvas id="view" tabindex="0" aria-label="VR Gallery"></canvas>
 <div id="dot" hidden></div><div id="stick" hidden><i></i></div>
-<button id="pause" hidden>Menu</button>
+<div id="exit" hidden><b>Esc</b> <span></span></div>
+<button id="pause" class="btn" hidden>Menu</button>
 <main id="menu">
-  <a id="back" href="../"></a>
-  <h1>VR Gallery</h1>
-  <p class="by" id="by"></p>
-  <div class="row">
-    <button id="enter" class="main" disabled></button>
-    <button id="vr" hidden></button>
-    <button id="sound"></button>
+  <div id="bar">
+    <a href="../"><img src="../images/JNlogo.png" alt="João Noronha Barros"></a>
+    <a id="back" class="btn" href="../"></a>
   </div>
-  <ul id="help"></ul>
-  <p id="note" role="status"></p>
+  <div id="intro">
+    <p id="kicker"></p>
+    <h1>The VR Gallery</h1>
+    <p id="by"></p>
+    <div class="row">
+      <button id="enter" class="btn main" disabled></button>
+      <button id="vr" class="btn" hidden></button>
+      <button id="sound" class="btn"></button>
+    </div>
+    <ul id="help"></ul>
+    <p id="note" role="status"></p>
+  </div>
 </main>
-<script type="module" src="./app.js"></script>
+<script type="module" src="./app.js?v=20261223"></script>
 </body>
 </html>

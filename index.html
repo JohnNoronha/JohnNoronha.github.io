@@ -32,7 +32,7 @@
     <!-- CSS
     ================================================== -->
     <link rel="stylesheet" href="css/vendor.css">
-    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/styles.css?v=20261223">
 
     <!-- favicons
     ================================================== -->
@@ -79,7 +79,7 @@
                     <ul>
                         <li class="current"><a href="#intro" class="smoothscroll">Intro</a></li>
                         <li><a href="#works" class="smoothscroll">Portfolio</a></li>
-                        <li><a href="#vr-gallery" class="smoothscroll">VR Gallery</a></li>
+                        <li><a href="vr-gallery/">VR Gallery</a></li>
                         <li><a href="#services" class="smoothscroll">Services & CV</a></li>
                         <li><a href="#contact" class="smoothscroll">Get In Touch</a></li>
                     </ul>
@@ -621,32 +621,39 @@
 
         </div> <!-- folio-list -->
 
-        <!-- VR Gallery feature: opens the playable gallery in /vr-gallery/ -->
-        <div class="vr-feature-wrap" id="vr-gallery">
-        <div class="row vr-feature">
-            <a class="vr-feature__image" href="vr-gallery/" tabindex="-1" aria-hidden="true">
-                <img src="images/vr-gallery-feature.jpg" width="1600" height="900" loading="lazy" alt="">
-            </a>
-            <div class="vr-feature__text">
-                <h3 class="text-pretitle">Play in your browser</h3>
-                <h2 class="vr-feature__title">The VR Gallery</h2>
-                <p>
-                    Walk through a virtual museum with my drawings, light-painting photographs and animations.
-                    It works on a computer, on a phone and in a VR headset browser, with nothing to install.
-                </p>
-                <a class="btn btn--primary" href="vr-gallery/">Enter the gallery</a>
-            </div>
-        </div> <!-- end vr-feature -->
-        </div> <!-- end vr-feature-wrap -->
-
         <div class="row folio-group-header">
             <div class="column lg-12">
                 <h3 class="text-pretitle">Student &amp; experimental work</h3>
             </div>
         </div>
 
-        <div class="row folio-list folio-list--small block-lg-one-fifth block-tab-one-third block-mob-one-half collapse" data-animate-block>
+        <div class="row folio-list folio-list--small folio-list--featured collapse" data-animate-block>
 
+            <!--VR-->
+            <div class="column folio-featured">
+                <div class="folio-item" data-animate-el>
+                    <div class="folio-item__thumb">
+                        <a class="folio-item__thumb-link" href="images/portfolio/gallery/g-VR.jpg" title="The VR Gallery" data-size="1050x700">
+                            <img src="images/portfolio/VR.jpg"
+                                 srcset="images/portfolio/VR.jpg 1x, images/portfolio/VR2x.jpg 2x" alt="The VR Gallery">
+                        </a>
+                    </div>
+                    <div class="folio-item__info">
+                        <div class="folio-item__cat">Programming & 3D Design</div>
+                        <h4 class="folio-item__title">The VR Gallery</h4>
+                    </div>
+                    <a href="vr-gallery/" class="btn btn--primary folio-featured__play">Play in browser</a>
+                    <div class="folio-item__caption">
+                        <p>
+                            In this project, I brought together various previous experiences and projects from my art and multimedia studies, combining curation techniques, virtual modeling, and model-making to create a virtual and physical exhibition. My portfolio of work served as the theme for the show, as it showcases my growth and development as an artist over the course of my studies. I chose to present the exhibition in Virtual Reality, as it is a technology that I find both fascinating and underutilized. To add a human element and maintain a sense of physicality, I also created a reduced scale physical model of the exhibition space. Overall, this project allowed me to demonstrate my skills in curation, modeling, and exhibition design in both virtual and physical realms.
+                            <br>
+                            Play in your browser: <a href="vr-gallery/" title="Play The VR Gallery">www.joao-noronha.com/vr-gallery/</a>
+                            <br>
+                            Download: <a href="https://joaonoronha.itch.io/the-vr-gallery" target="_blank" title="The VR Gallery">www.joaonoronha.itch.io/the-vr-gallery</a>
+                        </p>
+                    </div>
+                </div>
+            </div> <!-- end column -->
             <!--ARC-->
             <div class="column">
                 <div class="folio-item" data-animate-el>
@@ -666,31 +673,6 @@
                             Through this animation project, I was able to showcase a marketing concept for a product called @ARC watch - Automatic Rescue Caller and demonstrate the capabilities of human-machine interaction. The animation features a scenario in which a smartwatch is able to detect a cardiac emergency in a patient and immediately call for help by contacting an emergency contact. Developing this project allowed me to utilize Adobe Animate and create a compelling and informative piece that highlights the potential of technology to improve and save lives.
                             <br>
                             Link: <a href="https://ei2018.wordpress.com/2018/11/07/projecto-experiencia-da-interaccao/" target="_blank" title="ARC Watch">Project Link</a>
-                        </p>
-                    </div>
-                </div>
-            </div> <!-- end column -->
-            <!--VR-->
-            <div class="column">
-                <div class="folio-item" data-animate-el>
-                    <div class="folio-item__thumb">
-                        <a class="folio-item__thumb-link" href="images/portfolio/gallery/g-VR.jpg" title="The VR Gallery" data-size="1050x700">
-                            <img src="images/portfolio/VR.jpg"
-                                 srcset="images/portfolio/VR.jpg 1x, images/portfolio/VR2x.jpg 2x" alt="The VR Gallery">
-                        </a>
-                    </div>
-                    <div class="folio-item__info">
-                        <div class="folio-item__cat">Programming & 3D Design</div>
-                        <h4 class="folio-item__title">The VR Gallery</h4>
-                    </div>
-                    <a href="vr-gallery/" title="Project Link" class="folio-item__project-link">Project Link</a>
-                    <div class="folio-item__caption">
-                        <p>
-                            In this project, I brought together various previous experiences and projects from my art and multimedia studies, combining curation techniques, virtual modeling, and model-making to create a virtual and physical exhibition. My portfolio of work served as the theme for the show, as it showcases my growth and development as an artist over the course of my studies. I chose to present the exhibition in Virtual Reality, as it is a technology that I find both fascinating and underutilized. To add a human element and maintain a sense of physicality, I also created a reduced scale physical model of the exhibition space. Overall, this project allowed me to demonstrate my skills in curation, modeling, and exhibition design in both virtual and physical realms.
-                            <br>
-                            Play in your browser: <a href="vr-gallery/" title="Play The VR Gallery">www.joao-noronha.com/vr-gallery/</a>
-                            <br>
-                            Download: <a href="https://joaonoronha.itch.io/the-vr-gallery" target="_blank" title="The VR Gallery">www.joaonoronha.itch.io/the-vr-gallery</a>
                         </p>
                     </div>
                 </div>
