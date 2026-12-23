@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The VR Gallery – João Noronha Barros</title>
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.joao-noronha.com/vr-gallery/">
+<meta property="og:title" content="The VR Gallery – João Noronha Barros">
+<meta property="og:description" content="Walk through a virtual museum with drawings, light-painting photographs and animations by João Noronha.">
+<meta property="og:image" content="https://www.joao-noronha.com/images/vr-gallery-feature.jpg">
+<meta name="description" content="Walk through a virtual museum with drawings, light-painting photographs and animations by João Noronha, in the browser or in VR.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:dark;--ink:#f3f1ec;--lamp:#57e04a}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#060707;color:var(--ink);font:16px/1.5 "Helvetica Neue",Arial,sans-serif;overflow:hidden}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;outline:none}
+#menu{position:fixed;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(20px,5vw,64px);overflow:auto;background:linear-gradient(to top,rgba(4,6,5,.94),rgba(4,6,5,.55) 55%,rgba(4,6,5,.1))}
+#menu[hidden],[hidden]{display:none!important}
+h1{margin:0;font-size:clamp(44px,9vw,112px);line-height:.95;font-weight:800;letter-spacing:-.03em}
+.by{margin:.5em 0 1.4em;font-size:clamp(17px,2vw,22px)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+#back{align-self:flex-start;margin-bottom:auto;padding:12px 0;color:var(--ink);font-weight:700}
+#back:focus-visible{outline:3px solid #fff;outline-offset:3px}
+button{font:inherit;font-weight:700;min-height:48px;padding:0 24px;border:2px solid var(--ink);background:none;color:var(--ink);border-radius:4px;cursor:pointer}
+button.main{background:var(--lamp);border-color:var(--lamp);color:#071006}
+button:hover{filter:brightness(1.15)}button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+button:disabled{opacity:.75;cursor:progress}
+#help{margin:22px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px 26px;color:#d2d0ca;font-size:15px}
+#help b{color:var(--ink)}
+#note{margin:14px 0 0;color:#d2d0ca;font-size:15px;max-width:64ch}
+#dot{position:fixed;left:50%;top:50%;width:5px;height:5px;margin:-2.5px;border-radius:50%;background:#fff;opacity:.65;pointer-events:none}
+#stick{position:fixed;left:26px;bottom:26px;width:124px;height:124px;border-radius:50%;border:2px solid #ffffff70;background:#0005;pointer-events:none}
+#stick i{position:absolute;left:36px;top:36px;width:48px;height:48px;border-radius:50%;background:#ffffffb0}
+#pause{position:fixed;right:16px;top:16px;min-width:48px;padding:0 14px;background:#0008}
+</style>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head>
+<body>
+<canvas id="view" tabindex="0" aria-label="VR Gallery"></canvas>
+<div id="dot" hidden></div><div id="stick" hidden><i></i></div>
+<button id="pause" hidden>Menu</button>
+<main id="menu">
+  <a id="back" href="../"></a>
+  <h1>VR Gallery</h1>
+  <p class="by" id="by"></p>
+  <div class="row">
+    <button id="enter" class="main" disabled></button>
+    <button id="vr" hidden></button>
+    <button id="sound"></button>
+  </div>
+  <ul id="help"></ul>
+  <p id="note" role="status"></p>
+</main>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
