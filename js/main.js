@@ -346,11 +346,14 @@
         videoLink.addEventListener('click', function(event) {
 
             const vLink = this.getAttribute('href');
-            const iframe = "<iframe src='" + vLink + "' frameborder='0'></iframe>";
+            const isFile = /\.mp4$/i.test(vLink);
+            const player = isFile
+                ? "<video src='" + vLink + "' poster='" + (this.dataset.poster || "") + "' controls autoplay playsinline></video>"
+                : "<iframe src='" + vLink + "' frameborder='0' allow='autoplay; fullscreen' allowfullscreen></iframe>";
 
             event.preventDefault();
 
-            const instance = basicLightbox.create(iframe);
+            const instance = basicLightbox.create(player);
             instance.show()
 
         });
