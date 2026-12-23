@@ -3981,12 +3981,21 @@ img.u-pull-left {
 /* quotes from recommendation letters, no slider and no photos
  */
 .testimonials-outer {
-    margin-top : var(--vspace-4);
+    margin-top : var(--vspace-2);
     text-align : center;
 }
 
+.testimonials-outer .text-pretitle {
+    color : var(--color-1);
+}
+
+.testimonials-title {
+    margin : var(--vspace-0_25) 0 0;
+    color  : white;
+}
+
 .testimonials-outer .testimonials {
-    margin-top : var(--vspace-1);
+    margin-top : var(--vspace-1_5);
     text-align : left;
 }
 
