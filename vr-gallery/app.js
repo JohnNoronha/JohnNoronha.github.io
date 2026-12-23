@@ -14,7 +14,7 @@ const CONFIG = {
 };
 
 const PT = {
-  by: 'Desenhos, fotografias e animações de João Noronha', back: 'Voltar ao portfólio', loading: 'A carregar', enter: 'Entrar', resume: 'Continuar', vr: 'Entrar em VR',
+  by: 'Desenhos, fotografias e animações de João Noronha', back: 'Voltar ao site', kicker: 'Museu virtual', exit: 'menu e voltar ao site', loading: 'A carregar', enter: 'Entrar', resume: 'Continuar', vr: 'Entrar em VR',
   soundOn: 'Som ligado', soundOff: 'Som desligado',
   desk: [['WASD ou setas', 'andar'], ['Rato', 'olhar'], ['Shift', 'correr'], ['Espaço', 'saltar'], ['C', 'agachar'], ['M', 'som'], ['Esc', 'menu']],
   touch: [['Metade esquerda', 'andar'], ['Metade direita', 'olhar']],
@@ -25,7 +25,7 @@ const PT = {
   vrfail: 'Não foi possível abrir o modo VR neste browser.',
 };
 const EN = {
-  by: 'Drawings, photographs and animations by João Noronha', back: 'Back to portfolio', loading: 'Loading', enter: 'Enter', resume: 'Continue', vr: 'Enter VR',
+  by: 'Drawings, photographs and animations by João Noronha', back: 'Back to website', kicker: 'Virtual museum', exit: 'menu and back to website', loading: 'Loading', enter: 'Enter', resume: 'Continue', vr: 'Enter VR',
   soundOn: 'Sound on', soundOff: 'Sound off',
   desk: [['WASD or arrows', 'walk'], ['Mouse', 'look'], ['Shift', 'run'], ['Space', 'jump'], ['C', 'crouch'], ['M', 'sound'], ['Esc', 'menu']],
   touch: [['Left half', 'walk'], ['Right half', 'look']],
@@ -45,6 +45,8 @@ const headset = /OculusBrowser|Quest|Pico/i.test(navigator.userAgent);
 const lowMemory = touch || headset;
 $('by').textContent = T.by;
 $('back').textContent = T.back;
+$('kicker').textContent = T.kicker;
+$('exit').lastElementChild.textContent = T.exit;
 $('vr').textContent = T.vr;
 for (const [key, action] of headset ? T.xr : touch ? T.touch : T.desk) {
   const li = document.createElement('li'), b = document.createElement('b');
@@ -103,7 +105,7 @@ async function loadCore() {
   $('enter').textContent = T.loading;
   const tex = (n, o) => step(texture(`assets/tex/${n}`, o));
   const [json, bin, light, cement, iron, grass, props, propsE, fence, lamp, lampE, toilet, ...sky] = await Promise.all([
-    step(get('assets/scene.json').then((r) => r.json())),
+    step(get('assets/scene.json?v=20261223').then((r) => r.json())),
     step(get('assets/geometry.json').then((r) => r.json()).then((g) => Uint8Array.from(atob(g.base64), (c) => c.charCodeAt(0)).buffer)),
     tex('lightmap.webp', { flip: false, max: 4096 }),
     tex('cement.webp', { repeat: true }), tex('iron.webp', { repeat: true }), tex('grass.webp', { repeat: true }),
@@ -160,6 +162,22 @@ async function loadCore() {
 }
 
 const plane = new THREE.PlaneGeometry(1, 1);
+// A moldura mantém a largura do friso e estica só o meio, para que a abertura tenha o tamanho da obra.
+function frameGeometry(w, h, border) {
+  const bu = 156 / 1536, bv = 156 / 2048; // friso na textura 23.webp (1536 x 2048)
+  const xs = [-w / 2, border - w / 2, w / 2 - border, w / 2], ys = [-h / 2, border - h / 2, h / 2 - border, h / 2];
+  const us = [0, bu, 1 - bu, 1], vs = [0, bv, 1 - bv, 1], pos = [], uv = [], idx = [];
+  ys.forEach((y, j) => xs.forEach((x, i) => { pos.push(x, y, 0); uv.push(us[i], vs[j]); }));
+  for (let j = 0; j < 3; j++) for (let i = 0; i < 3; i++) {
+    if (i === 1 && j === 1) continue; // abertura
+    const a = j * 4 + i; idx.push(a, a + 1, a + 5, a, a + 5, a + 4);
+  }
+  const g = new THREE.BufferGeometry();
+  g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+  g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2));
+  g.setIndex(idx);
+  return g;
+}
 async function loadArt() {
   const here = new THREE.Vector3(...spawn.pos), at = (o) => new THREE.Vector3().setFromMatrixPosition(new THREE.Matrix4().fromArray(o.m));
   const queue = [...data.art].sort((a, b) => at(a).distanceTo(here) - at(b).distanceTo(here));
@@ -170,9 +188,10 @@ async function loadArt() {
         if (!cache.has(a.tex)) cache.set(a.tex, texture(`assets/art/${a.tex}.webp`, { max: lowMemory ? 1024 : 2048 }));
         const mat = new THREE.MeshBasicMaterial({ map: await cache.get(a.tex), side: THREE.DoubleSide, transparent: a.frame });
         if (a.tint) mat.color.setRGB(...a.tint, THREE.SRGBColorSpace);
-        const m = new THREE.Mesh(plane, mat);
+        const m = new THREE.Mesh(a.frame ? frameGeometry(a.w, a.h, a.border) : plane, mat);
         m.matrixAutoUpdate = false;
-        m.matrix.fromArray(a.m).scale(new THREE.Vector3(a.w, a.h, 1));
+        m.matrix.fromArray(a.m);
+        if (!a.frame) m.matrix.scale(new THREE.Vector3(a.w, a.h, 1));
         if (a.frame) m.renderOrder = 1;
         scene.add(m);
       } catch (e) { console.warn('Obra em falta', a.tex, e); }
@@ -330,14 +349,14 @@ for (const n of ['pointerup', 'pointercancel']) canvas.addEventListener(n, (e) =
 });
 
 function showPlay() {
-  active = true; menu.hidden = true; $('dot').hidden = touch; $('stick').hidden = !touch; $('pause').hidden = !dragLook;
+  active = true; menu.hidden = true; $('dot').hidden = touch; $('stick').hidden = !touch; $('pause').hidden = !dragLook; $('exit').hidden = dragLook;
   canvas.focus(); startAudio(); videos.forEach((s) => s.v.play().catch(() => {}));
 }
 function pause() {
   if (!active) return;
   active = false; keys.clear(); pointers.clear(); stick.x = stick.y = 0;
   $('enter').textContent = T.resume; menu.hidden = false;
-  for (const id of ['dot', 'stick', 'pause']) $(id).hidden = true;
+  for (const id of ['dot', 'stick', 'pause', 'exit']) $(id).hidden = true;
   if (document.pointerLockElement) document.exitPointerLock();
   musicEl?.pause();
   $('enter').focus();
@@ -374,7 +393,7 @@ for (const i of [0, 1]) {
 async function setupVR() {
   try { if (!navigator.xr || !(await navigator.xr.isSessionSupported('immersive-vr'))) return; } catch { return; }
   const b = $('vr'); b.hidden = false; b.disabled = false;
-  if (headset) { b.className = 'main'; $('enter').className = ''; }
+  if (headset) { b.className = 'btn main'; $('enter').className = 'btn'; }
   b.onclick = async () => {
     startAudio();
     try {
