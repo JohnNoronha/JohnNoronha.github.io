@@ -4427,66 +4427,38 @@ img.u-pull-left {
     border   : 0;
 }
 
-/* padding, not margin, so the menu link stops with the fixed header clear of the block */
-.vr-feature-wrap {
-    padding-top : 11rem;
-}
-
-.vr-feature {
+/* one large tile next to a 2 x 2 block of small ones */
+.folio-list--featured {
     display               : grid;
-    grid-template-columns : 3fr 2fr;
-    background-color      : var(--color-gray-19);
+    grid-template-columns : repeat(4, 1fr);
 }
 
-.vr-feature__image {
-    display  : block;
-    overflow : hidden;
+.folio-list--featured > .folio-featured {
+    grid-column : span 2;
+    grid-row    : span 2;
 }
 
-.vr-feature__image img {
-    display    : block;
-    width      : 100%;
-    height     : 100%;
-    margin     : 0;
-    object-fit : cover;
-    transition : transform 0.5s cubic-bezier(0.215, 0.61, 0.355, 1);
+.folio-list--featured .folio-item__thumb img {
+    width : 100%;
 }
 
-.vr-feature:hover .vr-feature__image img {
-    transform : scale(1.03);
-}
-
-.vr-feature__text {
-    align-self : center;
-    padding    : var(--vspace-1_5);
-}
-
-.vr-feature__text .text-pretitle {
-    color : var(--color-1);
-}
-
-.vr-feature__title {
-    color  : white;
-    margin : 0 0 var(--vspace-0_5);
-}
-
-.vr-feature__text .btn {
-    margin : 0;
-}
-
-@media screen and (max-width: 900px) {
-    .vr-feature {
-        grid-template-columns : 1fr;
-    }
+.folio-featured__play.btn {
+    z-index  : 2;
+    position : absolute;
+    left     : 3rem;
+    bottom   : var(--vspace-1);
+    margin   : 0;
 }
 
 @media screen and (max-width: 600px) {
-    .vr-feature__text {
-        padding : var(--vspace-1);
+    .folio-list--featured {
+        grid-template-columns : repeat(2, 1fr);
     }
 
-    .vr-feature__text .btn {
-        width : 100%;
+    .folio-featured__play.btn {
+        left   : 1.6rem;
+        right  : 1.6rem;
+        bottom : 1.6rem;
     }
 }
 
