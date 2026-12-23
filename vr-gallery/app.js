@@ -105,7 +105,7 @@ async function loadCore() {
   $('enter').textContent = T.loading;
   const tex = (n, o) => step(texture(`assets/tex/${n}`, o));
   const [json, bin, light, cement, iron, grass, props, propsE, fence, lamp, lampE, toilet, ...sky] = await Promise.all([
-    step(get('assets/scene.json?v=20261223').then((r) => r.json())),
+    step(get('assets/scene.json?v=20261223b').then((r) => r.json())),
     step(get('assets/geometry.json').then((r) => r.json()).then((g) => Uint8Array.from(atob(g.base64), (c) => c.charCodeAt(0)).buffer)),
     tex('lightmap.webp', { flip: false, max: 4096 }),
     tex('cement.webp', { repeat: true }), tex('iron.webp', { repeat: true }), tex('grass.webp', { repeat: true }),
