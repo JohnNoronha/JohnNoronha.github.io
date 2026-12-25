@@ -1,0 +1,24 @@
+'use strict';
+// ---------------------------------------------------------------- levar as gravações para outro browser, computador ou site
+const Carry = {
+  async squash(s) { const r = new Response(new Blob([s]).stream().pipeThrough(new CompressionStream('deflate-raw'))), a = new Uint8Array(await r.arrayBuffer()); let o = ''; for (let i = 0; i < a.length; i += 8192) o += String.fromCharCode(...a.subarray(i, i + 8192)); return btoa(o).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); },
+  async open(c) { const b = atob(c.replace(/-/g, '+').replace(/_/g, '/')), a = Uint8Array.from(b, x => x.charCodeAt(0)); const r = new Response(new Blob([a]).stream().pipeThrough(new DecompressionStream('deflate-raw'))); return r.text(); },
+  saves() { const l = []; for (let n = 1; n <= 5; n++) { const s = Saves.read(n); if (s) l.push(s); } return l; },
+  async code() { return 'SW1.' + await this.squash(JSON.stringify(this.saves())); },
+  ok: s => s && typeof s === 'object' && !Array.isArray(s) && Number.isFinite(s.day) && Number.isFinite(s.cash),
+  async load(t) {
+    t = t.replace(/\s+/g, ''); if (!t.startsWith('SW1.')) return [0, ['That is not a save code. It starts with SW1.', 'Isso não é um código de gravação. O código começa por SW1.']];
+    let l; try { l = JSON.parse(await this.open(t.slice(4))); if (!Array.isArray(l) || !l.length || !l.every(this.ok)) throw 0; } catch (e) { return [0, ['The code is incomplete. Copy all of it and try again.', 'O código está incompleto. Copia-o todo e tenta outra vez.']]; }
+    const have = this.saves().map(s => JSON.stringify(s)); let done = 0, dup = 0, left = 0; for (const s of l.slice(0, 5)) { const j = JSON.stringify(s); if (have.includes(j)) { dup++; continue; } let n = 1; while (n <= 5 && Saves.read(n)) n++; if (n > 5) { left++; continue; } Saves.lset(Saves.key(n), j); if (!Saves.read(n)) { left++; continue; } done++; }
+    if (left) return [done, Q(`${done} brought in. ${left} did not fit: delete a save and paste the code again.`, `Entraram ${done}. Não couberam ${left}: apaga uma gravação e cola o código outra vez.`)]; return [done || dup, done ? 0 : ['Those saves are already here.', 'Essas gravações já cá estão.']];
+  },
+  ui() {
+    Saves.at = 'slots'; Title.heroes = []; const n = this.saves().length, h = el('div', 'slh'), w = el('div', 'cry'), a = el('section'), z = el('section'), out = el('textarea'), inp = el('textarea'), msg = el('p', 'note'); h.append(el('h2', '', ['Move your saves', 'Levar gravações']), btn(['Back', 'Voltar'], () => Saves.slots(), 'soft'));
+    out.readOnly = true; out.setAttribute('aria-label', L(['Your code', 'O teu código'])); inp.setAttribute('aria-label', L(['Paste the code here', 'Cola aqui o código'])); inp.placeholder = L(['Paste the code here', 'Cola aqui o código']);
+    a.append(el('b', '', ['1. Copy from here', '1. Copiar daqui']), el('p', '', n ? Q(`This code holds the ${n === 1 ? 'save' : n + ' saves'} of ${Saves.who.n}.`, `Este código leva ${n === 1 ? 'a gravação' : 'as ' + n + ' gravações'} de ${Saves.who.n}.`) : ['There are no saves here to copy.', 'Não há aqui gravações para copiar.'])); const cp = btn(['Copy code', 'Copiar código'], async () => { let ok = 0; try { await navigator.clipboard.writeText(out.value); ok = 1; } catch (e) { out.focus(); out.select(); try { ok = document.execCommand('copy'); } catch (e2) { } } cp.textContent = L(ok ? ['Copied', 'Copiado'] : ['Press Ctrl+C', 'Carrega em Ctrl+C']); if (!ok) { out.focus(); out.select(); } }, 'all', true); if (n) { a.append(out, cp); this.code().then(c => { out.value = c; cp.disabled = false; }).catch(() => { out.value = ''; }); }
+    z.append(el('b', '', ['2. Paste in the other place', '2. Colar no outro sítio']), el('p', '', ['Open the game there, come to this screen and paste the code.', 'Abre lá o jogo, vem a este ecrã e cola o código.']), inp, btn(['Bring saves in', 'Trazer gravações'], async () => { const [k, m] = await this.load(inp.value); if (k && !m) { Snd.ui(); return Saves.slots(); } msg.textContent = L(m); if (k) inp.value = ''; }, 'all'), msg); w.append(a, z); Saves.frame(h, w);
+  },
+};
+{ const f = Saves.slots; Saves.slots = function () { f.call(this); const h = $('#tcard .slh'); if (h) { const b = el('span', 'slb2'); const s = h.lastChild; b.append(btn(['Move saves', 'Levar gravações'], () => Carry.ui(), 'soft'), s); h.append(b); } }; }
+{ const f = Saves.door; Saves.door = function () { f.call(this); const p = $('#tcard .note'); if (p) p.textContent = L(['Each player gets five saves, kept only in this browser and on this site. To take them elsewhere, enter and choose “Move saves”.', 'Cada jogador tem cinco gravações, guardadas só neste browser e neste site. Para as levares para outro lado, entra e escolhe «Levar gravações».']); }; }
+EN['Voltar ao website'] = 'Back to the website';
