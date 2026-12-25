@@ -87,7 +87,7 @@ function room(id, w, d, o) {
       poly(g, P([0, d, 0], [w, d, 0], [w, 0, 0], [0, 0, 0]), null);
     }
   };
-  for (const q of wingDoors(id, w0)) sc.acts.push(act(q.x, .75, 1.15, () => Q('Go to: ', 'Ir para: ') + L(q.n), () => gotoRoom(q.k)));
+  for (const q of wingDoors(id, w0)) sc.acts.push(act(q.x, .75, 1.15, () => Q('Go to: ', 'Ir para: ') + L(q.n), () => gotoRoom(q.k))), sc.acts[sc.acts.length - 1].wing = 1;
   return finishScene(sc);
 }
 const N = (x, y, c, o = {}) => ({ x, y, c, f: 1, ph: rand(6), ...o });

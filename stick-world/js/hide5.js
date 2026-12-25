@@ -108,5 +108,5 @@ const Lair = {
 };
 for (const id in HIDES) City.acts.push(Lair.act(id));
 { const f = hurt; hurt = function (t, d, from) { if (t.et === 'shield' && !(t.stun > 0) && from && !t.ko) { const a = scrF(from.x - t.x, from.y - t.y); if (a === t.f && !(G3.combo % 4 === 3)) { d *= .22; pop(t.x, t.y, L(['Blocked!', 'Defendeu!']), '#cfe0ff', 92); Snd.tone(420, .08, 'square', .25, 260); } } f(t, d, from); if (t.hide && !t.ko) Lair.wake(t); if (t.hide && t.ko && from === P1 && Math.random() < .22) drops.push({ x: t.x, y: t.y - .4, k: 'penso', t: 99 }); }; }
-{ const f = leaveRoom; leaveRoom = function () { if (!scene.hide) return f(); if (!Lair.on || Lair.on.chest === 2 || Lair.lv > now) { Lair.lv = 0; return f(); } Lair.lv = now + 3; Snd.no(); toast(['Leave now and you start over. Press E again to go.', 'Se saíres agora, recomeças do início. Carrega outra vez em E para sair.'], 1); }; }
+{ const f = leaveRoom; leaveRoom = function () { if (!scene.hide) return f(); if (!Lair.on || Lair.on.chest === 2 || Lair.lv > now) { Lair.lv = 0; return f(); } Lair.lv = now + 3; Snd.no(); toast(['Leave now and you start over. Walk out again to go.', 'Se saíres agora, recomeças do início. Volta a andar para a porta para sair.'], 1); }; }
 { const f = update2; update2 = function (dt) { if (Lair.on && Lair.on.f && !scene.hide) Lair.end(); f(dt); }; }

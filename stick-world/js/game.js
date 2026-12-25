@@ -167,7 +167,8 @@ function load() { try { return JSON.parse(localStorage.getItem(KEY)); } catch (e
 
 // ---------------------------------------------------------------- controlos
 const keys = {}; let joy = null, mouse = null, fireHeld = false;
-function curAct() { if (P1.dead || P1.fallZ > 0 || P1.off > 0) return null; if (G3.car) return G3.outAct; if (G3.place) return G3.placeAct; let b = null, bd = 9; if (scene !== City) { const d = hyp(P1.x - scene.exit[0], P1.y - scene.exit[1]); if (d < .85) return { exit: 1 }; } for (const a of scene.acts) { if (a.off && a.off()) continue; const d = hyp(P1.x - a.x, P1.y - a.y); if (d < a.r && d / a.r < bd) { bd = d / a.r; b = a; } } if (scene === City) { const c = G3.nearCar(); if (c && !(b && b.door && bd < .6)) return c; } if (!b) { const e = talker(); if (e) return { npc: e }; } return b; }
+function curAct() { if (P1.dead || P1.fallZ > 0 || P1.off > 0) return null; if (G3.car) return G3.outAct; if (G3.place) return G3.placeAct; let b = null, bd = 9; for (const a of scene.acts) { if (a.door || a.wing || a.off && a.off()) continue;   // as portas abrem ao andar para elas
+    const d = hyp(P1.x - a.x, P1.y - a.y); if (d < a.r && d / a.r < bd) { bd = d / a.r; b = a; } } if (scene === City) { const c = G3.nearCar(); if (c) return c; } if (!b) { const e = talker(); if (e) return { npc: e }; } return b; }
 function interact() { const a = curAct(); if (!a) return; if (a.exit) return leaveRoom(); if (a.door) return useDoor(a.door); Snd.ui(); if (a.npc) return UI.person(a.npc); a.fn(); }
 function cycle() { if (G3.place) { P1.store.push(G3.place.k); G3.place = null; return toast(['Back in storage.', 'De volta ao armazém.']); } const l = ['punhos', ...P1.inv.filter(i => ITEMS[i.k].k === 'arma').map(i => i.k)]; P1.wpn = l[(l.indexOf(P1.wpn) + 1) % l.length]; Snd.ui(); toast(L`Arma: ${itemOf(P1.wpn).n}`); }
 addEventListener('keydown', e => {

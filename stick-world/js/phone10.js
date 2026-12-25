@@ -13,7 +13,7 @@ const Doors = {
     if (paused || P1.dead || G3.car || G3.place || P1.hid || P1.swim || P1.fallZ > 0 || P1.off > 0 || P1.dashT > 0 || typeof Deco !== 'undefined' && Deco.on || $('#fade').className === 'on') { this.t = 0; return; }
     if (this.sc !== scene) { this.sc = scene; this.off = .45; this.t = 0; this.said = ''; } if ((this.off -= dt) > 0) return; const w = this.want(); let H = null; if (w) for (const d of this.list()) { const dx = d[0] - P1.x, dy = d[1] - P1.y, sd = Math.abs(d[2] ? dy : dx), fw = d[2] ? dx * d[2] : dy * d[3]; if (sd < .85 && fw < .5 && fw > -1.2 && w[0] * d[2] + w[1] * d[3] > .6) { H = d; break; } }
     if (!H) { this.t = 0; if (!this.list().some(d => hyp(d[0] - P1.x, d[1] - P1.y) < 2)) this.said = ''; return; } if ((this.t += dt) < .14 || this.said === H[4]) return; this.t = 0; const k = H[4]; if (k === 'exit') { this.off = 1; if (scene.id === 'cela' && absMin() < P1.jail) this.said = k; return leaveRoom(); } if (k === 'wing') { this.off = 1; return gotoRoom(H[5]); }
-    if (HOUSES[k] && !P1.houses.includes(k) || !HOUSES[k] && !openAt(k)) { this.said = k; if (!HOUSES[k]) useDoor(k); return; } this.off = 1; useDoor(k);
+    if (HOUSES[k] && !P1.houses.includes(k) || !HOUSES[k] && !openAt(k)) { this.said = k; useDoor(k); return; } this.off = 1; useDoor(k);
   },
 };
 // ================================================================ correr e escolher em que se anda: a pé, skate ou bicicleta
@@ -33,7 +33,11 @@ G3.skate = () => Ride.tap();
 { const b = el('button'); b.id = 'bRun'; b.type = 'button'; b.innerHTML = '<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="15.500" cy="4" r="2.200" fill="currentColor" stroke="none"/><path d="M13.500 8.500L10.500 14l4 3-1.500 5M10.500 14L8 18.500H3.500M13.500 8.500L9 8.500 6.500 11.500M13.500 8.500l3 3.500H20"/></svg><span></span>'; b.addEventListener('pointerdown', e => { e.preventDefault(); Ride.run = !Ride.run; Snd.ui(); }); $('#bSkate').before(b); const s = el('span'), n = $('#bSkate').cloneNode(true); n.append(s); $('#bSkate').querySelectorAll('canvas').forEach((c, i) => n.querySelectorAll('canvas')[i].getContext('2d').drawImage(c, 0, 0)); $('#bSkate').replaceWith(n); n.addEventListener('click', () => Ride.tap()); }
 { const f = update; update = function (dt) { f(dt); Doors.tick(dt); Ride.tick(); }; }
 // nada de candeeiros, bancos ou árvores mesmo à frente de uma porta
-{ const n0 = City.statics.length; for (const k in DOORS) { const [x, y] = City.b[k].door, S = DOORS[k][0] === 'S'; City.statics = City.statics.filter(s => !(/^(lamp|tree|bin|bench|hyd|bush)/.test(s.k) && s.w < 2.4 && s.x < x + (S ? .8 : 1.8) && s.x + s.w > x - (S ? .8 : .3) && s.y < y + (S ? 1.8 : .8) && s.y + s.d > y - (S ? .3 : .8))); } if (City.statics.length !== n0) finishScene(City); }
+{ const n0 = City.statics.length;
+  // objetos que calhavam uns em cima dos outros
+  const at1 = (r, x, y) => City.statics.find(s => r.test(s.k) && Math.abs(s.x - x) < .3 && Math.abs(s.y - y) < .3), gone = (r, x, y) => { const s = at1(r, x, y); if (s) City.statics.splice(City.statics.indexOf(s), 1); }, mv = (r, x, y, X, Y) => { const s = at1(r, x, y); if (s) { s.x = X; s.y = Y; } };
+  gone(/^tree/, 158.5, 25); gone(/^lamp/, 156.6, 38); gone(/^lamp/, 31, 98.4); gone(/^lamp/, 21, 43.5); mv(/^hyd/, 59.2, 43, 58.4, 43); gone(/^bin/, 81.5, 42); mv(/^skip/, 48.2, 70.6, 47.6, 71.2); gone(/^lamp/, 74.8, 152); gone(/^bush/, 112, 105.6); mv(/^news/, 128.6, 152.4, 129.8, 152.4); gone(/^flow2_1_1/, 56.4, 95.6); gone(/^tree/, 57.5, 97.5);
+  for (const k in DOORS) { const [x, y] = City.b[k].door, S = DOORS[k][0] === 'S'; City.statics = City.statics.filter(s => !(/^(lamp|tree|bin|bench|hyd|bush)/.test(s.k) && s.w < 2.4 && s.x < x + (S ? .8 : 1.8) && s.x + s.w > x - (S ? .8 : .3) && s.y < y + (S ? 1.8 : .8) && s.y + s.d > y - (S ? .3 : .8))); } if (City.statics.length !== n0) finishScene(City); }
 // ================================================================ ecrã inteiro: pede-se ao tocar, e onde a app não deixa mostra-se o caminho
 {
   const SITE_URL = 'https://www.joao-noronha.com/stick-world/', T = () => document.body.classList.contains('touch'), W = () => matchMedia('(display-mode:fullscreen),(display-mode:standalone)').matches; Screen.no = !Screen.can(); let ask = 0;

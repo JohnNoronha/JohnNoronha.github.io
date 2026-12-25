@@ -50,7 +50,7 @@ const UI = {
 const ctrl = () => {
   const d = el('div', 'ctrl'), T = document.body.classList.contains('touch');
   const l = T ? [['◉', ['walk; push it all the way to run', 'andar; até ao fim para correr']], [['Attack', 'Atacar'], ['hit or shoot', 'bater ou disparar']], [['Roll', 'Rebolar'], ['get out of the way', 'fugir de um golpe']], ['X', ['Ink Burst, when full', 'Explosão de Tinta, se cheia']]]
-    : [['W A S D', 'andar'], ['Shift', 'correr'], ['E', 'entrar, falar, usar'], [['Click', 'Clique'], 'atacar'], ['R', ['roll away', 'rebolar']], ['X', ['Ink Burst, when full', 'Explosão de Tinta, se cheia']], ['Q', ['hold: weapon wheel', 'manter: roda de armas']], ['V', ['skateboard', 'skate']], ['G', ['leave the car', 'sair do carro']], ['F', ['eat', 'comer']], ['P', ['phone', 'telemóvel']], ['C', ['ID card', 'cartão de cidadão']], ['I', 'mochila'], ['M', 'mapa'], [['Wheel', 'Roda'], 'aproximar']];
+    : [['W A S D', 'andar'], ['Shift', 'correr'], ['E', ['talk, use', 'falar, usar']], [['Click', 'Clique'], 'atacar'], ['R', ['roll away', 'rebolar']], ['X', ['Ink Burst, when full', 'Explosão de Tinta, se cheia']], ['Q', ['hold: weapon wheel', 'manter: roda de armas']], ['V', ['skateboard', 'skate']], ['G', ['leave the car', 'sair do carro']], ['F', ['eat', 'comer']], ['P', ['phone', 'telemóvel']], ['C', ['ID card', 'cartão de cidadão']], ['I', 'mochila'], ['M', 'mapa'], [['Wheel', 'Roda'], 'aproximar']];
   l.forEach(q => { const r = el('div'); r.append(el('kbd', '', q[0]), el('span', '', q[1])); d.append(r); }); return d;
 };
 
