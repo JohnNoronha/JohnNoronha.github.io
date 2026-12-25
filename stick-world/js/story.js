@@ -2,7 +2,7 @@
 // ---------------------------------------------------------------- história e missões
 // Cada passo: t (texto), ev (acontecimento de Story.ev), ok(dado) para filtrar, n (quantas vezes), at (para onde aponta a seta) ou when() (condição a verificar)
 const doorOf = k => City.b[k].door, folkAt = id => { const f = FOLK.find(q => q.id === id); return [f.x, f.y]; }, turfAt = g => { const u = City.turfs.filter(q => q.id === g).sort((a, b) => hyp(a.x - P1.x, a.y - P1.y) - hyp(b.x - P1.x, b.y - P1.y))[0]; return [u.x, u.y]; };
-const TEAR = [73.4, 55.6], CORN = ['R', 'P', 'E', 'S'];
+const TEAR = [74, 55.2], CORN = ['R', 'P', 'E', 'S'];
 const ringPts = (n, k0 = 0) => { const p = City.paths.find(q => q.pts.every(a => a[0] > 150)) || City.paths[5]; return Array.from({ length: n }, (_, i) => p.at(p.len * (i + 1) / n + k0)); };
 const go = (id, to, en, pt) => ({ t: [en, pt], ev: 'enter', ok: k => k === to, at: () => doorOf(to) });
 const MIS = {
@@ -56,7 +56,7 @@ const Story = {
       [['Mend the page and stay', 'Remendar a folha e ficar'], () => end(['You press the corners back into place. The islands sit a little steadier in the sky. Uncle Sketch cries ink. And high above, somebody whispers: “Who moved my drawing?”', 'Encaixas os cantos no sítio. As ilhas ficam um pouco mais firmes no céu. O Tio Traço chora tinta. E lá no alto alguém sussurra: “Quem mexeu no meu desenho?”'], { cash: 5000, ch: 3 }, () => { P1.md.stayEnd = 1; })]]);
   },
 };
-City.acts.push({ x: 73.4, y: 55.4, r: 1.3, label: ['Look at the giant pencil', 'Ver o lápis gigante'], fn: () => Story.pencil() });
+City.acts.push({ x: 74, y: 55, r: 1.3, label: ['Look at the giant pencil', 'Ver o lápis gigante'], fn: () => Story.pencil() });
 
 // conversas de cada personagem: temas e respostas
 const LORE = {
