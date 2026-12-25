@@ -78,7 +78,7 @@ Object.assign(BLD, {
     box(g, 0, 0, 0, 8, 6, 3, '#ff8a4d', { e: '#c85a2a' });
     face(g, 'S', 8, 6, 3, g => { for (let i = 0; i < 8; i++) shape(g, [[i, 3], [i + .5, 3], [i + 1.1, 2.4], [i + .6, 2.4]], i % 2 ? '#23212a' : '#fff6e0', 0); rr(g, .3, .15, 7.4, .95, '#23212a'); neon(g, 'KICKLINE', 4, .66, .86, '#5ff0d8', 'Bangers'); win(g, .5, 1.3, 2.3, 1, { p: 1, glass: '#a9e4ea' }); door(g, 3.3, 1.25, 1.4, 1.75, '#23212a', { glass: 1, frame: '#5ff0d8' }); win(g, 5.2, 1.3, 2.3, 1, { p: 1, glass: '#a9e4ea' }); });
     face(g, 'E', 8, 6, 3, g => { circ(g, 1.6, 1.5, .9, '#5ff0d8', .06); txt(g, 'HB', 1.6, 1.55, .9, '#23212a', 'Bangers'); shape(g, [[2.8, 2.6], [3.4, 1], [4, 1.9], [4.7, .6], [5.4, 2.6]], '#ffd23f', .06); });
-    parapet(g, 0, 0, 3, 8, 6, '#23212a', '#a9654a'); if (!EMIT) { g.save(); g.translate(...iso(3.6, 3, 4.1)); g.rotate(.46); g.scale(4.2, 4.2); boardArt(g, { board: 'b1' }); g.restore(); }
+    parapet(g, 0, 0, 3, 8, 6, '#23212a', '#a9654a'); if (!EMIT) { onRoof(g, 3.8, 3, 4.2, g => { g.rotate(-.12); g.scale(4.2, 4.2); boardArt(g, { board: 'b1' }); }); }
   }],
   mobilia: [11, 8, 5.4, g => {
     box(g, 0, 0, 0, 11, 8, 3.6, '#2f74c0', { e: '#1f5290' });
