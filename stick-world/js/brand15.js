@@ -76,9 +76,10 @@ const DOORS = {
   cabel: ['S', 3.2, ['Curl Up & Dye', 'Corte & Cores'], 8, 21], penhor: ['S', 3.65, ['Last Line Pawn', 'Penhores Última Linha'], 9, 23],
   moda: ['S', 4, 'Thread & Ink', 9, 21], relojoaria: ['S', 3, 'Tick & Tock', 9, 20], praia: ['S', 3.55, ['Soggy’s Surf', 'Surf do Encharcado'], 8, 21], farol: ['S', 2.3, ['The Lighthouse', 'O Farol']], vivenda: ['S', 4.75], motel: ['S', 7.8, ['The Blank Page Motel', 'Motel A Folha em Branco']], canil: ['S', 2.5, ['Paws & Pencils', 'Patas & Lápis'], 8, 20], bici: ['S', 4.05, ['Spoke & Doodle', 'Raio & Rabisco'], 8, 21], camara: ['S', 5.5, ['Town Hall', 'Câmara Municipal'], 8, 19]
 };
-function brands15(add) {
-  const S0 = City.statics, okT = [G, SW, PL, CC, SD, DT], big = S0.filter(s => s.bld);
-  const free = (x, y, w, d, gx) => { for (let a = -.1; a <= w + .11; a += .35) for (let b = -.1; b <= d + .11; b += .3) if (!okT.includes(at(x + a, y + b))) return 0; if (S0.some(s => x < s.x + s.w + .35 && x + w > s.x - .35 && y < s.y + s.d + .35 && y + d > s.y - .35)) return 0; return !big.some(s => x < s.x + s.w + gx && x + w > s.x - .3 && y < s.y + s.d + gx && y + d > s.y - .3 || x + w > s.x - 2.6 && x < s.x + s.w && y + d > s.y - 2.6 && y < s.y) && !City.lights.some(q => 0); };
+// praças dos gangues (as mesmas de City.turfs, que só existem mais tarde)
+const TURFXY = [[33, 58.5], [34, 32.5], [94, 29.5], [170.5, 70], [36, 101.5], [127, 18], [127, 116.5]];
+function hides15() {
+  const big = City.statics.filter(s => s.bld);
   // quanto é que um anúncio tapa do que está atrás dele no ecrã: portas nunca, fachadas o menos possível
   const DR = Object.keys(DOORS).filter(k => City.b[k]).map(k => { const b = City.b[k], q = DOORS[k], S = q[0] === 'S'; return [S ? b.x + q[1] : b.x + b.w, S ? b.y + b.d : b.y + b.d - q[1], S]; });
   const hides = AD.hides = (x, y, w, d, h) => {
@@ -87,6 +88,12 @@ function brands15(add) {
       for (const s of big) { if (s.x >= x + w || s.y >= y + d) continue; const y1 = s.y + s.d, x1 = s.x + s.w, u = sx + y1, zz = ((u + y1) * TH - sy) / HZ, v = x1 - sx, zv = ((x1 + v) * TH - sy) / HZ; if (u > s.x && u < x1 && zz > 0 && zz < s.h) hit = 1; if (v > s.y && v < y1 && zv > 0 && zv < s.h) hit = 1; }
       for (const [a, b, S] of DR) { if (a >= x + w || b >= y + d) continue; const u = S ? sx + b : a - sx, zz = ((u + (S ? b : a)) * TH - sy) / HZ; if (Math.abs(u - (S ? a : b)) < 1.6 && zz > 0 && zz < 3.6) return 9; }
       c += hit; } return c / n; };
+}
+function brands15(add) {
+  const hides = AD.hides;
+  const S0 = City.statics, okT = [G, SW], big = S0.filter(s => s.bld);
+  // cartazes grandes só na relva ou areia, os pequenos no passeio; nunca em campos, marcas pintadas ou colados a outro anúncio
+  const free = (x, y, w, d, gx) => { if (City.decals.some(q => x < q.x1 + .4 && x + w > q.x0 - .4 && y < q.y1 + .4 && y + d > q.y0 - .4)) return 0; if (w > .9 && City.statics.some(s => /^ad[BMS]/.test(s.k) && hyp(s.x + s.w / 2 - x - w / 2, s.y + s.d / 2 - y - d / 2) < (w > 3 ? 9 : 6))) return 0; if (TURFXY.some(t => hyp(t[0] - x - w / 2, t[1] - y) < 7)) return 0; if (w > 3 && w < 4.3 && ![[0, 0], [w, 0], [0, d], [w, d], [w / 2, 0]].every(q => [G, SD].includes(at(x + q[0], y + q[1])))) return 0; for (let a = -.1; a <= w + .11; a += .35) for (let b = -.1; b <= d + .11; b += .3) if (!(w > 4.3 ? [PL, SW, CC, G] : w > 3 ? [G, SD] : [SW, G, PL]).includes(at(x + a, y + b))) return 0; if (S0.some(s => x < s.x + s.w + .35 && x + w > s.x - .35 && y < s.y + s.d + .35 && y + d > s.y - .35)) return 0; return !big.some(s => x < s.x + s.w + gx && x + w > s.x - .3 && y < s.y + s.d + gx && y + d > s.y - .3 || x + w > s.x - 2.6 && x < s.x + s.w && y + d > s.y - 2.6 && y < s.y) && !City.lights.some(q => 0); };
   const put = (f, x, y, w, d, gx = 1.5, R0 = 7) => { const h = f(x, y).h, lim = h > 4 ? .12 : h > 2 ? .4 : 2; for (let r = 0; r < R0 * 1.6; r += .4) for (let a = 0; a < 6.28; a += r ? .5 / r : 7) { const X = Math.round((x + Math.cos(a) * r) * 10) / 10, Y = Math.round((y + Math.sin(a) * r) * 10) / 10; if (free(X, Y, w, d, gx) && hides(X, Y, w, d, h) < lim) { add(f(X, Y)); return 1; } } AD.miss = (AD.miss || 0) + 1; return 0; };
   AD.put = put; put(AD.scr, 83, 53, 4.4, .8, 1.5, 10);
   for (const [k, x, y, v] of [['mcstick', 62, 62, 0], ['parque', 86, 114, 0], ['casino', 84, 27, 0], ['ginasio', 20, 47, 0], ['radio', 104, 90, 0], ['blitz', 172, 72, 0], ['mobilia', 178, 32, 0], ['praia', 166, 100, 0], ['cafe', 122, 90, 0], ['air', 44, 108, 0], ['cola', 101, 148, 1], ['taxi', 24, 132, 0], ['canil', 131, 131, 0], ['disco', 112, 44, 0]]) put(AD.big(k, v), x, y, 4, .5, 2, 9);

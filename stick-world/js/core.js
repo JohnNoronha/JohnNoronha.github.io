@@ -4,12 +4,18 @@ const TW = 32, TH = 16, HZ = 34;             // meio-losango e altura de uma uni
 const INK = '#17151a', LK = .6, SOFT = '#2c2536';
 // contorno: em vez de preto, uma versão escura da própria cor. Dá um traço fino e mais quente
 const _ol = new Map(); function ol(f) { if (typeof f !== 'string' || f[0] !== '#') return SOFT; let r = _ol.get(f); if (!r) { r = mix(shade(f, -.66), SOFT, .42); _ol.set(f, r); } return r; }
-const iso = (x, y, z = 0) => { const p = [(x - y) * TW, (x + y) * TH - z * HZ]; if (OCC && !OCC.in) OCC.add(p[0] - 34, p[1] - 42, p[0] + 34, p[1] + 14, z); return p; };
+// IA e IB rodam o mundo à volta do eixo vertical (1 e 1 = vista de sempre). CA e CB são os do rato, que valem fora do desenho
+let IA = 1, IB = 1, CA = 1, CB = 1, CAP = null, FRONT = 0;
+const iso = (x, y, z = 0) => { const p = [(x * IA - y * IB) * TW, (x * IB + y * IA) * TH - z * HZ]; if (CAP) CAP.tag(p, x, y, z); if (OCC && !OCC.in) OCC.add(p[0] - 34, p[1] - 42, p[0] + 34, p[1] + 14, z); return p; };
 // ensaio a seco de um edifício: aponta o que já está em cima do telhado, para a tralha nunca calhar em cima de outra coisa
 let OCC = null;
 const occRun = o => { if (o.w * o.d < 22) return null; const l = [], q = { l, in: 0, add(a, b, c, d, z) { l.push([a, b, c, d, z]); } }, g = document.createElement('canvas').getContext('2d'), s = _seed; OCC = q; try { o.draw(g); } finally { OCC = null; } _seed = s; return l; };
 const occBox = (x, y, z, w, d, h, f) => { if (!OCC) return f(); OCC.in++; try { f(); } finally { OCC.in--; } if (OCC.in || w < .3 && d > 3 || d < .3 && w > 3) return; OCC.add((x - y - d) * TW, (x + y) * TH - (z + h) * HZ, (x + w - y) * TW, (x + w + y + d) * TH - z * HZ, z + h); };
-const unIso = (sx, sy) => [(sx / TW + sy / TH) / 2, (sy / TH - sx / TW) / 2];
+const unIso = (sx, sy) => [(sx / TW * CA + sy / TH * CB) / 2, (sy / TH * CA - sx / TW * CB) / 2];
+// direção do mundo vista no ecrã
+const scr2 = (x, y) => [(x * CA - y * CB) * TW, (x * CB + y * CA) * TH];
+// desenhar com a vista de sempre, seja qual for a rotação do mundo
+const flat = f => { const a = IA, b = IB; IA = IB = 1; try { return f(); } finally { IA = a; IB = b; } };
 const clamp = (v, a, b) => v < a ? a : v > b ? b : v;
 const lerp = (a, b, t) => a + (b - a) * t;
 const hyp = Math.hypot;
@@ -35,13 +41,15 @@ let EMIT = false, _seed = 1;
 const R = () => { _seed = (_seed * 16807) % 2147483647; return _seed / 2147483647; };
 
 function poly(g, pts, fill, stroke = INK, lw = 2) {
+  if (g.cap && g.cap.poly(g, pts, fill, stroke, lw)) return;
   if (EMIT) return;
   g.beginPath(); pts.forEach((p, i) => i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1])); g.closePath();
   if (fill) { g.fillStyle = fill; g.fill(); }
   if (stroke) { g.strokeStyle = stroke === INK ? ol(fill) : stroke; g.lineWidth = lw * LK; g.lineJoin = 'round'; g.stroke(); }
 }
 const P = (...a) => a.map(q => iso(...q));
-function box(g, x, y, z, w, d, h, col, o = {}) { if (OCC) return occBox(x, y, z, w, d, h, () => 0);
+function box(g, x, y, z, w, d, h, col, o = {}) { if (OCC) return occBox(x, y, z, w, d, h, () => 0); if (g.cap && g.cap.box(g, x, y, z, w, d, h, col, o)) return;
+  if (IA !== 1) { const X = x + w, Y = y + d, Z = z + h, st = o.stroke === undefined ? INK : o.stroke, lw = o.lw || 2, c = o.s || col, y1 = IA > 0 ? Y : y, x1 = IB > 0 ? X : x; poly(g, P([x, y1, z], [X, y1, z], [X, y1, Z], [x, y1, Z]), IA > 0 ? c : shade(c, -.3), st, lw); poly(g, P([x1, Y, z], [x1, y, z], [x1, y, Z], [x1, Y, Z]), IB > 0 ? o.e || shade(c, -.24) : shade(c, -.08), st, lw); return poly(g, P([x, y, Z], [X, y, Z], [X, Y, Z], [x, Y, Z]), o.top || shade(col, .16), st, lw); }
   const X = x + w, Y = y + d, Z = z + h, st = o.stroke === undefined ? INK : o.stroke, lw = o.lw || 2;
   poly(g, P([x, Y, z], [X, Y, z], [X, Y, Z], [x, Y, Z]), o.s || col, st, lw);
   poly(g, P([X, Y, z], [X, y, z], [X, y, Z], [X, Y, Z]), o.e || shade(o.s || col, -.24), st, lw);
@@ -59,10 +67,10 @@ function wash(g, p, dark) {
   g.restore();
 }
 // planos: S = fachada virada a +y, E = fachada virada a +x, T = horizontal
-function on(g, a, b, c, d, p, fn) { if (OCC) { OCC.in++; try { fn(g); } finally { OCC.in--; } return; } g.save(); g.transform(a, b, c, d, p[0], p[1]); fn(g); g.restore(); }
-const onS = (g, x, y, z, fn) => on(g, TW, TH, 0, HZ, iso(x, y, z), fn);
-const onE = (g, x, y, z, fn) => on(g, TW, -TH, 0, HZ, iso(x, y, z), fn);
-const onT = (g, x, y, z, fn) => on(g, TW, TH, -TW, TH, iso(x, y, z), fn);
+function on(g, a, b, c, d, p, fn, k, w) { if (g.cap) return g.cap.on(g, k, w, fn); if (FRONT && (k === 'S' && IA < .06 || k === 'E' && IB < .06)) return; if (OCC) { OCC.in++; try { fn(g); } finally { OCC.in--; } return; } g.save(); g.transform(a, b, c, d, p[0], p[1]); fn(g); g.restore(); }
+const onS = (g, x, y, z, fn) => on(g, TW * IA, TH * IB, 0, HZ, iso(x, y, z), fn, 'S', [x, y, z]);
+const onE = (g, x, y, z, fn) => on(g, TW * IB, -TH * IA, 0, HZ, iso(x, y, z), fn, 'E', [x, y, z]);
+const onT = (g, x, y, z, fn) => on(g, TW * IA, TH * IB, -TW * IB, TH * IA, iso(x, y, z), fn, 'T', [x, y, z]);
 
 function rr(g, x, y, w, h, fill, lw = .055, st = INK) {
   if (EMIT) return;
@@ -113,7 +121,7 @@ function win(g, x, y, w, h, o = {}) {
   if (o.sill) rr(g, x - .08, y + h, w + .16, .12, o.sill);
 }
 // janelas à volta de um tambor redondo: seguem a curva e estreitam para os lados
-function drumWin(g, x, y, z, r, h, n) {
+function drumWin(g, x, y, z, r, h, n) { if (g.cap) return g.cap.drum(g, x, y, z, r, h, n);
   const c = iso(x, y, z), RX = r * TW * 1.414, RY = r * TH * 1.414, H1 = h * HZ, s = .13; for (let i = 0; i < n; i++) { const a = Math.PI * (.14 + .72 * i / (n - 1)), p = [a - s, a, a + s].map(q => [c[0] - Math.cos(q) * RX, c[1] + Math.sin(q) * RY]); g.beginPath(); g.moveTo(p[0][0], p[0][1]); g.lineTo(p[1][0], p[1][1]); g.lineTo(p[2][0], p[2][1]); g.lineTo(p[2][0], p[2][1] - H1 * .8); g.quadraticCurveTo(p[1][0], p[1][1] - H1 * 1.2, p[0][0], p[0][1] - H1 * .8); g.closePath(); if (EMIT) { const q = g.createLinearGradient(0, c[1] - H1, 0, c[1] + RY); q.addColorStop(0, '#d89a4a'); q.addColorStop(1, '#ffd890'); g.fillStyle = q; g.fill(); } else { g.fillStyle = shade('#7fb7d6', -.12 * i / n); g.fill(); g.strokeStyle = INK; g.lineWidth = 1.6; g.stroke(); g.lineWidth = 1; g.beginPath(); g.moveTo(...p[1]); g.lineTo(p[1][0], p[1][1] - H1); g.stroke(); } }
 }
 function door(g, x, y, w, h, col, o = {}) {
@@ -146,8 +154,7 @@ function winC(g, cx, cy, r, z, w, h, a = Math.PI / 2) { if (OCC) return; const R
 // sólidos redondos
 function ell(g, x, y, z, r, fill, st = INK, lw = 2) { if (OCC) return occBox(x - r * .8, y - r * .8, z, r * 1.6, r * 1.6, .1, () => 0); if (EMIT) return; const p = iso(x, y, z); g.beginPath(); g.ellipse(p[0], p[1], r * TW * 1.414, r * TH * 1.414, 0, 0, 7); if (fill) { g.fillStyle = fill; g.fill(); } if (st) { g.strokeStyle = st === INK ? ol(fill) : st; g.lineWidth = lw * LK; g.stroke(); } }
 function cyl(g, x, y, z, r, h, col, o = {}) {
-  if (OCC) return occBox(x - r, y - r, z, r * 2, r * 2, h, () => 0);
-  if (EMIT) return;
+  if (OCC) return occBox(x - r, y - r, z, r * 2, r * 2, h, () => 0); if (EMIT) return; if (g.cap && g.cap.cyl(g, x, y, z, r, h, col, o)) return;
   const [a, b] = iso(x, y, z), [, t] = iso(x, y, z + h), rx = r * TW * 1.414, ry = r * TH * 1.414, r2 = (o.r2 === undefined ? r : o.r2), tx = r2 * TW * 1.414, ty = r2 * TH * 1.414;
   const q = g.createLinearGradient(a - rx, 0, a + rx, 0); q.addColorStop(0, shade(col, .12)); q.addColorStop(.45, col); q.addColorStop(1, shade(col, -.34));
   g.beginPath(); g.moveTo(a - rx, b); g.ellipse(a, b, rx, ry, 0, Math.PI, 0, true); g.lineTo(a + tx, t); g.ellipse(a, t, tx, ty, 0, 0, Math.PI, false); g.closePath();
@@ -179,7 +186,8 @@ function vent(g, x, y, z) { cyl(g, x, y, z, .16, .5, '#7a7f86', { lw: 1.5 }); cy
 
 // ---------------------------------------------------------------- cache de sprites
 const SPR = new Map(); let SS = 2, frame = 0;
-function sprite(o, emit) {
+function sprite(o, emit) { return IA === 1 ? sprite1(o, emit) : flat(() => sprite1(o, emit)); }
+function sprite1(o, emit) {
   const k = (emit ? 'E|' : 'N|') + o.k; let s = SPR.get(k);
   if (!s) {
     const m = o.m || 14, sc = emit ? SS / 2 : SS, l = -o.d * TW - m, t = -o.h * HZ - m, w = (o.w + o.d) * TW + 2 * m, h = (o.w + o.d) * TH + o.h * HZ + 2 * m;

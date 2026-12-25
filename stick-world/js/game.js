@@ -111,7 +111,7 @@ const enemies = o => o.k === 'gang' || o.k === 'ped' || o.k === 'folk' || o.k ==
 function attack(aim) {
   if (paused || P1.dead) return; if (scene !== City) { if (!attack.t || now - attack.t > 3) { attack.t = now; toast('Aqui dentro não. Há regras.'); } return; } const w = itemOf(P1.wpn); if (P1.cd > 0) return;
   let a; if (aim) a = Math.atan2(aim[1] - P1.y, aim[0] - P1.x); else { let b = w.gun ? w.rg : 2.4, t = null; for (const o of ents) if ((o.k === 'gang' || o.crook || o.tgt) && !o.ko) { const d = hyp(o.x - P1.x, o.y - P1.y); if (d < b) { b = d; t = o; } } a = t ? Math.atan2(t.y - P1.y, t.x - P1.x) : P1.dir || 0; }
-  P1.dir = a; const sx = (Math.cos(a) - Math.sin(a)) * TW, sy = (Math.cos(a) + Math.sin(a)) * TH; P1.f = sx >= 0 ? 1 : -1; P1.aimA = Math.atan2(sy, Math.abs(sx)); P1.cd = w.cd; P1.atk = 1;
+  P1.dir = a; const [sx, sy] = scr2(Math.cos(a), Math.sin(a)); P1.f = sx >= 0 ? 1 : -1; P1.aimA = Math.atan2(sy, Math.abs(sx)); P1.cd = w.cd; P1.atk = 1;
   if (w.gun) { if (P1.ammo <= 0) { P1.cd = .4; Snd.tick(); return toast('Sem munições. Compra na Bang & Traço ou muda de arma com Q.', 1); } P1.ammo--; for (let i = 0; i < (w.n2 || 1); i++) fire(P1, a + rand(-w.sp, w.sp), w.dmg, w.rg); shake = 3; for (const o of ents) if (o.k === 'ped' && sees(P1, o, 11)) { o.scare = 4; o.sx = P1.x; o.sy = P1.y; o.fx = 0; } return; }
   Snd.swing(); const tired = P1.en < 8 ? .5 : 1; P1.en = Math.max(0, P1.en - .1);
   for (const o of ents) if (enemies(o) && !o.ko) { const dx = o.x - P1.x, dy = o.y - P1.y, d = hyp(dx, dy); if (d < w.rg && Math.cos(Math.atan2(dy, dx) - a) > .35) { hurt(o, w.dmg * dmgK() * tired * rand(.85, 1.15), P1); if (o.k !== 'folk') tryMove(o, dx / (d || 1) * w.kb, dy / (d || 1) * w.kb); } }
