@@ -11,7 +11,7 @@ const WINGS = {
   inkcorp: { grow: 3, to: [['inkcorp_topo', ['Trading floor', 'Sala de mercados']]] },
   escola: { grow: 3, to: [['escola_cant', ['Canteen', 'Cantina']]] },
 };
-const wingDoors = (id, w0) => WINGS[id] ? WINGS[id].to.map((q, i) => ({ x: w0 + (WINGS[id].grow < 4 ? 1.5 : 1.35 + i * 2.7), k: q[0], n: q[1] })) : [];
+let wingDoors = (id, w0) => WINGS[id] ? WINGS[id].to.map((q, i) => ({ x: w0 + (WINGS[id].grow < 4 ? 1.5 : 1.35 + i * 2.7), k: q[0], n: q[1] })) : [];
 function drawWing(g, id, w0, wh, wc) { for (const q of wingDoors(id, w0)) { door(g, q.x - .6, wh - 2.15, 1.2, 2.15, shade(wc, -.45), { frame: '#ffae00' }); rr(g, q.x - 1.05, wh - 2.75, 2.1, .42, '#17151a'); txt(g, q.n, q.x, wh - 2.53, .27, '#ffae00', 'Play', 1.95); } line(g, [[w0 - .05, 0], [w0 - .05, wh]], 'rgba(20,16,26,.3)', .06); }
 function gotoRoom(k, from) {
   if (!paused || true) Snd.door(); G2.fade(() => { const r = getRoom(k); scene = r; ents = r.npcs.map(n => ({ ...n, staff: 1, hp: 99 })); if (from) { const q = wingDoors(k, r.w - WINGS[k].grow).find(d => d.k === from); P1.x = q ? q.x : r.exit[0]; P1.y = q ? 1 : r.exit[1] - .7; } else { P1.x = r.exit[0]; P1.y = r.exit[1] - .7; } cam.snap = 1; toast(r.name); Story.ev('enter', k); });

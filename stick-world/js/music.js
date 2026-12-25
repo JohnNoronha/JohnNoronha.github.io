@@ -27,7 +27,7 @@ const Mus = {
   },
   pick() {
     if (!running) return 'title'; if (P1.fallZ > 0) return 'fall'; if (typeof G3 !== 'undefined') { if (G3.race) return 'race'; if (G3.heat >= 1 && scene === City) return 'chase'; }
-    if (scene.id === 'cela') return 'jail'; if (scene.music) return ''; if (P1.radio) return ''; if (scene.id === 'casino') return 'casino'; if (scene !== City && !HOUSES[scene.id]) return 'shop'; return isNight() ? 'night' : 'day';
+    if (scene.id === 'cela') return 'jail'; if (scene.music) return ''; if (P1.radio) return ''; if (scene.id === 'casino') return 'casino'; if (scene !== City && !homeOf(scene.id)) return 'shop'; return isNight() ? 'night' : 'day';
   },
   tick(dt) {
     if (!Snd.ac) return; this.boot(); const a = Snd.ac, want = this.on && Snd.on && !document.hidden ? this.pick() : ''; if (a.state !== 'running') return;
