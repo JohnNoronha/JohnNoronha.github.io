@@ -1,6 +1,6 @@
 'use strict';
 // ---------------------------------------------------------------- a cidade: seis ilhas a flutuar no céu
-const W = 198, H = 136;
+const W = 198, H = 188;
 const V = 0, G = 1, SW = 2, RD = 3, PL = 4, DT = 5, WA = 6, BR = 7, CC = 8, SD = 9;
 const T = new Uint8Array(W * H), ISL = new Uint8Array(W * H);
 const at = (x, y) => (x < 0 || y < 0 || x >= W || y >= H) ? V : T[(y | 0) * W + (x | 0)];
@@ -14,7 +14,11 @@ const ISLANDS = [null,
   { n: ['Blotter Campus', 'Campus do Mata-Borrão'], x0: 98, y0: 73, x1: 143, y1: 113, g: ['#86ab55', '#7ea34e'], r: 11 },
   { n: ['Graphite Docks', 'Docas de Grafite'], x0: 3, y0: 77, x1: 47, y1: 114, g: ['#92935a', '#8a8b53'], r: 10 },
   { n: ['Motor Mile', 'Milha do Motor'], x0: 150, y0: 13, x1: 193, y1: 80, g: ['#8fae52', '#86a54b'], r: 12 },
-  { n: ['Blot Bay', 'Baía do Borrão'], x0: 149, y0: 83, x1: 194, y1: 115, g: ['#a3b767', '#9aae5f'], r: 14 }];
+  { n: ['Blot Bay', 'Baía do Borrão'], x0: 149, y0: 83, x1: 194, y1: 115, g: ['#a3b767', '#9aae5f'], r: 14 },
+  { n: ['Loose Leaf Forest', 'Floresta das Folhas Soltas'], x0: 5, y0: 124, x1: 51, y1: 176, g: ['#5f8f4a', '#578543'], r: 13 },
+  { n: 'Doodleland', x0: 59, y0: 118, x1: 98, y1: 167, g: ['#9cc25c', '#93b954'], r: 11 },
+  { n: ['Margin Row & Gardens', 'Rua da Margem e Jardins'], x0: 111, y0: 142, x1: 151, y1: 181, g: ['#8cc063', '#83b75a'], r: 9 },
+  { n: ['Lined Lake', 'Lago Pautado'], x0: 159, y0: 128, x1: 193, y1: 178, g: ['#7fae5e', '#76a555'], r: 13 }];
 // as estradas dobram em cima do vazio: cada curva desloca o alcatrão, os passeios, as guardas e o caminho dos carros
 const BOWS = [{ v: 1, c: 24, a: 58, b: 82, k: 3.6 }, { v: 1, c: 124, a: 57, b: 79, k: -3.2 }, { v: 0, c: 46, a: 137, b: 159, k: 4.6 }];
 const bow = (x, y) => { for (const z of BOWS) { const u = z.v ? y : x, q = z.v ? x : y; if (u > z.a && u < z.b && Math.abs(q - z.c) < 7) { const o = z.k * Math.sin((u - z.a) / (z.b - z.a) * Math.PI) ** 2; return z.v ? [x + o, y] : [x, y + o]; } } return [x, y]; };
@@ -96,6 +100,7 @@ function sigState(s, d) { const L1 = GREEN + YEL + CLR, u = (sigT + s.off) % (L1
   blob(172, 102.4, 16.5, 10.2, SD, gr, 1.06, 1.4); blob(172.5, 102.6, 12.6, 7.4, WA, t => t === SD || t === G, 1, 1.4); strip(curve([178, 108], [180.5, 112], [179.6, 119]), 1.5, WA, t => t !== V);
   blob(177, 101.6, 2.4, 1.9, SD, () => true, 1, 2); rect(165, 92, 167, 101, BR, t => t === WA || t === SD || t === G); rect(164, 100, 168, 102, BR, t => t === WA || t === SD);
   rect(170, 77, 173, 88, BR, t => t === V || t === G || t === DT); rect(140, 98, 152, 100, BR, t => t === V || t === G);
+  land9({ rect, strip, curve, wet, blob, gr, line2 });
   City.roads = roads;
 
   // ---- objetos
@@ -106,7 +111,7 @@ function sigState(s, d) { const L1 = GREEN + YEL + CLR, u = (sigT + s.off) % (L1
     hospital: B('hospital', 48, 16), casino: B('casino', 67, 14), disco: B('disco', 90, 16), banco: B('banco', 50, 34), mcstick: B('mcstick', 66, 34), super: B('super', 74, 33), armas: B('armas', 91, 35),
     apart: B('apart', 48, 52), loft: B('loft', 91, 51), barco: B('barco', 83, 82), mansao: B('mansao', 112, 32), castelo: B('castelo', 126, 31),
     uni: B('uni', 105, 76), escola: B('escola', 129.5, 78), cafe: B('cafe', 113, 95), dorm: B('dorm', 102, 95), inkcorp: B('inkcorp', 129.5, 95), fabrica: B('fabrica', 6, 81.5), obras: B('obras', 29.5, 86.5), contentor: B('contentor', 11, 100.5),
-    stand: B('stand', 164.5, 36.3), skate: B('skate', 164.5, 50), moda: B('moda', 81.8, 16.6), relojoaria: B('relojoaria', 53.6 + 4.2, 17.4), praia: B('praia', 156.4, 84.2), farol: B('farol', 185.5, 88.5), vivenda: B('vivenda', 176, 83.4), mobilia: B('mobilia', 162, 18.6), esquadra: B('esquadra', 176, 19.4)
+    stand: B('stand', 164.5, 36.3), skate: B('skate', 164.5, 50), relojoaria: B('relojoaria', 53.6 + 4.2, 17.4), praia: B('praia', 156.4, 84.2), farol: B('farol', 185.5, 88.5), vivenda: B('vivenda', 176, 83.4), mobilia: B('mobilia', 162, 18.6), esquadra: B('esquadra', 176, 19.4)
   };
   // candeeiros ao longo dos passeios
   for (let x = 12; x < 134; x += 9) if (at(x, 43) !== V && at(x, 43) !== RD && !(x > 40 && x < 47) && !(x > 101 && x < 109)) { add(lamp(x, 43.5)); if (at(x + 4, 48) !== RD && at(x + 4, 48) !== V) add(lamp(x + 4, 48.2)); }
@@ -118,11 +123,11 @@ function sigState(s, d) { const L1 = GREEN + YEL + CLR, u = (sigT + s.off) % (L1
   const wall = (k, u) => [City.b[k].x + u, City.b[k].y + City.b[k].d]; City.atms = [wall('pizza', .5), wall('banco', .5), wall('super', .4), wall('casino', 1), wall('inkcorp', 6.9), wall('fabrica', 11.2), [119.2, 41.3]];
   City.atms.forEach(a => add(atm(a[0], a[1])));
   // Centro
-  add(pencil(72.5, 53), fountain(77.5, 53.5), bench(0)(70, 50.5), bench(0)(76, 50.5), bench(0)(70, 59), bench(0)(76, 59), cart(67, 56.5), umbrella('#c8402f')(67, 59), umbrella('#3aa6a0')(79.8, 58.8), flowers(3, 1, 0)(67, 50), flowers(3, 1, 1)(79, 50), flowers(2, 1, 2)(72.8, 60.6), busStop(49, 48.7), busStop(91, 48.7), busStop(14.5, 48.7), busStop(115.9, 48.7), busStop(29, 96.3), mail(65.2, 43.2), bin(81.5, 42), bin(66.3, 27.2), hydrant(60 - .8, 43), hydrant(88.4, 60.5), hydrant(27, 43.2));
+  City.b.camara = B('camara', 68.4, 48.4); add(pencil(66.8, 57.4), fountain(78.2, 57.8), bench(1)(71.2, 57.2), bench(1)(77, 57.4), cart(71.4, 60.2), umbrella('#c8402f')(75.6, 60.6), topiary(67.2, 55.2), topiary(79.6, 55.2), flowers(1, 3, 0)(66.6, 50.4), flowers(1, 3, 1)(80.2, 50.4), busStop(49, 48.7), busStop(91, 48.7), busStop(14.5, 48.7), busStop(115.9, 48.7), busStop(29, 96.3), mail(65.2, 43.2), bin(81.5, 42), bin(66.3, 27.2), hydrant(60 - .8, 43), hydrant(88.4, 60.5), hydrant(27, 43.2));
   add(ambulance(48.5, 27.5), parked('#4a8fe0')(54, 30.5), parked('#e8b72c')(90, 30.8), parked('#2b2836')(94.5, 30.8), dumpster(99.4, 24.5), dumpster(82.1, 38), crate(99.3, 22), crate(99.6, 23.1), umbrella('#f2c230')(64.4 - .2, 36.6));
   for (const x of [67.2, 70, 78, 80.4]) add(topiary(x, 25.2));
   add(tree(1, 'b')(47, 12), tree(2, 'b')(52, 13), tree(3, 'c')(58, 13), tree(1, 'b')(63.5, 14), tree(3, 'b')(83, 13), tree(1, 'c')(85, 18), tree(2, 'b')(86.5, 23), tree(2, 'c')(92, 12.5), tree(1, 'b')(47, 48.4 + 3), tree(3, 'c')(47, 65), tree(1, 'b')(52, 66.5), tree(2, 'b')(57, 67.5), tree(1, 'd')(64, 69), tree(2, 'd')(69, 69.2), tree(3, 'd')(77, 69.2), tree(1, 'd')(82, 69), tree(1, 'b')(89, 68), tree(2, 'c')(94, 66), tree(3, 'b')(99.5, 58), tree(1, 'c')(100, 40), tree(1, 'e')(47, 37), tree(2, 'e')(47.2, 40), pine()(55, 11.7), pine(.8)(88, 12));
-  add(flowers(3, 1, 2)(52.5, 32.4), bush('b')(65, 51), bush('b')(65, 56), bush('c')(82, 55), bush('c')(82, 52), bin(59, 60.4), parked('#c8402f', 1)(98.4, 60 - .4), tyres(89, 58));
+  add(flowers(3, 1, 2)(52.5, 32.4), bin(59, 60.4), parked('#c8402f', 1)(98.4, 60 - .4), tyres(89, 58));
   // Bairro do Carvão
   add(fence(5, .3)(14, 32.3), fence(.3, 3)(20 - .4, 23.4), tree(1, 'a')(9, 25), tree(2, 'a')(10.5, 29), tree(3, 'a')(7, 33), tree(1, 'a')(6, 39), tree(2, 'e')(5.4, 49), tree(3, 'a')(7.5, 60), tree(1, 'e')(13, 61.5), tree(2, 'a')(18, 62.5), tree(1, 'a')(28, 21.6), tree(3, 'a')(34, 21.5), tree(2, 'a')(39, 35), tree(1, 'a')(39, 50), pine(.8)(16, 21.8), pine()(19, 22));
   add(dumpster(38, 31.5), barrel(33, 33), barrel(30.5, 60.6), crate(28.2, 32), crate(39, 54.6), crate(38.8, 55.8), tyres(28, 55), tyres(28.3, 61.5), sofaOut(31.8, 61.9), hoop(27.2, 57.4), parked('#8a7a5a')(7, 55), parked('#6b7f72')(6, 52), mail(27.4, 42.4), bin(20.7, 49.4), bin(26.5, 50.5), umbrella('#c8402f')(37.2, 40.4), fence(9, .3, '#8a8f94')(29, 63.2), bench(1)(26.4, 39.8), flowers(2, 1, 1)(11, 42.2));
@@ -155,7 +160,7 @@ function sigState(s, d) { const L1 = GREEN + YEL + CLR, u = (sigT + s.off) % (L1
   // semáforos: ph = direções com verde em cada fase (0 leste, 1 sul, 2 oeste, 3 norte)
   City.sigs = [[22, 44, 26, 48], [60, 44, 64, 48], [84, 44, 88, 48], [122, 44, 126, 48, [[0], [2], [3]]], [22, 92, 26, 96, [[0, 2], [1]]], [122, 88, 126, 92, [[0, 2], [1]]]].map((b, i) => ({ x0: b[0], y0: b[1], x1: b[2], y1: b[3], ph: b[4] || [[0, 2], [1, 3]], off: i * 3.7 }));
   City.sigs.forEach(s => { for (const [x, y] of [[s.x0 - .75, s.y0 - .75], [s.x1 + .35, s.y0 - .75], [s.x0 - .75, s.y1 + .35], [s.x1 + .35, s.y1 + .35]]) { const p = sigPole(x, y); p.sig = s; S.push(p); } });
-  motorMile(add); blotBay(add);   // nada em cima das pontes de madeira nem à saída delas (2 casas para lá da última tábua)
+  motorMile(add); blotBay(add); build9(add);   // nada em cima das pontes de madeira nem à saída delas (2 casas para lá da última tábua)
   const onBridge = s => { const c = s.col || [0, 0, s.w, s.d], x0 = s.x + c[0], y0 = s.y + c[1], x1 = x0 + c[2], y1 = y0 + c[3]; for (let y = Math.floor(y0) - 2; y < y1 + 2; y++) for (let x = Math.floor(x0) - 2; x < x1 + 2; x++) if (at(x, y) === BR) { const inX = x1 > x && x0 < x + 1, inY = y1 > y && y0 < y + 1; if (inX && inY) return true; const we = at(x - 1, y) === BR || at(x + 1, y) === BR, ns = at(x, y - 1) === BR || at(x, y + 1) === BR; if ((inY && we && !(at(x, y - 1) !== BR && at(x, y + 1) !== BR)) || (inX && ns && !(at(x - 1, y) !== BR && at(x + 1, y) !== BR))) return true; } return false; };
 const big = [...PLACES.posto.map(q => posto(...q)), ...PLACES.oficina.map(q => oficina(...q)), ...PLACES.garagem.map(q => boxgar(...q)), ...PLACES.skip.map(q => skip(['#3f7a52', '#c8693f', '#2b6a8f', '#6b6f78'][q[2]])(q[0], q[1]))]; big.forEach(b => { b.big = 1; if (b.k.startsWith('skip')) b.pad = [0, .9]; else b.pad = b.k === 'posto' ? [2.4, 2.6] : [.3, 3.4]; });
   for (let i = S.length - 1; i >= 0; i--) { const s = S[i]; if (!s.bld && !/^(rseg|rail|sig|atm)/.test(s.k) && big.some(b => s.x + s.w > b.x - b.pad[0] && s.x < b.x + b.w + b.pad[0] && s.y + s.d > b.y - .3 && s.y < b.y + b.d + b.pad[1])) S.splice(i, 1); } City.lights = City.lights.filter(l => S.some(s => s.light && Math.abs(s.x + s.w / 2 - l.x) < .01 && Math.abs(s.y + s.d / 2 - l.y) < .01) || !S.length); add(...big);
@@ -166,7 +171,7 @@ const BS = S.filter(s => s.bld); for (const b of [...BS, ...big]) for (let y = M
   const D = City.decals, dec = (x0, y0, x1, y1, fn) => D.push({ x0, y0, x1, y1, fn });
   const dash = (x0, y0, x1, y1) => dec(Math.min(x0, x1) - 1, Math.min(y0, y1) - 1, Math.max(x0, x1) + 1, Math.max(y0, y1) + 1, g => { g.strokeStyle = '#d9ae3a'; g.lineWidth = .13; g.setLineDash([1, 1]); g.beginPath(); g.moveTo(x0, y0); g.lineTo(x1, y1); g.stroke(); g.setLineDash([]); });
   for (const [a, b] of [[11, 19], [29, 57], [67, 81], [91, 119], [129, 131]]) dash(a, 46, b, 46); const dashB = (c, a, b, v) => { const q = i => v ? bow(c, i) : bow(i, c), n = q((a + b) / 2), m = Math.abs(n[v ? 0 : 1] - c) + 1; dec(v ? c - m : a, v ? a : c - m, v ? c + m : b, v ? b : c + m, g => { g.strokeStyle = '#d9ae3a'; g.lineWidth = .13; g.setLineDash([1, 1]); g.beginPath(); for (let i = a; i <= b; i += .5) g.lineTo(...q(i)); g.stroke(); g.setLineDash([]); }); };
-  dash(24, 15, 24, 41); dashB(24, 51, 89, 1); dashB(124, 51, 85, 1); dashB(46, 139, 157, 0);
+  dash(24, 15, 24, 41); dashB(24, 51, 89, 1); dash(24, 99, 24, 129); dashB(124, 51, 85, 1); dashB(46, 139, 157, 0);
   for (const x of [62, 86]) { dash(x, 34, x, 41); dash(x, 51, x, 60); } dash(66, 30, 82, 30); dash(66, 64, 82, 64); dash(108, 90, 119, 90); dash(129, 90, 134, 90); dash(12, 94, 19, 94); dash(29, 94, 38, 94);
   for (const c of City.bulbs) dec(c[0] - 4, c[1] - 4, c[0] + 4, c[1] + 4, g => { g.fillStyle = '#7fa052'; g.strokeStyle = '#cfc8b6'; g.lineWidth = .16; g.beginPath(); g.arc(c[0], c[1], .85, 0, 7); g.fill(); g.stroke(); g.fillStyle = '#e9518a'; for (let i = 0; i < 5; i++) { g.beginPath(); g.arc(c[0] + Math.cos(i * 1.26) * .45, c[1] + Math.sin(i * 1.26) * .45, .13, 0, 7); g.fill(); } });
   const zebra = (x, y, w, d) => dec(x, y, x + w, y + d, g => { g.fillStyle = '#ddd8ca'; const n = Math.round(Math.max(w, d) / .8); for (let i = 0; i < n; i++) w > d ? g.fillRect(x + i * .8 + .15, y + .1, .45, d - .2) : g.fillRect(x + .1, y + i * .8 + .15, w - .2, .45); });
@@ -179,7 +184,7 @@ const BS = S.filter(s => s.bld); for (const b of [...BS, ...big]) for (let y = M
   dec(89, 28, 99, 34, g => { g.save(); g.translate(95.2, 29); g.scale(.011, .011); g.font = '100px Bangers'; g.fillStyle = '#7c4fb8'; g.textAlign = 'center'; g.fillText(L('BORRÕES'), 0, 0); g.restore(); });
   dec(47, 26, 60, 34, g => { g.strokeStyle = '#e8e4d6'; g.lineWidth = .1; for (let i = 0; i < 4; i++) { g.strokeRect(47.8 + i * 3, 30, 3, 2); } g.save(); g.translate(55.3, 29); g.scale(.012, .012); g.font = '100px "Lilita One"'; g.fillStyle = '#e8e4d6'; g.textAlign = 'center'; g.fillText(L('URGÊNCIAS'), 0, 0); g.restore(); });
   dec(66, 25, 82, 28.2, g => { g.fillStyle = '#b5293a'; g.fillRect(72.9, 24, 2.2, 4); g.strokeStyle = '#e8b72c'; g.lineWidth = .14; g.beginPath(); g.moveTo(73, 24); g.lineTo(73, 28); g.moveTo(75, 24); g.lineTo(75, 28); g.stroke(); });
-  dec(66, 48, 82, 62, g => { g.strokeStyle = 'rgba(90,80,60,.55)'; g.lineWidth = .1; for (const r of [2.6, 3.4, 5]) { g.beginPath(); g.arc(74, 54.5, r, 0, 7); g.stroke(); } });
+  dec(66, 48, 82, 62, g => { g.strokeStyle = 'rgba(90,80,60,.55)'; g.lineWidth = .1; for (const r of [2.6, 3.4, 5]) { g.beginPath(); g.arc(74, 59.4, r * .62, 0, 7); g.stroke(); } });
   // territórios dos gangues
   City.turfs = [{ id: 'R', n: 'Os Riscos', x: 33, y: 58.5, r: 7, c: '#c22f2b' }, { id: 'R', n: 'Os Riscos', x: 34, y: 32.5, r: 5, c: '#c22f2b' }, { id: 'P', n: 'Os Borrões', x: 94, y: 29.5, r: 6, c: '#7c4fb8' }, { id: 'E', n: GANGS.E.n, x: 170.5, y: 70, r: 6.5, c: GANGS.E.c }, { id: 'S', n: GANGS.S.n, x: 36, y: 101.5, r: 5, c: GANGS.S.c }, { id: 'G', n: GANGS.G.n, x: 127, y: 18, r: 5.5, c: GANGS.G.c }, { id: 'C', n: GANGS.C.n, x: 127, y: 116.5, r: 5.5, c: GANGS.C.c }];
   // rotas do trânsito (condução pela direita): cantos arredondados e rotundas nas pontas, para os carros virarem de forma natural
