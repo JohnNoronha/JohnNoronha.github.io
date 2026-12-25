@@ -72,8 +72,17 @@ function groundChunk1(cx, cy) {
     p = PP(LAY.all); g.save(); const q = PP(LAY.br); if (p) { const u = new Path2D(p); if (q) u.addPath(q); g.clip(u, 'nonzero'); } groundShade(g, x0, y0); g.restore();
     fill(p, null, 'rgba(23,21,26,.6)', .08); g.restore();
   }
-  chunks.set(k, c); return c;
+  if (!c.empty) Heal.mark(c, x0, y0); chunks.set(k, c); return c;
 }
+// o browser pode deitar fora o conteúdo de uma imagem quando a placa gráfica fica sem memória: o quadrado de chão desaparecia até sair da vista.
+// Cada pedaço guarda um ponto que tem de ter tinta; de tempos a tempos espreita-se um dos que estão no ecrã e, se estiver em branco, desenha-se tudo de novo.
+const Heal = {
+  p: null, n: 0, i: 0, fixed: 0,
+  mark(c, x0, y0) { c.c.addEventListener('contextlost', () => this.all()); for (const m of [6, 3, 9, 1, 10, 2, 8, 4, 7, 5, 0, 11]) for (let j = 0; j < CH; j++) { const x = x0 + (m + j * 5) % CH, y = y0 + j; if (tt(x, y) === V || tt(x - 1, y) === V || tt(x + 1, y) === V || tt(x, y - 1) === V || tt(x, y + 1) === V) continue; const q = iso1(x + .5, y + .5, 0); c.pt = [Math.round((q[0] - c.l) / c.w * c.c.width), Math.round((q[1] - c.t) / c.h * c.c.height)]; if (!this.inked(c)) { c.pt = null; continue; } return; } },
+  inked(c) { if (!this.p) { const q = document.createElement('canvas'); q.width = q.height = 1; this.p = q.getContext('2d', { willReadFrequently: true }); } const g = this.p; g.clearRect(0, 0, 1, 1); g.drawImage(c.c, c.pt[0], c.pt[1], 1, 1, 0, 0, 1, 1); return g.getImageData(0, 0, 1, 1).data[3] > 100; },
+  all() { chunks.clear(); SPR.clear(); this.fixed++; if (typeof World3 !== 'undefined' && World3.gl) { for (const m of World3.tex.values()) World3.gl.deleteTexture(m.t); World3.tex.clear(); } },
+  tick() { if (++this.n % 6) return; const l = []; for (const c of chunks.values()) if (c.pt && frame - c.f < 8) l.push(c); if (!l.length) return; const c = l[this.i++ % l.length]; if (!this.inked(c)) this.all(); },
+};
 
 // ---- falésias: o lado de baixo das ilhas, seguindo os mesmos contornos
 const cliffs = [];
