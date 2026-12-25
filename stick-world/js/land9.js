@@ -153,5 +153,5 @@ function build9(add) {
   rl(84, 86.75, 0, 104, 119); rh(145, 146.75, 52, 61); rh(126, 127.75, 99, 105); rh(155, 156.75, 99, 111); rl(125, 127.75, 0, 135, 144); rh(156, 157.75, 151, 160); rl(167, 169.75, 0, 116, 131);
   // onde estavam a loja de roupa e o canil: jardins de bolso
   add(flowers(3, 1, 0)(82.4, 21.6), flowers(3, 1, 2)(86.4, 21.6), bench(0)(83, 19.4), bench(0)(86.2, 19.4), tree(1, 'd')(82.2, 16.6), tree(2, 'd')(87.6, 16.4), tree(3, 'd')(85, 15.4), bush('c')(89, 18.6), gazebo(58, 93.6), flowers(2, 1, 1)(56.4, 95.6));
-  if (typeof eggs14 === 'function') eggs14(add); lights14(add);
+  if (typeof eggs14 === 'function') eggs14(add); lights14(add); brands15(add);
 }

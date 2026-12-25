@@ -85,7 +85,7 @@ function txt(g, s, x, y, size, fill = INK, font = 'Lilita One', maxW) {
 }
 function rawTxt(g, s, x, y, size, fill, font, maxW, stroke) {
   s = L(s); g.save(); g.translate(x, y); let k = size / 100; g.scale(k, k);
-  g.font = `100px "${font}", "Comic Sans MS", sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.font = `${font === 'Play' ? 'bold ' : ''}100px "${font}", "Comic Sans MS", sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle';
   if (maxW) { const m = g.measureText(s).width * k; if (m > maxW) g.scale(maxW / m, maxW / m); }
   if (stroke) { g.strokeStyle = stroke; g.lineWidth = 16; g.lineJoin = 'round'; g.strokeText(s, 0, 0); }
   g.fillStyle = fill; g.fillText(s, 0, 0); g.restore();
