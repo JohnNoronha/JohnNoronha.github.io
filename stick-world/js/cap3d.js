@@ -35,11 +35,11 @@ function bbPath(l, b) {
     if (k === 'arc') r(a[0] - a[2], a[1] - a[2], a[0] + a[2], a[1] + a[2]); else if (k === 'ellipse') { const q = a[4] ? Math.max(a[2], a[3]) : 0; r(a[0] - (q || a[2]), a[1] - (q || a[3]), a[0] + (q || a[2]), a[1] + (q || a[3])); } else if (k === 'rect' || k === 'roundRect') r(a[0], a[1], a[0] + a[2], a[1] + a[3]); else if (k !== 'closePath') for (let i = 0; i + 1 < a.length && i < (k === 'arcTo' ? 4 : 6); i += 2) bbA(b, ...ap(M, a[i], a[i + 1])); }
   return b;
 }
-function bbItem(it) {
+function bbItem(it, u = 1) {
   let b = bbN(); const M = it.M, a = it.args, s = Math.sqrt(Math.abs(M[0] * M[3] - M[1] * M[2])) || 1; let e = 0;
   if (it.path) bbPath(it.path, b); else if (it.call.endsWith('Text')) { _sc.font = it.S.font; const w = _sc.measureText(a[0]).width, h = +(/([\d.]+)px/.exec(it.S.font) || [0, 12])[1], x = a[1] - (it.S.textAlign === 'center' ? w / 2 : it.S.textAlign === 'right' || it.S.textAlign === 'end' ? w : 0); for (const [X, Y] of [[x - h * .1, a[2] - h * 1.05], [x + w + h * .1, a[2] - h * 1.05], [x + w + h * .1, a[2] + h * .75], [x - h * .1, a[2] + h * .75]]) bbA(b, ...ap(M, X, Y)); }
   else { const [x, y, w, h] = it.call === 'drawImage' ? a.length > 5 ? a.slice(5) : [a[1], a[2], a[3] || a[0].width, a[4] || a[0].height] : a; for (const [X, Y] of [[x, y], [x + w, y], [x + w, y + h], [x, y + h]]) bbA(b, ...ap(M, X, Y)); }
-  if (it.call.startsWith('stroke')) e = it.S.lineWidth * s * .75; b = [b[0] - e, b[1] - e, b[2] + e, b[3] + e];
+  if (it.call.startsWith('stroke')) e = it.S.lineWidth * s * .75; if (it.S.shadowBlur && !/, ?0\)$/.test(it.S.shadowColor)) e += it.S.shadowBlur * u; b = [b[0] - e, b[1] - e, b[2] + e, b[3] + e];
   for (const c of it.K || []) if (c.path) { const k = bbPath(c.path, bbN()); b = [Math.max(b[0], k[0]), Math.max(b[1], k[1]), Math.min(b[2], k[2]), Math.min(b[3], k[3])]; } return b;
 }
 const crs = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]], dot3 = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2], nrm = a => { const l = Math.hypot(...a) || 1; return a.map(v => v / l); };
@@ -47,13 +47,15 @@ const FACE = { S: { n: [0, 1, 0], u: [1, 0, 0], v: [0, 0, -1], a: 1, m: 3 }, N: 
 class Cap3 {
   constructor(o) { this.o = o; this.planes = new Map(); this.bills = new Map(); this.tris = []; this.lines = []; this.cars = []; this.tags = new Map(); this.last = []; this.cur = null; this.ord = 0; this.walls = []; }
   tag(p, x, y, z) { if (this.cur) return; p.w = [x, y, z]; this.tags.set(Math.round(p[0] * 4) * 1e5 + Math.round(p[1] * 4), p.w); this.last.push(p); if (this.last.length > 60) this.last.splice(0, 30); }
+  // o mesmo, com folga: riscos desenhados um ou dois píxeis ao lado da aresta
+  near(x, y) { const w = this.find(x, y); if (w) return w; for (let i = this.last.length - 1, n = 0; i >= 0 && n < 24; i--, n++) { const p = this.last[i]; if (Math.abs(p[0] - x) < 3.6 && Math.abs(p[1] - y) < 3.6) return p.w; } return null; }
   find(x, y) { const X = Math.round(x * 4), Y = Math.round(y * 4); for (const [a, b] of [[0, 0], [1, 0], [-1, 0], [0, 1], [0, -1]]) { const w = this.tags.get((X + a) * 1e5 + Y + b); if (w) return w; } return null; }
   // onde está o lápis no mundo: só deslocações, escalas e espelhos simples se podem levar para 3D
   place(g) { const M = g.M; if (g._pm === M) return g._pl; let r = null; if (Math.abs(M[1]) < 1e-6 && Math.abs(M[2]) < 1e-6 && Math.abs(Math.abs(M[0]) - Math.abs(M[3])) < 1e-4 && M[3] > 0) { const o = M[4] || M[5] ? this.find(M[4], M[5]) || [...unIso1(M[4], M[5]), 0] : [0, 0, 0]; r = { o, k: M[3], sw: M[0] < 0 }; } g._pm = M; g._pl = r; return r; }
   world(q, w) { const [x, y, z] = w, k = q.k; return q.sw ? [q.o[0] + y * k, q.o[1] + x * k, q.o[2] + z * k] : [q.o[0] + x * k, q.o[1] + y * k, q.o[2] + z * k]; }
   plane(kind, p) { const F = FACE[kind], c = p[F.a], key = kind + Math.round(c * 50); let P = this.planes.get(key); if (!P) this.planes.set(key, P = { kind, n: F.n, u: F.u, v: F.v, o: F.n.map(v => Math.abs(v) * c), items: [], bb: bbN(), i: this.ord++, m: 0 }); return P; }
   gplane(n, p) { const d = dot3(n, p), key = 'G' + n.map(v => Math.round(v * 50)).join() + ',' + Math.round(d * 50); let P = this.planes.get(key); if (!P) { const u = nrm([n[1], -n[0], 0]); this.planes.set(key, P = { kind: 'G', n, u, v: crs(n, u), o: n.map(v => v * d), items: [], bb: bbN(), i: this.ord++, m: 0 }); } return P; }
-  into(P, it) { const b = bbItem(it); if (!(b[2] > b[0]) && !(b[3] > b[1])) return; P.items.push(it); bbA(P.bb, b[0], b[1]); bbA(P.bb, b[2], b[3]); if (it.call.endsWith('Text') || it.call === 'drawImage') P.txt = 1; }
+  into(P, it) { const b = bbItem(it, 1 / 34); if (!(b[2] > b[0]) && !(b[3] > b[1])) return; P.items.push(it); bbA(P.bb, b[0], b[1]); bbA(P.bb, b[2], b[3]); if (it.call.endsWith('Text') || it.call === 'drawImage') P.txt = 1; }
   snap(g, call, args, path, M) { return { S: { ...g.S }, D: g.D, K: g.K, M: M || g.M, call, args, path }; }
   // ---- desenhar dentro de uma face
   on(g, k, w, fn) {
@@ -91,13 +93,18 @@ class Cap3 {
     const path = isP && !(args[0] instanceof Path2D) ? g.path : null; if (isP && path && !path.length) return; if (this.cur) return this.into(this.cur, this.snap(g, call, args, path)); if (g.S.globalAlpha < .01) return;
     const q = this.place(g); if (path && q && !g.K && path.every(o => o[2] === g.M)) {
       const s = call === 'stroke', c0 = s ? g.S.strokeStyle : g.S.fillStyle, al = g.S.globalAlpha; if (path.length === 1 && path[0][0] === 'ellipse') { const [x, y, rx, ry, rot, a0, a1] = path[0][1], w = this.find(x, y); if (w && !rot && Math.abs(ry / rx - .5) < .04 && a1 - a0 > 6) { const r = rx / (TW * 1.414), W = Array.from({ length: 24 }, (_, j) => this.world(q, [w[0] + Math.cos(j * .2618) * r, w[1] + Math.sin(j * .2618) * r, w[2]])); const p = g.S.globalAlpha; this.shape(g, this.plane('T', W[0]), W, s ? null : c0, s ? c0 : null, g.S.lineWidth * q.k); return; } }
-      const pts = [], subs = [pts]; let ok = 1, cl = 0, any = null; for (const [k, a] of path) { const cur = subs[subs.length - 1]; if (k === 'closePath') { cl = 1; continue; } if (k !== 'moveTo' && k !== 'lineTo' && k !== 'quadraticCurveTo') { ok = 0; break; } if (k === 'moveTo' && cur.length) subs.push([]); const L0 = subs[subs.length - 1], ex = a.slice(-2), w = this.find(...ex); if (w) any = w; L0.push({ s: ex, w, c: k === 'quadraticCurveTo' ? a.slice(0, 2) : null }); }
+      const pts = [], subs = [pts]; let ok = 1, cl = 0, any = null; for (const [k, a] of path) { const cur = subs[subs.length - 1]; if (k === 'closePath') { cl = 1; continue; } if (k !== 'moveTo' && k !== 'lineTo' && k !== 'quadraticCurveTo') { ok = 0; break; } if (k === 'moveTo' && cur.length) subs.push([]); const L0 = subs[subs.length - 1], ex = a.slice(-2), w = call === 'stroke' ? this.near(...ex) : this.find(...ex); if (w) any = w; L0.push({ s: ex, w, c: k === 'quadraticCurveTo' ? a.slice(0, 2) : null }); }
       if (ok && any && subs.every(l => { const r = l.filter(p => p.w); if (!r.length) return 0; for (const p of l) if (!p.w) { const b = r.find(q => Math.abs(q.s[0] - p.s[0]) < 1.6); if (!b) return 0; p.w = [b.w[0], b.w[1], b.w[2] + (b.s[1] - p.s[1]) / HZ]; } for (let i = 1; i < l.length; i++) if (l[i].c) { const m = [(l[i].s[0] + l[i - 1].s[0]) / 2, (l[i].s[1] + l[i - 1].s[1]) / 2]; if (Math.abs(l[i].c[0] - m[0]) > 9) return 0; l[i].dz = (m[1] - l[i].c[1]) / HZ; } return 1; })) {
         for (const l of subs) { const W = []; l.forEach((p, i) => { if (p.c) for (let t = 1; t < 8; t++) { const u = t / 8, a = l[i - 1].w; W.push([0, 1, 2].map(j => a[j] + (p.w[j] - a[j]) * u + (j === 2 ? 2 * u * (1 - u) * p.dz : 0))); } W.push(p.w); }); const V = W.map(w => this.world(q, w)); if (V.length < 2) continue; if (s) this.line3(cl ? [...V, V[0]] : V, c0, g.S.lineWidth * q.k); else if (V.length > 2) this.world3(g, V, c0, null, 0); } return; }
     }
     const it = this.snap(g, call, args, path); let w = null, M = g.M; if (path) { for (const [k, a, m] of path) { if (k === 'closePath') continue; const e = k === 'arc' || k === 'ellipse' || k === 'rect' ? a : a.slice(-2), t = this.find(e[0], e[1]); if (t && q && m === g.M) { const v = this.world(q, t); if (!w || v[2] < w[2]) w = v; } } } if (!w && (M[4] || M[5])) w = this.find(M[4], M[5]);
     if (!w) { const b = bbItem(it), X = (b[0] + b[2]) / 2, Y = b[3]; let d = 1e9; for (const p of this.last) { const e = Math.hypot(p[0] - X, p[1] - Y); if (e < d) { d = e; w = p.w; } } w = w || [this.o.w / 2, this.o.d / 2, 0]; }
     const key = w.map(v => Math.round(v * 20)).join(); let B = this.bills.get(key); if (!B) this.bills.set(key, B = { w, s: iso1(...w), items: [], bb: bbN(), i: this.ord++ }); const b = bbItem(it); if (!(b[2] > b[0])) return; B.items.push(it); bbA(B.bb, b[0], b[1]); bbA(B.bb, b[2], b[3]);
+  }
+  // os cartazes têm anúncio dos dois lados
+  adBack(emit) {
+    const o = this.o, m = o.k.startsWith('adB') ? [.12, .05, 3.98, 3.76, 2.05] : o.k.startsWith('adM') ? [.1, .06, 2.7, 1.2, 2.3] : o.k.startsWith('adS') ? [.15, .15, 5.15, 4.1, 2.6] : null; if (!m) return; const [x, y, z, w, h] = m, g = this.g, P = this.plane('N', [x, y, z]), k = o.ad === '*' ? 'cola' : o.ad;
+    g.save(); g.K = null; this.cur = P; g.M = [1, 0, 0, 1, Math.min(dot3([x, y, 0], P.u), dot3([x + w, y, 0], P.u)), -z]; if (emit) adLit(g, k, w, h, 1, 1); else adArt(g, k, w, h, 1); this.cur = null; g.restore();
   }
   // as traseiras que nunca se viam: janelas, porta de serviço, tubos e contentores
   backs() {
@@ -110,6 +117,6 @@ class Cap3 {
 }
 const ID = [1, 0, 0, 1, 0, 0], iso1 = (x, y, z) => [(x - y) * TW, (x + y) * TH - z * HZ], unIso1 = (sx, sy) => [(sx / TW + sy / TH) / 2, (sy / TH - sx / TW) / 2];
 function capture(o, emit) {
-  const c = new Cap3(o), g = new Rec(c); c.g = g; const a = CAP, b = _seed, e = EMIT; return flat(() => { _seed = 7 + Math.floor(hash(o.k.length * 31 + o.k.charCodeAt(0), o.k.charCodeAt(o.k.length - 1)) * 1e6); Ink.occ = occRun(o); CAP = c; EMIT = !!emit; try { o.draw(g); g.M = ID; if (o.bld) c.backs(); } finally { CAP = a; EMIT = e; _seed = b; } return c; });
+  const c = new Cap3(o), g = new Rec(c); c.g = g; const a = CAP, b = _seed, e = EMIT; return flat(() => { _seed = 7 + Math.floor(hash(o.k.length * 31 + o.k.charCodeAt(0), o.k.charCodeAt(o.k.length - 1)) * 1e6); Ink.occ = occRun(o); CAP = c; EMIT = !!emit; try { o.draw(g); g.M = ID; if (o.bld) c.backs(); if (o.ad) c.adBack(emit); } finally { CAP = a; EMIT = e; _seed = b; } return c; });
 }
 { const f = carArt; carArt = function (g, c, a, k) { if (!g.cap || g.cap.cur) return f(g, c, a, k); if (EMIT) return; const q = g.cap.place(g); g.cap.cars.push({ p: q ? g.cap.world(q, [0, 0, 0]) : [0, 0, 0], c, a, kind: k, s: q ? q.k : 1 }); }; }
