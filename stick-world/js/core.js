@@ -97,12 +97,20 @@ function bulb(g, x, y, r, col) {
 function glow(g, x, y, w, h, col) { if (EMIT) { g.fillStyle = col; g.shadowColor = col; g.shadowBlur = 12; g.fillRect(x, y, w, h); g.shadowBlur = 0; } else rr(g, x, y, w, h, col); }
 function win(g, x, y, w, h, o = {}) {
   const lit = R() < (o.p === undefined ? .6 : o.p), c = o.glass || '#7fb7d6';
-  if (EMIT) { if (lit) { g.fillStyle = o.lit || ['#ffd98a', '#ffcf70', '#ffe6ad'][Math.floor(x * 7 + y * 3) % 3 | 0] || '#ffd98a'; g.fillRect(x, y, w, h); } return; }
+  if (EMIT) {                                      // luz de dentro: caixilho à volta, travessas às escuras, mais quente em baixo
+    if (!lit) return; const m = Math.min(.09, w * .12), X = x + m, Y = y + m, W1 = w - m * 2, H1 = h - m * 2, k = Math.floor(x * 7 + y * 3) % 3 | 0, c0 = o.lit || ['#ffd08a', '#ffc470', '#ffdca0'][k] || '#ffd08a', q = g.createLinearGradient(0, Y, 0, Y + H1); q.addColorStop(0, shade(c0, -.34)); q.addColorStop(.55, shade(c0, -.1)); q.addColorStop(1, c0); g.fillStyle = q;
+    const cx = o.cross ? .05 : 0, a = o.cross ? [[X, W1 / 2 - cx], [X + W1 / 2 + cx, W1 / 2 - cx]] : [[X, W1]], b = o.cross ? [[Y, H1 / 2 - cx], [Y + H1 / 2 + cx, H1 / 2 - cx]] : [[Y, H1]]; for (const [u, v] of a) for (const [p, r] of b) g.fillRect(u, p, v, r);
+    if (k === 1 && w < 1.8) { g.fillStyle = 'rgba(90,40,30,.5)'; g.fillRect(X, Y, W1 * .22, H1); g.fillRect(X + W1 * .78, Y, W1 * .22, H1); } return;
+  }
   rr(g, x, y, w, h, c, .07, o.frame || INK);
   g.save(); g.beginPath(); g.rect(x, y, w, h); g.clip();
   g.fillStyle = 'rgba(255,255,255,.3)'; g.beginPath(); g.moveTo(x + w * .15, y + h); g.lineTo(x + w * .6, y); g.lineTo(x + w * .85, y); g.lineTo(x + w * .4, y + h); g.fill(); g.restore();
   if (o.cross) { line(g, [[x + w / 2, y], [x + w / 2, y + h]]); line(g, [[x, y + h / 2], [x + w, y + h / 2]]); }
   if (o.sill) rr(g, x - .08, y + h, w + .16, .12, o.sill);
+}
+// janelas à volta de um tambor redondo: seguem a curva e estreitam para os lados
+function drumWin(g, x, y, z, r, h, n) {
+  const c = iso(x, y, z), RX = r * TW * 1.414, RY = r * TH * 1.414, H1 = h * HZ, s = .13; for (let i = 0; i < n; i++) { const a = Math.PI * (.14 + .72 * i / (n - 1)), p = [a - s, a, a + s].map(q => [c[0] - Math.cos(q) * RX, c[1] + Math.sin(q) * RY]); g.beginPath(); g.moveTo(p[0][0], p[0][1]); g.lineTo(p[1][0], p[1][1]); g.lineTo(p[2][0], p[2][1]); g.lineTo(p[2][0], p[2][1] - H1 * .8); g.quadraticCurveTo(p[1][0], p[1][1] - H1 * 1.2, p[0][0], p[0][1] - H1 * .8); g.closePath(); if (EMIT) { const q = g.createLinearGradient(0, c[1] - H1, 0, c[1] + RY); q.addColorStop(0, '#d89a4a'); q.addColorStop(1, '#ffd890'); g.fillStyle = q; g.fill(); } else { g.fillStyle = shade('#7fb7d6', -.12 * i / n); g.fill(); g.strokeStyle = INK; g.lineWidth = 1.6; g.stroke(); g.lineWidth = 1; g.beginPath(); g.moveTo(...p[1]); g.lineTo(p[1][0], p[1][1] - H1); g.stroke(); } }
 }
 function door(g, x, y, w, h, col, o = {}) {
   rr(g, x - .1, y - .1, w + .2, h + .1, o.frame || shade(col, -.35));

@@ -3,7 +3,7 @@
 const $ = s => document.querySelector(s);
 const newPlayer = () => ({ x: 74.9, y: 58.3, f: 1, c: '#ff8a1f', hat: '', hp: 100, arm: 0, en: 80, cash: 120, bank: 0, day: 1, min: 9 * 60, st: 0, ch: 0, inv: [{ k: 'maca', n: 2 }], ammo: 0, wpn: 'punhos', houses: [], daily: {}, obj: 0, wins: 0, bonus: 0, int: 0, name: '', trait: '', made: 0, jobs: {}, last: '', msgs: [], unread: 0, sent: {}, radio: 0, wp: null, err: null, runs: 0, chats: 0, classes: 0, cars: [], boards: [], board: '', heat: 0, rage: 0, furn: {}, store: [], paint: {}, fol: 0, ms: {}, md: {}, track: '', corners: 0, jail: 0, fallZ: 0, ate: {} });
 let P1 = newPlayer(), scene = City, running = false, paused = true, outPos = null, now = 0;
-const maxHp = () => 100 + P1.st * 2 + (P1.bonus || 0);   // a força aumenta a vida máxima…
+const maxHp = () => 100 + P1.st * 2 + (P1.bonus || 0) - Math.min(40, P1.tar || 0);   // a força aumenta a vida máxima…
 const dmgK = () => (1 + P1.st * .035) * (has('fighter') ? 1.25 : 1);   // …e o dano
 const night = () => { const h = P1.min / 60; return h >= 20.5 || h < 5.5 ? 1 : h >= 18.5 ? (h - 18.5) / 2 : h < 7 ? 1 - (h - 5.5) / 1.5 : 0; };
 const isNight = () => P1.min >= 20 * 60 || P1.min < 6 * 60;
@@ -18,9 +18,10 @@ const DOORS = {
   ginasio: ['S', 4.5, 'Ginásio Grafite'], pizza: ['S', 4, 'Pizzaria do Risco'], apart: ['E', 3.5], loft: ['S', 1.75], casa: ['E', 3], estudio: ['E', 3.5], roulote: ['S', 3.1], barco: ['S', 3.8], mansao: ['S', 5.5], castelo: ['S', 5],
   uni: ['S', 6.5, ['University of Ink', 'Universidade da Tinta'], 7, 22], escola: ['S', 4.5, ['Doodle School', 'Escola do Rabisco'], 7, 19], cafe: ['E', 3, 'Inkbucks', 6, 23], dorm: ['S', 4], inkcorp: ['S', 4, 'Ink Corp', 7, 21], fabrica: ['S', 5.95, ['Pencil Factory', 'Fábrica de Lápis']], obras: ['S', 2.8, ['Site Office', 'Estaleiro'], 6, 19], contentor: ['S', 3.1],
   stand: ['S', 7, 'Auto Sketch', 8, 22], skate: ['S', 4, 'Kickline', 9, 22], mobilia: ['S', 5.5, 'FLÄTPÄK', 8, 22], esquadra: ['S', 5, ['Police Station', 'Esquadra']],
-  moda: ['S', 4, 'Thread & Ink', 9, 21], relojoaria: ['S', 3, 'Tick & Tock', 9, 20], praia: ['S', 3.55, ['Soggy’s Surf', 'Surf do Encharcado'], 8, 21], farol: ['S', 2.3, ['The Lighthouse', 'O Farol']], vivenda: ['S', 4.75], motel: ['S', 7.8, ['The Blank Page Motel', 'Motel A Folha em Branco']], canil: ['S', 1.45, ['Paws & Pencils', 'Patas & Lápis'], 8, 20], bici: ['S', 4.05, ['Spoke & Doodle', 'Raio & Rabisco'], 8, 21], camara: ['S', 5, ['Town Hall', 'Câmara Municipal'], 8, 19]
+  cabel: ['S', 3.2, ['Curl Up & Dye', 'Corte & Cores'], 8, 21], penhor: ['S', 3.65, ['Last Line Pawn', 'Penhores Última Linha'], 9, 23],
+  moda: ['S', 4, 'Thread & Ink', 9, 21], relojoaria: ['S', 3, 'Tick & Tock', 9, 20], praia: ['S', 3.55, ['Soggy’s Surf', 'Surf do Encharcado'], 8, 21], farol: ['S', 2.3, ['The Lighthouse', 'O Farol']], vivenda: ['S', 4.75], motel: ['S', 7.8, ['The Blank Page Motel', 'Motel A Folha em Branco']], canil: ['S', 2.5, ['Paws & Pencils', 'Patas & Lápis'], 8, 20], bici: ['S', 4.05, ['Spoke & Doodle', 'Raio & Rabisco'], 8, 21], camara: ['S', 5.5, ['Town Hall', 'Câmara Municipal'], 8, 19]
 };
-for (const k in DOORS) { const b = City.b[k], d = DOORS[k]; b.door = d[0] === 'S' ? [b.x + d[1], b.y + b.d + .55] : [b.x + b.w + .55, b.y + b.d - d[1]]; if (k === 'mansao') b.door[1] += .7; if (k === 'uni') b.door[1] += .9; if (k === 'esquadra' || k === 'camara') b.door[1] += 1; City.lights.push({ x: b.door[0], y: b.door[1], r: 2.6, a: .6, c: '255,220,150' }); City.acts.push({ x: b.door[0], y: b.door[1], r: 1.15, door: k }); }
+for (const k in DOORS) { const b = City.b[k], d = DOORS[k]; b.door = d[0] === 'S' ? [b.x + d[1], b.y + b.d + .55] : [b.x + b.w + .55, b.y + b.d - d[1]]; if (k === 'mansao') b.door[1] += .7; if (k === 'uni') b.door[1] += .9; if (k === 'esquadra') b.door[1] += 1; if (k === 'camara') b.door[1] += 1.75; City.lights.push({ x: b.door[0], y: b.door[1], r: 2.6, a: .6, c: '255,220,150' }); City.acts.push({ x: b.door[0], y: b.door[1], r: 1.15, door: k }); }
 City.atms.forEach(a => City.acts.push({ x: a[0] + .25, y: a[1] + .9, r: .95, label: 'Usar ATM', fn: () => UI.atm() }));
 for (const s of City.statics) if (/^bench/.test(s.k)) City.acts.push({ x: s.x + s.w / 2 + (s.w < 1 ? .5 : 0), y: s.y + s.d / 2 + (s.d < 1 ? .5 : 0), r: 1, label: 'Sentar no banco', fn: () => UI.bench() });
 const HOUSE = k => HOUSES[k];
@@ -46,7 +47,7 @@ const FOLK = [
   { x: 183.4, y: 28.9, c: '#c8b0a0', hat: 'police', body: '#2b4a80', id: 'inspetora', nm: ['Inspector Ruler', 'Inspetora Régua'], ic: 'chat', fn: () => { } },
   { x: 163.4, y: 47.4, c: '#d8a878', hat: 'glasses', body: '#23212a', id: 'mecanica', nm: ['Greta Gasket', 'Greta Junta'], ic: 'chat', fn: () => { } },
   { x: 74, y: 57.6, c: '#e8e0d0', hat: 'old', body: '#8a5a3a', id: 'tio', nm: 'Tio Traço', ic: 'chat', fn: () => UI.tio() },
-  { x: 67.8, y: 57.9, c: '#f0b890', hat: 'chef', id: 'ze', nm: 'Zé dos Cachorros', ic: 'burger', fn: () => UI.shop('Zé dos Cachorros', 'Cachorro quente! Bem, morno. Cachorro!', ['cachorro', 'refri', 'agua'], '#f0b890', 'chef') },
+  { x: 72.2, y: 61.6, c: '#f0b890', hat: 'chef', id: 'ze', nm: 'Zé dos Cachorros', ic: 'burger', fn: () => UI.shop('Zé dos Cachorros', 'Cachorro quente! Bem, morno. Cachorro!', ['cachorro', 'refri', 'agua'], '#f0b890', 'chef') },
   { x: 70, y: 95.5 + 3.2, c: '#8fd0a0', hat: 'cap', id: 'ponto', nm: 'Pescador Ponto', ic: 'chat', fn: () => UI.talk('Pescador Ponto', '#8fd0a0', 'cap', 'Pesco aqui há vinte anos. Os peixes caem pela cascata e ninguém sabe onde vão parar.', []) },
   { x: 128, y: 59, c: '#f0c0d0', hat: 'top', id: 'condessa', nm: 'Condessa Régua', ic: 'chat', fn: () => UI.talk('Condessa Régua', '#f0c0d0', 'top', 'Daqui vê-se o fim do mundo. Fica mesmo a seguir à piscina.', []) },
   { x: 95.6, y: 27, c: '#8a8f9a', hat: 'glasses', id: 'porteiro', nm: 'Porteiro', ic: 'music', fn: () => UI.talk('Porteiro', '#8a8f9a', 'glasses', isNight() ? 'Está a bombar lá dentro. Cuidado com os Borrões, ficam agressivos à noite.' : 'A Neon Nanquim abre às 20h. Volta quando o céu escurecer.', []) },
@@ -59,7 +60,7 @@ function populate() {
   const [R1, R2, P] = City.turfs; for (let i = 0; i < 5; i++) cityEnts.push(mkGang('R', R1)); cityEnts.push(mkGang('R', R1, true)); for (let i = 0; i < 3; i++) cityEnts.push(mkGang('R', R2)); for (let i = 0; i < 5; i++) cityEnts.push(mkGang('P', P)); cityEnts.push(mkGang('P', P, true)); for (const u of City.turfs.slice(3)) { for (let i = 0; i < 5; i++) cityEnts.push(mkGang(u.id, u)); cityEnts.push(mkGang(u.id, u, true)); }
   if (scene === City) ents = cityEnts;
   cars = []; const cc = ['#d63a3a', '#4a8fe0', '#e8e0d0', '#3d8f4f', '#e06a2c', '#5b5862', '#8a5bb0', '#26a0a0', '#e9a0b8'], KD = ['car', 'taxi', 'hatch', 'van', 'car', 'pickup', 'hatch', 'police', 'car'], CK = { taxi: '#f2c230', van: '#4b5a8a', police: '#f3f1ea', bus: '#e06a2c' };
-  City.paths.forEach((p, i) => { const n = [8, 4, 4, 6, 6, 4, 4][i]; for (let k = 0; k < n; k++) { const kind = k === 0 && i !== 3 ? 'bus' : KD[(k * 2 + i * 3) % 9]; cars.push({ p, s: p.len * k / n, v: 0, w: 0, kind, hl: kind === 'bus' ? 2.8 : kind === 'van' ? 1.6 : 1.4, c: CK[kind] || pick(cc) }); } });
+  City.paths.forEach((p, i) => { const n = [8, 4, 4, 6, 6, 4, 4][i]; for (let k = 0; k < n; k++) { const kind = k === 0 && ![2, 3, 6].includes(i) ? 'bus' : KD[(k * 2 + i * 3) % 9]; cars.push({ p, s: p.len * k / n, v: 0, w: 0, kind, hl: kind === 'bus' ? 2.8 : kind === 'van' ? 1.6 : 1.4, c: CK[kind] || pick(cc) }); } });
   cars.forEach(carPos);
 }
 // o carro segue os dois eixos sobre o caminho: a carroçaria roda aos poucos e nunca fica atravessada
@@ -127,7 +128,7 @@ function attack(aim) {
 // ---------------------------------------------------------------- ações com tempo e dinheiro
 const G2 = {
   time(m, asleep) {
-    const old = P1.min; P1.min += m; if (!asleep) P1.en = Math.max(0, P1.en - m / (has('owl') && isNight() ? 95 : 60));
+    const old = P1.min; P1.min += m; if (!asleep) P1.en = Math.max(0, P1.en - m / (has('owl') && isNight() ? 20 : 12.5));
     while (P1.min >= 1440) { P1.min -= 1440; P1.day++; P1.daily = {}; G3.newDay(); const j = Math.min(5000, Math.floor(P1.bank * (has('saver') ? .02 : .01) * (isTop('banco') ? 2 : 1))); if (j) { P1.bank += j; setTimeout(() => toast(L`Juros do banco: +${eur(j)}`), 900); } }
     if (old < 1320 && P1.min >= 1320) raid(); if (P1.min > 360 && P1.min < 1200 && cityEnts.some(e => e.raid)) cityEnts = cityEnts.filter(e => !e.raid), scene === City && (ents = cityEnts);
   },
@@ -190,7 +191,7 @@ function update(dt) {
     let ix = 0, iy = 0; if (keys.w || keys.arrowup) iy--; if (keys.s || keys.arrowdown) iy++; if (keys.a || keys.arrowleft) ix--; if (keys.d || keys.arrowright) ix++; if (joy) { ix = joy[0]; iy = joy[1]; }
     const l = hyp(ix, iy); P1.mv = 0; P1.ph = (P1.ph || 0) + dt * 5;
     if (P1.danceT > 0) { P1.danceT -= dt; if (P1.danceT <= 0 || l > .2) { P1.pose = 0; P1.danceT = 0; } }
-    if (l > .2 && !P1.danceT) { const run = (keys.shift || (joy && l > .92)) && P1.en > 3, sk = G3.on(), sp = P1.swim ? (run ? 3.6 : 2.5) * (P1.wear && P1.wear.b === 'trunks' ? 1.35 : 1) : sk ? G3.boardV(dt) : run ? 6.6 * (P1.wear && P1.wear.b === 'joggers' ? 1.08 : 1) : 4.1; if (run && !sk) P1.en = Math.max(0, P1.en - dt * (P1.swim ? .3 * Math.max(.3, 1 - (P1.lung || 0) * .08) : .1 * Math.max(.4, 1 - (P1.legs || 0) * .05))); ix /= l; iy /= l; let [wx, wy] = unIso(ix * 1, iy * .62); const q = hyp(wx, wy); wx /= q; wy /= q; tryMove(P1, wx * sp * dt, wy * sp * dt); P1.mv = sk ? 0 : 1; P1.ph += sk ? 0 : dt * sp * 3 - dt * 5; if (!(P1.atk > 0)) { P1.dir = Math.atan2(wy, wx); if (Math.abs(ix) > .15) P1.f = ix > 0 ? 1 : -1; P1.aimA = Math.atan2(iy * .5, Math.abs(ix) + .01) * .6; } }
+    if (l > .2 && !P1.danceT) { const run = (keys.shift || joy && (Go.me ? l > .92 : Ride.run && l > .5)) && P1.en > 3, sk = G3.on(), sp = P1.swim ? (run ? 3.6 : 2.5) * (P1.wear && P1.wear.b === 'trunks' ? 1.35 : 1) : sk ? G3.boardV(dt) : (run ? 6.6 * (P1.wear && P1.wear.b === 'joggers' ? 1.08 : 1) : 4.1) * (Vice.on === 't_arco' ? 1.25 : 1); if (run && !sk) P1.en = Math.max(0, P1.en - dt * (P1.swim ? .3 * Math.max(.3, 1 - (P1.lung || 0) * .08) : .1 * Math.max(.4, 1 - (P1.legs || 0) * .05))); ix /= l; iy /= l; let [wx, wy] = unIso(ix * 1, iy * .62); const q = hyp(wx, wy); wx /= q; wy /= q; tryMove(P1, wx * sp * dt, wy * sp * dt); P1.mv = sk ? 0 : 1; P1.ph += sk ? 0 : dt * sp * 3 - dt * 5; if (!(P1.atk > 0)) { P1.dir = Math.atan2(wy, wx); if (Math.abs(ix) > .15) P1.f = ix > 0 ? 1 : -1; P1.aimA = Math.atan2(iy * .5, Math.abs(ix) + .01) * .6; } }
     if (fireHeld) attack(mouse && !joy ? toWorld(mouse[0], mouse[1]) : null); else if (keys[' ']) G3.on() ? G3.ollie() : attack();
   }
   for (const e of [P1, ...ents]) { if (e.atk > 0) e.atk -= dt * 4.5; if (e.flash > 0) e.flash -= dt; if (e.muz > 0) e.muz -= dt; if (e.ko && e.ko < 1 && !e.still) e.ko = Math.min(1, e.ko + dt * 4); }
@@ -213,11 +214,13 @@ function update(dt) {
   update2(dt); G3.update(dt); saveT += dt; if (saveT > 15) { saveT = 0; save(); }
 }
 
+// quem vem na outra faixa numa curva parece estar à frente: compara-se com o rumo da estrada nesse ponto, e não com o do carro
+function oncoming(c, o) { if (o.p === c.p && Math.abs(o.s - c.s) < 9) return false; const d = hyp(o.x - c.x, o.y - c.y); if (d > 11) return false; let b = 0, bd = 1e9; for (let u = 0; u < d + 4; u += .8) { const q = c.p.at(c.s + u), e = hyp(q[0] - o.x, q[1] - o.y); if (e < bd) { bd = e; b = u; } } const q = c.p.at(c.s + b), r = c.p.at(c.s + b + .6), l = hyp(r[0] - q[0], r[1] - q[1]) || 1; return ((r[0] - q[0]) * o.dx + (r[1] - q[1]) * o.dy) / l < -.35 && bd > .8; }
 function updCars(dt) {
   sigT += dt;
   for (const c of cars) {
     let lim = 7.2, block = null, red = 0; const near = (x, y, w, h, hd) => { const ex = x - c.x, ey = y - c.y; if (Math.abs(ex) > 11 || Math.abs(ey) > 11) return 99; const f = ex * c.dx + ey * c.dy, r = Math.abs(ey * c.dx - ex * c.dy); return f > .3 && r < w ? f - c.hl - h : 99; };
-    for (const o of cars) if (o !== c && c.dx * o.dx + c.dy * o.dy > -.55) { const f = near(o.x, o.y, 1.15, o.hl); if (f < 4 && !(c.w > 5 && o.p !== c.p)) { lim = Math.min(lim, f < .7 ? 0 : f * 1.6); block = o; } }
+    for (const o of cars) if (o !== c && c.dx * o.dx + c.dy * o.dy > -.55 && !oncoming(c, o)) { const f = near(o.x, o.y, 1.15, o.hl); if (f < 4 && !(c.w > 5 && o.p !== c.p)) { lim = Math.min(lim, f < .7 ? 0 : f * 1.6); block = o; } }
     for (const o of P1.cars) if (o !== G3.car) { const f = near(o.x, o.y, 1.1, 1.3); if (f < 4 && !(c.w > 5)) { lim = Math.min(lim, f < .7 ? 0 : f * 1.6); block = o; } }
     for (const e of [P1, ...ents]) if (!e.ko) { const f = near(e.x, e.y, 1, .2); if (f < 3) { lim = Math.min(lim, f < 1.1 ? 0 : 2.5); block = e; } }
     // semáforo: trava antes da linha
