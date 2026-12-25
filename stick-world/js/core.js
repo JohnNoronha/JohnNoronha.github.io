@@ -127,12 +127,22 @@ function door(g, x, y, w, h, col, o = {}) {
   }
 }
 function bricks(g, w, h, col, n = 60) {       // meia dúzia de tijolos soltos, como num desenho à mão
-  for (let i = 0; i < n; i++) { const x = R() * (w - .5), y = Math.floor(R() * h * 5) / 5; if (!EMIT) { g.strokeStyle = col; g.lineWidth = .035; g.strokeRect(x, y, .38, .17); } }
+  for (let i = 0; i < n; i++) { const x = R() * (w - .5), y = Math.max(.02, Math.min(h - .2, Math.floor(R() * h * 5) / 5)); if (!EMIT) { g.strokeStyle = col; g.lineWidth = .035; g.strokeRect(x, y, .38, .17); } }
 }
 function awning(g, x, y, w, h, a, b) {
   const n = Math.max(3, Math.round(w / .5)), s = w / n;
   for (let i = 0; i < n; i++) { if (EMIT) continue; g.beginPath(); g.moveTo(x + i * s, y); g.lineTo(x + (i + 1) * s, y); g.lineTo(x + (i + 1) * s, y + h); g.arc(x + (i + .5) * s, y + h, s / 2, 0, Math.PI); g.closePath(); g.fillStyle = i % 2 ? b : a; g.fill(); g.strokeStyle = ol(i % 2 ? b : a); g.lineWidth = .03; g.stroke(); }
 }
+// portas e janelas que acompanham uma parede redonda: r(z) é o raio a cada altura, a o ângulo do meio (90° = virada a sul)
+function curved(g, cx, cy, r, a, wd, z0, z1, fill, st, lw = 1.8, arch = 0) {
+  const n = 9, h = wd / 2, q = []; for (let i = 0; i <= n; i++) { const u = i / n * 2 - 1, z = z1 + arch * Math.sqrt(Math.max(0, 1 - u * u)), k = a - u * h / r(z); q.push(iso(cx + Math.cos(k) * r(z), cy + Math.sin(k) * r(z), z)); } for (let i = n; i >= 0; i--) { const u = i / n * 2 - 1, k = a - u * h / r(z0); q.push(iso(cx + Math.cos(k) * r(z0), cy + Math.sin(k) * r(z0), z0)); }
+  g.beginPath(); q.forEach((p, i) => i ? g.lineTo(...p) : g.moveTo(...p)); g.closePath(); if (fill) { g.fillStyle = fill; g.fill(); } if (st) { g.strokeStyle = st; g.lineWidth = lw; g.lineJoin = 'round'; g.stroke(); }
+}
+function doorC(g, cx, cy, r, z, col, frame, a = Math.PI / 2) {
+  if (OCC) return; if (EMIT) { curved(g, cx, cy, r, a, .5, z + 1, z + 1.35, '#ffd98a', null, 0, .12); return; }
+  const R1 = v => r(v) + .03, C = (w, z0, z1, f, s, lw, ar) => curved(g, cx, cy, R1, a, w, z0, z1, f, s, lw, ar); C(1.16, z, z + 1.45, frame, INK, 2, .34); C(.88, z, z + 1.4, col, INK, 1.5, .26); C(.5, z + 1, z + 1.35, '#ffe6a8', INK, 1.3, .12); for (const s of [-1, 1]) curved(g, cx, cy, R1, a + s * .13 / R1(z), .22, z + .2, z + .78, null, shade(col, -.25), 1.3); const k = a - .3 / R1(z + .85), p = iso(cx + Math.cos(k) * R1(z), cy + Math.sin(k) * R1(z), z + .88); g.fillStyle = '#ffc93a'; g.strokeStyle = INK; g.lineWidth = 1; g.beginPath(); g.arc(p[0], p[1], 2.6, 0, 7); g.fill(); g.stroke();
+}
+function winC(g, cx, cy, r, z, w, h, a = Math.PI / 2) { if (OCC) return; const R1 = v => r(v) + .02; if (EMIT) return curved(g, cx, cy, R1, a, w, z, z + h, '#ffd98a', null); curved(g, cx, cy, R1, a, w + .16, z - .07, z + h + .07, '#23212a', INK, 1.4); curved(g, cx, cy, R1, a, w, z, z + h, '#9fd8ea', null); curved(g, cx, cy, R1, a, .04, z, z + h, '#23212a', null); }
 // sólidos redondos
 function ell(g, x, y, z, r, fill, st = INK, lw = 2) { if (OCC) return occBox(x - r * .8, y - r * .8, z, r * 1.6, r * 1.6, .1, () => 0); if (EMIT) return; const p = iso(x, y, z); g.beginPath(); g.ellipse(p[0], p[1], r * TW * 1.414, r * TH * 1.414, 0, 0, 7); if (fill) { g.fillStyle = fill; g.fill(); } if (st) { g.strokeStyle = st === INK ? ol(fill) : st; g.lineWidth = lw * LK; g.stroke(); } }
 function cyl(g, x, y, z, r, h, col, o = {}) {
