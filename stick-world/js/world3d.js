@@ -33,7 +33,7 @@ const World3 = {
   prog(v, f, at) { const g = this.gl, p = g.createProgram(); for (const [t, s] of [[g.VERTEX_SHADER, v], [g.FRAGMENT_SHADER, f]]) { const h = g.createShader(t); g.shaderSource(h, s.trim()); g.compileShader(h); if (!g.getShaderParameter(h, g.COMPILE_STATUS)) throw Error(g.getShaderInfoLog(h)); g.attachShader(p, h); } at.forEach((a, i) => g.bindAttribLocation(p, i, a)); g.linkProgram(p); if (!g.getProgramParameter(p, g.LINK_STATUS)) throw Error(g.getProgramInfoLog(p)); const u = {}; for (let i = 0, n = g.getProgramParameter(p, g.ACTIVE_UNIFORMS); i < n; i++) { const a = g.getActiveUniform(p, i).name.replace('[0]', ''); u[a] = g.getUniformLocation(p, a); } return { p, u }; },
   init() {
     if (this.gl || this.bad) return !this.bad; try {
-      const c = this.cv = document.createElement('canvas'), g = this.gl = c.getContext('webgl2', { antialias: true, alpha: true, premultipliedAlpha: true, powerPreference: 'high-performance' }); if (!g) throw Error('no webgl2'); c.addEventListener('webglcontextlost', e => { e.preventDefault(); this.lost(); });
+      const c = this.cv = document.createElement('canvas'), g = this.gl = c.getContext('webgl2', { antialias: true, alpha: true, premultipliedAlpha: true }); if (!g) throw Error('no webgl2'); c.addEventListener('webglcontextlost', e => { e.preventDefault(); this.lost(); });
       const A = ['p', 'q', 'uv', 'e', 'c']; this.P = this.prog(this.VS, this.FS, A); this.Q = this.prog(this.QV, this.QF, ['p']); this.K = this.prog(this.CV, this.CF, ['p', 'e', 'n']);
       this.quad = this.vbo(new Float32Array([-1, -1, 0, 3, -1, 0, -1, 3, 0]), [[0, 3, 0]], 12); this.dyn = { b: g.createBuffer(), v: g.createVertexArray() }; g.bindVertexArray(this.dyn.v); g.bindBuffer(g.ARRAY_BUFFER, this.dyn.b); this.attrs(); g.bindVertexArray(null);
       const w = document.createElement('canvas'); w.width = w.height = 4; const q = w.getContext('2d'); q.fillStyle = '#fff'; q.fillRect(0, 0, 4, 4); this.white = this.up(w); this.atlas = document.createElement('canvas'); this.atlas.width = 2048; this.atlas.height = 2048; this.ag = this.atlas.getContext('2d'); this.atex = g.createTexture(); this.cliffs();
@@ -60,7 +60,7 @@ const World3 = {
     }
     for (const t of c.tris) t.p.forEach((p, i) => V.add(p, Z, ...wuv, 0, bi(t.i) + (emit ? .05 : 0), this.rgba(t.c[i]))); const nl = V.n;
     if (!emit) for (const l of c.lines) for (let i = 0; i + 1 < l.p.length; i++) { const a = l.p[i], b = l.p[i + 1], d = [b[0] - a[0], b[1] - a[1], b[2] - a[2]], w = Math.max(.55, l.w / 2), k = this.rgba(l.c); for (const [p, s] of [[a, 1], [a, -1], [b, -1], [a, 1], [b, -1], [b, 1]]) V.add(p, d, ...wuv, 1, s * w, k); }
-    if (!V.n && !c.cars.length) return { n: 0, cars: [] }; const m = this.vbo(V.data()); m.n = V.n; m.t = this.up(T, 1); m.cars = c.cars; return m;
+    if (!V.n && !c.cars.length) return { n: 0, cars: [] }; const m = this.vbo(V.data()); m.n = V.n; m.t = this.up(T, 1); T.width = T.height = 1; m.cars = c.cars; return m;
   },
   // árvores e arbustos: uma placa com o desenho de sempre
   board(s) { const im = sprite(s), V = this.vb(), c = [s.w / 2, s.d / 2, 0], p = iso1(...c), x0 = im.l - p[0], y0 = im.t - p[1], C = [[0, 0], [1, 0], [1, 1], [0, 1]]; for (const i of [0, 1, 2, 0, 2, 3]) V.add(c, [x0 + C[i][0] * im.w, y0 + C[i][1] * im.h, 0], C[i][0], C[i][1], 2, 0, 0xffffffff); const m = this.vbo(V.data()); m.n = 6; m.t = this.up(im.c, 1); m.bill = 1; m.cars = []; return m; },

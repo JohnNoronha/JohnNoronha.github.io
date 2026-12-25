@@ -60,7 +60,7 @@ function drawEnt(g, e, t, p, city) {
 let titleT = 0;
 function render(t, dt) { if (typeof World3 === "undefined") return render1(t, dt); World3.tick(dt); IA = CA; IB = CB; try { render1(t, dt); } finally { IA = IB = 1; } }
 function render1(t, dt) {
-  frame++; if (frame % 600 === 0) sweepSprites(); if (frame % 120 === 0) for (const [k, c] of chunks) if (frame - c.f > 900) chunks.delete(k);
+  frame++; if (scene === City) Heal.tick(); if (frame % 600 === 0) sweepSprites(); if (frame % 120 === 0) for (const [k, c] of chunks) if (frame - c.f > 900) chunks.delete(k);
   const city = scene === City, g = ctx, h = P1.min / 60, nt = city ? night() : 0;
   let tx, ty; if (!running) { titleT += dt; const p = iso(74 + Math.sin(titleT * .06) * 14, 50 + Math.cos(titleT * .05) * 9); tx = p[0]; ty = p[1]; } else { [tx, ty] = iso(P1.x, P1.y); ty -= 26; if (!city) { const c = iso(scene.w / 2, scene.h / 2); tx = lerp(tx, c[0], .55); ty = lerp(ty, c[1] - 50, 1); tx = c[0]; if (typeof Deco !== 'undefined' && Deco.on) ty += 95 / (cam.z || 1); } }
   if (cam.look && city) { [tx, ty] = iso(...cam.look); ty += 40; }
