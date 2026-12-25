@@ -67,9 +67,10 @@ function groundChunk1(cx, cy) {
       g.strokeStyle = 'rgba(16,14,22,.3)'; g.lineWidth = .7; g.stroke(p); }); }
     // pontes de madeira
     each(BR, (x, y, h) => { const we = tt(x - 1, y) === BR && tt(x + 1, y) === BR, ns = !(we && !(tt(x, y - 1) === BR && tt(x, y + 1) === BR)); g.fillStyle = h < .5 ? '#b58550' : '#ad7d49'; g.fillRect(x - .02, y - .02, 1.04, 1.04); g.strokeStyle = 'rgba(60,35,20,.6)'; g.lineWidth = .05; for (let i = 0; i < 2; i++) { g.beginPath(); if (ns) { g.moveTo(x, y + i * .5); g.lineTo(x + 1, y + i * .5); } else { g.moveTo(x + i * .5, y); g.lineTo(x + i * .5, y + 1); } g.stroke(); } const e = (a, b, c, d, q) => { if (q !== BR) { g.strokeStyle = '#6b4a2e'; g.lineWidth = .16; g.beginPath(); g.moveTo(a, b); g.lineTo(c, d); g.stroke(); } }; e(x, y, x + 1, y, tt(x, y - 1)); e(x, y + 1, x + 1, y + 1, tt(x, y + 1)); e(x, y, x, y + 1, tt(x - 1, y)); e(x + 1, y, x + 1, y + 1, tt(x + 1, y)); });
-    for (const d of City.decals) if (d.x1 > x0 && d.x0 < x0 + CH && d.y1 > y0 && d.y0 < y0 + CH) { g.save(); d.fn(g); g.restore(); }
+    for (const d of City.decals) if (!d.bl && d.x1 > x0 && d.x0 < x0 + CH && d.y1 > y0 && d.y0 < y0 + CH) { g.save(); d.fn(g); g.restore(); }
     g.save(); { const u = new Path2D(), a = PP(LAY.all), b = PP(LAY.br); a && u.addPath(a); b && u.addPath(b); g.clip(u, 'nonzero'); } Ink.ground(g, x0, y0, [SS, 0, 0, SS, -c.l * SS, -c.t * SS]); g.restore();
     p = PP(LAY.all); g.save(); const q = PP(LAY.br); if (p) { const u = new Path2D(p); if (q) u.addPath(q); g.clip(u, 'nonzero'); } groundShade(g, x0, y0); g.restore();
+    for (const d of City.decals) if (d.bl && d.x1 > x0 && d.x0 < x0 + CH && d.y1 > y0 && d.y0 < y0 + CH) { g.save(); d.fn(g); g.restore(); }
     fill(p, null, 'rgba(23,21,26,.6)', .08); g.restore();
   }
   if (!c.empty) Heal.mark(c, x0, y0); chunks.set(k, c); return c;
