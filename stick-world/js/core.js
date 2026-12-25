@@ -214,7 +214,7 @@ function finishScene(sc) {
   }
   const q = [], res = [], done = new Uint8Array(n); for (let i = 0; i < n; i++) if (!deg[i]) q.push(i);
   while (res.length < n) {
-    if (!q.length) { for (let i = 0; i < n; i++) if (!done[i]) { q.push(i); break; } }
+    if (!q.length) { let b = -1, v = 1e9; for (let i = 0; i < n; i++) if (!done[i]) { const k = S[i].x + S[i].x1 + S[i].y + S[i].y1; if (k < v) v = k, b = i; } q.push(b); }
     const i = q.shift(); if (done[i]) continue; done[i] = 1; res.push(S[i]); for (const j of out[i]) if (--deg[j] <= 0 && !done[j]) q.push(j);
   }
   res.forEach((s, i) => s.i = i); sc.statics = res;
