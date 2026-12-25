@@ -7,7 +7,7 @@ const World3 = {
   in vec3 p,q; in vec2 uv,e; in vec4 c; uniform vec2 R; uniform vec3 O,D; uniform vec4 V; uniform float sway,px; out vec2 T; out vec4 C; flat out float B;
   vec3 scr(vec3 a){return vec3((a.x*R.x-a.y*R.y)*32.,(a.x*R.y+a.y*R.x)*16.-a.z*34.,a.x*R.y+a.y*R.x+a.z*.9);}
   void main(){ vec3 s=scr(p+O); B=0.; int m=int(e.x+.5);
-    if(m==1){vec2 d=scr(p+O+q).xy-s.xy; d=length(d)>.001?normalize(d):vec2(1,0); s.xy+=vec2(-d.y,d.x)*e.y; s.z+=.03;}
+    if(m==1){vec2 d=scr(p+O+q).xy-s.xy; d=length(d)>.001?normalize(d):vec2(1,0); s.xy+=vec2(-d.y,d.x)*e.y; s.z+=.05-abs(e.y)*.005;}
     else if(m==2){s.xy+=q.xy; s.x+=sway*-q.y; s.z+=-q.y/34.*.9+e.y;} else s.z+=e.y;
     if(m==3&&R.x<0.||m==4&&R.y<0.)B=1.;
     gl_Position=vec4((s.x-V.x)*V.z,(s.y-V.y)*-V.w,-(s.z-D.x)*D.y,1); T=uv; C=c; }`,

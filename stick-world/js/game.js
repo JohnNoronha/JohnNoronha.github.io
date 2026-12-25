@@ -13,7 +13,7 @@ const pop = (x, y, s, c = '#fff', z = 62) => pops.push({ x, y, z, s, c, t: 1.2 }
 let toastT; function toast(s, bad) { const e = $('#toast'); e.textContent = L(s); e.className = bad ? 'on bad' : 'on'; clearTimeout(toastT); toastT = setTimeout(() => e.className = '', 2800); }
 
 // ---------------------------------------------------------------- portas
-for (const k in DOORS) { const b = City.b[k], d = DOORS[k]; b.door = d[0] === 'S' ? [b.x + d[1], b.y + b.d + .55] : [b.x + b.w + .55, b.y + b.d - d[1]]; if (k === 'mansao') b.door[1] += .7; if (k === 'uni') b.door[1] += .9; if (k === 'esquadra') b.door[1] += 1; if (k === 'camara') b.door[1] += 1.75; City.lights.push({ x: b.door[0], y: b.door[1], r: 2.6, a: .6, c: '255,220,150' }); City.acts.push({ x: b.door[0], y: b.door[1], r: 1.15, door: k }); }
+for (const k in DOORS) { const b = City.b[k], d = DOORS[k]; b.door = d[0] === 'S' ? [b.x + d[1], b.y + b.d + .55] : [b.x + b.w + .55, b.y + b.d - d[1]]; if (k === 'mansao') b.door[1] += .7; if (k === 'uni') b.door[1] += .9; if (k === 'circo') b.door[1] -= 1.2; if (k === 'esquadra') b.door[1] += 1; if (k === 'camara') b.door[1] += 1.75; City.lights.push({ x: b.door[0], y: b.door[1], r: 2.6, a: .6, c: '255,220,150' }); City.acts.push({ x: b.door[0], y: b.door[1], r: 1.15, door: k }); }
 City.atms.forEach(a => City.acts.push({ x: a[0] + .25, y: a[1] + .9, r: .95, label: 'Usar ATM', fn: () => UI.atm() }));
 for (const s of City.statics) if (/^bench/.test(s.k)) City.acts.push({ x: s.x + s.w / 2 + (s.w < 1 ? .5 : 0), y: s.y + s.d / 2 + (s.d < 1 ? .5 : 0), r: 1, label: 'Sentar no banco', fn: () => UI.bench() });
 const HOUSE = k => HOUSES[k];
@@ -213,7 +213,7 @@ function updCars(dt) {
   sigT += dt;
   for (const c of cars) {
     let lim = 7.2, block = null, red = 0; const near = (x, y, w, h, hd) => { const ex = x - c.x, ey = y - c.y; if (Math.abs(ex) > 11 || Math.abs(ey) > 11) return 99; const f = ex * c.dx + ey * c.dy, r = Math.abs(ey * c.dx - ex * c.dy); return f > .3 && r < w ? f - c.hl - h : 99; };
-    for (const o of cars) if (o !== c && c.dx * o.dx + c.dy * o.dy > -.55 && !oncoming(c, o)) { const f = near(o.x, o.y, 1.15, o.hl); if (f < 4 && !(c.w > 3.5 && (o.p !== c.p || c.dx * o.dx + c.dy * o.dy < .5))) { lim = Math.min(lim, f < .7 ? 0 : f * 1.6); block = o; } }
+    for (const o of cars) if (o !== c && c.dx * o.dx + c.dy * o.dy > -.55 && !oncoming(c, o)) { const f = near(o.x, o.y, 1.15, o.hl); if (f < 4 && !(c.gho > 0)) { lim = Math.min(lim, f < .7 ? 0 : f * 1.6); block = o; } }
     for (const o of P1.cars) if (o !== G3.car) { const f = near(o.x, o.y, 1.1, 1.3); if (f < 4 && !(c.w > 5)) { lim = Math.min(lim, f < .7 ? 0 : f * 1.6); block = o; } }
     for (const e of [P1, ...ents]) if (!e.ko) { const f = near(e.x, e.y, 1, .2); if (f < 3) { lim = Math.min(lim, f < 1.1 ? 0 : 2.5); block = e; } }
     // semáforo: trava antes da linha
@@ -221,7 +221,7 @@ function updCars(dt) {
     // abranda conforme a curva que vem aí
     const a = c.p.at(c.s + c.hl + .4), b = c.p.at(c.s + c.hl + 1.4), q = c.p.at(c.s + c.hl + 2.4), k = Math.abs(Math.atan2(q[1] - b[1], q[0] - b[0]) - Math.atan2(b[1] - a[1], b[0] - a[0])), kk = Math.min(k, 6.283 - k); if (kk > .12) lim = Math.min(lim, 3.1);
     c.brk = c.v - lim > .6 || lim < .3; c.v = Math.max(0, c.v + clamp(lim - c.v, -15 * dt, 4.5 * dt));
-    c.red = red || (block && block.red && lim < .8); if (c.v < .2 && block && lim < .5 && !c.red) { c.w += dt; if (block === P1 && c.w > 1.2 && c.w < 1.2 + dt * 1.5) { Snd.tone(420, .25, 'square', .25); Snd.tone(520, .25, 'square', .2); } } else if (c.w > 0) c.w = c.w > 3.5 && c.w < 7 ? c.w + dt : 0;
+    c.blk = lim < .8 && block && block.p ? block : null; c.red = red || (block && block.red && lim < .8); if (c.v < .2 && block && lim < .5 && !c.red) { c.w += dt; if (block === P1 && c.w > 1.2 && c.w < 1.2 + dt * 1.5) { Snd.tone(420, .25, 'square', .25); Snd.tone(520, .25, 'square', .2); } } else if (c.w > 0) c.w = c.w > 3.5 && c.w < 7 ? c.w + dt : 0;
     c.s = (c.s + c.v * dt) % c.p.len; carPos(c);
     if (P1.dead || scene !== City || !running || G3.car) continue; const ex = P1.x - c.x, ey = P1.y - c.y, f = ex * c.dx + ey * c.dy, r = ey * c.dx - ex * c.dy, hf = c.hl + .2, hr = .9;
     if (Math.abs(f) < hf && Math.abs(r) < hr) { if (c.v > 3.2 && !(P1.inv0 > 0)) { hurt(P1, 14, c); P1.inv0 = 1.2; } const of = (hf - Math.abs(f)) * Math.sign(f || 1), or = (hr - Math.abs(r)) * Math.sign(r || 1); if (Math.abs(of) < Math.abs(or)) tryMove(P1, c.dx * of, c.dy * of); else tryMove(P1, -c.dy * or, c.dx * or); }
