@@ -32,7 +32,7 @@ function buildMap() {
 }
 
 const CH = 12, chunks = new Map();
-function groundChunk(cx, cy) { return IA === 1 ? groundChunk1(cx, cy) : flat(() => groundChunk1(cx, cy)); }
+function groundChunk(cx, cy) { return IA === 1 && IB === 1 ? groundChunk1(cx, cy) : flat(() => groundChunk1(cx, cy)); }
 function groundChunk1(cx, cy) {
   const k = cx * 100 + cy; let c = chunks.get(k); if (c) { c.f = frame; return c; }
   c = { f: frame, empty: true }; const x0 = cx * CH, y0 = cy * CH, x1 = x0 + CH, y1 = y0 + CH;

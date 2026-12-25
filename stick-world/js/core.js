@@ -49,7 +49,7 @@ function poly(g, pts, fill, stroke = INK, lw = 2) {
 }
 const P = (...a) => a.map(q => iso(...q));
 function box(g, x, y, z, w, d, h, col, o = {}) { if (OCC) return occBox(x, y, z, w, d, h, () => 0); if (g.cap && g.cap.box(g, x, y, z, w, d, h, col, o)) return;
-  if (IA !== 1) { const X = x + w, Y = y + d, Z = z + h, st = o.stroke === undefined ? INK : o.stroke, lw = o.lw || 2, c = o.s || col, y1 = IA > 0 ? Y : y, x1 = IB > 0 ? X : x; poly(g, P([x, y1, z], [X, y1, z], [X, y1, Z], [x, y1, Z]), IA > 0 ? c : shade(c, -.3), st, lw); poly(g, P([x1, Y, z], [x1, y, z], [x1, y, Z], [x1, Y, Z]), IB > 0 ? o.e || shade(c, -.24) : shade(c, -.08), st, lw); return poly(g, P([x, y, Z], [X, y, Z], [X, Y, Z], [x, Y, Z]), o.top || shade(col, .16), st, lw); }
+  if (IA !== 1 || IB !== 1) { const X = x + w, Y = y + d, Z = z + h, st = o.stroke === undefined ? INK : o.stroke, lw = o.lw || 2, c = o.s || col, y1 = IA > 0 ? Y : y, x1 = IB > 0 ? X : x; poly(g, P([x, y1, z], [X, y1, z], [X, y1, Z], [x, y1, Z]), IA > 0 ? c : shade(c, -.3), st, lw); poly(g, P([x1, Y, z], [x1, y, z], [x1, y, Z], [x1, Y, Z]), IB > 0 ? o.e || shade(c, -.24) : shade(c, -.08), st, lw); return poly(g, P([x, y, Z], [X, y, Z], [X, Y, Z], [x, Y, Z]), o.top || shade(col, .16), st, lw); }
   const X = x + w, Y = y + d, Z = z + h, st = o.stroke === undefined ? INK : o.stroke, lw = o.lw || 2;
   poly(g, P([x, Y, z], [X, Y, z], [X, Y, Z], [x, Y, Z]), o.s || col, st, lw);
   poly(g, P([X, Y, z], [X, y, z], [X, y, Z], [X, Y, Z]), o.e || shade(o.s || col, -.24), st, lw);
@@ -186,7 +186,7 @@ function vent(g, x, y, z) { cyl(g, x, y, z, .16, .5, '#7a7f86', { lw: 1.5 }); cy
 
 // ---------------------------------------------------------------- cache de sprites
 const SPR = new Map(); let SS = 2, frame = 0;
-function sprite(o, emit) { return IA === 1 ? sprite1(o, emit) : flat(() => sprite1(o, emit)); }
+function sprite(o, emit) { return IA === 1 && IB === 1 ? sprite1(o, emit) : flat(() => sprite1(o, emit)); }
 function sprite1(o, emit) {
   const k = (emit ? 'E|' : 'N|') + o.k; let s = SPR.get(k);
   if (!s) {
