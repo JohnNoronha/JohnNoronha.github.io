@@ -29,7 +29,7 @@ const Go = {
   walk(x, y) { this.stop(); const l = this.find(x, y, .4); if (l && l.length) { this.path = l; this.st = 0; this.mark = [x, y, 1]; } },
   use(T) { this.stop(); Snd.ui(); if (!paused) T.fn(); }, stop() { if (this.path) { joy = null; this.me = 0; } this.path = this.act = null; },
   tick(dt) {
-    if (this.mark && (this.mark[2] -= dt * 1.6) <= 0) this.mark = null; if (!this.path) return; if (paused || P1.dead || G3.car || P1.fallZ > 0 || P1.off > 0) return this.stop(); if (['w', 'a', 's', 'd', 'arrowup', 'arrowdown', 'arrowleft', 'arrowright'].some(k => keys[k]) || joy && !this.me) { this.path = this.act = null; this.me = 0; return; }
+    if (this.mark && (this.mark[2] -= dt * 1.6) <= 0) this.mark = null; if (!this.path) return; if (paused || P1.dead || G3.car || P1.fallZ > 0 || P1.off > 0) return this.stop(); if (['w', 'a', 's', 'd', 'arrowup', 'arrowdown', 'arrowleft', 'arrowright'].some(k => keys[k]) || joy && !this.me) { if (this.me) joy = null; this.path = this.act = null; this.me = 0; return; }
     const T = this.act; if (T) { if (T.e) { T.x = T.e.x; T.y = T.e.y; if (T.e.ko || !ents.includes(T.e)) return this.stop(); if ((this.t += dt) > .8) { this.t = 0; const l = this.find(T.x, T.y, T.r * .85); if (l && l.near) this.path = l; } } if (hyp(P1.x - T.x, P1.y - T.y) < T.r * .92) return this.use(T); }
     while (this.path.length && hyp(this.path[0][0] - P1.x, this.path[0][1] - P1.y) < .32) this.path.shift(); const q = this.path[0]; if (!q) return T ? this.use(T) : this.stop(); const o = this.lx === undefined ? 9 : hyp(P1.x - this.lx, P1.y - this.ly); this.lx = P1.x; this.ly = P1.y; this.st = o < .004 ? this.st + dt : 0; if (this.st > .5) return this.stop();
     const s = iso(q[0] - P1.x, q[1] - P1.y), l = hyp(s[0], s[1] / .62) || 1, k = this.path.length > 14 ? 1 : .85; joy = [s[0] / l * k, s[1] / .62 / l * k]; this.me = 1;
@@ -42,6 +42,9 @@ cv.addEventListener('pointerenter', () => Go.over = 1); cv.addEventListener('poi
 // rato: clicar numa coisa usa-a, clicar no resto dá um golpe, como antes
 addEventListener('pointerdown', e => { if (!running || paused || e.target !== cv || e.pointerType === 'touch' || e.button || typeof Deco !== 'undefined' && Deco.on || G3.place) return; const T = Go.pick(e.clientX, e.clientY); if (T) { e.stopImmediatePropagation(); Snd.init(); mouse = [e.clientX, e.clientY]; Go.to(T); } else Go.stop(); }, true);
 { const f = update; update = function (dt) { Go.tick(dt); f(dt); }; } { const f = Dog.draw; Dog.draw = function (g) { f.call(this, g); Go.draw(g); }; }
+// cancelar a caminhada: tecla de andar, Esc, espaço ou botão direito
+addEventListener('keydown', e => { if (!Go.path || paused) return; const k = e.key.toLowerCase(); if (k === 'escape') { e.stopImmediatePropagation(); e.preventDefault(); Go.stop(); } else if (['w', 'a', 's', 'd', 'arrowup', 'arrowdown', 'arrowleft', 'arrowright', ' '].includes(k)) Go.stop(); }, true);
+cv.addEventListener('contextmenu', e => { if (Go.path) { e.preventDefault(); Go.stop(); } });
 setInterval(() => Go.hover(), 70);
 // ================================================================ telemóvel: comando que aparece onde pousas o polegar, tocar para andar e usar, dois dedos para aproximar
 const Thumb = {
