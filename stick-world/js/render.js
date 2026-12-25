@@ -1,8 +1,8 @@
 'use strict';
 // ---------------------------------------------------------------- câmara e imagem
 const cv = $('#game'), ctx = cv.getContext('2d'), EC = document.createElement('canvas'), ec = EC.getContext('2d');
-const cam = { x: 0, y: 0, z: 1.25, snap: 1 }; let CWd = 1, CHt = 1, dpr = 1;
-function resize() { dpr = Math.min(2, devicePixelRatio || 1); CWd = innerWidth; CHt = innerHeight; cv.width = CWd * dpr; cv.height = CHt * dpr; EC.width = cv.width >> 1; EC.height = cv.height >> 1; const s = clamp(Math.round(dpr * 1.25 * 4) / 4, 1, 2); if (s !== SS) { SS = s; SPR.clear(); chunks.clear(); } if (CWd < 700 && !cam.user) cam.z = 1; }
+const cam = { x: 0, y: 0, z: 1.25, snap: 1 }; let CWd = 1, CHt = 1, dpr = 1, DCAP = 2, ECO = 0;
+function resize() { dpr = Math.min(DCAP, devicePixelRatio || 1); CWd = innerWidth; CHt = innerHeight; cv.width = CWd * dpr; cv.height = CHt * dpr; EC.width = cv.width >> 1; EC.height = cv.height >> 1; const s = clamp(Math.round(dpr * 1.25 * 4) / 4, 1, 2); if (s !== SS) { SS = s; SPR.clear(); chunks.clear(); } }
 addEventListener('resize', resize);
 const toWorld = (sx, sy) => unIso((sx - CWd / 2) / cam.z + cam.x, (sy - CHt / 2) / cam.z + cam.y + 22);
 const key3 = (h, K) => { let i = 0; while (i < K.length - 1 && h >= K[i + 1][0]) i++; const a = K[i], b = K[Math.min(i + 1, K.length - 1)], t = b[0] > a[0] ? clamp((h - a[0]) / (b[0] - a[0]), 0, 1) : 0; return a.slice(1).map((c, j) => mix(c, b[j + 1], t)); };
@@ -50,7 +50,7 @@ function air(g, t, dt, x0, y0, x1, y1, nt, ecOn) {
   // bando de aves ao longe
   if (nt < .6) for (let k = 0; k < 2; k++) { const u = ((t * .022 + k * .47) % 1), cx = lerp(-3400, 4200, u), cy = 700 + k * 900 + Math.sin(u * 9) * 160; for (let i = 0; i < 6; i++) { const x = cx - Math.abs(i - 2.5) * 34, y = cy + (i - 2.5) * 26, w = Math.sin(t * 8 + i) * 6; if (!airV([x, y], x0, y0, x1, y1)) continue; g.strokeStyle = INK; g.lineWidth = 1.66; g.beginPath(); g.moveTo(x - 11, y - 4 - w); g.quadraticCurveTo(x - 4, y - 5, x, y); g.quadraticCurveTo(x + 4, y - 5, x + 11, y - 4 - w); g.stroke(); } }
   // pétalas no Jardim, folhas nas Docas; borboletas de dia e pirilampos à noite
-  for (let i = 0; i < 46; i++) { const park = i < 28, bx = park ? 57 + hash(i, 3) * 34 : 5 + hash(i, 3) * 36, by = park ? 80 + hash(i, 4) * 21 : 22 + hash(i, 4) * 40, u = (t * (.07 + hash(i, 5) * .05) + hash(i, 6)) % 1, p = iso(bx + u * 4, by + Math.sin(u * 7 + i) * .8, 3.4 * (1 - u)); if (!airV(p, x0, y0, x1, y1)) continue; g.save(); g.translate(...p); g.rotate(u * 9 + i); g.globalAlpha = Math.min(1, (1 - u) * 5, u * 6); g.fillStyle = park ? '#f0b3bf' : '#d98a42'; g.beginPath(); g.ellipse(0, 0, 4, 2.2, 0, 0, 7); g.fill(); g.restore(); } g.globalAlpha = 1;
+  for (let i = 0; i < (ECO ? 14 : 46); i++) { const park = i < 28, bx = park ? 57 + hash(i, 3) * 34 : 5 + hash(i, 3) * 36, by = park ? 80 + hash(i, 4) * 21 : 22 + hash(i, 4) * 40, u = (t * (.07 + hash(i, 5) * .05) + hash(i, 6)) % 1, p = iso(bx + u * 4, by + Math.sin(u * 7 + i) * .8, 3.4 * (1 - u)); if (!airV(p, x0, y0, x1, y1)) continue; g.save(); g.translate(...p); g.rotate(u * 9 + i); g.globalAlpha = Math.min(1, (1 - u) * 5, u * 6); g.fillStyle = park ? '#f0b3bf' : '#d98a42'; g.beginPath(); g.ellipse(0, 0, 4, 2.2, 0, 0, 7); g.fill(); g.restore(); } g.globalAlpha = 1;
   for (let i = 0; i < 26; i++) { const c = i % 2 ? [74, 91] : [122, 101], bx = c[0] + (hash(i, 8) - .5) * 30 + Math.sin(t * .5 + i * 2) * 1.6, by = c[1] + (hash(i, 9) - .5) * 17 + Math.cos(t * .4 + i) * 1.4, p = iso(bx, by, 1 + Math.sin(t * 1.3 + i) * .5); if (!airV(p, x0, y0, x1, y1)) continue; if (nt < .4 && wx.r < .3 && i < 12) { const w = 2 + Math.abs(Math.sin(t * 12 + i)) * 4; g.fillStyle = ['#ffd23f', '#fff', '#ff9ec4', '#8fd8ff'][i % 4]; g.strokeStyle = INK; g.lineWidth = .64; for (const s of [-1, 1]) { g.beginPath(); g.ellipse(p[0] + s * w * .6, p[1], w * .6, 4.4, s * .4, 0, 7); g.fill(); g.stroke(); } } else if (ecOn && nt > .5) { ec.globalAlpha = Math.max(0, Math.sin(t * 2 + i * 1.7)); ec.drawImage(glowImg('210,255,140'), p[0] - 11, p[1] - 11, 22, 22); ec.globalAlpha = 1; } }
 }
 let titleT = 0;
@@ -102,7 +102,7 @@ function render(t, dt) {
       g.globalCompositeOperation = 'screen'; g.globalAlpha = nt; g.setTransform(1, 0, 0, 1, 0, 0); g.drawImage(EC, 0, 0, cv.width, cv.height); setCam(g, kx); g.globalAlpha = 1;
     } g.globalCompositeOperation = 'source-over';
   } else { if (scene.dark) { g.globalCompositeOperation = 'multiply'; const v = Math.round(255 * (1 - scene.dark)); g.fillStyle = `rgb(${v * .9},${v * .85},${Math.min(255, v * 1.2)})`; g.fillRect(x0, y0, vw, vh); g.globalCompositeOperation = 'source-over'; } scene.post && scene.post(g, t); }
-  if (city) { g.setTransform(dpr, 0, 0, dpr, 0, 0); Ink.grade(g, CWd, CHt, nt); setCam(g, kx); }
+  if (city) { g.setTransform(dpr, 0, 0, dpr, 0, 0); if (!ECO) Ink.grade(g, CWd, CHt, nt); setCam(g, kx); }
   if (!running) return;
   if (city) weather(g, t, dt, x0, y0, vw, vh);
   // por cima de tudo: balões, vida, números
