@@ -35,8 +35,8 @@ Object.assign(BLD, {
   }, 34],
   farol: [4.6, 4.6, 12, g => {                   // farol: por baixo da luz há um escritório sem placa
     box(g, 0, 0, 0, 4.6, 4.6, .5, '#a39c8e'); face(g, 'S', 4.6, 4.6, .5, g => bricks(g, 4.6, .5, '#6f6a60', 14)); const n = 6; for (let i = 0; i < n; i++) cyl(g, 2.3, 2.3, .5 + i * 1.35, 1.6 - i * .11, 1.36, i % 2 ? '#e2402f' : '#f7f3e8', { r2: 1.49 - i * .11 });
-    onS(g, 1.6, 4.3, 2.4, g => door(g, .1, .3, 1.1, 1.6, '#23212a', { frame: '#8a8f94' })); if (EMIT) { const q = iso(2.3, 2.3, 9.5); g.fillStyle = '#fff2b8'; g.shadowColor = '#ffd98a'; g.shadowBlur = 40; g.beginPath(); g.arc(q[0], q[1], 26, 0, 7); g.fill(); g.shadowBlur = 0; }
-    cyl(g, 2.3, 2.3, 8.6, 1.3, .2, '#23212a'); cyl(g, 2.3, 2.3, 8.8, .75, 1.3, '#fff2b8'); cyl(g, 2.3, 2.3, 10.1, .95, .15, '#23212a'); cone(g, 2.3, 2.3, 10.2, .9, 1.1, '#e2402f'); ball(g, 2.3, 2.3, 11.4, .12, '#ffd23f'); for (const [z, y] of [[4.4, 3.4], [6.6, 3.25]]) onS(g, 2, y + .2, z, g => win(g, 0, 0, .55, .7, { p: 1, frame: '#23212a' }));
+    const rF = z => 1.6 - .11 * (z - .5) / 1.35; box(g, 1.6, 3.7, .5, 1.4, .7, .14, '#8d877a'); doorC(g, 2.3, 2.3, rF, .64, '#2f5f8a', '#e9e3d2'); if (EMIT) { const q = iso(2.3, 2.3, 9.5); g.fillStyle = '#fff2b8'; g.shadowColor = '#ffd98a'; g.shadowBlur = 40; g.beginPath(); g.arc(q[0], q[1], 26, 0, 7); g.fill(); g.shadowBlur = 0; }
+    cyl(g, 2.3, 2.3, 8.6, 1.3, .2, '#23212a'); cyl(g, 2.3, 2.3, 8.8, .75, 1.3, '#fff2b8'); cyl(g, 2.3, 2.3, 10.1, .95, .15, '#23212a'); cone(g, 2.3, 2.3, 10.2, .9, 1.1, '#e2402f'); ball(g, 2.3, 2.3, 11.4, .12, '#ffd23f'); winC(g, 2.3, 2.3, rF, 3.5, .5, .7); winC(g, 2.3, 2.3, rF, 6.2, .5, .7);
   }, 50],
   vivenda: [8, 6, 6, g => {                      // casa da praia, em socalcos
     box(g, 0, 0, 0, 8, 6, 2.6, '#f7f1e4', { e: '#cfc3ab' }); face(g, 'S', 8, 6, 2.6, g => { win(g, .4, .5, 3, 1.8, { p: 1, glass: '#a9dcea' }); line(g, [[1.9, .5], [1.9, 2.3]], INK, .06); door(g, 4.1, .8, 1.3, 1.8, '#2f8a82', { frame: '#e8d8b8' }); win(g, 6, .8, 1.5, 1.1, { p: 1, glass: '#a9dcea', sill: '#e2573a' }); });
