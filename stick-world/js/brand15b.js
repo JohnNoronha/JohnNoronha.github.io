@@ -26,6 +26,6 @@ const Brand = {
 };
 {
   const o = G2.off; G2.off = () => Math.min(.5, o() + Brand.off());
-  for (const s of City.statics) if (s.ad && !s.k.startsWith('adF')) City.acts.push({ x: s.x + s.w / 2, y: s.y + s.d + .5, r: s.w > 2 ? 1.5 : .95, label: ['Read the ad', 'Ler o anúncio'], fn: () => Brand.read(s.ad) });
+  for (const s of City.statics) if (s.ad && !s.k.startsWith('adF')) { let P0 = [s.x + s.w / 2, s.y + s.d + .5]; for (const q of [P0, [s.x + s.w + .5, s.y + s.d], [s.x - .5, s.y + s.d], [s.x + s.w / 2, s.y - .5]]) { const t = at(...q); if (walk(t) && t !== RD && !hitSolid(City, q[0], q[1], .28)) { P0 = q; break; } } City.acts.push({ x: P0[0], y: P0[1], r: s.w > 2 ? 1.5 : .95, label: ['Read the ad', 'Ler o anúncio'], fn: () => Brand.read(s.ad) }); }
   const h = UI.p_home; UI.p_home = function (s) { h.call(this, s); const g = s.querySelector('.apps'); if (!g) return; const x = btn('', () => Brand.album(), 'app'), i = el('canvas', 'icn'); i.width = i.height = 96; i.style.width = i.style.height = '40px'; i.style.background = '#ffd0cc'; logo(i.getContext('2d'), 'cola', 48, 48, 30, 1); x.append(i, el('span', '', ['Stickers', 'Cromos'])); g.append(x); };
 }
