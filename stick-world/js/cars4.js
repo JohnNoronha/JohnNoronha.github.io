@@ -3,7 +3,7 @@
 const carHp = c => c.hp === undefined ? (c.hp = 100) : c.hp, carFuel = c => c.fuel === undefined ? (c.fuel = 100) : c.fuel;
 const roadAt = (x, y) => { const t = at(x, y); return t === RD || t === CC; };
 const Garage = {
-  near(k, r) { let b = null, bd = r; for (const q of PLACES[k]) { const w = k === 'posto' ? [1.8, .6] : k === 'skip' ? [.95, 1.6] : [2.7, 5.6], d = hyp(P1.x - q[0] - w[0], P1.y - q[1] - w[1]); if (d < bd) { bd = d; b = q; } } return b; },
+  near(k, r) { let b = null, bd = r; for (const q of PLACES[k]) { const w = k === 'posto' ? [1.6, 1.8] : k === 'skip' ? [.95, 1.6] : [2.7, 5.6], d = hyp(P1.x - q[0] - w[0], P1.y - q[1] - w[1]); if (d < bd) { bd = d; b = q; } } return b; },
   stored: () => P1.cars.filter(c => c.in),
   // o que se pode fazer ao volante
   carAct() {
@@ -23,7 +23,7 @@ ROOMS.garagem = () => {
 };
 for (const q of PLACES.garagem) City.acts.push({ x: q[0] + 2.7, y: q[1] + 5, r: 1.7, label: () => { const g = Garage.at(q); return Garage.own(g) ? Q(`Open the garage (${Garage.stored().length}/${Garage.spots()} cars inside)`, `Abrir a garagem (${Garage.stored().length}/${Garage.spots()} carros lá dentro)`) : Q(`${L(g.n)}: for sale`, `${L(g.n)}: vende-se`); }, fn: () => { const g = Garage.at(q); Garage.own(g) ? Garage.open(q) : Garage.wants(g); } });
 for (const q of PLACES.oficina) City.acts.push({ x: q[0] + 2.7, y: q[1] + 5, r: 1.6, label: ['Repair shop', 'Oficina'], fn: () => UI.talk(['Repair & Respray', 'Oficina e Pintura'], '#d8a878', 'cap', ['Drive it up to the door and we fix it, paint it and forget we saw you. That last part is included.', 'Traz o carro até à porta. Reparamos, pintamos e esquecemo-nos de que te vimos. Essa parte está incluída no preço.'], []) });
-for (const q of PLACES.posto) City.acts.push({ x: q[0] + 1.8, y: q[1] + 1.8, r: 1.3, label: ['Fuel pump', 'Bomba de gasolina'], fn: () => toast(['Bring a car next to the pump to fill it.', 'Encosta um carro à bomba para atestar.']) });
+for (const q of PLACES.posto) City.acts.push({ x: q[0] + 1.7, y: q[1] + 1.8, r: 1.4, label: ['Fuel pump', 'Bomba de gasolina'], fn: () => toast(['Bring a car next to the pump to fill it.', 'Encosta um carro à bomba para atestar.']) });
 
 // ---------------------------------------------------------------- condução: segue a estrada sozinha, sem ser preciso acertar na diagonal
 G3.steer = function (c, w) {                       // devolve o ângulo pretendido, encostado à estrada quando ela segue nessa direção
