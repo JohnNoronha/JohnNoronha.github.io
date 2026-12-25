@@ -15,14 +15,14 @@ Object.assign(BLD, {
     face(g, 'E', 8, 6, 3.6, g => { rr(g, 0, 3.2, 6, .4, '#335a3a'); g.save(); g.translate(3, 1.7); g.fillStyle = '#fff6e0'; g.beginPath(); g.moveTo(-2.2, .8); g.quadraticCurveTo(-.6, -1.5, .4, 0); g.quadraticCurveTo(1.2, 1, 2.2, -.8); g.lineWidth = .16; g.strokeStyle = '#fff6e0'; g.stroke(); circ(g, -1.1, .55, .5, '#5a9a5c', .1); circ(g, 1.1, .55, .5, '#5a9a5c', .1); g.restore(); });
     parapet(g, 0, 0, 3.6, 8, 6, '#eaf6d8', '#4a7f50'); awning(g, .3, 6, 2.65, 3, '#ffae00', '#fff6e0'); awning(g, 4.7, 6, 2.65, 3, '#ffae00', '#fff6e0');
     box(g, .7, 4.6, 3.6, 6.6, .3, 1.15, '#23352a'); onS(g, .7, 4.9, 4.75, g => { neon(g, ['SPOKE & DOODLE', 'RAIO & RABISCO'], 3.3, .6, .72, '#c7f07a', 'Lilita One', 6.1); });
-    { const c = iso(4, 2, 6.1); for (const r of [44, 40]) { g.beginPath(); g.ellipse(c[0], c[1], r * .8, r, 0, 0, 7); g.lineWidth = r === 44 ? 8 : 3; g.strokeStyle = r === 44 ? '#23212a' : '#e9ecef'; g.stroke(); } for (let i = 0; i < 12; i++) line(g, [c, [c[0] + Math.cos(i * .5236) * 31, c[1] + Math.sin(i * .5236) * 39]], '#e9ecef', 1.2); g.beginPath(); g.ellipse(c[0], c[1], 6, 7, 0, 0, 7); g.fillStyle = '#ffae00'; g.fill(); g.lineWidth = 1.6; g.strokeStyle = '#23212a'; g.stroke(); }
+    { const c = iso(4, 2, 5); for (const r of [44, 40]) { g.beginPath(); g.ellipse(c[0], c[1], r * .8, r, 0, 0, 7); g.lineWidth = r === 44 ? 8 : 3; g.strokeStyle = r === 44 ? '#23212a' : '#e9ecef'; g.stroke(); } for (let i = 0; i < 12; i++) line(g, [c, [c[0] + Math.cos(i * .5236) * 31, c[1] + Math.sin(i * .5236) * 39]], '#e9ecef', 1.2); g.beginPath(); g.ellipse(c[0], c[1], 6, 7, 0, 0, 7); g.fillStyle = '#ffae00'; g.fill(); g.lineWidth = 1.6; g.strokeStyle = '#23212a'; g.stroke(); }
   }, 80],
   motel: [9, 5.6, 5.6, g => {                     // motel de beira da estrada, com galeria e letreiro
     box(g, 0, 0, 0, 9, 5.6, 3.8, '#f2b8a0', { e: '#c98a78' });
     face(g, 'S', 9, 5.6, 3.8, g => { rr(g, 0, 1.78, 9, .22, '#2a8f8a'); for (let j = 0; j < 2; j++) for (let i = 0; i < (j ? 3 : 4); i++) { const x = .4 + i * 2.2, y = .3 + j * 1.95; door(g, x, y, .75, j ? 1.55 : 1.45, ['#e2573a', '#2a8f8a', '#ffae00', '#8a5bb0'][(i + j) % 4], {}); win(g, x + .95, y + .15, .9, .75, { p: 1, frame: '#fff' }); txt(g, String(j ? 1 + i : 5 + i), x + .37, y + .32, .24, '#fff'); } door(g, 7.1, 2.1, 1.4, 1.7, '#2a8f8a', { glass: 1, frame: '#fff' }); neon(g, ['LOBBY', 'RECEÇÃO'], 7.8, 1.98, .3, '#ffd23f', 'Play', 1.6); });
-    box(g, 0, 5.6, 1.75, 9, .75, .14, '#d9d2c4'); for (let i = 0; i <= 9; i++) line(g, [iso(i, 6.35, 1.9), iso(i, 6.35, 2.5)], '#2a8f8a', 2.4); line(g, [iso(0, 6.35, 2.5), iso(9, 6.35, 2.5)], '#2a8f8a', 3);
+    box(g, .15, 5.6, 1.75, 6.6, .6, .14, '#d9d2c4'); for (let i = 0; i <= 7; i++) line(g, [iso(.2 + i * .93, 6.15, 1.9), iso(.2 + i * .93, 6.15, 2.45)], '#2a8f8a', 2.4); line(g, [iso(.2, 5.65, 2.45), iso(.2, 6.15, 2.45), iso(6.71, 6.15, 2.45), iso(6.71, 5.65, 2.45)], '#2a8f8a', 3);
     face(g, 'E', 9, 5.6, 3.8, g => { rr(g, 0, 1.78, 5.6, .22, '#1f6f6b'); wins(g, .6, .5, 3, 2, 1, .8, 1.6, 1.9, { p: .7 }); });
-    parapet(g, 0, 0, 3.8, 9, 5.6, '#fff0e0', '#b87a68'); acUnit(g, 1, 1, 3.8);
+    parapet(g, 0, 0, 3.8, 9, 5.6, '#fff0e0', '#b87a68');
     box(g, 5.2, 2.6, 3.8, .3, .3, 1.2, '#3a3744'); box(g, 7.6, 2.6, 3.8, .3, .3, 1.2, '#3a3744'); box(g, 4.7, 2.5, 4.8, 3.7, .4, 1.5, '#2b2836'); onS(g, 4.7, 2.9, 6.3, g => { neon(g, 'MOTEL', 1.85, .55, .95, '#ff5f8f', 'Bangers'); neon(g, ['THE BLANK PAGE', 'A FOLHA EM BRANCO'], 1.85, 1.22, .32, '#5ff0d8', 'Play', 3.3); });
   }, 60],
 });

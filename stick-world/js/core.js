@@ -4,7 +4,11 @@ const TW = 32, TH = 16, HZ = 34;             // meio-losango e altura de uma uni
 const INK = '#17151a', LK = .6, SOFT = '#2c2536';
 // contorno: em vez de preto, uma versão escura da própria cor. Dá um traço fino e mais quente
 const _ol = new Map(); function ol(f) { if (typeof f !== 'string' || f[0] !== '#') return SOFT; let r = _ol.get(f); if (!r) { r = mix(shade(f, -.66), SOFT, .42); _ol.set(f, r); } return r; }
-const iso = (x, y, z = 0) => [(x - y) * TW, (x + y) * TH - z * HZ];
+const iso = (x, y, z = 0) => { const p = [(x - y) * TW, (x + y) * TH - z * HZ]; if (OCC && !OCC.in) OCC.add(p[0] - 34, p[1] - 42, p[0] + 34, p[1] + 14, z); return p; };
+// ensaio a seco de um edifício: aponta o que já está em cima do telhado, para a tralha nunca calhar em cima de outra coisa
+let OCC = null;
+const occRun = o => { if (o.w * o.d < 22) return null; const l = [], q = { l, in: 0, add(a, b, c, d, z) { l.push([a, b, c, d, z]); } }, g = document.createElement('canvas').getContext('2d'), s = _seed; OCC = q; try { o.draw(g); } finally { OCC = null; } _seed = s; return l; };
+const occBox = (x, y, z, w, d, h, f) => { if (!OCC) return f(); OCC.in++; try { f(); } finally { OCC.in--; } if (OCC.in || w < .3 && d > 3 || d < .3 && w > 3) return; OCC.add((x - y - d) * TW, (x + y) * TH - (z + h) * HZ, (x + w - y) * TW, (x + w + y + d) * TH - z * HZ, z + h); };
 const unIso = (sx, sy) => [(sx / TW + sy / TH) / 2, (sy / TH - sx / TW) / 2];
 const clamp = (v, a, b) => v < a ? a : v > b ? b : v;
 const lerp = (a, b, t) => a + (b - a) * t;
@@ -37,7 +41,7 @@ function poly(g, pts, fill, stroke = INK, lw = 2) {
   if (stroke) { g.strokeStyle = stroke === INK ? ol(fill) : stroke; g.lineWidth = lw * LK; g.lineJoin = 'round'; g.stroke(); }
 }
 const P = (...a) => a.map(q => iso(...q));
-function box(g, x, y, z, w, d, h, col, o = {}) {
+function box(g, x, y, z, w, d, h, col, o = {}) { if (OCC) return occBox(x, y, z, w, d, h, () => 0);
   const X = x + w, Y = y + d, Z = z + h, st = o.stroke === undefined ? INK : o.stroke, lw = o.lw || 2;
   poly(g, P([x, Y, z], [X, Y, z], [X, Y, Z], [x, Y, Z]), o.s || col, st, lw);
   poly(g, P([X, Y, z], [X, y, z], [X, y, Z], [X, Y, Z]), o.e || shade(o.s || col, -.24), st, lw);
@@ -55,7 +59,7 @@ function wash(g, p, dark) {
   g.restore();
 }
 // planos: S = fachada virada a +y, E = fachada virada a +x, T = horizontal
-function on(g, a, b, c, d, p, fn) { g.save(); g.transform(a, b, c, d, p[0], p[1]); fn(g); g.restore(); }
+function on(g, a, b, c, d, p, fn) { if (OCC) { OCC.in++; try { fn(g); } finally { OCC.in--; } return; } g.save(); g.transform(a, b, c, d, p[0], p[1]); fn(g); g.restore(); }
 const onS = (g, x, y, z, fn) => on(g, TW, TH, 0, HZ, iso(x, y, z), fn);
 const onE = (g, x, y, z, fn) => on(g, TW, -TH, 0, HZ, iso(x, y, z), fn);
 const onT = (g, x, y, z, fn) => on(g, TW, TH, -TW, TH, iso(x, y, z), fn);
@@ -130,8 +134,9 @@ function awning(g, x, y, w, h, a, b) {
   for (let i = 0; i < n; i++) { if (EMIT) continue; g.beginPath(); g.moveTo(x + i * s, y); g.lineTo(x + (i + 1) * s, y); g.lineTo(x + (i + 1) * s, y + h); g.arc(x + (i + .5) * s, y + h, s / 2, 0, Math.PI); g.closePath(); g.fillStyle = i % 2 ? b : a; g.fill(); g.strokeStyle = ol(i % 2 ? b : a); g.lineWidth = .03; g.stroke(); }
 }
 // sólidos redondos
-function ell(g, x, y, z, r, fill, st = INK, lw = 2) { if (EMIT) return; const p = iso(x, y, z); g.beginPath(); g.ellipse(p[0], p[1], r * TW * 1.414, r * TH * 1.414, 0, 0, 7); if (fill) { g.fillStyle = fill; g.fill(); } if (st) { g.strokeStyle = st === INK ? ol(fill) : st; g.lineWidth = lw * LK; g.stroke(); } }
+function ell(g, x, y, z, r, fill, st = INK, lw = 2) { if (OCC) return occBox(x - r * .8, y - r * .8, z, r * 1.6, r * 1.6, .1, () => 0); if (EMIT) return; const p = iso(x, y, z); g.beginPath(); g.ellipse(p[0], p[1], r * TW * 1.414, r * TH * 1.414, 0, 0, 7); if (fill) { g.fillStyle = fill; g.fill(); } if (st) { g.strokeStyle = st === INK ? ol(fill) : st; g.lineWidth = lw * LK; g.stroke(); } }
 function cyl(g, x, y, z, r, h, col, o = {}) {
+  if (OCC) return occBox(x - r, y - r, z, r * 2, r * 2, h, () => 0);
   if (EMIT) return;
   const [a, b] = iso(x, y, z), [, t] = iso(x, y, z + h), rx = r * TW * 1.414, ry = r * TH * 1.414, r2 = (o.r2 === undefined ? r : o.r2), tx = r2 * TW * 1.414, ty = r2 * TH * 1.414;
   const q = g.createLinearGradient(a - rx, 0, a + rx, 0); q.addColorStop(0, shade(col, .12)); q.addColorStop(.45, col); q.addColorStop(1, shade(col, -.34));
@@ -140,7 +145,7 @@ function cyl(g, x, y, z, r, h, col, o = {}) {
   if (r2 > .01) ell(g, x, y, z + h, r2, o.top || shade(col, .2), INK, o.lw || 2);
 }
 const cone = (g, x, y, z, r, h, col) => cyl(g, x, y, z, r, h, col, { r2: 0 });
-function ball(g, x, y, z, r, col) { if (EMIT) return; const p = iso(x, y, z); const q = g.createRadialGradient(p[0] - r * 10, p[1] - r * 14, r * 3, p[0], p[1], r * TW); q.addColorStop(0, shade(col, .45)); q.addColorStop(.5, col); q.addColorStop(1, shade(col, -.35)); g.beginPath(); g.arc(p[0], p[1], r * TW, 0, 7); g.fillStyle = q; g.fill(); g.strokeStyle = ol(col); g.lineWidth = 2 * LK; g.stroke(); }
+function ball(g, x, y, z, r, col) { if (OCC) return occBox(x - r * .7, y - r * .7, z - r * .7, r * 1.4, r * 1.4, r * 1.6, () => 0); if (EMIT) return; const p = iso(x, y, z); const q = g.createRadialGradient(p[0] - r * 10, p[1] - r * 14, r * 3, p[0], p[1], r * TW); q.addColorStop(0, shade(col, .45)); q.addColorStop(.5, col); q.addColorStop(1, shade(col, -.35)); g.beginPath(); g.arc(p[0], p[1], r * TW, 0, 7); g.fillStyle = q; g.fill(); g.strokeStyle = ol(col); g.lineWidth = 2 * LK; g.stroke(); }
 function gable(g, x, y, z, w, d, h, col, o = {}) {   // telhado de duas águas, cumeeira ao longo de x
   const X = x + w, Y = y + d, m = y + d / 2, e = o.e || shade(col, -.3);
   poly(g, P([x, y, z], [X, y, z], [X, m, z + h], [x, m, z + h]), shade(col, -.12));
@@ -170,7 +175,7 @@ function sprite(o, emit) {
     const m = o.m || 14, sc = emit ? SS / 2 : SS, l = -o.d * TW - m, t = -o.h * HZ - m, w = (o.w + o.d) * TW + 2 * m, h = (o.w + o.d) * TH + o.h * HZ + 2 * m;
     const c = document.createElement('canvas'); c.width = Math.ceil(w * sc); c.height = Math.ceil(h * sc);
     const g = c.getContext('2d'); g.scale(sc, sc); g.translate(-l, -t);
-    if (SPR.size > 420) sweepSprites(120); _seed = 7 + Math.floor(hash(o.k.length * 31 + o.k.charCodeAt(0), o.k.charCodeAt(o.k.length - 1)) * 1e6); EMIT = !!emit;
+    if (SPR.size > 420) sweepSprites(120); _seed = 7 + Math.floor(hash(o.k.length * 31 + o.k.charCodeAt(0), o.k.charCodeAt(o.k.length - 1)) * 1e6); EMIT = !!emit; Ink.occ = occRun(o);
     try { o.draw(g); } finally { EMIT = false; }
     s = { c, l, t, w, h }; if (o.bld) { const q = wonk(c, o, l, t, sc); s = { c: q[0], l, t: t - q[1], w, h: h + q[1] }; } if (!emit && !o.raw) Ink.pass(s.c, sc, o); SPR.set(k, s);
   }

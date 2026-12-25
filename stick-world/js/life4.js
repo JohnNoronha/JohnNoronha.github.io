@@ -5,7 +5,7 @@ const Rep = {
   get v() { return P1.rep || 0; }, i(v = this.v) { let k = 0; this.T.forEach((t, i) => { if (v >= t[0]) k = i; }); return k; }, tier() { return this.T[this.i()]; },
   add(n, msg) {
     const a = this.i(), o = this.v; P1.rep = clamp(o + n, -100, 100); const d = Math.round((P1.rep - o) * 10) / 10; if (d) { pop(P1.x, P1.y, `${d > 0 ? '+' : ''}${d} ${L(['respect', 'respeito'])}`, d > 0 ? '#ffd27a' : '#ff9a8a', 98); Pingo.feel(d > 0 ? 'joy' : 'mad', 2.4); }
-    if (msg) toast(msg); const b = this.i(); if (b !== a) setTimeout(() => { UI.banner(['Your name around town', 'A tua fama na cidade'], this.T[b][1], this.gist()); b > a ? Snd.win() : Snd.no(); }, 900); return d;
+    if (msg) toast(msg); const b = this.i(); if (b !== a) setTimeout(() => b > a ? Snd.win() : Snd.no(), 900); return d;
   },
   // desconto (positivo) ou agravamento (negativo) nas lojas
   off() { const v = this.v; return v > 0 ? v * .0015 : v * .0025; },
