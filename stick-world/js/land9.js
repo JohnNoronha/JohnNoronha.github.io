@@ -129,6 +129,9 @@ const roseA = O('roseA', 3, .7, 3, g => { for (const x of [.1, 2.6]) box(g, x, .
 const pier = 0;
 
 // a terra: chamada por world.js com as ferramentas de pintar
+// tampas de esgoto, uma por ilha: servem o canhão do circo e a rede por baixo da cidade
+const MAN17 = [null, [20, 41], [76.5, 40], [74, 84], [128, 48.5], [123, 92.5], [28, 103.5], [175.5, 51.5], [170.5, 90], [28, 150], [76.5, 146], [130, 161.5], [177.5, 150]], outDoor17 = n => [MAN17[n][0] + .7, MAN17[n][1] + 2];
+const manh17 = O('manh17', 1.4, 1.4, .3, g => onT(g, 0, 0, .03, g => { if (EMIT) { circ(g, .7, .7, .1, '#ffcf6a', 0); return; } circ(g, .7, .7, .68, '#8b867c', .05); circ(g, .7, .7, .55, '#4a4e57', .06); for (let i = -2; i <= 2; i++) for (let j = -2; j <= 2; j++) if (i * i + j * j < 6) rr(g, .7 + i * .19 - .06, .7 + j * .19 - .06, .12, .12, '#6d737e', .015); circ(g, .7, .7, .17, '#ffae00', .035); circ(g, .7, .7, .05, INK, 0); }), { solid: false });
 // labirinto de sebes: 8 por 8 corredores à volta de uma clareira, sempre com caminho até ao meio
 const mazeG = O('mazeG', 2, .5, 3.2, g => { for (const x of [0, 1.62]) { box(g, x, .03, 0, .38, .44, 2.3, '#4a8443', { top: '#62a254' }); ball(g, x + .19, .25, 2.45, .27, '#5a9c4c'); } box(g, -.1, .05, 2.2, 2.2, .4, .7, '#8a5a34'); onS(g, -.1, .45, 2.9, g => txt(g, ['THE HEDGE MAZE', 'O LABIRINTO'], 1.1, .37, .3, '#ffe9a8', 'Lilita One', 2)); }, { col: [0, 0, 0, 0], solid: false });
 const hedgeM = (w, d) => O(`hedgeM${w.toFixed(1)}_${d.toFixed(1)}`, w, d, 1.3, g => {
@@ -161,7 +164,7 @@ function land9(o) {
   wet(178, 160, 11.5, 9.5, 2.6); blob(179, 160, 6.2, 5.4, G, any, 1, 1); d(1.1, [169, 134], [166, 142], [165, 150], [164, 158], [165, 166], [170, 173], [179, 174]); d(.9, [169, 138], [176, 141], [182, 142], [188, 148]); rect(161, 155, 166, 159, DT, gr);
   // pontes
   brg(84, 101, 87, 121); brg(46, 145, 63, 147); brg(95, 126, 108, 128); brg(96, 155, 115, 157); brg(125, 130, 128, 146); brg(147, 156, 164, 158); brg(167, 111, 170, 134); rect(163, 159, 173, 161, BR, t => t === WA || t === SD);
-  rect(136, 159, 148, 171, DT, t => t === G || t === DT);
+  rect(136, 159, 148, 171, DT, t => t === G || t === DT); 
 }
 function build9(add) {
   const L9 = (o, f) => { o.live = f; add(o); return o; }, rl = (a, b, x, y0, y1) => { for (let y = y0; y + 3 <= y1; y += 3) add(rail(.25, 3)(a, y), rail(.25, 3)(b, y)); }, rh = (a, b, x0, x1) => { for (let x = x0; x + 3 <= x1; x += 3) add(rail(3, .25)(x, a), rail(3, .25)(x, b)); };
@@ -173,7 +176,7 @@ function build9(add) {
   add(balloons(82, 135.4), balloons(73.6, 149), bench(0)(73, 136), bench(0)(84, 137), bench(1)(72, 142), bin(85.4, 140), lamp(82.4, 128), lamp(88.4, 131), lamp(71.6, 133.4), lamp(87, 143.2), lamp(74.8, 152), lamp(82.6, 152), lamp(66, 148.4), lamp(94, 153.4), flowers(3, 1, 0)(84.2, 149), flowers(3, 1, 1)(69, 134.8), umbrella('#ffae00')(80.6, 149.6), umbrella('#e95a9c')(78, 160), umbrella('#3aa6a0')(80.4, 161), busStop(77, 165.6), tree(1, 'd')(64, 135), tree(2, 'd')(61.4, 138), tree(3, 'd')(96, 140), tree(1, 'c')(95, 122), tree(2, 'b')(72, 122.4), tree(1, 'b')(78, 121), tree(3, 'b')(86, 163), tree(1, 'c')(92, 162), tree(2, 'd')(70, 163), tree(1, 'b')(64, 161.6), flowers(2, 1, 2)(89, 124.4), topiary(83, 131.6), topiary(88, 134));
   // rua das lojas e jardins
   add(lamp(114.6, 152.6), lamp(123.8, 152.6), lamp(129, 152.6), lamp(138.8, 152.6), lamp(147.4, 152.6), bench(0)(117.6, 156.8), bench(0)(133, 156.8), bench(0)(143, 156.8), flowers(3, 1, 0)(120.6, 157), flowers(3, 1, 1)(136, 157), bin(131.6, 157), busStop(125.4, 156.6 - .4), news(128.6, 152.4), greenH(112.6, 161.6)); L9(mill(143, 174), millLive);
-  add(roseA(129.5, 159), ...Maze.build(), statue(141.62, 164.82), flowers(5, 1, 0)(114, 171), flowers(5, 1, 1)(114, 172.8), flowers(5, 1, 2)(114, 174.6), flowers(5, 1, 0)(114, 176.4), bench(0)(126.4, 164.6), tree(1, 'd')(126, 161), tree(2, 'd')(134.6, 163.6), tree(3, 'd')(125, 171), tree(1, 'd')(136, 173.6), tree(2, 'c')(123, 179), tree(1, 'c')(131, 179), tree(1, 'b')(112, 147), tree(3, 'c')(149, 162), tree(2, 'b')(150, 168), umbrella('#e95a9c')(121.4, 162.6), gazebo(126.6, 176.6 - 9.4 + .2 - 100));
+  add(roseA(129.5, 159), ...MAN17.filter(Boolean).map(m => manh17(...m)), ...Maze.build(), statue(141.62, 164.82), flowers(5, 1, 0)(114, 171), flowers(5, 1, 1)(114, 172.8), flowers(5, 1, 2)(114, 174.6), flowers(5, 1, 0)(114, 176.4), bench(0)(126.4, 164.6), tree(1, 'd')(126, 161), tree(2, 'd')(134.6, 163.6), tree(3, 'd')(125, 171), tree(1, 'd')(136, 173.6), tree(2, 'c')(123, 179), tree(1, 'c')(131, 179), tree(1, 'b')(112, 147), tree(3, 'c')(149, 162), tree(2, 'b')(150, 168), umbrella('#e95a9c')(121.4, 162.6), gazebo(126.6, 176.6 - 9.4 + .2 - 100));
   City.statics.pop();
   // lago pautado
   add(mount(178, 131.4), pagoda(177.2, 157.4), torii(174.6, 164), stoneH(6 + 7, 163.6), ruinC(2.6, 1)(163, 169), ruinC(1.4, 0)(165, 171.4), ruinC(2.6, 1)(167.4, 169.4), ruinC(.9, 0)(162.4, 172.4), ruinC(2.2, 0)(168.6, 172.6), bench(1)(165.6, 160.6), bench(0)(180, 173.4), telescope(187, 150.6), lamp(166.4, 146), lamp(166.6, 154.6), lamp(176, 173.8), tree(1, 'e')(161, 146), tree(2, 'e')(162.6, 140), tree(3, 'e')(160, 163), tree(1, 'c')(184, 173), tree(2, 'c')(189, 168), tree(1, 'd')(174.6, 145.4), tree(3, 'd')(181.6, 163.6), tree(2, 'd')(191, 160), pine()(173, 135), pine(.8)(171.4, 131.4), pine()(190, 141), pine()(192, 146), bush('e')(170, 143), bush('d')(172, 172));

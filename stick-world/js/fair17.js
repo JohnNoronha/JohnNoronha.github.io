@@ -1,7 +1,6 @@
 'use strict';
 // ================================================================ FEIRA: circo por dentro, arame, canhão, senhas em todas as máquinas e loja de peluches
 const PLUSH = [];
-const MAN17 = [null, [20, 41], [76.5, 40], [74, 84], [128, 48.5], [123, 92.5], [28, 103.5], [175.5, 51.5], [170.5, 90], [28, 150], [76.5, 146], [130, 161.5], [177.5, 150]], outDoor17 = n => [MAN17[n][0] + .7, MAN17[n][1] + 2];
 {
   const eyes = (E, x, y, d = 7) => { E(x - d, y, 2, 2.6, INK); E(x + d, y, 2, 2.6, INK); }, arc = (g, p, x, y, r) => { g.lineWidth = 1.8; g.beginPath(); g.arc(p[0] + x, p[1] + y, r, .3, 2.8); g.stroke(); };
   const tri = (g, p, l, c) => { g.fillStyle = c; g.strokeStyle = INK; g.lineWidth = 2; g.lineJoin = 'round'; g.beginPath(); l.forEach((q, i) => i ? g.lineTo(p[0] + q[0], p[1] + q[1]) : g.moveTo(p[0] + q[0], p[1] + q[1])); g.closePath(); g.fill(); g.stroke(); };
