@@ -13,9 +13,9 @@ Object.assign(BLD, {
     if (!EMIT) { const p = iso(5.5, 3.2, 6.55), R1 = 61; g.beginPath(); g.moveTo(p[0] - R1, p[1]); g.bezierCurveTo(p[0] - R1, p[1] - 74, p[0] + R1, p[1] - 74, p[0] + R1, p[1]); g.ellipse(p[0], p[1], R1, 30, 0, 0, Math.PI); g.closePath(); const q = g.createLinearGradient(p[0] - R1, 0, p[0] + R1, 0); q.addColorStop(0, shade(cu, .3)); q.addColorStop(.45, cu); q.addColorStop(1, shade(cu, -.35)); g.fillStyle = q; g.fill(); g.strokeStyle = ol(cu); g.lineWidth = 1.6; g.stroke(); g.strokeStyle = 'rgba(20,60,55,.45)'; g.lineWidth = 1.2; for (const k of [-.62, -.25, .25, .62]) { g.beginPath(); g.moveTo(p[0] + R1 * k, p[1] + 27 * Math.sqrt(1 - k * k)); g.quadraticCurveTo(p[0] + R1 * k * .95, p[1] - 40, p[0], p[1] - 56); g.stroke(); } }
     cyl(g, 5.5, 3.2, 8.1, .3, .5, w); cone(g, 5.5, 3.2, 8.6, .4, .7, '#e8b72c');
     // pórtico
-    for (let i = 0; i < 4; i++) box(g, 2.9 - i * .28, 6.4, 0, 5.2 + i * .56, 1.75 - i * .36, .48 - i * .12, '#ebe3cf', { lw: 1.4 });
-    face(g, 'S', 11, 6.4, 4.6, g => { rr(g, 3.2, .5, 4.6, 3.7, '#e6dabd'); door(g, 4.75, 1.55, 1.5, 2.55, '#6b3a2a', { frame: s }); for (const x of [3.45, 6.75]) win(g, x, 1.7, .8, 1.5, { p: 1, frame: s, cross: 1 }); });
-    for (const x of [3.3, 4.4, 6.6, 7.7]) { box(g, x - .28, 7.05, .48, .56, .5, .14, s, { lw: 1.2 }); cyl(g, x, 7.3, .62, .19, 2.95, '#fbf6e8'); }
+    stair(g, 2.95, 6.4, 5.1, 1.42, 5, .62, { t: .29, carpet: '#c22f2b', cwid: .8 });
+    face(g, 'S', 11, 6.4, 4.6, g => { rr(g, 3.2, .5, 4.6, 3.7, '#e6dabd'); door(g, 4.75, 1.45, 1.5, 2.55, '#6b3a2a', { frame: s }); for (const x of [3.45, 6.75]) win(g, x, 1.7, .8, 1.5, { p: 1, frame: s, cross: 1 }); });
+    for (const x of [3.3, 4.4, 6.6, 7.7]) { box(g, x - .28, 7.05, .62, .56, .5, .14, s, { lw: 1.2 }); cyl(g, x, 7.3, .76, .19, 2.81, '#fbf6e8'); }
     box(g, 2.8, 6.3, 3.55, 5.4, 1.35, .5, '#f4ecd8'); onS(g, 2.8, 7.65, 4.05, g => txt(g, ['TOWN HALL', 'CÂMARA MUNICIPAL'], 2.7, .27, .34, '#5a4326', 'Play', 5)); poly(g, P([8.2, 7.65, 4.05], [8.2, 5.2, 4.05], [5.5, 5.2, 5.4], [5.5, 7.65, 5.4]), shade(cu, -.12)); poly(g, P([2.8, 7.65, 4.05], [8.2, 7.65, 4.05], [5.5, 7.65, 5.4]), '#f4ecd8');
     onS(g, 4.9, 7.66, 5.15, g => { circ(g, .6, .62, .43, '#fffdf2', .07); line(g, [[.6, .62], [.6, .32]], '#23212a', .06); line(g, [[.6, .62], [.82, .72]], '#23212a', .06); if (EMIT) circ(g, .6, .62, .42, 'rgba(255,240,190,.9)', 0); });
     for (const [x, c] of [[1.3, '#ffae00'], [9.7, '#3f9fd8']]) { const a = iso(x, 6.1, 4.9), b = iso(x, 6.1, 7); line(g, [a, b], '#8a8f94', 2.2); if (!EMIT) poly(g, [b, [b[0] + 24, b[1] + 5], [b[0] + 20, b[1] + 12], [b[0] + 24, b[1] + 21], [b[0], b[1] + 15]], c); }
@@ -151,4 +151,5 @@ function build9(add) {
   rl(84, 86.75, 0, 104, 119); rh(145, 146.75, 52, 61); rh(126, 127.75, 99, 105); rh(155, 156.75, 99, 111); rl(125, 127.75, 0, 135, 144); rh(156, 157.75, 151, 160); rl(167, 169.75, 0, 116, 131);
   // onde estavam a loja de roupa e o canil: jardins de bolso
   add(flowers(3, 1, 0)(82.4, 21.6), flowers(3, 1, 2)(86.4, 21.6), bench(0)(83, 19.4), bench(0)(86.2, 19.4), tree(1, 'd')(82.2, 16.6), tree(2, 'd')(87.6, 16.4), tree(3, 'd')(85, 15.4), bush('c')(89, 18.6), gazebo(58, 93.6), flowers(2, 1, 1)(56.4, 95.6));
+  if (typeof eggs14 === 'function') eggs14(add);
 }
