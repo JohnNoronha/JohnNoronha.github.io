@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Stick World – João Noronha Barros</title>
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+<meta name="description" content="A playable life simulator in a hand-drawn city on floating islands, by João Noronha. Work, study, fight, drive, gamble and find out why you fell out of the sky.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.joao-noronha.com/stick-world/">
+<meta property="og:title" content="Stick World – João Noronha Barros">
+<meta property="og:description" content="A playable life simulator in a hand-drawn city on floating islands, by João Noronha. Work, study, fight, drive, gamble and find out why you fell out of the sky.">
+<meta property="og:image" content="https://www.joao-noronha.com/images/stick-world-feature.jpg">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Lilita+One&family=Patrick+Hand&family=Play:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css?v=202612251655">
+</head>
+<body>
+<canvas id="game" data-a="Vista da cidade"></canvas>
+<div id="hud">
+  <div id="stats" class="paper"><div id="hp" class="bar"><span data-l="Vida">Life</span><u><i></i><span id="ar"></span></u><b></b></div><div id="en" class="bar"><span data-l="Energia">Energy</span><u><i></i></u><b></b></div></div>
+  <div id="rep" class="paper"></div><div id="cal" class="paper"><div><span id="dw"></span><b id="dn"></b></div><span id="clock"></span></div>
+  <div id="money" class="paper"><span id="cash"></span><small><span data-l="no banco:">in the bank:</span> <span id="bank"></span></small></div>
+  <canvas id="mini" width="300" height="300" data-a="Minimapa"></canvas>
+  <canvas id="watch" width="240" height="156" hidden></canvas><div id="spar" hidden><div><b></b><u><i></i></u></div><div class="r"><b></b><u><i></i></u></div></div><div id="goal" class="paper"><canvas id="pgo" width="176" height="196"></canvas><b>Goal</b><span></span></div>
+  <div id="stars" hidden></div><div id="rage" hidden><u><i></i></u><span></span></div><div id="speed" hidden><b>0</b><small>km/h</small><div id="fuel"><em></em><u><i></i></u></div><div id="chp"><em></em><u><i></i></u></div></div><div id="race" hidden><small data-l="Tempo">Time</small><b></b><span></span></div><div id="combo"></div><div id="tools"><button id="wpn" type="button" data-a="Trocar de arma"><img alt=""><span></span></button><button id="bInv" class="tool" type="button" data-a="Mochila"><kbd>I</kbd></button><button id="bId" class="tool" type="button" data-a="Cartão de cidadão"><kbd>C</kbd></button><button id="bPhone" class="tool" type="button" data-a="Telemóvel"><i class="badge" hidden>!</i><kbd>P</kbd></button></div>
+</div>
+<button id="prompt" type="button"><kbd>E</kbd><span></span></button>
+<div id="joy"><i></i></div><button id="bRoll" type="button" data-l="Rebolar">Roll</button><button id="bBurst" type="button">X</button><button id="bSkate" type="button" data-a="Skate"></button><button id="bAtk" type="button" data-l="Atacar">Attack</button>
+<button id="bHide" type="button" hidden></button><canvas id="wheel" hidden></canvas><div id="veil"></div><section id="panel" role="dialog" aria-modal="true"></section>
+<div id="banner" role="status"></div><div id="toast" role="status"></div>
+<div id="title"><div class="ttop"><a class="home" href="../"><img src="../images/JNlogo.png" alt="João Noronha Barros" width="32" height="32"></a><button type="button" id="tmus"><i></i><span></span></button><div class="lang"><button type="button" data-k="en">English</button><button type="button" data-k="pt">Português</button></div></div><canvas id="logo" width="900" height="520" role="img" aria-label="Stick World"></canvas><h1 class="vh">Stick World</h1><p class="tag" data-l="Caíste do nada numa cidade rabiscada.">You fell out of nowhere, into a scribbled city.</p><div id="tcard"></div><div class="how"></div></div>
+<div id="fade"><p></p></div>
+<div id="load">Drawing the city…</div>
+<script src="js/lang.js?v=202612251655"></script><script src="js/words.js?v=202612251655"></script><script src="js/core.js?v=202612251655"></script><script src="js/ink4.js?v=202612251655"></script><script src="js/art.js?v=202612251655"></script><script src="js/art2.js?v=202612251655"></script><script src="js/art3.js?v=202612251655"></script><script src="js/art4.js?v=202612251655"></script><script src="js/places5.js?v=202612251655"></script><script src="js/world.js?v=202612251655"></script><script src="js/ground.js?v=202612251655"></script><script src="js/data.js?v=202612251655"></script><script src="js/data2.js?v=202612251655"></script><script src="js/rooms.js?v=202612251655"></script><script src="js/game.js?v=202612251655"></script><script src="js/rooms2.js?v=202612251655"></script><script src="js/render.js?v=202612251655"></script><script src="js/game2.js?v=202612251655"></script><script src="js/ui.js?v=202612251655"></script><script src="js/ui2.js?v=202612251655"></script><script src="js/music.js?v=202612251655"></script><script src="js/game3.js?v=202612251655"></script><script src="js/rooms3.js?v=202612251655"></script><script src="js/rooms4.js?v=202612251655"></script><script src="js/story.js?v=202612251655"></script><script src="js/ui3.js?v=202612251655"></script><script src="js/world4.js?v=202612251655"></script><script src="js/casino.js?v=202612251655"></script><script src="js/life4.js?v=202612251655"></script><script src="js/people4.js?v=202612251655"></script><script src="js/shop4.js?v=202612251655"></script><script src="js/cars4.js?v=202612251655"></script><script src="js/story4.js?v=202612251655"></script><script src="js/hud4.js?v=202612251655"></script><script src="js/gait4.js?v=202612251655"></script><script src="js/icons5.js?v=202612251655"></script><script src="js/music5.js?v=202612251655"></script><script src="js/mood5.js?v=202612251655"></script><script src="js/soc5.js?v=202612251655"></script><script src="js/dog5.js?v=202612251655"></script><script src="js/hide5.js?v=202612251655"></script><script src="js/bike5.js?v=202612251655"></script><script src="js/disco5.js?v=202612251655"></script><script src="js/hall5.js?v=202612251655"></script><script src="js/map4.js?v=202612251655"></script><script src="js/saves4.js?v=202612251655"></script><script src="js/title5.js?v=202612251655"></script><script src="js/boot.js?v=202612251655"></script>
+</body>
+</html>
