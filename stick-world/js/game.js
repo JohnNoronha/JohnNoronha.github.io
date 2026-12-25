@@ -13,14 +13,6 @@ const pop = (x, y, s, c = '#fff', z = 62) => pops.push({ x, y, z, s, c, t: 1.2 }
 let toastT; function toast(s, bad) { const e = $('#toast'); e.textContent = L(s); e.className = bad ? 'on bad' : 'on'; clearTimeout(toastT); toastT = setTimeout(() => e.className = '', 2800); }
 
 // ---------------------------------------------------------------- portas
-const DOORS = {
-  hospital: ['S', 4.6, 'Hospital'], casino: ['S', 7, 'Casino Ás de Tinta'], disco: ['S', 4.5, 'Neon Nanquim', 20, 6], banco: ['S', 4, 'Banco Traço Forte', 8, 18], mcstick: ['S', 3.5, 'McStick'], super: ['S', 4, 'SuperRisco', 7, 23], armas: ['S', 4, 'Bang & Traço', 9, 22],
-  ginasio: ['S', 4.5, 'Ginásio Grafite'], pizza: ['S', 4, 'Pizzaria do Risco'], apart: ['E', 3.5], loft: ['S', 1.75], casa: ['E', 3], estudio: ['E', 3.5], roulote: ['S', 3.1], barco: ['S', 3.8], mansao: ['S', 5.5], castelo: ['S', 5],
-  uni: ['S', 6.5, ['University of Ink', 'Universidade da Tinta'], 7, 22], escola: ['S', 4.5, ['Doodle School', 'Escola do Rabisco'], 7, 19], cafe: ['E', 3, 'Inkbucks', 6, 23], dorm: ['S', 4], inkcorp: ['S', 4, 'Ink Corp', 7, 21], fabrica: ['S', 5.95, ['Pencil Factory', 'Fábrica de Lápis']], obras: ['S', 2.8, ['Site Office', 'Estaleiro'], 6, 19], contentor: ['S', 3.1],
-  stand: ['S', 7, 'Auto Sketch', 8, 22], skate: ['S', 4, 'Kickline', 9, 22], mobilia: ['S', 5.5, 'FLÄTPÄK', 8, 22], esquadra: ['S', 5, ['Police Station', 'Esquadra']],
-  cabel: ['S', 3.2, ['Curl Up & Dye', 'Corte & Cores'], 8, 21], penhor: ['S', 3.65, ['Last Line Pawn', 'Penhores Última Linha'], 9, 23],
-  moda: ['S', 4, 'Thread & Ink', 9, 21], relojoaria: ['S', 3, 'Tick & Tock', 9, 20], praia: ['S', 3.55, ['Soggy’s Surf', 'Surf do Encharcado'], 8, 21], farol: ['S', 2.3, ['The Lighthouse', 'O Farol']], vivenda: ['S', 4.75], motel: ['S', 7.8, ['The Blank Page Motel', 'Motel A Folha em Branco']], canil: ['S', 2.5, ['Paws & Pencils', 'Patas & Lápis'], 8, 20], bici: ['S', 4.05, ['Spoke & Doodle', 'Raio & Rabisco'], 8, 21], camara: ['S', 5.5, ['Town Hall', 'Câmara Municipal'], 8, 19]
-};
 for (const k in DOORS) { const b = City.b[k], d = DOORS[k]; b.door = d[0] === 'S' ? [b.x + d[1], b.y + b.d + .55] : [b.x + b.w + .55, b.y + b.d - d[1]]; if (k === 'mansao') b.door[1] += .7; if (k === 'uni') b.door[1] += .9; if (k === 'esquadra') b.door[1] += 1; if (k === 'camara') b.door[1] += 1.75; City.lights.push({ x: b.door[0], y: b.door[1], r: 2.6, a: .6, c: '255,220,150' }); City.acts.push({ x: b.door[0], y: b.door[1], r: 1.15, door: k }); }
 City.atms.forEach(a => City.acts.push({ x: a[0] + .25, y: a[1] + .9, r: .95, label: 'Usar ATM', fn: () => UI.atm() }));
 for (const s of City.statics) if (/^bench/.test(s.k)) City.acts.push({ x: s.x + s.w / 2 + (s.w < 1 ? .5 : 0), y: s.y + s.d / 2 + (s.d < 1 ? .5 : 0), r: 1, label: 'Sentar no banco', fn: () => UI.bench() });
