@@ -74,7 +74,9 @@ function talker() { let b = null, bd = 1.45; for (const e of ents) { if (e.ko ||
 const nameOf = e => e.who || (e.who = e.k === 'gang' ? (e.boss ? GANGS[e.g].boss : pick(GANGS[e.g].nm)) : pick(NAMES));
 
 // ---------------------------------------------------------------- autocarro
-const STOPS = City.statics.filter(s => s.k === 'bus').map(s => ({ x: s.x + 1.3, y: s.y + 1.5, isl: islAt(s.x + 1, s.y + .5) || 2 }));
+const STOPS = City.statics.filter(s => s.stop).map(s => ({ x: s.x + s.stop[0], y: s.y + s.stop[1], isl: islAt(s.x + 1, s.y + .5) || 2 }));
+// ponto de referência de cada paragem: o sítio com nome mais perto
+const stopNear = q => { let b = '', d = 22; for (const k in DOORS) if (DOORS[k][2] && City.b[k].door) { const e = hyp(City.b[k].door[0] - q.x, City.b[k].door[1] - q.y); if (e < d) { d = e; b = DOORS[k][2]; } } return b ? ' · ' + L(b) : ''; };
 STOPS.forEach(s => City.acts.push({ x: s.x, y: s.y, r: 1.2, label: ['Take the bus (€3)', 'Apanhar o autocarro (3 €)'], fn: () => UI.bus(s) }));
 
 // ---------------------------------------------------------------- rádio (pequeno sequenciador)
