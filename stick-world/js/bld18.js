@@ -35,18 +35,29 @@ Object.assign(BLD, {
 });
 
 
-// o bar: azulejo verde em baixo, vigas tortas em cima e uma caneca a transbordar no telhado
+// o bar: azulejo verde em baixo, vigas tortas em cima, um terraço com a caneca a transbordar e uma ala de telha com a chaminé
 Object.assign(BLD, {
-  pub: [7, 6, 7.4, g => {
+  pub: [7, 6, 7.7, g => {
     const T = '#1f5e4c', C = '#f4dfb4', B = '#4a2a1a', A = '#ffae00'; box(g, 0, 0, 0, 7, 6, 2.5, T, { e: '#184a3c' }); box(g, -.12, -.12, 2.5, 7.24, 6.24, .18, B); box(g, 0, 0, 2.68, 7, 6, 1.8, C, { e: '#d8bd8c' });
     face(g, 'S', 7, 6, 4.48, g => { g.lineWidth = .1; for (const q of [[[.05, 0], [.05, 1.8]], [[1.5, 0], [1.75, 1.8]], [[5.4, 0], [5.15, 1.8]], [[6.95, 0], [6.95, 1.8]], [[0, .06], [7, .06]], [[.05, 1.75], [1.55, .1]], [[6.95, 1.75], [5.4, .1]]]) line(g, q, B, .13); win(g, .45, .45, .75, .9, { cross: 1, frame: B, glass: '#ffd98a' }); win(g, 5.8, .45, .75, .9, { cross: 1, frame: B, glass: '#ffd98a' }); rr(g, 1.95, .34, 3.1, 1.2, '#23182c', .06, A); neon(g, ['THE BENT NIB', 'O APARO TORTO'], 3.5, .78, .44, A, 'Lilita One', 2.8); neon(g, ['pool · beer · regret', 'bilhar · cerveja · remorso'], 3.5, 1.27, .24, '#5ff0d8', 'Patrick Hand', 2.7);
       for (let i = 0; i < 24; i++) for (let j = 0; j < 8; j++) if (hash(i, j) > .55) rr(g, i * .29 + .03, 2.08 + j * .29, .26, .26, hash(j, i) > .5 ? '#267060' : '#1a5244', 0); for (const x of [.35, 4.75]) { rr(g, x - .08, 2.3, 2.06, 1.42, B, .05); win(g, x, 2.38, 1.9, 1.26, { cross: 1, frame: '#c79a2c', glass: '#ffc46a' }); } door(g, 2.75, 2.35, 1.5, 2.13, '#a3302a', { frame: '#c79a2c' }); rr(g, 2.98, 2.62, 1.04, .8, '#ffc46a', .04); circ(g, 3.5, 3.02, .26, '#1b191f', .03); circ(g, 3.5, 3.02, .13, '#fff', 0); });
     face(g, 'E', 7, 6, 4.48, g => { for (const q of [[[.05, 0], [.05, 1.8]], [[2, 0], [1.8, 1.8]], [[4.1, 0], [4.3, 1.8]], [[5.95, 0], [5.95, 1.8]], [[0, .06], [6, .06]], [[.05, 1.75], [1.9, .1]], [[4.2, .1], [5.95, 1.75]]]) line(g, q, B, .13); win(g, 2.6, .5, .85, .9, { cross: 1, frame: B, glass: '#ffd98a' }); circ(g, 3, 3.2, .85, '#1b191f', .06); circ(g, 3, 3.2, .42, '#fffaf0', .02); neon(g, '8', 3, 3.2, .66, '#ff5fa8', 'Lilita One', .6); line(g, [[.7, 4], [5.3, 2.45]], '#e8c084', .1); line(g, [[.7, 4], [2, 3.56]], '#5a2418', .13); });
-    parapet(g, 0, 0, 4.48, 7, 6, '#6b3a26', '#8a5236');
-    // a caneca
-    const M = [2.6, 3.4], z = 4.55; cyl(g, ...M, z, 1.5, .16, B); for (const [y, h] of [[.55, .3], [1.45, .3]]) box(g, 4, 3.2, z + y, .75, .4, h, '#cfe6ee', { lw: 1.4 }); box(g, 4.5, 3.2, z + .55, .32, .4, 1.2, '#cfe6ee', { lw: 1.4 }); cyl(g, ...M, z + .16, 1.32, 1.95, '#ffb52e', { e: '#e08a1c' }); if (!EMIT && !OCC) for (let i = 0; i < 5; i++) { const a = .15 + i * .32, p = iso(M[0] + Math.cos(a) * 1.32, M[1] + Math.sin(a) * 1.32, z + 1.9), q = iso(M[0] + Math.cos(a) * 1.32, M[1] + Math.sin(a) * 1.32, z + .5); line(g, [p, q], 'rgba(255,246,214,.6)', 5); }
-    for (const [x, y, h, r] of [[-.75, -.6, 0, .72], [.5, -.8, .05, .74], [-.95, .4, .02, .7], [.95, .1, 0, .72], [.1, 0, .34, .92], [-.25, .85, -.05, .72], [.65, .8, -.1, .66], [.95, .85, -.6, .34], [-.1, 1.3, -.7, .36]]) ball(g, M[0] + x, M[1] + y, z + 2.2 + h, r, '#fffaf0');
-    box(g, 5.3, .6, 4.48, 1, 1, 1.5, '#8a4a34'); box(g, 5.2, .5, 5.98, 1.2, 1.2, .16, '#6b3a26'); cyl(g, 5.8, 1.1, 6.14, .22, .3, '#3a3f46', { lw: 1.3 }); if (EMIT) { const p = iso(M[0], M[1], z + 1); g.fillStyle = 'rgba(255,180,60,.35)'; g.beginPath(); g.ellipse(p[0], p[1], 52, 44, 0, 0, 7); g.fill(); }
+    // canteiros nas janelas de cima, lanternas à porta e um rodapé de pedra
+    onS(g, 0, 6.02, 2.5, g => { rr(g, 0, 2.2, 2.7, .3, '#8d8794', .03); rr(g, 4.3, 2.2, 2.7, .3, '#8d8794', .03); }); for (const x of [.42, 5.76]) { box(g, x, 6, 2.98, .84, .24, .2, B, { lw: 1.3 }); if (!EMIT) for (let i = 0; i < 5; i++) ball(g, x + .1 + i * .16, 6.13, 3.24, .1, ['#ff5f7a', '#ffd23f', '#ff8fc0'][i % 3]); }
+    for (const x of [2.5, 4.38]) { box(g, x, 6, 1.72, .14, .22, .34, '#2a1a16', { lw: 1.2 }); onS(g, x, 6.23, 2.03, g => glow(g, .02, .04, .1, .2, '#ffc46a')); }
+    // daqui para cima já se desenha com a porta virada a E (o bar é trocado por flip22). Terraço da caneca à frente, ala de telha com a chaminé atrás: nunca se tocam
+    Flip22.off(() => {
+      const cy = (x, y) => { cyl(g, x, y, 4.5, .3, .62, '#a8713f', { lw: 1.4 }); for (const z of [4.6, 4.92]) cyl(g, x, y, z, .315, .06, '#5a5f66', { lw: 1 }); }, T2 = '#8a3f2e', Y0 = -.24, Y1 = 2.9, m = (Y0 + Y1) / 2, X1 = 6.24, H2 = 1.75, z = 4.5, M = [2.9, 5], G = '#e2f1f5'; parapet(g, 0, 0, 4.48, 6, 7, '#6b3a26', '#8a5236');
+      poly(g, P([-.24, Y0, 4.6], [-.24, Y1, 4.6], [-.24, m, 4.6 + H2]), '#e6cb9c');
+      box(g, 2.6, m - .32, 5.7, .64, .64, 1.35, '#9a5a44'); box(g, 2.52, m - .4, 7.05, .8, .8, .13, '#6b3a26'); for (const x of [2.76, 3.08]) cyl(g, x, m, 7.18, .12, .25, '#c8693f', { lw: 1.2 });
+      gable(g, -.24, Y0, 4.6, X1 + .24, Y1 - Y0, H2, T2, { e: '#f4dfb4', tiles: 1 }); if (!EMIT) { const h = (Y1 - Y0) / 2; for (let r = 0; r < 5; r++) for (let i = 0; i < 18; i++) { const x = -.24 + (i + .5 + (r % 2) * .5) * .35, q = t => [x, Y1 - t * h, 4.6 + H2 * t]; if (x < X1 - .05) line(g, [iso(...q(r / 5)), iso(...q((r + 1) / 5))], 'rgba(40,14,10,.4)', 1); } }
+      onE(g, X1 + .01, Y1, 4.6 + H2, g => { const w = Y1 - Y0; if (EMIT) { g.fillStyle = '#ffcf80'; g.beginPath(); g.arc(w / 2, 1.05, .28, 0, 7); g.fill(); return; } line(g, [[.05, H2 - .06], [w - .05, H2 - .06]], B, .13); line(g, [[.05, H2], [w / 2, .06]], B, .14); line(g, [[w - .05, H2], [w / 2, .06]], B, .14); line(g, [[w / 2, .1], [w / 2, H2]], B, .11); circ(g, w / 2, 1.05, .4, B, .04); circ(g, w / 2, 1.05, .3, '#ffd98a', .03); line(g, [[w / 2 - .3, 1.05], [w / 2 + .3, 1.05]], B, .05); line(g, [[w / 2, .75], [w / 2, 1.35]], B, .05); });
+      cy(.8, 3.6); cy(.8, 4.35); cyl(g, ...M, z, 1.24, .14, B); cyl(g, ...M, z + .14, 1.06, .16, G); cyl(g, ...M, z + .3, 1.02, 1.6, '#ffb52e', { e: '#e08a1c', top: '#ffd36a' });
+      if (!EMIT && !OCC) for (let i = 0; i < 7; i++) { const k = -.25 + i * .33, e = v => iso(M[0] + Math.cos(k) * 1.02, M[1] + Math.sin(k) * 1.02, z + v); line(g, [e(1.72), e(.5)], i === 1 ? 'rgba(255,255,255,.85)' : 'rgba(255,246,214,.5)', i === 1 ? 7 : 4); }
+      for (const h of [.45, 1.35]) box(g, M[0] + .95, M[1] - .16, z + h, .72, .32, .26, G, { lw: 1.4 }); box(g, M[0] + 1.41, M[1] - .16, z + .45, .28, .32, 1.16, G, { lw: 1.4 });
+      for (const [x, y, h, r] of [[-.6, -.5, 0, .52], [.35, -.65, .04, .54], [-.72, .3, .02, .5], [.72, .05, 0, .52], [.05, 0, .26, .68], [-.15, .66, -.04, .54], [.52, .6, -.06, .48], [.2, .98, -.42, .27], [.94, .4, -.36, .24]]) ball(g, M[0] + x, M[1] + y, z + 2.02 + h, r, '#fffaf0');
+      if (EMIT) { const p = iso(M[0], M[1], z + 1); g.fillStyle = 'rgba(255,180,60,.4)'; g.beginPath(); g.ellipse(p[0], p[1], 44, 38, 0, 0, 7); g.fill(); }
+    });
   }, 60],
 });
 const cask21 = O('cask21', 1, 1, 1.6, g => { cyl(g, .5, .5, 0, .42, .95, '#a8713f', { lw: 1.6 }); for (const z of [.2, .72]) cyl(g, .5, .5, z, .435, .07, '#5a5f66', { lw: 1 }); cyl(g, .32, .5, .96, .09, .22, '#ffb52e', { lw: 1 }); cyl(g, .32, .5, 1.18, .1, .06, '#fffaf0', { lw: 1 }); cyl(g, .66, .62, .96, .09, .22, '#2a1a16', { lw: 1 }); cyl(g, .66, .62, 1.18, .1, .06, '#fffaf0', { lw: 1 }); });
