@@ -1,7 +1,7 @@
 'use strict';
 // ---------------------------------------------------------------- personagens
 // roupas, chapéus, extras e poses acrescentados por wear14.js
-const TOPX = {}, BACKX = {}, BODX = {}, HEDX = {}, HATX = {}, HATOPEN = {}, SHOEX = {}, POSEX = {}, BIGH = { k: 0 }, LONGT = /^(coat|trench|robe|lab|poncho|banana)$/;
+const TOPX = {}, BACKX = {}, BODX = {}, HEDX = {}, HATX = {}, HATOPEN = {}, SHOEX = {}, POSEX = {}, BIGH = { k: 0 }, LONGT = /^(coat|trench|robe|lab|poncho|banana|batina24|habito24)$/;
 function hat(g, k, f) {
   const o = (c, fn) => { g.beginPath(); fn(); g.closePath(); g.fillStyle = c; g.fill(); g.strokeStyle = INK; g.lineWidth = 1.02; g.stroke(); };
   if (HATX[k]) return HATX[k](g, o);

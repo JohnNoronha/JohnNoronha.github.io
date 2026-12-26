@@ -43,7 +43,7 @@ const Br22 = {
     const put = (s) => { s.b22 = 1; add(s); return s; }, U0 = 4;
     for (const q of this.L) {
       const { A, B, n, o, st, h, m } = q, U = (B - A) / m, S = Pt22[st], at2 = (i, k) => { const v = o + k + this.off(q, i); return h ? [i, v] : [v, i]; };
-      for (let j = 0; j < m; j++) for (const s of [0, 1]) { const i = A + j * U, sl = (this.crv(q, i + U) - this.crv(q, i)) / U, voidy = [.2, .5, .8].every(t => { for (const e of [1.2, 2.6]) { const [x, y] = at2(i + U * t, s ? n + e : -e); if (at(Math.floor(x), Math.floor(y)) !== V) return false; } return true; }), p = at2(i + U / 2, s ? n - .3 : 0); if (h) p[0] = i; else p[1] = i; put(S.lado(h, U, s, s && voidy, Math.round(sl * 40) / 40)(...p)); }
+      for (let j = 0; j < m; j++) for (const s of [0, 1]) { const i = A + j * U, sl = (this.crv(q, i + U) - this.crv(q, i)) / U, voidy = [.2, .5, .8].every(t => { for (const e of [1.2, 2.6]) { const [x, y] = at2(i + U * t, s ? n + e : -e); if (at(Math.floor(x), Math.floor(y)) !== V) return false; } return true; }), p = at2(i + U / 2, s ? n - .3 : 0); if (h) p[0] = i; else p[1] = i; const v = s && voidy, r = put(S.lado(h, U, s, v, Math.round(sl * 40) / 40)(...p)); if (v) { let near = 0; for (const t of [0, .5, 1]) for (let e = .5; e < 5; e += .5) { const [x, y] = at2(i + U * t, n); if (at(Math.floor(x + e), Math.floor(y + e)) !== V) near = 1; } if (near) { const d = r.draw; r.k += '@' + p[0].toFixed(1) + ',' + p[1].toFixed(1); r.draw = g => { CLP24 = [r.x, r.y]; try { d(g); } finally { CLP24 = null; } }; } } }
       S.fim && S.fim(put, q, at2, h, n, A, B);
     }
     for (const [a, b] of [[41, 47], [101, 109]]) for (let x = a; x < b; x += 2) for (const y of [42, 49.7]) put(guard22(2, .28)(x, y));
@@ -69,6 +69,9 @@ const Pt22 = {
     a(h ? .34 : -.34, -.18); g.fillStyle = shade(c, -.5); g.fill(); a(0, 0); g.fillStyle = h ? c : shade(c, -.2); g.fill(); g.strokeStyle = INK; g.lineWidth = .06; g.stroke(); g.save(); a(0, 0); g.clip(); key(g); g.fillStyle = 'rgba(255,246,220,.16)'; g.fillRect(0, .02, U, .1); g.fillStyle = 'rgba(24,14,36,.2)'; g.fillRect(0, H0 - .6, U, .6); g.restore(); }); },
   mk: (k, h, U, s, v, H0, draw, sl = 0) => O(`rail22${k}${h ? 'h' : 'v'}${U.toFixed(2)}${s}${v ? 1 : 0}_${sl}`, h ? U : .3, h ? .3 : U, H0, g => warp22({ h, f: t => sl * (t - U / 2) }, () => draw(g)), { m: v ? 130 : 64, solid: false }),
 };
+// a relva que fica à frente de um arco tapa-lhe as pernas: recorta-se o arco pelo contorno da terra
+let CLP24 = null;
+{ const f = Pt22.arco; Pt22.arco = function (g, ...a) { if (!CLP24 || EMIT || OCC || g.cap || IA !== 1 || IB !== 1) return f.call(this, g, ...a); const [X, Y] = CLP24, m = g.getTransform(), q = new Path2D(); g.save(); g.transform(TW, TH, -TW, TH, 0, 0); g.translate(-X, -Y); q.rect(X - 400, Y - 400, 800, 800); for (const c of LAY.all) if (c.x1 > X - 14 && c.x0 < X + 14 && c.y1 > Y - 14 && c.y0 < Y + 14) q.addPath(c.path); g.clip(q, 'evenodd'); g.setTransform(m); try { f.call(this, g, ...a); } finally { g.restore(); } }; }
 Pt22.pedra = {
   lado: (h, U, s, v, sl) => Pt22.mk('pe', h, U, s, v, 1.2, g => { const B = Pt22.b, C = '#d8cdb4';
     if (v) Pt22.arco(g, h, U, '#bfb397', 2.9, .85, g => { g.strokeStyle = 'rgba(70,58,44,.4)'; g.lineWidth = .035; for (let j = 0; j < 9; j++) { g.beginPath(); g.moveTo(0, j * .33); g.lineTo(U, j * .33); g.stroke(); for (let i = 0; i < U * 1.6; i++) { g.beginPath(); g.moveTo(i * .7 + (j % 2) * .35, j * .33); g.lineTo(i * .7 + (j % 2) * .35, j * .33 + .33); g.stroke(); } } rr(g, U / 2 - .22, .36, .44, .56, '#e8dcc0', .04); circ(g, U / 2, .62, .11, '#c79a2c', .025); });
