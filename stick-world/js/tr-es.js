@@ -8183,5 +8183,16 @@ LX.es = {
 "Six slips of paper": "Seis papelitos",
 "Draw all six fortunes in the pagoda": "Saca las seis fortunas en la pagoda",
 "A friend of the kettle": "Amistad con la tetera",
-"Have tea in the pagoda 5 times": "Toma el té en la pagoda 5 veces"
+"Have tea in the pagoda 5 times": "Toma el té en la pagoda 5 veces",
+"Left and right lean, down ducks, Space puts your hands up": "Izquierda y derecha inclinan, abajo agacha, Espacio levanta las manos",
+"CLOSE! +60": "¡POR POCO! +60",
+"BONK!": "¡PUM!",
+"{0} drops · {1} km/h": "{0} gotas · {1} km/h",
+"DUCK": "ABAJO",
+"Duck!": "¡Agáchate!",
+"Lean right!": "¡A la derecha!",
+"Lean left!": "¡A la izquierda!",
+"Hands up!": "¡Manos arriba!",
+"Collect the drops, dodge the pencils": "Coge las gotas, esquiva los lápices",
+"Next time, smile": "La próxima vez, sonríe"
 };

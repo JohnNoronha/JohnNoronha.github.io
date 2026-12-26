@@ -8146,5 +8146,15 @@ LX.it = {
 "Six slips of paper": "Sei foglietti",
 "Draw all six fortunes in the pagoda": "Pesca tutte e sei le fortune nella pagoda",
 "A friend of the kettle": "Amicizia con il bollitore",
-"Have tea in the pagoda 5 times": "Bevi il tè nella pagoda 5 volte"
+"Have tea in the pagoda 5 times": "Bevi il tè nella pagoda 5 volte",
+"Left and right lean, down ducks, Space puts your hands up": "Sinistra e destra ti inclini, giù ti abbassi, Spazio alza le mani",
+"CLOSE! +60": "PER POCO! +60",
+"{0} drops · {1} km/h": "{0} gocce · {1} km/h",
+"DUCK": "GIÙ",
+"Duck!": "Giù la testa!",
+"Lean right!": "A destra!",
+"Lean left!": "A sinistra!",
+"Hands up!": "Mani in alto!",
+"Collect the drops, dodge the pencils": "Prendi le gocce, schiva le matite",
+"Next time, smile": "La prossima volta sorridi"
 };
