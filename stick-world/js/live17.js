@@ -6,13 +6,18 @@ const Alive = {
     for (let k = 0; k < n; k++) { const a = a0 + k / n * 6.2832, ca = Math.cos(a), sa = Math.sin(a), pt = u => iso(c[0] + ca * R0 * u, c[1] + sa * R0 * u, z0 + h * 4 * u * (1 - u) * .8 - z0 * u * u * .62); g.strokeStyle = 'rgba(205,241,252,.75)'; g.lineWidth = 2.6; g.beginPath(); for (let i = 0; i <= 12; i++) { const p = pt(i / 12); i ? g.lineTo(...p) : g.moveTo(...p); } g.stroke(); g.fillStyle = col; for (let i = 0; i < 4; i++) { const u = (t * .9 + i / 4 + k * .137) % 1, p = pt(u); g.beginPath(); g.ellipse(p[0], p[1], 1.9, 2.9, 0, 0, 7); g.fill(); } }
   },
   ring(g, x, y, z, r, a) { const p = iso(x, y, z); g.globalAlpha = Math.max(0, a); g.strokeStyle = '#fff'; g.lineWidth = 1.3; g.beginPath(); g.ellipse(p[0], p[1], r * 45, r * 22.6, 0, 0, 7); g.stroke(); g.globalAlpha = 1; },
-  fire(g, x, y, z, s, t, k = 0) {
+  fire(g, x, y, z, s, t, k = 0, dry = 0) {
     const p = iso(x, y, z), L = [['#e8501f', 11, 30, 0], ['#ff962a', 8.4, 23, 1.6], ['#ffd45a', 5.4, 15, 3.1], ['#fff6c8', 2.6, 7.5, 4.4]]; g.lineJoin = 'round';
     for (const [c, w0, h0, q] of L) { const w = w0 * s, h = h0 * s * (1 + Math.sin(t * 11 + q + k) * .13 + Math.sin(t * 17.3 + q * 2 + k) * .08), sx = (Math.sin(t * 7 + q + k) * 4 + Math.sin(t * 12.7 + k) * 2) * s, m = Math.sin(t * 9 + q + k) * 3 * s; g.fillStyle = c; g.beginPath(); g.moveTo(p[0] - w, p[1]); g.bezierCurveTo(p[0] - w * 1.35, p[1] - h * .45, p[0] - w * .35 + m, p[1] - h * .55, p[0] + sx, p[1] - h); g.bezierCurveTo(p[0] + w * .3 + m, p[1] - h * .62, p[0] + w * 1.4, p[1] - h * .5, p[0] + w, p[1]); g.quadraticCurveTo(p[0], p[1] + 5 * s, p[0] - w, p[1]); g.fill(); if (!q) { g.strokeStyle = '#5a1d12'; g.lineWidth = 1.3; g.stroke(); } }
     // uma língua que se solta, fagulhas e fumo
     const u = (t * 1.3 + k) % 1; if (u < .6) { g.globalAlpha = 1 - u / .6; g.fillStyle = '#ff962a'; g.beginPath(); g.ellipse(p[0] + Math.sin(k + t * 3) * 6 * s, p[1] - (26 + u * 34) * s, 3.4 * s * (1 - u), 6 * s * (1 - u), 0, 0, 7); g.fill(); } g.globalAlpha = 1;
     for (let i = 0; i < 6; i++) { const v = (t * (.5 + i * .07) + i * .29 + k) % 1, X = p[0] + Math.sin(v * 6 + i * 2 + k) * (5 + v * 12) * s, Y = p[1] - (14 + v * 66) * s; g.globalAlpha = 1 - v; g.fillStyle = i % 2 ? '#ffd45a' : '#ff7a2a'; g.beginPath(); g.arc(X, Y, 1.7 * (1 - v * .6), 0, 7); g.fill(); }
-    for (let i = 0; i < 3; i++) { const v = (t * .32 + i / 3 + k) % 1; g.globalAlpha = Math.sin(v * 3.14) * .26; g.fillStyle = '#4a4450'; g.beginPath(); g.arc(p[0] + Math.sin(v * 4 + i + k) * 7 * s + v * 12, p[1] - (34 + v * 60) * s, (4 + v * 9) * s, 0, 7); g.fill(); } g.globalAlpha = 1;
+    if (!dry) for (let i = 0; i < 3; i++) { const v = (t * .32 + i / 3 + k) % 1; g.globalAlpha = Math.sin(v * 3.14) * .26; g.fillStyle = '#4a4450'; g.beginPath(); g.arc(p[0] + Math.sin(v * 4 + i + k) * 7 * s + v * 12, p[1] - (34 + v * 60) * s, (4 + v * 9) * s, 0, 7); g.fill(); } g.globalAlpha = 1;
+  },
+  // um objeto qualquer ganha uma chama a mexer, com o clarão à volta (sem fumo, para dentro de casa)
+  chama(s, x, y, z, k, o = {}) {
+    const q = (s.x * 1.7 + s.y * 2.9) % 6; s.live = (g, t) => { const p = iso(x, y, z), a = g.globalAlpha, R = (o.r || 74) * (1 + Math.sin(t * 9 + q) * .05 + Math.sin(t * 15.1 + q) * .04); g.globalCompositeOperation = 'lighter'; g.globalAlpha = a * (o.a || .34); g.drawImage(glowImg('255,150,60'), p[0] - R, p[1] - 12 * k - R, R * 2, R * 2); g.globalCompositeOperation = 'source-over'; g.globalAlpha = a; this.fire(g, x, y, z, k, t, q, !o.smoke); };
+    return s;
   },
   steam(g, x, y, z, s, t, k = 0, c = '#ffffff') { const p = iso(x, y, z); g.fillStyle = c; for (let i = 0; i < 4; i++) { const v = (t * .3 + i / 4 + k) % 1; g.globalAlpha = Math.sin(v * 3.14) * .42; g.beginPath(); g.arc(p[0] + Math.sin(v * 5 + i * 2 + k) * 6 * s, p[1] - v * 40 * s, (3 + v * 8) * s, 0, 7); g.fill(); } g.globalAlpha = 1; },
   star(g, x, y, r, a, c = '#fff') { if (a <= .02) return; g.globalAlpha = a; Find.star(g, x, y, r, c); g.globalAlpha = 1; },

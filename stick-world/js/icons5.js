@@ -101,7 +101,11 @@ const Icon = {
     queijo: g => { P(g, '#ffd860', 'M3 27L30 6q12 3 15 21z'); P(g, '#ffc42e', 'M3 27h42v15H3z'); P(g, '#d99a1a', O(14, 34, 3.6, 3) + O(28, 37, 2.8, 2.3) + O(37, 32, 3, 2.6) + O(30, 18, 4, 2.7), 1.2); face(g, 23, 32, .8); }, maca: g => { S(g, K, 'M24 14q0-6 4-10', 4); S(g, '#7a4a2c', 'M24 14q0-6 4-10', 2); P(g, '#6fc04a', 'M27 10q3-8 13-7-2 9-13 7z', 1.3); P(g, '#ff4a3d', 'M24 14q-6-5-13-1-8 6-5 18 4 13 12 14 3 0 6-1.5 3 1.5 6 1.5 8-1 12-14 3-12-5-18-7-4-13 1z'); H(g, 'M10 22q0-5 5-6 2 1 0 2.5-3 1.5-3 6-2 1-2-2.500z', .8); },
   };
   for (const k in I5) if (ITEMS[k]) ITEMS[k].i = I5[k];
-  for (const k in ITEMS) ITEMS[k].i = Icon.polish(ITEMS[k].i); PUNHOS.i = Icon.polish(PUNHOS.i); for (const k in ICN) ICN[k] = Icon.polish(ICN[k]); if (typeof _ic === 'object') for (const k in _ic) delete _ic[k];
+  for (const k in ITEMS) ITEMS[k].i = Icon.polish(ITEMS[k].i); PUNHOS.i = Icon.polish(g => {   // punho fechado visto de frente: quatro nós dos dedos, polegar por cima e fita no pulso
+    const C = '#f3c08e'; Icon.p(g, '#e2402f', 'M15 38h19l-1 8H16z'); Icon.l(g, '#ffd0b8', 'M17 41.500h15', 1.6); Icon.p(g, C, 'M9 21q-1 13 6 18h19q6-4 6-14v-6z');
+    [[8, 9.5, 8.6, 17], [15.6, 6.500, 8.600, 19], [23.4, 6.900, 8.4, 18.6], [31, 9.900, 8.400, 16]].forEach(([x, y, w, h]) => { Icon.p(g, C, `M${x} ${y + 4}q0-4 ${w / 2}-4t${w / 2} 4v${h - 7}q0 3-3 3h${-(w - 6)}q-3 0-3-3z`); Icon.l(g, 'rgba(120,60,30,.55)', `M${x + 2} ${y + 7.5}q${w / 2 - 2} 1.8 ${w - 4} 0`, 1.2); Icon.hi(g, Icon.o(x + 3, y + 3.2, 1.5, 1.1), .7); });
+    Icon.p(g, '#f7cb9e', 'M8 25q-3 7 4 9l15 .4q5-.4 5-4.400t-5-4.400l-9-.3q-4-3-10-.3z'); Icon.p(g, '#ffe6cf', 'M24.600 28q4.400-.6 5 1.800-.2 2.200-4.600 2z', 1);
+  }); for (const k in ICN) ICN[k] = Icon.polish(ICN[k]); if (typeof _ic === 'object') for (const k in _ic) delete _ic[k];
 }
 // armas na mão, a apontar para +x, já com punho, gatilho e cano
 weaponArt = function (g, k) {
