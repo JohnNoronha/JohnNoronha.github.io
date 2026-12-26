@@ -26,3 +26,10 @@ Object.assign(BLD, {
     for (let i = 0; i < 3; i++) { cyl(g, 1 + i * 1, 1.8, H1 + 1.3, .05, .5, '#c79a2c', { lw: 1.2 }); ball(g, 1 + i * 1, 1.8, H1 + 2.15, .36, A); } if (EMIT) for (let i = 0; i < 3; i++) { const p = iso(1 + i, 1.8, H1 + 2.15); g.fillStyle = 'rgba(255,205,90,.75)'; g.beginPath(); g.arc(p[0], p[1], 26, 0, 7); g.fill(); }
   }, 70],
 });
+Object.assign(BLD, {
+  negocio: [8, 6, 5, g => {                     // a loja de quem joga: montra grande, toldo e uma tabuleta à espera de nome
+    const C = '#f3dcc0'; box(g, 0, 0, 0, 8, 6, 3.3, C, { e: '#d2b28c' }); face(g, 'S', 8, 6, 3.3, g => { bricks(g, 8, 3.3, 'rgba(150,90,50,.3)', 34); rr(g, .35, .22, 7.3, .86, '#17302f', .06); rr(g, .45, .32, 7.1, .66, '#224a48', .03); win(g, .5, 1.6, 2.7, 1.25, { p: 1, frame: '#fffaf0', glass: '#a8e0e4' }); win(g, 5, 1.6, 2.5, 1.25, { p: 1, frame: '#fffaf0', glass: '#a8e0e4' }); door(g, 3.55, 1.35, 1.1, 1.95, '#e2573a', { frame: '#fffaf0' }); rr(g, 3.78, 1.6, .64, .7, '#a8e0e4', .03); awning(g, .3, 1.12, 7.4, .36, '#ffae00', '#fffaf0'); rr(g, .5, 2.95, 2.7, .3, '#8a5a30', .04); rr(g, 5, 2.95, 2.5, .3, '#8a5a30', .04); for (let i = 0; i < 16; i++) { const x = i < 8 ? .65 + i * .34 : 5.1 + (i - 8) * .32; circ(g, x, 2.86, .13, ['#e95a9c', '#ffd23f', '#8a5bb0', '#5aa851'][i % 4], .02); } });
+    face(g, 'E', 8, 6, 3.3, g => { bricks(g, 6, 3.3, 'rgba(150,90,50,.28)', 26); win(g, .6, .9, 1.5, 1.2, { cross: 1, frame: '#fffaf0', glass: '#8fc8d0' }); win(g, 3.9, .9, 1.5, 1.2, { cross: 1, frame: '#fffaf0', glass: '#8fc8d0' }); });
+    parapet(g, 0, 0, 3.3, 8, 6, '#c8693f', '#d9b48c'); box(g, 1, 1, 3.3, 2, 1.4, .7, '#8f979e'); cyl(g, 2, 1.7, 4, .4, .12, '#5a6472'); box(g, 5.4, .8, 3.3, 1.6, 1.6, 1, '#c8693f'); onT(g, 5.4, .8, 4.31, g => { for (let i = 0; i < 9; i++) circ(g, .3 + i % 3 * .5, .3 + (i / 3 | 0) * .5, .2, ['#5aa851', '#74b85c', '#3f7d3b'][i % 3], .02); });
+  }, 40],
+});
