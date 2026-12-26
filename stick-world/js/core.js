@@ -194,7 +194,7 @@ function sprite1(o, emit) {
   if (!s) {
     const m = o.m || 14, sc = emit ? SS / 2 : SS, l = -o.d * TW - m, t = -o.h * HZ - m, w = (o.w + o.d) * TW + 2 * m, h = (o.w + o.d) * TH + o.h * HZ + 2 * m;
     const c = document.createElement('canvas'); c.width = Math.ceil(w * sc); c.height = Math.ceil(h * sc);
-    const g = c.getContext('2d'); g.scale(sc, sc); g.translate(-l, -t); if (o.bld) c.addEventListener('contextlost', () => Heal.all());
+    const g = c.getContext('2d'); g.scale(sc, sc); g.translate(-l, -t); c.addEventListener('contextlost', () => Heal.all());
     if (SPR.size > 420) sweepSprites(120); _seed = 7 + Math.floor(hash(o.k.length * 31 + o.k.charCodeAt(0), o.k.charCodeAt(o.k.length - 1)) * 1e6); EMIT = !!emit; Ink.occ = occRun(o);
     try { o.draw(g); } finally { EMIT = false; }
     s = { c, l, t, w, h }; if (o.bld) { const q = wonk(c, o, l, t, sc); s = { c: q[0], l, t: t - q[1], w, h: h + q[1] }; } if (!emit && !o.raw) Ink.pass(s.c, sc, o); SPR.set(k, s);
