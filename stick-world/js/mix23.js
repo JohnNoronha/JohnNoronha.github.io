@@ -13,3 +13,5 @@ const Pool23 = {
     return f.call(this, mx, my, fat);
   };
 }
+// nas pontes tortas, as guardas são a curva e não uma caixa
+{ const f = tryMove; tryMove = function (e, dx, dy, r) { const o = scene === City && Br22.M && Br22.M[(e.y | 0) * W + (e.x | 0)], m = f(e, dx, dy, r); if (o && !(e.lift > 60)) Br22.keep(e); return m; }; }
