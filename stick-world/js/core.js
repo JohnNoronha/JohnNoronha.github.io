@@ -6,7 +6,8 @@ const INK = '#17151a', LK = .6, SOFT = '#2c2536';
 const _ol = new Map(); function ol(f) { if (typeof f !== 'string' || f[0] !== '#') return SOFT; let r = _ol.get(f); if (!r) { r = mix(shade(f, -.66), SOFT, .42); _ol.set(f, r); } return r; }
 // IA e IB rodam o mundo à volta do eixo vertical (1 e 1 = vista de sempre). CA e CB são os do rato, que valem fora do desenho
 let IA = 1, IB = 1, CA = 1, CB = 1, CAP = null, FRONT = 0;
-const iso = (x, y, z = 0) => { const p = [(x * IA - y * IB) * TW, (x * IB + y * IA) * TH - z * HZ]; if (CAP) CAP.tag(p, x, y, z); if (OCC && !OCC.in) OCC.add(p[0] - 34, p[1] - 42, p[0] + 34, p[1] + 14, z); return p; };
+let T21 = null;
+const iso = (x, y, z = 0) => { if (T21) { const q = T21.m(x, y), p = [(q[0] * IA - q[1] * IB) * TW, (q[0] * IB + q[1] * IA) * TH - z * HZ]; p.w21 = [q[0], q[1], z]; T21.see(p.w21); return p; } const p = [(x * IA - y * IB) * TW, (x * IB + y * IA) * TH - z * HZ]; if (CAP) CAP.tag(p, x, y, z); if (OCC && !OCC.in) OCC.add(p[0] - 34, p[1] - 42, p[0] + 34, p[1] + 14, z); return p; };
 // ensaio a seco de um edifício: aponta o que já está em cima do telhado, para a tralha nunca calhar em cima de outra coisa
 let OCC = null;
 const occRun = o => { if (o.w * o.d < 22) return null; const l = [], q = { l, in: 0, add(a, b, c, d, z) { l.push([a, b, c, d, z]); } }, g = document.createElement('canvas').getContext('2d'), s = _seed; OCC = q; try { o.draw(g); } finally { OCC = null; } _seed = s; return l; };
@@ -161,7 +162,7 @@ function cyl(g, x, y, z, r, h, col, o = {}) {
   g.fillStyle = q; g.fill(); g.strokeStyle = ol(col); g.lineWidth = (o.lw || 2) * LK; g.lineJoin = 'round'; g.stroke();
   if (r2 > .01) ell(g, x, y, z + h, r2, o.top || shade(col, .2), INK, o.lw || 2);
 }
-const cone = (g, x, y, z, r, h, col) => cyl(g, x, y, z, r, h, col, { r2: 0 });
+let cone = (g, x, y, z, r, h, col) => cyl(g, x, y, z, r, h, col, { r2: 0 });
 function ball(g, x, y, z, r, col) { if (OCC) return occBox(x - r * .7, y - r * .7, z - r * .7, r * 1.4, r * 1.4, r * 1.6, () => 0); if (EMIT) return; const p = iso(x, y, z); const q = g.createRadialGradient(p[0] - r * 10, p[1] - r * 14, r * 3, p[0], p[1], r * TW); q.addColorStop(0, shade(col, .45)); q.addColorStop(.5, col); q.addColorStop(1, shade(col, -.35)); g.beginPath(); g.arc(p[0], p[1], r * TW, 0, 7); g.fillStyle = q; g.fill(); g.strokeStyle = ol(col); g.lineWidth = 2 * LK; g.stroke(); }
 function gable(g, x, y, z, w, d, h, col, o = {}) {   // telhado de duas águas, cumeeira ao longo de x
   const X = x + w, Y = y + d, m = y + d / 2, e = o.e || shade(col, -.3);
