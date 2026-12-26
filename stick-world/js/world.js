@@ -75,8 +75,8 @@ function sigState(s, d) { const L1 = GREEN + YEL + CLR, u = (sigT + s.off) % (L1
   rect(119, 94, 129, 109, PL, land); rect(100, 101, 119, 104, SW, land); rect(129, 103, 140, 106, SW, land); rect(118, 86, 129, 88, SW, land);
   rect(27, 79, 45, 90, CC, land); rect(9, 98, 19, 106, CC, land); rect(27, 98, 45, 105, CC, land); rect(11, 96, 15, 99, SW, land); rect(33, 96, 37, 99, SW, land); rect(5, 90, 20, 92, CC, land);
   rect(64, 32, 84, 62, SW, land); rect(65, 41, 83, 62, PL, land); roads.forEach(r => strip(r, 2, RD, () => true)); bulbs.forEach(c => disc(c, 3.95, RD, () => true));
-  rect(44, 90, 60, 92, BR, t => t === V || t === G); rect(89, 90, 102, 92, BR, t => t === V || t === G);
-  rect(72, 66, 75, 81, BR, t => t !== SW && t !== RD); rect(72, 66, 75, 68, SW);
+  
+  rect(71, 66, 76, 81, BR, t => t !== SW && t !== RD); rect(71, 66, 76, 68, SW);
   // jardim: anel, lago, regato e cascata
   const C = [74, 91]; for (let y = 78; y < 104; y++) for (let x = 54; x < 94; x++) if (T[y * W + x]) {
     const e = hyp((x + .5 - C[0]) / 12, (y + .5 - C[1]) / 8.2), l = hyp((x + .5 - C[0]) / 8.2, (y + .5 - C[1]) / 5);
@@ -99,7 +99,7 @@ function sigState(s, d) { const L1 = GREEN + YEL + CLR, u = (sigT + s.off) % (L1
   strip(curve([170.5, 84], [170, 88.5], [160, 91], [153, 97], [150, 99]), 1.7, PL, land); strip(curve([170, 88.5], [180, 90.5], [187, 94]), 1.7, PL, land); rect(156, 90, 166, 92, PL, land); rect(175, 89, 183, 91, PL, land);
   blob(172, 102.4, 16.5, 10.2, SD, gr, 1.06, 1.4); blob(172.5, 102.6, 12.6, 7.4, WA, t => t === SD || t === G, 1, 1.4); strip(curve([178, 108], [180.5, 112], [179.6, 119]), 1.5, WA, t => t !== V);
   blob(177, 101.6, 2.4, 1.9, SD, () => true, 1, 2); rect(165, 92, 167, 101, BR, t => t === WA || t === SD || t === G); rect(164, 100, 168, 102, BR, t => t === WA || t === SD);
-  rect(170, 77, 173, 88, BR, t => t === V || t === G || t === DT); rect(140, 98, 152, 100, BR, t => t === V || t === G);
+  
   land9({ rect, strip, curve, wet, blob, gr, line2 });
   City.roads = roads;
 
@@ -109,7 +109,7 @@ function sigState(s, d) { const L1 = GREEN + YEL + CLR, u = (sigT + s.off) % (L1
   City.b = {
     ginasio: B('ginasio', 10, 34), pizza: B('pizza', 29, 35), casa: B('casa', 13, 24), armazem: B('armazem', 29, 24), estudio: B('estudio', 10, 51), roulote: B('roulote', 30, 51),
     hospital: B('hospital', 48, 16), casino: B('casino', 67, 14), disco: B('disco', 90, 16), banco: B('banco', 50, 34), mcstick: B('mcstick', 50, 66), super: B('super', 90, 65), armas: B('armas', 91, 35),
-    apart: B('apart', 48, 52), loft: B('loft', 91, 51), barco: B('barco', 83, 82), mansao: B('mansao', 112, 32), castelo: B('castelo', 126, 31),
+    apart: B('apart', 48, 52), loft: B('loft', 91, 51), barco: B('barco', 83, 82), mansao: B('mansao', 112, 32), castelo: B('castelo', 160.4, 151.2),
     uni: B('uni', 105, 76), escola: B('escola', 129.5, 78), cafe: B('cafe', 113, 95), dorm: B('dorm', 102, 95), inkcorp: B('inkcorp', 129.5, 95), fabrica: B('fabrica', 6, 81.5), obras: B('obras', 29.5, 86.5), contentor: B('contentor', 11, 100.5),
     stand: B('stand', 164.5, 36.3), skate: B('skate', 164.5, 50), relojoaria: B('relojoaria', 53.6 + 4.2, 17.4), praia: B('praia', 156.4, 84.2), farol: B('farol', 185.5, 88.5), vivenda: B('vivenda', 176, 83.4), mobilia: B('mobilia', 162, 18.6), esquadra: B('esquadra', 176, 19.4)
   };
@@ -156,9 +156,7 @@ function sigState(s, d) { const L1 = GREEN + YEL + CLR, u = (sigT + s.off) % (L1
   add(news(65, 34.8 - 1.2), booth2(82.6, 41.6), bikes(57.4, 57), AD.big('cola')(11, 31 - .4), chess(86 + 4.4, 90 - 1.2), flagP('#e8b72c', '#8a5bb0')(125, 42), bikes(27.4, 51.6));
   // guardas das pontes
   for (const z of BOWS) for (const sd of [-3.55, 3.55]) { const n = z.b - z.a - 4; let p = null; for (let i = 0; i <= n; i++) { const u = z.a + 2 + i, q = z.v ? bow(z.c + sd, u) : bow(u, z.c + sd), o = z.v ? islAt(q[0] + Math.sign(sd) * 2.2, q[1]) : islAt(q[0], q[1] + Math.sign(sd) * 2.2); if (p && !o) add(railSeg(p, q)); p = q; } }
-  for (let x = 46; x < 56; x += 3) add(rail(3, .25)(x, 90), rail(3, .25)(x, 91.75)); for (let x = 92; x < 99; x += 3) add(rail(3, .25)(x, 90), rail(3, .25)(x, 91.75)); for (let x = 143; x < 149; x += 3) add(rail(3, .25)(x, 98), rail(3, .25)(x, 99.75)); for (let y = 80; y < 83; y += 3) add(rail(.25, 3)(170, y), rail(.25, 3)(172.75, y));
-  for (const [a, b] of [[41, 47], [102, 109]]) for (let x = a; x < b; x += 3) add(rail(3, .25)(x, 42), rail(3, .25)(x, 49.75));
-  for (let y = 71; y < 80; y += 3) add(rail(.25, 3)(72, y), rail(.25, 3)(74.75, y));
+  for (let y = 71; y < 80; y += 3) add(rail(.25, 3)(71, y), rail(.25, 3)(75.75, y));
   add(rail(4, .25)(72, 98), rail(4, .25)(72, 99.75));
   // semáforos: ph = direções com verde em cada fase (0 leste, 1 sul, 2 oeste, 3 norte)
   City.sigs = [[22, 44, 26, 48], [60, 44, 64, 48], [84, 44, 88, 48], [122, 44, 126, 48, [[0], [2], [3]]], [22, 92, 26, 96, [[0, 2], [1]]], [122, 88, 126, 92, [[0, 2], [1]]]].map((b, i) => ({ x0: b[0], y0: b[1], x1: b[2], y1: b[3], ph: b[4] || [[0, 2], [1, 3]], off: i * 3.7 }));
@@ -167,14 +165,14 @@ function sigState(s, d) { const L1 = GREEN + YEL + CLR, u = (sigT + s.off) % (L1
   const onBridge = s => { const c = s.col || [0, 0, s.w, s.d], x0 = s.x + c[0], y0 = s.y + c[1], x1 = x0 + c[2], y1 = y0 + c[3]; for (let y = Math.floor(y0) - 2; y < y1 + 2; y++) for (let x = Math.floor(x0) - 2; x < x1 + 2; x++) if (at(x, y) === BR) { const inX = x1 > x && x0 < x + 1, inY = y1 > y && y0 < y + 1; if (inX && inY) return true; const we = at(x - 1, y) === BR || at(x + 1, y) === BR, ns = at(x, y - 1) === BR || at(x, y + 1) === BR; if ((inY && we && !(at(x, y - 1) !== BR && at(x, y + 1) !== BR)) || (inX && ns && !(at(x - 1, y) !== BR && at(x + 1, y) !== BR))) return true; } return false; };
 const big = [...PLACES.posto.map(q => postoE(...q)), ...PLACES.oficina.map(q => oficina(...q)), ...PLACES.garagem.map(q => boxgar(...q)), ...PLACES.skip.map(q => skip(['#3f7a52', '#c8693f', '#2b6a8f', '#6b6f78'][q[2]])(q[0], q[1]))]; big.forEach(b => { b.big = 1; if (b.k.startsWith('skip')) b.pad = [0, .9]; else b.pad = b.k === 'postoE' ? [1, .4] : [.3, 3.4]; });
   for (let i = S.length - 1; i >= 0; i--) { const s = S[i]; if (!s.bld && !/^(rseg|rail|sig|atm)/.test(s.k) && big.some(b => s.x + s.w > b.x - b.pad[0] && s.x < b.x + b.w + b.pad[0] && s.y + s.d > b.y - .3 && s.y < b.y + b.d + b.pad[1])) S.splice(i, 1); } City.lights = City.lights.filter(l => S.some(s => s.light && Math.abs(s.x + s.w / 2 - l.x) < .01 && Math.abs(s.y + s.d / 2 - l.y) < .01) || !S.length); add(...big);
-const BS = S.filter(s => s.bld); for (const b of [...BS, ...big]) for (let y = Math.floor(b.y); y < b.y + b.d; y++) for (let x = Math.floor(b.x); x < b.x + b.w; x++) if ([DT, SD, WA].includes(at(x, y)) && b.k !== 'Bbarco') T[y * W + x] = G; City.statics = S.filter(s => { if (s.bld || s.big || s.k.startsWith('rseg')) return true; if (!/^(atm|sig|rail)/.test(s.k) && BS.some(b => s.x + s.w / 2 > b.x + .2 && s.x + s.w / 2 < b.x + b.w - .2 && s.y + s.d / 2 > b.y + .2 && s.y + s.d / 2 < b.y + b.d - .2)) return false; if (!/^rail/.test(s.k) && onBridge(s)) return false; const c = s.col || [0, 0, s.w, s.d]; return [[c[0] + .1, c[1] + .1], [c[0] + c[2] - .1, c[1] + c[3] - .1], [c[0] + .1, c[1] + c[3] - .1], [c[0] + c[2] - .1, c[1] + .1]].every(q => { const t = at(s.x + q[0], s.y + q[1]); return t !== V && t !== WA && t !== RD || /^rail/.test(s.k); }); });
+const BS = S.filter(s => s.bld); for (const b of [...BS, ...big]) for (let y = Math.floor(b.y); y < b.y + b.d; y++) for (let x = Math.floor(b.x); x < b.x + b.w; x++) if ([DT, SD, WA].includes(at(x, y)) && b.k !== 'Bbarco') T[y * W + x] = G; City.statics = S.filter(s => { if (s.bld || s.big || s.k.startsWith('rseg')) return true; if (!s.b22 && Br22.hit(s)) return false; if (!/^(atm|sig|rail)/.test(s.k) && BS.some(b => s.x + s.w / 2 > b.x + .2 && s.x + s.w / 2 < b.x + b.w - .2 && s.y + s.d / 2 > b.y + .2 && s.y + s.d / 2 < b.y + b.d - .2)) return false; if (!/^rail/.test(s.k) && onBridge(s)) return false; const c = s.col || [0, 0, s.w, s.d]; return [[c[0] + .1, c[1] + .1], [c[0] + c[2] - .1, c[1] + c[3] - .1], [c[0] + .1, c[1] + c[3] - .1], [c[0] + c[2] - .1, c[1] + .1]].every(q => { const t = at(s.x + q[0], s.y + q[1]); return t !== V && t !== WA && t !== RD || /^rail/.test(s.k) || s.b22; }); });
   finishScene(City);
 
   // ---- pinturas no chão
   const D = City.decals, dec = (x0, y0, x1, y1, fn) => D.push({ x0, y0, x1, y1, fn });
   const dash = (x0, y0, x1, y1) => dec(Math.min(x0, x1) - 1, Math.min(y0, y1) - 1, Math.max(x0, x1) + 1, Math.max(y0, y1) + 1, g => { g.strokeStyle = '#d9ae3a'; g.lineWidth = .13; g.setLineDash([1, 1]); g.beginPath(); g.moveTo(x0, y0); g.lineTo(x1, y1); g.stroke(); g.setLineDash([]); });
   for (const [a, b] of [[11, 19], [29, 57], [91, 119], [129, 131]]) dash(a, 46, b, 46); const dashB = (c, a, b, v) => { const q = i => v ? bow(c, i) : bow(i, c), n = q((a + b) / 2), m = Math.abs(n[v ? 0 : 1] - c) + 1; dec(v ? c - m : a, v ? a : c - m, v ? c + m : b, v ? b : c + m, g => { g.strokeStyle = '#d9ae3a'; g.lineWidth = .13; g.setLineDash([1, 1]); g.beginPath(); for (let i = a; i <= b; i += .5) g.lineTo(...q(i)); g.stroke(); g.setLineDash([]); }); };
-  dash(24, 15, 24, 41); dashB(24, 51, 89, 1); dash(24, 99, 24, 129); dashB(124, 51, 85, 1); dashB(46, 139, 157, 0);
+  for (const q of Br22.L) if (q.p.length < 3) dash(q.p[0][0] + (q.h ? 1 : 0), q.p[0][1] + (q.h ? 0 : 1), q.p[1][0], q.p[1][1]); else dec(Math.min(...q.p.map(a => a[0])), Math.min(...q.p.map(a => a[1])), Math.max(...q.p.map(a => a[0])), Math.max(...q.p.map(a => a[1])), g => { g.strokeStyle = '#d9ae3a'; g.lineWidth = .13; g.setLineDash([1, 1]); g.beginPath(); q.l.forEach((a, i) => i ? g.lineTo(...a) : g.moveTo(...a)); g.stroke(); g.setLineDash([]); }); dash(24, 15, 24, 41); dashB(24, 51, 89, 1); dash(24, 99, 24, 129); dashB(124, 51, 85, 1); dashB(46, 139, 157, 0);
   for (const x of [62, 86]) { dash(x, 34, x, 41); dash(x, 51, x, 60); } dash(66, 30, 82, 30); dash(66, 64, 82, 64); dash(108, 90, 119, 90); dash(129, 90, 134, 90); dash(12, 94, 19, 94); dash(29, 94, 38, 94);
   for (const c of City.bulbs) dec(c[0] - 4, c[1] - 4, c[0] + 4, c[1] + 4, g => { g.fillStyle = '#7fa052'; g.strokeStyle = '#cfc8b6'; g.lineWidth = .16; g.beginPath(); g.arc(c[0], c[1], .85, 0, 7); g.fill(); g.stroke(); g.fillStyle = '#e9518a'; for (let i = 0; i < 5; i++) { g.beginPath(); g.arc(c[0] + Math.cos(i * 1.26) * .45, c[1] + Math.sin(i * 1.26) * .45, .13, 0, 7); g.fill(); } });
   const zebra = (x, y, w, d) => dec(x, y, x + w, y + d, g => { g.fillStyle = '#ddd8ca'; const n = Math.round(Math.max(w, d) / .8); for (let i = 0; i < n; i++) w > d ? g.fillRect(x + i * .8 + .15, y + .1, .45, d - .2) : g.fillRect(x + .1, y + i * .8 + .15, w - .2, .45); });
