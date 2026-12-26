@@ -3,11 +3,6 @@
 GANGS.G = { n: ['The Gilded', 'Os Dourados'], c: '#c9962a', c2: '#d9a82e', bar: '#ffd35a', skin: ['#f0dcb0', '#e8cfa0', '#f5e6c4'], boss: ['Count Karat', 'Conde Quilate'], nm: ['Sterling', 'Crest', 'Monocle', 'Velvet'], bub: '#fff3cf' };
 GANGS.C = { n: ['The Cutouts', 'Os Recortes'], c: '#4fa35a', c2: '#57b567', bar: '#8fe08a', skin: ['#cfe8b8', '#b8dca8', '#e0f0cc'], boss: ['Queen Scissor', 'Rainha Tesoura'], nm: ['Snip', 'Zig', 'Zag', 'Confetti'], bub: '#e4f7e0' };
 const HIDES = { R: [38, 18.4], P: [99.5, 27.5], E: [171, 65.5], S: [40.9, 101.4], G: [128, 14], C: [127.4, 112.4] }, HNAME = { R: ['The Red Line', 'A Linha Vermelha'], P: ['The Inkwell Below', 'O Tinteiro de Baixo'], E: ['The Rubbing Room', 'A Sala do Apagão'], S: ['The Toolbox', 'A Caixa de Ferramentas'], G: ['The Gilded Cellar', 'A Cave Dourada'], C: ['The Paper Nest', 'O Ninho de Papel'] };
-const hideHut = id => { const c = GANGS[id].c; return O('hide' + id, 3, 2.2, 2.7, g => {
-  box(g, 0, 0, 0, 3, 2.2, 2.1, '#5a5560', { e: '#423e4a', top: '#6b6672' }); onS(g, 0, 2.2, 2.1, g => { rr(g, .1, .1, 2.8, .42, '#23202a'); for (let i = 0; i < 6; i++) shape(g, [[.15 + i * .48, .14], [.4 + i * .48, .14], [.28 + i * .48, .48], [.03 + i * .48, .48]], i % 2 ? c : '#17151a', 0); door(g, .85, .6, 1.3, 1.5, shade(c, -.25), { frame: '#17151a' }); for (let i = 0; i < 3; i++) rr(g, .92, .8 + i * .42, 1.16, .1, '#23202a', 0); circ(g, 1.9, 1.4, .09, '#ffd23f', .02); circ(g, .45, 1.2, .26, c, .05); circ(g, .36, 1.14, .05, '#17151a', 0); circ(g, .54, 1.14, .05, '#17151a', 0); line(g, [[.33, 1.34], [.57, 1.34]], '#17151a', .05); });
-  onE(g, 3, 2.2, 2.1, g => { txt(g, ['KEEP OUT', 'RUA DAQUI'], 1.1, .9, .4, c, 'Bangers', 1.9); line(g, [[.2, 1.5], [.9, 1.3], [1.5, 1.6], [2, 1.35]], c, .07); });
-  box(g, .3, .4, 2.1, .7, .7, .5, '#3a3744'); line(g, [iso(2.4, .6, 2.1), iso(2.4, .6, 3.6)], '#23202a', 2.4); poly(g, P([2.4, .6, 3.6], [3.3, .6, 3.35], [2.4, .6, 3]), c); if (EMIT) onS(g, 0, 2.2, 2.1, g => { g.shadowColor = c; g.shadowBlur = 12; rr(g, .85, .52, 1.3, .08, c, 0); g.shadowBlur = 0; });
-}, { emit: 1, big: 1, pad: [.6, 1.6], light: .4, lc: '255,120,90' }); };
 Object.assign(BLD, {
   bici: [8, 6, 4.4, g => {                        // loja de bicicletas: oficina com roda gigante no telhado
     box(g, 0, 0, 0, 8, 6, 3.6, '#7cc47a', { e: '#5a9a5c' });
@@ -30,6 +25,6 @@ const flagR = O('flagR', .4, .4, 3.6, g => { cyl(g, .2, .2, 0, .16, .16, '#8a7a5
 function circ2(g, p) { g.beginPath(); g.arc(p[0], p[1], 2.6, 0, 7); g.fillStyle = '#ffd23f'; g.fill(); }
 {
   const f = blotBay; blotBay = function (add) {
-    f(add); City.b.motel = bld('motel', 150, 21.6); City.b.bici = bld('bici', 108, 113); add(City.b.bici, bikes(116.6, 113.4), flowers(2, 1, 0)(118.4, 126.6), bench(0)(123, 132), bench(0)(127.4, 132), lamp(120.4, 131.8), lamp(131.6, 131.8), bin(125.6, 132.2)); add(City.b.motel); for (const id in HIDES) add(hideHut(id)(...HIDES[id]));
+    f(add); City.b.motel = bld('motel', 150, 21.6); City.b.bici = bld('bici', 108, 113); add(City.b.bici, bikes(116.6, 113.4), flowers(2, 1, 0)(118.4, 126.6), bench(0)(123, 132), bench(0)(127.4, 132), lamp(120.4, 131.8), lamp(131.6, 131.8), bin(125.6, 132.2)); add(City.b.motel); for (const id in HIDES) add(hut23(id));
   };
 }
