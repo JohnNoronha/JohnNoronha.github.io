@@ -8141,5 +8141,6 @@ LX.fr = {
 "Nudge up left": "Décaler en haut à gauche",
 "Nudge up right": "Décaler en haut à droite",
 "Nudge down left": "Décaler en bas à gauche",
-"Nudge down right": "Décaler en bas à droite"
+"Nudge down right": "Décaler en bas à droite",
+"Your wallet had come undone. It is back: {0}.": "Ton portefeuille s’était abîmé. Le voilà réparé : {0}."
 };
