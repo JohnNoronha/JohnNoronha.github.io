@@ -8427,5 +8427,6 @@ LX.de = {
 "You ate well: +{0} energy": "Gut gegessen: +{0} Energie",
 "They dropped their wallet. Your conscience noticed too.": "Die Brieftasche ist heruntergefallen. Dein Gewissen hat es auch bemerkt.",
 "Press the arrow when the note reaches the line, or tap it. Eight in a row raises the multiplier": "Drück den Pfeil, wenn die Note die Linie erreicht, oder tipp sie an. Acht in Folge erhöhen den Multiplikator",
-"One arrow for each spot, or tap it. Flip when it is golden, then serve when the other side is golden too": "Ein Pfeil pro Platz, oder tipp darauf. Wende, wenn es goldbraun ist, und serviere, wenn es die andere Seite auch ist"
+"One arrow for each spot, or tap it. Flip when it is golden, then serve when the other side is golden too": "Ein Pfeil pro Platz, oder tipp darauf. Wende, wenn es goldbraun ist, und serviere, wenn es die andere Seite auch ist",
+"AISLE 3": "GANG 3"
 };
