@@ -76,7 +76,7 @@ function updPed(e, dt) {
 function updGang(e, dt) {
   e.cd -= dt; if (e.stun > 0) { e.stun -= dt; e.hitT = 0; e.mv = 0; return; } if (e.hitT > 0 && (e.hitT -= dt) <= 0 && (e.atk = 1) && hyp(e.hitO.x - e.x, e.hitO.y - e.y) < 1.5) hurt(e.hitO, e.dmg + rand(3), e);
   const nearT = hyp(P1.x - e.home.x, P1.y - e.home.y) < e.home.r + 1.5; let tg = null;
-  const angry = gangMad[e.g] > 0 || (isNight() && nearT && !P1.daily['ok' + e.g]);
+  const angry = gangMad[e.g] > 0 || (isNight() && nearT && !P1.daily['ok' + e.g] && !(P1.bs23 && P1.bs23[e.g] === 1));
   if (angry && !P1.dead && sees(e, P1, gangMad[e.g] > 0 ? 13 : 8)) tg = P1;
   if (!tg) { let b = 9; for (const o of ents) if (o.k === 'gang' && o.g !== e.g && !o.ko) { const d = hyp(o.x - e.x, o.y - e.y); if (d < b) { b = d; tg = o; } } }
   if (tg && hyp(e.x - e.home.x, e.y - e.home.y) < 20) {
