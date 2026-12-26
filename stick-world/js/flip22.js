@@ -22,4 +22,4 @@ const Flip22 = {
       if (k === 'S') { if (y < F.D - .5) { const q = F.S(x, y); return onE(g, q[0], q[1], z, fn); } const q = F.S(x, y); return onE(g, q[0], q[1], z, fn); } const q = F.E(x, y); return onS(g, q[0], q[1], z, fn); });
   })(on);
 }
-for (const k of ['mcstick', 'inkcorp', 'contentor', 'pub']) Flip22.go(k);
+for (const k of ['mcstick', 'contentor', 'pub']) Flip22.go(k);
