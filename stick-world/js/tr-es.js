@@ -8196,5 +8196,18 @@ LX.es = {
 "Collect the drops, dodge the pencils": "Coge las gotas, esquiva los lápices",
 "Next time, smile": "La próxima vez, sonríe",
 "Silver": "Plata",
-"Gold": "Oro"
+"Gold": "Oro",
+"No room for that there.": "Ahí no hay sitio para eso.",
+"No free spot there, so it went back.": "Ahí no había sitio, así que volvió a su lugar.",
+"There is no free floor for that.": "No hay suelo libre para eso.",
+"There is no room to turn it here.": "Aquí no hay sitio para girarlo.",
+"Furniture": "Muebles",
+"Comfort": "Confort",
+"Drag a piece to move it. Tap it for more.": "Arrastra un mueble para moverlo. Tócalo para ver más opciones.",
+"Drag a piece to move it. R turns it, Delete stores it, Ctrl+Z undoes.": "Arrastra un mueble para moverlo. R lo gira, Supr lo guarda, Ctrl+Z deshace.",
+"Undo": "Deshacer",
+"Nudge up left": "Mover un poco arriba a la izquierda",
+"Nudge up right": "Mover un poco arriba a la derecha",
+"Nudge down left": "Mover un poco abajo a la izquierda",
+"Nudge down right": "Mover un poco abajo a la derecha"
 };

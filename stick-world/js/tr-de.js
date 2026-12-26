@@ -8130,5 +8130,18 @@ LX.de = {
 "Hands up!": "Hände hoch!",
 "Collect the drops, dodge the pencils": "Sammle die Tropfen, weich den Stiften aus",
 "Next time, smile": "Nächstes Mal lächeln",
-"Silver": "Silber"
+"Silver": "Silber",
+"No room for that there.": "Dort ist kein Platz dafür.",
+"No free spot there, so it went back.": "Dort war kein Platz, also ging es zurück.",
+"There is no free floor for that.": "Dafür ist kein Boden frei.",
+"There is no room to turn it here.": "Hier ist kein Platz zum Drehen.",
+"Furniture": "Möbel",
+"Comfort": "Komfort",
+"Drag a piece to move it. Tap it for more.": "Zieh ein Möbel, um es zu verschieben. Tippe es für mehr an.",
+"Drag a piece to move it. R turns it, Delete stores it, Ctrl+Z undoes.": "Zieh ein Möbel, um es zu verschieben. R dreht, Entf lagert ein, Strg+Z macht rückgängig.",
+"Undo": "Rückgängig",
+"Nudge up left": "Etwas nach links oben",
+"Nudge up right": "Etwas nach rechts oben",
+"Nudge down left": "Etwas nach links unten",
+"Nudge down right": "Etwas nach rechts unten"
 };
