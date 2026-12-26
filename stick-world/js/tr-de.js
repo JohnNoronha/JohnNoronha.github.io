@@ -8144,5 +8144,7 @@ LX.de = {
 "Nudge up right": "Etwas nach rechts oben",
 "Nudge down left": "Etwas nach links unten",
 "Nudge down right": "Etwas nach rechts unten",
-"Your wallet had come undone. It is back: {0}.": "Deine Geldbörse war kaputt. Sie ist wieder da: {0}."
+"Your wallet had come undone. It is back: {0}.": "Deine Geldbörse war kaputt. Sie ist wieder da: {0}.",
+"THE BIG ROUND ONE": "DAS GROSSE RUNDE",
+"Drag to aim and let go to shoot, or use the buttons. Match three": "Ziehen zum Zielen, loslassen zum Schießen, oder nimm die Knöpfe. Drei gleiche verbinden"
 };

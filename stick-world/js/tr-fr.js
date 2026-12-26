@@ -8142,5 +8142,7 @@ LX.fr = {
 "Nudge up right": "Décaler en haut à droite",
 "Nudge down left": "Décaler en bas à gauche",
 "Nudge down right": "Décaler en bas à droite",
-"Your wallet had come undone. It is back: {0}.": "Ton portefeuille s’était abîmé. Le voilà réparé : {0}."
+"Your wallet had come undone. It is back: {0}.": "Ton portefeuille s’était abîmé. Le voilà réparé : {0}.",
+"THE BIG ROUND ONE": "LA GRANDE RONDE",
+"Drag to aim and let go to shoot, or use the buttons. Match three": "Glisse pour viser et lâche pour tirer, ou utilise les boutons. Aligne trois couleurs"
 };
