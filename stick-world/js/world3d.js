@@ -10,7 +10,7 @@ const World3 = {
     if(m==1){vec2 d=scr(p+O+q).xy-s.xy; d=length(d)>.001?normalize(d):vec2(1,0); s.xy+=vec2(-d.y,d.x)*e.y; s.z+=.05-abs(e.y)*.005;}
     else if(m==2){s.xy+=q.xy; s.x+=sway*-q.y; s.z+=-q.y/34.*.9+e.y;} else s.z+=e.y;
     if(m==3&&R.x<0.||m==4&&R.y<0.)B=1.;
-    gl_Position=vec4((s.x-V.x)*V.z,(s.y-V.y)*-V.w,-(s.z-D.x)*D.y,1); T=uv; C=c; }`,
+    gl_Position=vec4((s.x-V.x)*V.z,(s.y-V.y)*-V.w,-(s.z-D.x)*D.y,1); if(m==5&&q.x*R.y+q.y*R.x<=0.)gl_Position=vec4(3,3,3,1); T=uv; C=c; }`,
   FS: `#version 300 es
   precision mediump float; in vec2 T; in vec4 C; flat in float B; uniform sampler2D S; uniform float fade,mask; uniform vec3 back; layout(location=0) out vec4 o; layout(location=1) out vec4 f;
   void main(){ vec4 t=texture(S,T)*C; if(t.a<.05)discard; if(fade<.99){vec2 h=mod(gl_FragCoord.xy,vec2(4.));float b=mod(floor(h.x)*5.+floor(h.y)*7.+floor(h.y*.5)*3.,16.)/16.+.03;if(b>fade)discard;} if(B>.5)t.rgb=back*t.a; o=t; f=vec4(mask*t.a,0,0,t.a); }`,
@@ -58,7 +58,7 @@ const World3 = {
       if (q.P) { const P = q.P, md = P.txt && (P.kind === 'S' || P.kind === 'E') ? FACE[P.kind].m : 0, W = C.map(([u, v]) => [0, 1, 2].map(i => P.o[i] + P.u[i] * u + P.v[i] * v)); for (const i of [0, 1, 2, 0, 2, 3]) V.add(W[i], Z, ...U(...C[i]), md, bi(P.i) + (emit ? .05 : 0), W0); }
       else for (const i of [0, 1, 2, 0, 2, 3]) V.add(q.B.w, [C[i][0] - q.B.s[0], C[i][1] - q.B.s[1], 0], ...U(...C[i]), 2, bi(q.B.i) + .06 + (emit ? .05 : 0), W0);
     }
-    for (const t of c.tris) t.p.forEach((p, i) => V.add(p, Z, ...wuv, 0, bi(t.i) + (emit ? .05 : 0), this.rgba(t.c[i]))); const nl = V.n;
+    for (const t of c.tris) t.p.forEach((p, i) => V.add(p, t.n || Z, ...wuv, t.n ? 5 : 0, bi(t.i) + (emit ? .05 : 0), this.rgba(t.c[i]))); const nl = V.n;
     if (!emit) for (const l of c.lines) for (let i = 0; i + 1 < l.p.length; i++) { const a = l.p[i], b = l.p[i + 1], d = [b[0] - a[0], b[1] - a[1], b[2] - a[2]], w = Math.max(.55, l.w / 2), k = this.rgba(l.c); for (const [p, s] of [[a, 1], [a, -1], [b, -1], [a, 1], [b, -1], [b, 1]]) V.add(p, d, ...wuv, 1, s * w, k); }
     if (!V.n && !c.cars.length) return { n: 0, cars: [] }; const m = this.vbo(V.data()); m.n = V.n; m.t = this.up(T, 1); T.width = T.height = 1; m.cars = c.cars; return m;
   },
@@ -73,7 +73,7 @@ const World3 = {
     for (const c of LAY.all) { const q = c.q, n = q.length, br = new Float32Array(n).fill(1e9), isl = [], wat = []; for (let i = 0; i < n; i++) { const a = q[i], b = q[(i + 1) % n], nx = b[1] - a[1], ny = a[0] - b[0], l = hyp(nx, ny) || 1, mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2; let k = 0, w = 0; for (const s of [.3, .7, 1.1]) { const X = mx - nx / l * s, Y = my - ny / l * s; k = k || islAt(X, Y); if (at(X, Y) === WA) w = 1; } isl[i] = k; wat[i] = w; if (!k) br[i] = 0; }
       for (const dir of [1, -1]) { let m = 1e9; for (let s = 0; s < n * 2; s++) { const i = ((dir * s) % n + n) % n, j = (i + 1) % n; if (br[i] === 0) m = 0; else { m += hyp(q[j][0] - q[i][0], q[j][1] - q[i][1]); br[i] = Math.min(br[i], m); } } }
       const rmp = v => v > 1e6 ? 99 : .4 + Math.min(v * 1.25, .16 * v * v + .12 * v); for (let i = 0; i < n; i++) { const j = (i + 1) % n; put(q[i], q[j], rmp(Math.min(br[i], br[(i + n - 1) % n])), rmp(Math.min(br[i], br[j])), isl[i], isl[i] ? 1 : 0); if (wat[i]) put(q[i], q[j], 11, 11, isl[i], 1, 2); } }
-    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) if (LAY.deck(x, y)) for (const [a, b, e, f] of [[0, 1, 1, 1], [1, 1, 1, 0], [1, 0, 0, 0], [0, 0, 0, 1]]) { const mx = x + (a + e) / 2, my = y + (b + f) / 2; if (tt(Math.floor(mx + (a + e - 1) * .6), Math.floor(my + (b + f - 1) * .6)) === V) put([x + a, y + b], [x + e, y + f], 1, 1, 0, 0); }
+    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) if (LAY.deck(x, y) && !Br22.M[y * W + x]) for (const [a, b, e, f] of [[0, 1, 1, 1], [1, 1, 1, 0], [1, 0, 0, 0], [0, 0, 0, 1]]) { const mx = x + (a + e) / 2, my = y + (b + f) / 2; if (tt(Math.floor(mx + (a + e - 1) * .6), Math.floor(my + (b + f - 1) * .6)) === V) put([x + a, y + b], [x + e, y + f], 1, 1, 0, 0); }
     this.cl = this.vbo(new Float32Array(O3), [[0, 2, 0], [1, 4, 8], [2, 2, 24]], 32); this.cl.n = O3.length / 8;
   },
   // ---- câmara

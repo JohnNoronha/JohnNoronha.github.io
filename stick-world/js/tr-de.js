@@ -8352,5 +8352,13 @@ LX.de = {
 "You wish for nothing and it comes true. Full life.": "Du wünschst dir nichts, und es geht in Erfüllung. Volles Leben.",
 "Pet a sheep": "Ein Schaf streicheln",
 "Soft. Slightly judgemental. +8 energy.": "Weich. Leicht vorwurfsvoll. +8 Energie.",
-"STUFFED": "AUSGESTOPFT"
+"STUFFED": "AUSGESTOPFT",
+"Screen effects": "Bildschirmeffekte",
+"Blur, sway and dark corners when tired, hurt or drunk": "Unschärfe, Schwanken und dunkle Ecken bei Müdigkeit, Verletzung oder Rausch",
+"Hangover": "Kater",
+"Wearing off": "Klingt ab",
+"Drunk": "Betrunken",
+"Tipsy": "Beschwipst",
+"Exhausted: sleep or eat": "Völlig erschöpft: schlaf oder iss",
+"Badly hurt: eat or heal": "Schwer verletzt: iss oder heil dich"
 };

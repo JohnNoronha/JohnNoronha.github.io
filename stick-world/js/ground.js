@@ -15,11 +15,11 @@ const tt = (x, y) => (x < 0 || y < 0 || x >= W || y >= H) ? V : T[y * W + x];
 const LAY = (() => {
   const is = (...l) => (x, y) => l.includes(tt(x, y)), deck = (x, y) => tt(x, y) === BR && !islAt(x, y);
   // a calçada passa por baixo dos tabuleiros novos, para não acabar em bola antes de lá chegar
-  const sob = f => (x, y) => f(x, y) || tt(x, y) === BR && Br22.M[y * W + x] > 0;
+  const sob = f => (x, y) => f(x, y) || tt(x, y) === BR && Br22.M[y * W + x] === 1;
   return {
     land: ISLANDS.map((I, n) => I ? contours((x, y) => islAt(x, y) === n, 7) : []), all: contours((x, y) => tt(x, y) !== V && !deck(x, y), 7), deck,
     dirt: contours(is(DT), 5), sand: contours(is(SD, WA), 8), wat: contours(is(WA), 8), deep: contours((x, y) => { for (let j = -1; j < 2; j++) for (let i = -1; i < 2; i++) if (tt(x + i, y + j) !== WA) return false; return true; }, 8),
-    pave: contours(sob(is(SW, RD, PL, CC)), 6), pl: contours(sob(is(PL)), 14), cc: contours(is(CC), 12), road: contours(is(RD), 7), br: contours(is(BR), 0) };
+    pave: contours(sob(is(SW, RD, PL, CC)), 6), pl: contours(sob(is(PL)), 14), cc: contours(is(CC), 12), road: contours(is(RD), 7), br: [...contours((x, y) => tt(x, y) === BR && !Br22.M[y * W + x], 0), ...Br22.contornos()] };
 })();
 const pathIn = (l, x0, y0, x1, y1) => { let P = null; for (const c of l) if (c.x1 > x0 && c.x0 < x1 && c.y1 > y0 && c.y0 < y1) { P = P || new Path2D(); P.addPath(c.path); } return P; };
 
@@ -70,12 +70,12 @@ function groundChunk1(cx, cy) {
         if (hash(x + 3, y + 77) > .985) { g.strokeStyle = 'rgba(20,18,24,.28)'; g.lineWidth = .14; g.beginPath(); g.moveTo(x, y + .2); g.quadraticCurveTo(x + 1, y + .1, x + 1.9, y + .6); g.moveTo(x, y + .75); g.quadraticCurveTo(x + 1, y + .65, x + 1.9, y + 1.15); g.stroke(); } });
       g.strokeStyle = 'rgba(16,14,22,.3)'; g.lineWidth = .7; g.stroke(p); }); }
     // pontes de madeira
-    each(BR, (x, y, h) => { const we = tt(x - 1, y) === BR && tt(x + 1, y) === BR, ns = !(we && !(tt(x, y - 1) === BR && tt(x, y + 1) === BR)); g.fillStyle = h < .5 ? '#b58550' : '#ad7d49'; g.fillRect(x - .02, y - .02, 1.04, 1.04); g.strokeStyle = 'rgba(60,35,20,.6)'; g.lineWidth = .05; for (let i = 0; i < 2; i++) { g.beginPath(); if (ns) { g.moveTo(x, y + i * .5); g.lineTo(x + 1, y + i * .5); } else { g.moveTo(x + i * .5, y); g.lineTo(x + i * .5, y + 1); } g.stroke(); } const e = (a, b, c, d, q) => { if (q !== BR) { g.strokeStyle = '#6b4a2e'; g.lineWidth = .16; g.beginPath(); g.moveTo(a, b); g.lineTo(c, d); g.stroke(); } }; e(x, y, x + 1, y, tt(x, y - 1)); e(x, y + 1, x + 1, y + 1, tt(x, y + 1)); e(x, y, x, y + 1, tt(x - 1, y)); e(x + 1, y, x + 1, y + 1, tt(x + 1, y)); });
+    each(BR, (x, y, h) => { if (Br22.M[y * W + x]) return; const we = tt(x - 1, y) === BR && tt(x + 1, y) === BR, ns = !(we && !(tt(x, y - 1) === BR && tt(x, y + 1) === BR)); g.fillStyle = h < .5 ? '#b58550' : '#ad7d49'; g.fillRect(x - .02, y - .02, 1.04, 1.04); g.strokeStyle = 'rgba(60,35,20,.6)'; g.lineWidth = .05; for (let i = 0; i < 2; i++) { g.beginPath(); if (ns) { g.moveTo(x, y + i * .5); g.lineTo(x + 1, y + i * .5); } else { g.moveTo(x + i * .5, y); g.lineTo(x + i * .5, y + 1); } g.stroke(); } const e = (a, b, c, d, q) => { if (q !== BR) { g.strokeStyle = '#6b4a2e'; g.lineWidth = .16; g.beginPath(); g.moveTo(a, b); g.lineTo(c, d); g.stroke(); } }; e(x, y, x + 1, y, tt(x, y - 1)); e(x, y + 1, x + 1, y + 1, tt(x, y + 1)); e(x, y, x, y + 1, tt(x - 1, y)); e(x + 1, y, x + 1, y + 1, tt(x + 1, y)); });
     for (const d of City.decals) if (!d.bl && d.x1 > x0 && d.x0 < x0 + CH && d.y1 > y0 && d.y0 < y0 + CH) { g.save(); d.fn(g); g.restore(); }
     g.save(); { const u = new Path2D(), a = PP(LAY.all), b = PP(LAY.br); a && u.addPath(a); b && u.addPath(b); g.clip(u, 'nonzero'); } Ink.ground(g, x0, y0, [SS, 0, 0, SS, -c.l * SS, -c.t * SS]); g.restore();
     p = PP(LAY.all); g.save(); const q = PP(LAY.br); if (p) { const u = new Path2D(p); if (q) u.addPath(q); g.clip(u, 'nonzero'); } groundShade(g, x0, y0); g.restore();
     for (const d of City.decals) if (d.bl && d.x1 > x0 && d.x0 < x0 + CH && d.y1 > y0 && d.y0 < y0 + CH) { g.save(); d.fn(g); g.restore(); }
-    fill(p, null, 'rgba(23,21,26,.6)', .08); g.restore();
+    { const u = Br22.fora(x0, y0); if (u) g.clip(u, 'evenodd'); } fill(p, null, 'rgba(23,21,26,.6)', .08); g.restore();
   }
   if (!c.empty) Heal.mark(c, x0, y0); chunks.set(k, c); return c;
 }

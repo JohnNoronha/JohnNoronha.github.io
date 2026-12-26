@@ -8419,5 +8419,13 @@ LX.es = {
 "You wish for nothing and it comes true. Full life.": "No pides nada y se cumple. Vida al máximo.",
 "Pet a sheep": "Acariciar una oveja",
 "Soft. Slightly judgemental. +8 energy.": "Suave. Un poco criticona. +8 de energía.",
-"STUFFED": "DISECADO"
+"STUFFED": "DISECADO",
+"Screen effects": "Efectos en pantalla",
+"Blur, sway and dark corners when tired, hurt or drunk": "Desenfoque, balanceo y esquinas oscuras con cansancio, heridas o copas de más",
+"Hangover": "Resaca",
+"Wearing off": "Se está pasando",
+"Drunk": "Con copas de más",
+"Tipsy": "Con alegría",
+"Exhausted: sleep or eat": "Sin energía: duerme o come",
+"Badly hurt: eat or heal": "Con poca vida: come o cúrate"
 };

@@ -8350,5 +8350,13 @@ LX.fr = {
 "You wish for nothing and it comes true. Full life.": "Tu ne souhaites rien et ça se réalise. Vie au maximum.",
 "Pet a sheep": "Caresser un mouton",
 "Soft. Slightly judgemental. +8 energy.": "Doux. Légèrement critique. +8 d’énergie.",
-"STUFFED": "EMPAILLÉ"
+"STUFFED": "EMPAILLÉ",
+"Screen effects": "Effets à l'écran",
+"Blur, sway and dark corners when tired, hurt or drunk": "Flou, balancement et coins sombres en cas de fatigue, de blessure ou d'ivresse",
+"Hangover": "Gueule de bois",
+"Wearing off": "Ça se dissipe",
+"Drunk": "En état d'ivresse",
+"Tipsy": "Un petit coup dans le nez",
+"Exhausted: sleep or eat": "Plus d'énergie : dors ou mange",
+"Badly hurt: eat or heal": "Mal en point : mange ou soigne-toi"
 };
