@@ -426,4 +426,9 @@ body:not(.tiny) .hairg{grid-template-columns:repeat(8,1fr)}body:not(.tiny) .hair
 .deco #goal,.deco #watch,.deco #prompt{display:none!important}
 .tiny:not(.tall) #deco.d24{align-items:stretch}
 
+/* botões dos minijogos: maiores, afastados e com sinal de premido */
+.mgpad button{touch-action:none;color:#fff6e0;display:inline-flex;align-items:center;justify-content:center;transition:transform .06s,background .06s}.mgpad button.dn{background:#ffae00!important;color:#17131f;transform:scale(1.1)}.mgpad svg{pointer-events:none}
+.touch.tall .mgon .mgpad{gap:14px;padding:4px 6px 10px}.touch.tall .mgon .mgpad .gpx{margin-left:auto}.touch.tall .mgon .mgpad button{border-radius:50%;min-width:62px;min-height:62px}
+.tiny:not(.tall) .mgon .mgpad{gap:18px;bottom:24px}.tiny:not(.tall) .mgon .mgpad button{width:88px;height:88px;border-width:2px}
+
 .ttop{justify-content:flex-start!important}.ttop .lang{margin-left:auto!important}.sback{flex:none;display:inline-flex;align-items:center;gap:9px;height:36px;box-sizing:border-box;padding:0 15px 0 9px;background:#101112;border:1px solid #ffae00;border-radius:5px;color:#fff;font:700 14px/1 Play;text-decoration:none;white-space:nowrap;transition:background .15s,color .15s}.sback:before{content:"";flex:none;width:8px;height:8px;margin-left:3px;border:solid #ffae00;border-width:0 0 2.5px 2.5px;rotate:45deg}.sback img{display:block;width:22px;height:22px;filter:brightness(0) invert(1)}.sback .sbs{display:none}.sback:hover,.sback:focus-visible{background:#ffae00;color:#17151a}.sback:hover:before,.sback:focus-visible:before{border-color:#17151a}.sback:hover img,.sback:focus-visible img{filter:brightness(0)}@media(max-width:1000px){.sback{padding:0 12px 0 8px;font-size:13px}.sback .sbl{display:none}.sback .sbs{display:inline}}

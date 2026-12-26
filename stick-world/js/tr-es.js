@@ -8210,5 +8210,7 @@ LX.es = {
 "Nudge up right": "Mover un poco arriba a la derecha",
 "Nudge down left": "Mover un poco abajo a la izquierda",
 "Nudge down right": "Mover un poco abajo a la derecha",
-"Your wallet had come undone. It is back: {0}.": "Tu cartera se había roto. Ya está de vuelta: {0}."
+"Your wallet had come undone. It is back: {0}.": "Tu cartera se había roto. Ya está de vuelta: {0}.",
+"THE BIG ROUND ONE": "LA GRAN REDONDA",
+"Drag to aim and let go to shoot, or use the buttons. Match three": "Arrastra para apuntar y suelta para disparar, o usa los botones. Junta tres"
 };

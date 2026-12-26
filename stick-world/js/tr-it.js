@@ -8171,5 +8171,7 @@ LX.it = {
 "Nudge up right": "Sposta un po’ in alto a destra",
 "Nudge down left": "Sposta un po’ in basso a sinistra",
 "Nudge down right": "Sposta un po’ in basso a destra",
-"Your wallet had come undone. It is back: {0}.": "Il portafoglio si era rotto. Eccolo di nuovo: {0}."
+"Your wallet had come undone. It is back: {0}.": "Il portafoglio si era rotto. Eccolo di nuovo: {0}.",
+"THE BIG ROUND ONE": "LA GRANDE TONDA",
+"Drag to aim and let go to shoot, or use the buttons. Match three": "Trascina per mirare e lascia per sparare, oppure usa i pulsanti. Uniscine tre"
 };
