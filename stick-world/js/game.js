@@ -158,7 +158,7 @@ function save() { if (running && !P1.dead) try { localStorage.setItem(KEY, JSON.
 function load() { try { return JSON.parse(localStorage.getItem(KEY)); } catch (e) { return null; } }
 
 // ---------------------------------------------------------------- controlos
-const keys = {}; let joy = null, mouse = null, fireHeld = false;
+const keys = {}; let joy = null, mouse = null, fireHeld = false, fireTap = -9;
 function curAct() { if (P1.dead || P1.fallZ > 0 || P1.off > 0) return null; if (G3.car) return G3.outAct; if (G3.place) return G3.placeAct; let b = null, bd = 9; for (const a of scene.acts) { if (a.door || a.wing || a.off && a.off()) continue;   // as portas abrem ao andar para elas
     const d = hyp(P1.x - a.x, P1.y - a.y); if (d < a.r && d / a.r < bd) { bd = d / a.r; b = a; } } if (scene === City) { const c = G3.nearCar(); if (c) return c; } if (!b) { const e = talker(); if (e) return { npc: e }; } return b; }
 function interact() { const a = curAct(); if (!a) return; if (a.exit) return leaveRoom(); if (a.door) return useDoor(a.door); Snd.ui(); if (a.npc) return UI.person(a.npc); a.fn(); }
@@ -185,7 +185,8 @@ function update(dt) {
     const l = hyp(ix, iy); P1.mv = 0; P1.ph = (P1.ph || 0) + dt * 5;
     if (P1.danceT > 0) { P1.danceT -= dt; if (P1.danceT <= 0 || l > .2) { P1.pose = 0; P1.danceT = 0; } }
     if (l > .2 && !P1.danceT) { const run = (keys.shift || joy && (Go.me ? l > .92 : Ride.run && l > .5)) && P1.en > 3, sk = G3.on(), sp = P1.swim ? (run ? 3.6 : 2.5) * (P1.wear && P1.wear.b === 'trunks' ? 1.35 : 1) : sk ? G3.boardV(dt) : (run ? 6.6 * (P1.wear && P1.wear.b === 'joggers' ? 1.08 : 1) : 4.1) * (Vice.on === 't_arco' ? 1.25 : Vice.on === 't_po' ? 1.4 : 1) * (Ig24b.on === 'pes' ? 1.3 : 1); if (run && !sk) P1.en = Math.max(0, P1.en - dt * (P1.swim ? .3 * Math.max(.3, 1 - (P1.lung || 0) * .08) : .1 * Math.max(.4, 1 - (P1.legs || 0) * .05))); ix /= l; iy /= l; let [wx, wy] = unIso(ix * 1, iy * .62); const q = hyp(wx, wy); wx /= q; wy /= q; if (P1.alc > 14) [wx, wy] = Beer21.walk(wx, wy); tryMove(P1, wx * sp * dt, wy * sp * dt); P1.mv = sk ? 0 : 1; P1.ph += sk ? 0 : dt * sp * 3 - dt * 5; if (!(P1.atk > 0)) { P1.dir = Math.atan2(wy, wx); if (Math.abs(ix) > .15) P1.f = ix > 0 ? 1 : -1; P1.aimA = Math.atan2(iy * .5, Math.abs(ix) + .01) * .6; } }
-    if (fireHeld) attack(mouse && !joy ? toWorld(mouse[0], mouse[1]) : null); else if (keys[' ']) G3.on() ? G3.ollie() : attack();
+    // um toque rápido vale sempre, mesmo que comece e acabe entre dois desenhos ou caia no fim do golpe anterior
+    const tap = now - fireTap < .3 && !(P1.cd > 0); if (tap) fireTap = -9; if (fireHeld || tap) attack(mouse && !joy ? toWorld(mouse[0], mouse[1]) : null); else if (keys[' ']) G3.on() ? G3.ollie() : attack();
   }
   for (const e of [P1, ...ents]) { if (e.atk > 0) e.atk -= dt * 4.5; if (e.flash > 0) e.flash -= dt; if (e.muz > 0) e.muz -= dt; if (e.ko && e.ko < 1 && !e.still) e.ko = Math.min(1, e.ko + dt * 4); }
   if (scene === City) {
