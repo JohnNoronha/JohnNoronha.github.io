@@ -16,7 +16,7 @@ const Fast21 = {
   // ao entrar: desenha primeiro tudo o que está à volta, atrás de um ecrã de espera
   open() {
     if (this.on || !TCH() || scene !== City) return; const l = this.near(1.15); if (l.length < 14) return; this.on = 1; const d = el('div', 'ld21'), b = el('u'), i = el('i'); b.append(i); const p = el('canvas'); p.width = p.height = 200; { const g = p.getContext('2d'); g.translate(100, 112); try { pingoArt(g, 74, 1, 'joy', [0, .1]); } catch (e) { } } d.append(p, el('b', '', ['Drawing the city…', 'A desenhar a cidade…']), b); document.body.append(d); const n = l.length, t0 = performance.now(); let j = 0;
-    const end = () => { if (!this.on) return; this.on = 0; d.classList.add('off'); setTimeout(() => d.remove(), 320); }, go = () => { if (!this.on) return; const t = performance.now(); try { while (j < n && performance.now() - t < 45) this.make(l[j++]); } catch (e) { this.err(e, 'open'); return end(); } i.style.width = j / n * 100 + '%'; if (j >= n || performance.now() - t0 > 7000) return end(); setTimeout(go, 0); }; setTimeout(go, 40); setTimeout(end, 9000);
+    const end = () => { if (!this.on) return; this.on = 0; d.classList.add('off'); setTimeout(() => d.remove(), 320); }, go = () => { if (!this.on) return; const t = performance.now(), bk = typeof Bake === 'object' ? Bake : 0; if (bk && bk.left && t - t0 < 6000) { i.style.width = 6 + (t - t0) / 200 + '%'; return setTimeout(go, 60); } try { while (j < n && performance.now() - t < 45) this.make(l[j++]); } catch (e) { this.err(e, 'open'); return end(); } i.style.width = j / n * 100 + '%'; if (j >= n && bk && bk.wait.size && t - t0 < 8000) return setTimeout(go, 30); if (j >= n || t - t0 > 9000) return end(); setTimeout(go, 0); }; setTimeout(go, 40); setTimeout(end, 11000);
   },
   make(q) { if (q.ch) groundChunk(...q.ch); else if (!SPR.has((q.e ? 'E|' : 'N|') + q.s.k)) sprite(q.s, q.e); },
   near(m) {
@@ -27,7 +27,7 @@ const Fast21 = {
   },
   // tarefa de fundo: uma peça de cada vez, com folga entre elas; parado ou num menu, mais depressa
   warm() {
-    if (!running || scene !== City || IA !== 1 || IB !== 1 || this.on) return; const still = UI.open || !P1.mv; if (++this.n % (still ? 3 : 6)) return; const key = Math.round(P1.x / 2) + ',' + Math.round(P1.y / 2) + SS; if (this.at !== key || !this.l) { this.at = key; this.l = this.near(1.35); } const q = this.l.shift(); if (q) this.make(q); if (this.n % 240 === 0) this.trim(120);
+    if (!running || scene !== City || IA !== 1 || IB !== 1 || this.on) return; const still = UI.open || !P1.mv; if (++this.n % (still ? 3 : 6)) return; const key = Math.round(P1.x / 2) + ',' + Math.round(P1.y / 2) + SS; if (this.at !== key || !this.l) { this.at = key; this.l = this.near(1.35); } for (let i = 0; i < 5; i++) { const q = this.l.shift(); if (!q || !this.make(q)) break; } if (this.n % 240 === 0) this.trim(120);
   },
   // a placa gráfica perdeu a tela: esperar que volte; se não voltar, gravar e recomeçar no mesmo sítio
   watch() {
