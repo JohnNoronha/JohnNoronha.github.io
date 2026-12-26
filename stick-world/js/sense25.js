@@ -39,3 +39,8 @@ const Sense25 = {
 { const f = Vice.tick; Vice.tick = function (dt) {
   if (Vice.crash > 20) { Vice.crash = 20; Sense25.k0 = 'alc'; } else if (!(Vice.crash > 0)) Sense25.k0 = ''; f.call(this, dt); if (Vice.crash > 20 && Sense25.k0 !== 'alc') Vice.crash = 14;
   if (Sense25.off() && (Vice.f || Beer21.on)) { Beer21.on = 0; Vice.f = null; const c = $('#game'); c.style.filter = c.style.transform = ''; } Sense25.tick(dt); }; }
+// ecrã inteiro no computador: um botão ao pé dos outros, que também serve para sair
+if (Screen.can()) {
+  const b = el('button', 'tool'), I = ['M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5', 'M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5'], set = () => { const f = !!document.fullscreenElement; b.innerHTML = `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="${I[+f]}"/></svg>`; b.title = L(f ? ['Leave full screen', 'Sair do ecrã inteiro'] : ['Full screen', 'Ecrã inteiro']); b.setAttribute('aria-label', b.title); };
+  b.id = 'bFs'; b.type = 'button'; b.addEventListener('click', () => { b.blur(); if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen({ navigationUI: 'hide' }).catch(() => { }); }); b.addEventListener('pointerenter', set); document.addEventListener('fullscreenchange', set); set(); $('#tools').append(b);
+}

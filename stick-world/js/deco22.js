@@ -1,4 +1,4 @@
-// Em casa, tudo se pega: clicar numa peça abre um menu pequeno (usar, mover, rodar, guardar), e os objetos pequenos também contam
+// Em casa, tudo se pega: clicar numa peça usa-a, e os objetos pequenos também contam
 const SM22 = {
   sapatos: [['Old trainers', 'Ténis velhos'], ['Do not smell them.', 'Não os cheires.'], ['Try them on', 'Calçá-los'], () => { Snd.noise(.08, .3, 500); toast(['Two left feet. That explains the dancing.', 'Dois pés esquerdos. Está explicada a dança.']); }],
   livros: [['Pile of books', 'Pilha de livros'], ['You started all of them.', 'Começaste-os todos.'], ['Read a chapter', 'Ler um capítulo'], () => { if (G2.daily('bk22', () => { G2.time(30); addStat('int', 1); })) toast(['One chapter. Tomorrow, the next one.', 'Um capítulo. Amanhã lês o seguinte.']); }],
@@ -18,22 +18,12 @@ const Hold22 = {
   own: () => scene !== City && !scene.hide && P1.houses.includes(homeOf(scene.id)),
   at(mx, my) { const m = mouse; mouse = [mx, my]; const s = Deco.pick(); mouse = m; return s; },
   key: s => s.furn ? s.furn.k : Og.key(scene.id, s.oi),
-  close() { const m = $('#pm22'); if (m) m.remove(); },
-  move(s) { this.close(); if (!scene.statics.includes(s)) return; Deco.start(scene.id); G3.place = { r: s.furn ? s.furn.r : 0, k: Deco.grab(s), m: 1 }; redoRoom(Deco.id); Snd.tick(); Deco.bar(); },
-  store(s) { this.close(); if (!scene.statics.includes(s)) return; Deco.id = scene.id; const k = Deco.grab(s); P1.store.push(k); redoRoom(scene.id); Snd.tick(); save(); toast(Q(`${L(FURN[k].n)}: in storage. Take it out with the Decorate button.`, `${L(FURN[k].n)}: no armazém. Volta a tirar no botão Decorar.`)); },
-  menu(T, x, y) {
-    this.close(); const s = T.mn, F1 = FURN[this.key(s)], m = el('div'), r = el('div', 'pmr'), B = (n, ic, fn) => { const b = btn('', fn); b.append(icn(ic, 22), el('span', '', n)); r.append(b); }; m.id = 'pm22'; m.append(el('b', '', F1.n));
-    if (T.t) B(T.t.label, 'hand22', () => { this.close(); Go.to(T.t); }); B(['Move', 'Mover'], 'move22', () => this.move(s)); B(['Turn', 'Rodar'], 'turn22', () => { this.close(); if (!scene.statics.includes(s)) return; Deco.start(scene.id); Deco.sel = s; Deco.turn(1); Deco.stop(); }); B(['Store', 'Guardar'], 'store22', () => this.store(s)); m.append(r); document.body.append(m); const q = m.getBoundingClientRect(); m.style.left = clamp(x - q.width / 2, 6, innerWidth - q.width - 6) + 'px'; m.style.top = clamp(y - q.height - 16, 6, innerHeight - q.height - 6) + 'px'; Snd.ui(); const gt = $('#gtag'); if (gt) gt.hidden = true; this.sc = scene; this.p = [P1.x, P1.y];
-  },
 };
-{ const f = Go.pick; Go.pick = function (mx, my, fat = 0) { const T = f.call(this, mx, my, fat); if (T && T.e || Deco.on || G3.place || paused || Sit21.on || P1.dead || !Hold22.own()) return T; const s = Hold22.at(mx, my); if (!s || !FURN[Hold22.key(s)]) return T; const F1 = FURN[Hold22.key(s)]; if (F1.sm) return { x: P1.x, y: P1.y, r: 9, label: F1.n, fn: () => { }, mn: s, t: F1.fn ? { x: s.x + s.w / 2, y: s.y + s.d / 2, r: 1, label: F1.l, fn: F1.fn } : null, m: [mx, my] }; const plain = T && T.a && T.a.lk21 && !(s.furn && FURN[s.furn.k].fn); return { x: P1.x, y: P1.y, r: 9, label: FURN[Hold22.key(s)].n, fn: () => { }, mn: s, t: T && !plain && !(T.a && T.a.exit) ? T : null, m: [mx, my] }; }; }
-{ const f = Go.to; Go.to = function (T) { if (T && T.mn) { this.stop(); return Hold22.menu(T, ...T.m); } return f.call(this, T); }; }
+// fora do modo de decoração, clicar num móvel só o usa: mover, rodar e guardar fazem-se com o botão Decorar
+{ const f = Go.pick; Go.pick = function (mx, my, fat = 0) { const T = f.call(this, mx, my, fat); if (T && T.e || Deco.on || G3.place || paused || Sit21.on || P1.dead || !Hold22.own()) return T; const s = Hold22.at(mx, my), F1 = s && FURN[Hold22.key(s)]; return F1 && F1.sm && F1.fn ? { x: s.x + s.w / 2, y: s.y + s.d / 2, r: 1, label: F1.l, fn: F1.fn } : T; }; }
 addEventListener('pointerdown', e => {
-  const m = $('#pm22'); if (m && !m.contains(e.target)) Hold22.close(); if (!running || paused) return;
-  if (G3.place && Deco.on && e.target.closest && e.target.closest('#deco') && !e.target.closest('button')) { P1.store.push(G3.place.k); G3.place = null; Snd.tick(); return Deco.bar(); }
-  if (e.button === 2 && e.target === cv && !Deco.on && !G3.place && !P1.dead && Hold22.own()) { const s = Hold22.at(e.clientX, e.clientY); if (s) { e.stopImmediatePropagation(); e.preventDefault(); mouse = [e.clientX, e.clientY]; Hold22.move(s); } }
+  if (!running || paused) return; if (G3.place && Deco.on && e.target.closest && e.target.closest('#deco') && !e.target.closest('button')) { P1.store.push(G3.place.k); G3.place = null; Snd.tick(); return Deco.bar(); }
 }, true);
-{ const f = update2; update2 = function (dt) { f(dt); if ($('#pm22') && (scene !== Hold22.sc || UI.open || Deco.on || hyp(P1.x - Hold22.p[0], P1.y - Hold22.p[1]) > .4)) Hold22.close(); }; }
 ICN.hand22 = Icon.polish(g => { const p = new Path2D('M15 44Q8 34 5 26Q5 22 9 23L15 30V11Q15 7 18.500 7T22 11V8Q22 4 25.500 4T29 8V11Q29 8 32 8T35.500 11V16Q36 13 39 13T42 17V30Q42 38 37 44Z'); g.lineWidth = 3; g.fillStyle = '#ffe0b0'; g.fill(p); g.stroke(p); g.lineWidth = 2; g.stroke(new Path2D('M22 11V23M29 11V23M35.500 16V24')); });
 ICN.move22 = Icon.polish(g => { const p = new Path2D('M24 3L32 12H27V21H36V16L45 24L36 32V27H27V36H32L24 45L16 36H21V27H12V32L3 24L12 16V21H21V12H16Z'); g.lineWidth = 3; g.fillStyle = '#ffae00'; g.fill(p); g.stroke(p); });
 ICN.turn22 = Icon.polish(g => { const p = new Path2D('M10 26A15 15 0 1 1 25 40'); g.lineWidth = 11; g.stroke(p); g.lineWidth = 5.5; g.strokeStyle = '#7fd4ff'; g.stroke(p); const t = new Path2D('M2 24H19L10 36Z'); g.strokeStyle = INK; g.lineWidth = 3; g.fillStyle = '#7fd4ff'; g.fill(t); g.stroke(t); });

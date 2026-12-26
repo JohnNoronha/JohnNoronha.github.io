@@ -8387,5 +8387,12 @@ LX.it = {
 "Drunk": "Troppi drink",
 "Tipsy": "Un po' allegro spirito",
 "Exhausted: sleep or eat": "Senza energia: dormi o mangia",
-"Badly hurt: eat or heal": "Poca vita: mangia o curati"
+"Badly hurt: eat or heal": "Poca vita: mangia o curati",
+"Leave full screen": "Esci da schermo intero",
+"SNIP!": "ZAC!",
+"CUT OUT!": "RITAGLIATO!",
+"TWO COPIES!": "IN DUE METÀ!",
+"HOME RUN!": "FUORICAMPO!",
+"OUT OF THE PAGE!": "FUORI DAL FOGLIO!",
+"SEE YOU!": "CI VEDIAMO!"
 };

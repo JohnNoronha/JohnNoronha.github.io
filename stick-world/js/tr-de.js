@@ -8360,5 +8360,12 @@ LX.de = {
 "Drunk": "Betrunken",
 "Tipsy": "Beschwipst",
 "Exhausted: sleep or eat": "Völlig erschöpft: schlaf oder iss",
-"Badly hurt: eat or heal": "Schwer verletzt: iss oder heil dich"
+"Badly hurt: eat or heal": "Schwer verletzt: iss oder heil dich",
+"Leave full screen": "Vollbild beenden",
+"SNIP!": "SCHNIPP!",
+"CUT OUT!": "AUSGESCHNITTEN!",
+"TWO COPIES!": "ZWEI HÄLFTEN!",
+"HOME RUN!": "HOMERUN!",
+"OUT OF THE PAGE!": "RUNTER VOM BLATT!",
+"SEE YOU!": "BIS DANN!"
 };

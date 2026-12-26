@@ -9,7 +9,7 @@ Object.assign(Deco, {
   // área livre do ecrã (sem o painel da mobília)
   area() { const b = $('#deco'), r = b && b.getBoundingClientRect(); if (!r) return [0, 0, CWd, CHt]; return r.width < CWd * .6 && r.height > CHt * .7 ? [0, 0, r.left, CHt] : [0, 0, CWd, r.top]; },
   fit(now) { const [x0, y0, x1, y1] = this.area(), W1 = scene.w, H1 = scene.h, top = 104, bw = (W1 + H1) * TW + 40, bh = (W1 + H1) * TH + top + 40, z = clamp(Math.min((x1 - x0) / bw, (y1 - y0) / bh), .4, 1.8), cx = (W1 - H1) * TW / 2, cy = (W1 + H1) * TH / 2 - top / 2; this.to = { z, x: cx + (CWd / 2 - (x0 + x1) / 2) / z, y: cy + (CHt / 2 - (y0 + y1) / 2) / z }; this.z0 = z; if (now || !this.v) this.v = { ...this.to }; },
-  start(id) { UI.close(); if (typeof Hold22 !== 'undefined') Hold22.close(); this.on = 1; this.id = id; this.sel = this.dg = null; this.pt.clear(); this.un = []; document.body.classList.add('deco'); this.bar(); const z = cam.Z || 1; this.v = null; this.fit(); this.v = { x: cam.x, y: cam.y, z }; Snd.ui(); },
+  start(id) { UI.close(); this.on = 1; this.id = id; this.sel = this.dg = null; this.pt.clear(); this.un = []; document.body.classList.add('deco'); this.bar(); const z = cam.Z || 1; this.v = null; this.fit(); this.v = { x: cam.x, y: cam.y, z }; Snd.ui(); },
   stop() {
     if (this.dg) this.drop(1); if (G3.place && G3.place.m) { P1.store.push(G3.place.k); G3.place = null; } this.on = 0; this.hov = this.sel = null; this.v = null; this.pt.clear(); document.body.classList.remove('deco'); for (const q of ['#deco', '#dtag', '#dk24']) { const b = $(q); if (b) b.remove(); } cam.snap = 1; cv.style.cursor = '';
     // quem ficou preso entre a mobília volta para ao pé da porta
@@ -99,6 +99,5 @@ addEventListener('wheel', e => { if (!Deco.on || paused || e.target !== cv) retu
 addEventListener('keydown', e => { if (!Deco.on || UI.open || !running) return; const k = e.key.toLowerCase(), stop = () => { e.stopImmediatePropagation(); e.preventDefault(); }; if ((e.ctrlKey || e.metaKey) && k === 'z') { stop(); return Deco.undo(); } if (e.ctrlKey || e.metaKey) return; const A = { arrowleft: [-1, 0], arrowup: [0, -1], arrowdown: [0, 1], arrowright: [1, 0] }[k]; if (k === 'r') { stop(); if (!e.repeat) Deco.turn(e.shiftKey ? -1 : 1); } else if (A && Deco.sel) { stop(); Deco.nudge(...A); } else if ((k === 'delete' || k === 'backspace') && Deco.sel) { stop(); Deco.keep(); } else if (k === 'escape') { stop(); Deco.dg ? Deco.drop(1) : Deco.sel ? Deco.sel = null : Deco.stop(); } }, true);
 addEventListener('resize', () => { if (Deco.on) { Deco.zu = 0; Deco.fit(); } });
 // menu que aparece ao tocar numa peça fora do modo de decorar: mover abre o modo com ela já escolhida
-Hold22.move = function (s) { this.close(); if (!scene.statics.includes(s)) return; Deco.start(scene.id); Deco.sel = s; };
 // a tecla R e a roda do rato, que já existiam, passam a rodar a peça escolhida
 { const f = Turn21.go; Turn21.go = function (n = 1) { return Deco.on ? Deco.turn(n) : f.call(this, n); }; }
