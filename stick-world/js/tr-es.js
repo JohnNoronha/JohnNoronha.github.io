@@ -8209,5 +8209,6 @@ LX.es = {
 "Nudge up left": "Mover un poco arriba a la izquierda",
 "Nudge up right": "Mover un poco arriba a la derecha",
 "Nudge down left": "Mover un poco abajo a la izquierda",
-"Nudge down right": "Mover un poco abajo a la derecha"
+"Nudge down right": "Mover un poco abajo a la derecha",
+"Your wallet had come undone. It is back: {0}.": "Tu cartera se había roto. Ya está de vuelta: {0}."
 };
