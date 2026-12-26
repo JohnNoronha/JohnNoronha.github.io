@@ -95,5 +95,5 @@ Object.assign(UI, {
   },
   menu() { this.phone('set'); }
 });
-function applyLang() { document.documentElement.lang = LANG === 'pt' ? 'pt-PT' : 'en'; document.querySelectorAll('[data-l]').forEach(e => e.textContent = L(e.dataset.l)); document.querySelectorAll('[data-a]').forEach(e => e.setAttribute('aria-label', L(e.dataset.a))); const h = $('#title .how'); h.replaceChildren(ctrl()); document.querySelectorAll('#title .lang button').forEach(b => b.className = b.dataset.k === LANG ? 'on' : ''); }
-function setLang(k) { LANG = k; try { localStorage.setItem('stickworld-lang', k); } catch (e) { } SPR.clear(); chunks.clear(); for (const r in _rooms) if (scene !== _rooms[r]) delete _rooms[r]; applyLang(); if (running) hud(); }
+function applyLang() { document.documentElement.lang = LANG === 'pt' ? 'pt-PT' : LANG; document.querySelectorAll('[data-l]').forEach(e => e.textContent = L(e.dataset.l)); document.querySelectorAll('[data-a]').forEach(e => e.setAttribute('aria-label', L(e.dataset.a))); const h = $('#title .how'); h.replaceChildren(ctrl()); document.querySelectorAll('#title .lang button').forEach(b => b.className = b.dataset.k === LANG ? 'on' : ''); }
+function setLang(k) { if (!(k === 'en' || k === 'pt' || LX[k])) return Tr.load(k, () => { LX[k] = LX[k] || {}; setLang(k); }); LANG = k; try { localStorage.setItem('stickworld-lang', k); } catch (e) { } SPR.clear(); chunks.clear(); for (const r in _rooms) if (scene !== _rooms[r]) delete _rooms[r]; applyLang(); if (running) hud(); }
