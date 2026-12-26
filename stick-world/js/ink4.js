@@ -18,7 +18,7 @@ const Ink = {
     const p = g.createPattern(this.grainC, 'repeat'); p.setTransform(new DOMMatrix().scale(sc / 1.6)); g.fillStyle = p; g.fillRect(0, 0, w, h);
     if (!room) {   // silhueta; as sombras transparentes não contam (alfa elevado à quarta)
       const t = this.mk(w, h, q => q.drawImage(c, 0, 0)); const q = t.getContext('2d'); for (let i = 0; i < 2; i++) { const k = this.mk(w, h, z => z.drawImage(t, 0, 0)); q.globalCompositeOperation = 'destination-in'; q.drawImage(k, 0, 0); k.width = k.height = 0; } q.globalCompositeOperation = 'source-in'; q.fillStyle = '#1c1428'; q.fillRect(0, 0, w, h);
-      g.globalCompositeOperation = 'destination-over'; const r = (o.bld ? 2 : big ? 1.7 : o.thin ? .4 : 1.35) * sc; for (let i = 0; i < 8; i++) g.drawImage(t, Math.cos(i * .7854) * r, Math.sin(i * .7854) * r + (i === 2 ? r * .4 : 0)); t.width = t.height = 0;
+      g.globalCompositeOperation = 'destination-over'; const r = (o.bld ? 2 : big ? 1.7 : o.thin ? .4 : 1.35) * sc; const E = o.emenda ? this.mk(w, h, () => 0) : null, z = E ? E.getContext('2d') : g; for (let i = 0; i < 8; i++) z.drawImage(t, Math.cos(i * .7854) * r, Math.sin(i * .7854) * r + (i === 2 ? r * .4 : 0)); if (E) { z.globalCompositeOperation = 'destination-out'; z.scale(sc, sc); z.translate(o.d * TW + (o.m || 14), o.h * HZ + (o.m || 14)); o.emenda(z); g.drawImage(E, 0, 0); E.width = E.height = 0; } t.width = t.height = 0;
     }
     g.restore();
   },

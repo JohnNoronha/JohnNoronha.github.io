@@ -8379,5 +8379,13 @@ LX.it = {
 "You wish for nothing and it comes true. Full life.": "Non desideri nulla e si avvera. Vita al massimo.",
 "Pet a sheep": "Accarezzare una pecora",
 "Soft. Slightly judgemental. +8 energy.": "Morbida. Un po’ critica. +8 di energia.",
-"STUFFED": "IMPAGLIATO"
+"STUFFED": "IMPAGLIATO",
+"Screen effects": "Effetti sullo schermo",
+"Blur, sway and dark corners when tired, hurt or drunk": "Sfocatura, ondeggiamento e angoli scuri con stanchezza, ferite o troppi drink",
+"Hangover": "Postumi",
+"Wearing off": "Sta passando",
+"Drunk": "Troppi drink",
+"Tipsy": "Un po' allegro spirito",
+"Exhausted: sleep or eat": "Senza energia: dormi o mangia",
+"Badly hurt: eat or heal": "Poca vita: mangia o curati"
 };
