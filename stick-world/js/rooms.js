@@ -58,7 +58,7 @@ const F = {
 };
 // quadro emoldurado e outras decorações de parede (em coordenadas de parede: x, y a partir do topo)
 const frameP = (g, x, y, w, h, k) => { rr(g, x, y, w, h, '#f5efdc', .1, '#6b452a'); g.save(); g.beginPath(); g.rect(x, y, w, h); g.clip(); if (k === 'mar') { rr(g, x, y + h * .55, w, h, '#4a8fc0', 0); circ(g, x + w * .7, y + h * .35, h * .17, '#f08a2c', 0); } else if (k === 'eu') { circ(g, x + w / 2, y + h * .38, h * .17, '#f08a2c', .04); line(g, [[x + w / 2, y + h * .55], [x + w / 2, y + h]], INK, .06); } else if (k === 'abs') { circ(g, x + w * .3, y + h * .4, h * .25, '#c8402f', 0); rr(g, x + w * .45, y + h * .3, w * .4, h * .5, '#f2c230', 0); line(g, [[x, y + h * .8], [x + w, y + h * .2]], INK, .06); } g.restore(); };
-const wwin = (g, x, y, w, h, cur) => { win(g, x, y, w, h, { cross: 1, sill: '#fff', glass: '#a9d8ea' }); if (cur) { shape(g, [[x - .15, y - .1], [x + w * .28, y - .1], [x + w * .12, y + h + .1], [x - .15, y + h + .1]], cur, .04); shape(g, [[x + w + .15, y - .1], [x + w * .72, y - .1], [x + w * .88, y + h + .1], [x + w + .15, y + h + .1]], cur, .04); } };
+const wwin = (g, x, y, w, h, cur) => { win(g, x, y, w, h, { cross: 1, sill: '#fff', glass: '#a9d8ea', cur }); if (cur) { shape(g, [[x - .15, y - .1], [x + w * .28, y - .1], [x + w * .12, y + h + .1], [x - .15, y + h + .1]], cur, .04); shape(g, [[x + w + .15, y - .1], [x + w * .72, y - .1], [x + w * .88, y + h + .1], [x + w + .15, y + h + .1]], cur, .04); } };
 
 // ---------------------------------------------------------------- padrões de chão
 const FL = {
