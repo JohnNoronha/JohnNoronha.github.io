@@ -80,9 +80,9 @@ const DOORS = {
 // praças dos gangues (as mesmas de City.turfs, que só existem mais tarde)
 const TURFXY = [[33, 58.5], [34, 32.5], [94, 29.5], [170.5, 70], [36, 101.5], [127, 18], [127, 116.5]];
 function hides15() {
-  const big = City.statics.filter(s => s.bld);
+  const big = City.statics.filter(s => s.bld || /^hide/.test(s.k));
   // quanto é que um anúncio tapa do que está atrás dele no ecrã: portas nunca, fachadas o menos possível
-  const DR = Object.keys(DOORS).filter(k => City.b[k]).map(k => { const b = City.b[k], q = DOORS[k], S = q[0] === 'S'; return [S ? b.x + q[1] : b.x + b.w, S ? b.y + b.d : b.y + b.d - q[1], S]; });
+  const DR = Object.keys(DOORS).filter(k => City.b[k]).map(k => { const b = City.b[k], q = DOORS[k], S = q[0] === 'S'; return [S ? b.x + q[1] : b.x + b.w, S ? b.y + b.d : b.y + b.d - q[1], S]; }).concat(Object.keys(HIDES).map(k => [...hideAt(k), true]));
   const hides = AD.hides = (x, y, w, d, h) => {
     let n = 0, c = 0; for (const [a, b, S] of DR) if (S ? x < a + 2.2 && x + w > a - 2.2 && y > b - .5 && y < b + 4.2 : y < b + 2.2 && y + d > b - 2.2 && x > a - .5 && x < a + 4.2) return 9;
     for (let i = 0; i <= 6; i++) for (let j = 0; j <= 5; j++) { const X = x + w * i / 6, Y = y + d, z = h * j / 5, sx = X - Y, sy = (X + Y) * TH - z * HZ; n++; let hit = 0;
