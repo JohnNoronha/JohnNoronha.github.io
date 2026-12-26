@@ -13,7 +13,7 @@ const World4 = {
   rings: [], ring(x, y, k) { this.rings.push({ x, y, t: 0, k }); if (this.rings.length > 40) this.rings.shift(); },
   slip() { P1.off = .001; P1.offX = P1.x; P1.offY = P1.y; G3.skating = false; P1.board = ''; P1.mv = 0; P1.dashT = 0; P1.swim = 0; fireHeld = false; P1.falls = (P1.falls || 0) + 1; Snd.tone(900, 1.1, 'sine', .3, 90); pop(P1.x, P1.y, pick(['Aaaaah!', 'Whoops!', 'Nope nope nope!']), '#ffae00', 84); },
   drop(dt) {
-    P1.off += dt; if (P1.off < 1.25 || P1.offD) return; P1.offD = 1; const lose = P1.hp > 25 ? 20 : Math.max(0, P1.hp - 5);
+    P1.off += dt; if (P1.off < 1.55 || P1.offD) return; P1.offD = 1; const lose = P1.hp > 25 ? 20 : Math.max(0, P1.hp - 5);
     G2.fade(() => { const s = P1.safe || [75, 58]; P1.off = 0; P1.offD = 0; P1.x = s[0]; P1.y = s[1]; P1.hp = Math.max(1, P1.hp - lose); P1.inv0 = 1.5; P1.fallZ = 13; P1.soft = 1; cam.snap = 1; for (const q in gangMad) gangMad[q] = 0; toast(pick([Q('You fell off the page and came back in at the top.', 'Caíste da folha e voltaste a entrar por cima.'), Q('The bottom of the sky leads to the top of the sky. Good to know.', 'O fundo do céu vai dar ao cimo do céu. Bom saber.'), Q('The page spat you back out.', 'A folha cuspiu-te de volta.')]) + ' ' + Q(`-${Math.round(lose)} life`, `-${Math.round(lose)} de vida`), 1); Story.ev('fell', 1); save(); });
   },
 };

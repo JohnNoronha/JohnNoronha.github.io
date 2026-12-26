@@ -18,11 +18,18 @@ POSEX.ouch23 = p => ({ hip: -4, neck: -22, lean: 2, leg: () => [[[0, -4], [9, -8
     else if (m === 'brave') { g.beginPath(); g.moveTo(1.6, 4.4); g.lineTo(5.8, 4); g.stroke(); } else { bl(3.8, 4.4, 1.5, 2); g.fillStyle = K; g.fill(); } g.restore();
   };
 }
+// cair da borda: um instante a esbracejar no ar, e depois lá vai, às voltas e cada vez mais pequeno
+function cai24(g, e, t, p) {
+  const o = P1.off, u = Math.max(0, o - .38), s = P1.safe || [P1.x - 1, P1.y - 1], q = iso(P1.x - s[0], P1.y - s[1]), l = hyp(q[0], q[1]) || 1, back = walk(at(P1.x + .8, P1.y + .8)) || q[1] < -l * .35, k = 1 - Math.min(.55, u * .5), x = p[0] + q[0] / l * Math.min(1, o * 3) * (back ? 14 : 24), y = p[1] + u * u * 560;
+  g.save(); if (back) { g.beginPath(); g.rect(p[0] - 400, p[1] - 700, 800, 704); g.clip(); }
+  if (u > 0) { g.strokeStyle = 'rgba(255,255,255,.8)'; g.lineWidth = 2.4; g.lineCap = 'round'; g.beginPath(); for (let i = 0; i < 6; i++) { const X = x - 24 + i * 9, Y = y - 62 - (t * 420 + i * 41) % 60; g.moveTo(X, Y); g.lineTo(X, Y - 18 - u * 44); } g.stroke(); }
+  g.translate(x, y - 24 * k); g.scale(k, k); g.rotate(u > 0 ? (q[0] < 0 ? -1 : 1) * u * 5.4 : Math.sin(o * 34) * .16); g.translate(0, 24); person(g, { ...e, f: 1, mv: 0, gk: 0, ph: t * (u > 0 ? 18 : 26), board: '', pose: 'fall23', nsh: 1, mood: 'terror', wpn: 'punhos', gun: 0 }); g.restore();
+}
 // ---------------------------------------------------------------- no jogo: cair, estatelar, sentar, levantar
 {
   const f = drawEnt; drawEnt = function (g, e, t, p, city) {
     if (e === P1 && P1.fallZ > 0) { const z = P1.fallZ; g.save(); g.translate(p[0], p[1]); g.fillStyle = `rgba(10,10,20,${.4 * (1 - z / 30)})`; g.beginPath(); g.ellipse(0, 0, 26 - z * .6, 12 - z * .28, 0, 0, 7); g.fill(); g.translate(Math.sin(t * 7) * 3, -z * HZ - 24); g.strokeStyle = 'rgba(255,255,255,.75)'; g.lineWidth = 2.4; g.lineCap = 'round'; g.beginPath(); for (let i = 0; i < 6; i++) { const x = -30 + i * 12, y = -34 - (t * 260 + i * 47) % 90; g.moveTo(x, y); g.lineTo(x, y - 26); } g.stroke(); g.rotate(P1.soft ? t * 9 : Math.sin(t * 4) * .7 + 2.6); g.translate(0, 24); person(g, { ...e, mv: 0, gk: 0, ph: t * 18, board: '', pose: 'fall23', nsh: 1, mood: 'terror', wpn: 'punhos', gun: 0 }); g.restore(); return; }
-    if (e === P1 && P1.off > 0) return f(g, { ...e, mood: 'terror' }, t, p, city);
+    if (e === P1 && P1.off > 0) return cai24(g, e, t, p);
     if (e === P1 && P1.dz23 > 0) { const u = P1.dz23, sit = u < 1.7; g.save(); g.translate(p[0], p[1]); if (!sit) { g.scale(1.06, .8); person(g, { ...e, mv: 0, gk: 0, ko: 1, board: '', wpn: 'punhos', gun: 0 }); } else person(g, { ...e, mv: 0, gk: 0, ph: t * 5, pose: 'ouch23', mood: 'dizzy', board: '', wpn: 'punhos', gun: 0 }); g.strokeStyle = INK; g.lineWidth = 1.4; for (let i = 0; i < 4; i++) { const a = t * 5 + i * 1.57; g.fillStyle = i % 2 ? '#ffd23f' : '#fff'; star(g, (sit ? 3 : 8) + Math.cos(a) * 17, (sit ? -44 : -22) + Math.sin(a) * 5, 5); } g.restore(); return; }
     return f(g, e, t, p, city);
   };
