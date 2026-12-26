@@ -7,7 +7,8 @@ const _ol = new Map(); function ol(f) { if (typeof f !== 'string' || f[0] !== '#
 // IA e IB rodam o mundo à volta do eixo vertical (1 e 1 = vista de sempre). CA e CB são os do rato, que valem fora do desenho
 let IA = 1, IB = 1, CA = 1, CB = 1, CAP = null, FRONT = 0;
 let T21 = null;
-const iso = (x, y, z = 0) => { if (T21) { const q = T21.m(x, y), p = [(q[0] * IA - q[1] * IB) * TW, (q[0] * IB + q[1] * IA) * TH - z * HZ]; p.w21 = [q[0], q[1], z]; T21.see(p.w21); return p; } const p = [(x * IA - y * IB) * TW, (x * IB + y * IA) * TH - z * HZ]; if (CAP) CAP.tag(p, x, y, z); if (OCC && !OCC.in) OCC.add(p[0] - 34, p[1] - 42, p[0] + 34, p[1] + 14, z); return p; };
+let FL22 = null;
+const iso = (x, y, z = 0) => { if (FL22) [x, y] = FL22.pt(x, y, x > FL22.W + .32); if (T21) { const q = T21.m(x, y), p = [(q[0] * IA - q[1] * IB) * TW, (q[0] * IB + q[1] * IA) * TH - z * HZ]; p.w21 = [q[0], q[1], z]; T21.see(p.w21); return p; } const p = [(x * IA - y * IB) * TW, (x * IB + y * IA) * TH - z * HZ]; if (CAP) CAP.tag(p, x, y, z); if (OCC && !OCC.in) OCC.add(p[0] - 34, p[1] - 42, p[0] + 34, p[1] + 14, z); return p; };
 // ensaio a seco de um edifício: aponta o que já está em cima do telhado, para a tralha nunca calhar em cima de outra coisa
 let OCC = null;
 const occRun = o => { if (o.w * o.d < 22) return null; const l = [], q = { l, in: 0, add(a, b, c, d, z) { l.push([a, b, c, d, z]); } }, g = document.createElement('canvas').getContext('2d'), s = _seed; OCC = q; try { o.draw(g); } finally { OCC = null; } _seed = s; return l; };

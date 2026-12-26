@@ -72,8 +72,8 @@ function sigState(s, d) { const L1 = GREEN + YEL + CLR, u = (sigT + s.off) % (L1
   rect(28, 31, 40, 34, CC, land); rect(28, 9, 42, 20, CC, land); rect(106, 119, 118, 121, SW, land); rect(119, 129, 133, 133, PL, land); rect(133, 119, 135, 131, SW, land); rect(118, 119, 134, 121, SW, land); rect(27, 54, 40, 63, CC, land); rect(20, 27, 22, 33, SW, land); rect(5, 50, 10, 59, DT, land);
   rect(110, 41, 137, 44, PL, land); rect(114, 50, 122, 56, PL, land); rect(126, 48, 130, 60, PL, land);
   rect(164, 45, 176, 50, CC, land); rect(162, 27, 189, 30, SW, land); rect(160, 64, 181, 76, CC, land); rect(168, 62, 171, 65, SW, land);
-  rect(119, 94, 129, 109, PL, land); rect(100, 101, 119, 104, SW, land); rect(129, 103, 140, 106, SW, land); rect(118, 86, 129, 88, SW, land);
-  rect(27, 79, 45, 90, CC, land); rect(9, 98, 19, 106, CC, land); rect(27, 98, 45, 105, CC, land); rect(11, 96, 15, 99, SW, land); rect(33, 96, 37, 99, SW, land); rect(5, 90, 20, 92, CC, land);
+  rect(119, 94, 129, 109, PL, land); rect(100, 101, 119, 104, SW, land); rect(129, 103, 140, 106, SW, land); rect(137, 97, 140, 103, SW, land); rect(118, 86, 129, 88, SW, land);
+  rect(27, 79, 45, 90, CC, land); rect(9, 98, 19, 106, CC, land); rect(17, 101, 22, 105, SW, land); rect(27, 98, 45, 105, CC, land); rect(11, 96, 15, 99, SW, land); rect(33, 96, 37, 99, SW, land); rect(5, 90, 20, 92, CC, land);
   rect(64, 32, 84, 62, SW, land); rect(65, 41, 83, 62, PL, land); roads.forEach(r => strip(r, 2, RD, () => true)); bulbs.forEach(c => disc(c, 3.95, RD, () => true));
   
   rect(71, 66, 76, 81, BR, t => t !== SW && t !== RD); rect(71, 66, 76, 68, SW);
@@ -108,9 +108,9 @@ function sigState(s, d) { const L1 = GREEN + YEL + CLR, u = (sigT + s.off) % (L1
   const B = (k, x, y) => { const b = bld(k, x, y); add(b); return b; };
   City.b = {
     ginasio: B('ginasio', 10, 34), pizza: B('pizza', 29, 35), casa: B('casa', 13, 24), armazem: B('armazem', 29, 24), estudio: B('estudio', 10, 51), roulote: B('roulote', 30, 51),
-    hospital: B('hospital', 48, 16), casino: B('casino', 67, 14), disco: B('disco', 90, 16), banco: B('banco', 50, 34), mcstick: B('mcstick', 50, 66), super: B('super', 90, 65), armas: B('armas', 91, 35),
-    apart: B('apart', 48, 52), loft: B('loft', 91, 51), barco: B('barco', 83, 82), mansao: B('mansao', 112, 32), castelo: B('castelo', 160.4, 151.2),
-    uni: B('uni', 105, 76), escola: B('escola', 129.5, 78), cafe: B('cafe', 113, 95), dorm: B('dorm', 102, 95), inkcorp: B('inkcorp', 129.5, 95), fabrica: B('fabrica', 6, 81.5), obras: B('obras', 29.5, 86.5), contentor: B('contentor', 11, 100.5),
+    hospital: B('hospital', 48, 16), casino: B('casino', 67, 14), disco: B('disco', 90, 16), banco: B('banco', 50, 34), mcstick: B('mcstick', 50, 66), super: B('super', 91, 51), armas: B('armas', 91, 35),
+    apart: B('apart', 48, 52), loft: B('loft', 90, 65), barco: B('barco', 83, 82), mansao: B('mansao', 112, 32), castelo: B('castelo', 160.4, 151.2),
+    uni: B('uni', 105, 76), escola: B('escola', 129.5, 78), cafe: B('cafe', 113, 95), dorm: B('dorm', 102, 95), inkcorp: B('inkcorp', 129.5, 95), fabrica: B('fabrica', 6, 81.5), obras: B('obras', 29.5, 86.5), contentor: B('contentor', 14, 100.3),
     stand: B('stand', 164.5, 36.3), skate: B('skate', 164.5, 50), relojoaria: B('relojoaria', 53.6 + 4.2, 17.4), praia: B('praia', 156.4, 84.2), farol: B('farol', 185.5, 88.5), vivenda: B('vivenda', 176, 83.4), mobilia: B('mobilia', 162, 18.6), esquadra: B('esquadra', 176, 19.4)
   };
   // candeeiros ao longo dos passeios
@@ -150,7 +150,7 @@ function sigState(s, d) { const L1 = GREEN + YEL + CLR, u = (sigT + s.off) % (L1
   add(hedge(6, .6)(115, 13.4), hedge(.6, 3)(114.4, 14), hedge(6, .6)(128, 12.6), hedge(.6, 3)(136, 14), statue(127, 19.6), bench(0)(124.6, 14.6), lamp(121.6, 19), lamp(132.6, 19.6), tree(1, 'd')(113, 20), tree(2, 'c')(117.6, 18), tree(3, 'c')(136.8, 21), tree(1, 'c')(121, 11.4), pine()(125.4, 11), flowers(3, 1, 2)(125.6, 23.6), bush('c')(133, 24.2));
   add(tree(1, 'a')(9, 9), tree(2, 'a')(14, 7), tree(3, 'a')(17.4, 12), tree(1, 'e')(8.6, 17), tree(2, 'e')(33, 6), tree(3, 'a')(39, 7), pine()(12, 14), bench(1)(20.6, 17), lamp(20.8, 14), lamp(27.4, 19), lamp(20.8, 22), umbrella('#c8402f')(12.6, 18), sofaOut(15, 19.4), parked('#6b7f72')(35, 17.2), tyres(29, 18), barrel(40.4, 14), bin(27.2, 13), AD.big('bici')(11, 11));
   // Docas
-  add(frameB(36.4, 80), crane(32, 80.6), mixer(35, 87.6), sand(41, 87), bricksP(37.8, 88.2), bricksP(39.4, 88.4), excav(28, 82), pipes(28.2, 79.6), cone2(28, 86), cone2(34.4, 86.2), barrier(36.6, 86), barrier(38.6, 86), cone2(40.8, 86.2), pStack(6.5, 90.1), pStack(12.4, 79.6), crate(18.4, 83), crate(18.4, 84.1), barrel(18.6, 86), contain('#c8402f', 2)(27.6, 98.2), contain('#3d8f4f', 1)(32.2, 98.2), contain('#2a6fb0', 2)(39, 98), contain('#e8a72c', 1)(28, 101), airship(137.6, 140.4), crate(33, 101.4), crate(33.2, 102.6), barrel(38, 101), barrel(38.8, 101.4), flagP('#e2573a', '#fff')(8.6, 98.4), sofaOut(18, 103), umbrella('#3aa6a0')(9.2, 104.2), AD.big('cola')(9, 108), parked('#8a7a5a')(20, 99), dumpster(27.4, 89));
+  add(frameB(36.4, 80), crane(32, 80.6), mixer(35, 87.6), sand(41, 87), bricksP(37.8, 88.2), bricksP(39.4, 88.4), excav(28, 82), pipes(28.2, 79.6), cone2(28, 86), cone2(34.4, 86.2), barrier(36.6, 86), barrier(38.6, 86), cone2(40.8, 86.2), pStack(6.5, 90.1), pStack(12.4, 79.6), crate(18.4, 83), crate(18.4, 84.1), barrel(18.6, 86), contain('#c8402f', 2)(27.6, 98.2), contain('#3d8f4f', 1)(32.2, 98.2), contain('#2a6fb0', 2)(39, 98), contain('#e8a72c', 1)(28, 101), airship(137.6, 140.4), crate(33, 101.4), crate(33.2, 102.6), barrel(38, 101), barrel(38.8, 101.4), flagP('#e2573a', '#fff')(8.6, 98.4), sofaOut(10, 104.9), umbrella('#3aa6a0')(9.2, 104.2), AD.big('cola')(9, 108), parked('#8a7a5a')(20, 99), dumpster(27.4, 89));
   add(tree(1, 'a')(6, 98), tree(2, 'a')(6, 103), tree(3, 'a')(9, 109), tree(1, 'e')(20, 108), tree(2, 'a')(26, 108), tree(3, 'a')(30, 109), pine()(19.4, 79.6), pine(.8)(8, 79.6), tree(2, 'e')(44, 84), tree(1, 'a')(43.6, 107.5), bush('a')(17, 98));
   // mais vida na cidade antiga
   add(news(65, 34.8 - 1.2), booth2(82.6, 41.6), bikes(57.4, 57), AD.big('cola')(11, 31 - .4), chess(86 + 4.4, 90 - 1.2), flagP('#e8b72c', '#8a5bb0')(125, 42), bikes(27.4, 51.6));
