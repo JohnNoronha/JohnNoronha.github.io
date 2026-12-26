@@ -150,6 +150,22 @@ const Maze = {
     out.push(mazeG(x0 + c - .25, y0 - .25)); return out;
   },
 };
+// pontes de estrada: duas faixas, passeio dos dois lados e guardas de betão; [linha, eixo onde é direita, posição, de, até]
+const Br22 = {
+  M: null,
+  L: [{ p: [[43, 91], [57, 91]], h: 1, c: 91, a: 43, b: 58.4 }, { p: [[103, 91], [92, 91]], h: 1, c: 91, a: 90.6, b: 103 }, { p: [[138, 91], [141, 94.6], [143.5, 98.4], [149, 99]], h: 1, c: 99, a: 143, b: 150 }, { p: [[171.5, 72], [171.5, 88]], c: 171.5, a: 75, b: 89 },
+    { p: [[168.5, 110], [168.5, 134]], c: 168.5, a: 108.6, b: 135.4 }, { p: [[126.5, 131], [126.5, 151]], c: 126.5, a: 130, b: 152 }, { p: [[96, 127], [108, 127], [117.4, 131.4]], h: 1, c: 127, a: 95, b: 111 }, { p: [[97, 156], [115, 156]], h: 1, c: 156, a: 96, b: 116 }, { p: [[147, 157], [161, 157]], h: 1, c: 157, a: 146, b: 162.4 }, { p: [[85.5, 102], [85.5, 121]], c: 85.5, a: 100.6, b: 122 }],
+  land({ strip, curve, line2 }) {
+    const M = this.M = new Uint8Array(W * H), mark = (pts, r) => { for (const p of pts) for (let y = Math.floor(p[1] - r); y <= p[1] + r; y++) for (let x = Math.floor(p[0] - r); x <= p[0] + r; x++) if (hyp(x + .5 - p[0], y + .5 - p[1]) < r + .02) M[y * W + x] = 1; };
+    for (const q of this.L) { q.l = q.p.length > 2 ? curve(...q.p) : line2(...q.p[0], ...q.p[1]); mark(q.l, 3); strip(q.l, 3, SW, t => t !== RD && t !== PL && t !== CC); strip(q.l, 2, RD, () => true); }
+  },
+  hit(s) { const c = s.col || [0, 0, s.w, s.d]; for (let y = Math.floor(s.y + c[1]); y < s.y + c[1] + c[3]; y++) for (let x = Math.floor(s.x + c[0]); x < s.x + c[0] + c[2]; x++) if (this.M[y * W + x]) return true; return false; },
+  build(add) {
+    const v = (x, y) => { const t = at(x, y); return t === V || t === WA; }, U = 2; for (const q of this.L) { let n = 0; for (let i = q.a; i + U <= q.b; i += U) for (const s of [-1, 1]) { const hw = q.c % 1 ? 3.5 : 3, o = q.c + s * (hw + .4); if (!(q.h ? v(i + 1, o) || v(i + .2, o) || v(i + 1.8, o) : v(o, i + 1) || v(o, i + .2) || v(o, i + 1.8))) continue; const e = q.c + s * (hw - .14) - .14, r = q.h ? guard22(U, .28)(i, e) : guard22(.28, U)(e, i); r.b22 = 1; add(r); if (n++ % 6 === 0) { const l = q.h ? lamp(i + .8, q.c + s * (hw - .65) - .2) : lamp(q.c + s * (hw - .65) - .2, i + .8); l.b22 = 1; add(l); } } }
+    for (const [a, b] of [[41, 47], [101, 109]]) for (let x = a; x < b; x += 2) for (const y of [42, 49.7]) { const r = guard22(2, .28)(x, y); r.b22 = 1; add(r); }
+  },
+};
+const guard22 = (w, d) => O(`rail22_${w}_${d}`, w, d, .95, g => { const h = w > d, C = '#cfc9ba'; box(g, 0, 0, -.62, w, d, .62, '#8d877c', { lw: 1.2 }); box(g, 0, 0, 0, w, d, .34, C, { lw: 1.3 }); for (const i of [.1, 1.1]) h ? box(g, i, .06, .34, .16, .16, .42, '#5f6470', { lw: 1.1 }) : box(g, .06, i, .34, .16, .16, .42, '#5f6470', { lw: 1.1 }); h ? box(g, 0, .07, .72, w, .13, .13, '#e9b23a', { lw: 1.2 }) : box(g, .07, 0, .72, .13, d, .13, '#e9b23a', { lw: 1.2 }); });
 function land9(o) {
   const { rect, strip, curve, wet, blob, gr, line2 } = o, any = () => true, land = t => t !== V && t !== WA, brg = (a, b, c, d) => rect(a, b, c, d, BR, t => t === V || t === G || t === SD || t === WA);
   // floresta: a estrada das docas continua por cima do vazio
@@ -163,12 +179,12 @@ function land9(o) {
   // lago pautado
   wet(178, 160, 11.5, 9.5, 2.6); blob(179, 160, 6.2, 5.4, G, any, 1, 1); d(1.1, [169, 134], [166, 142], [165, 150], [164, 158], [165, 166], [170, 173], [179, 174]); d(.9, [169, 138], [176, 141], [182, 142], [188, 148]); rect(161, 155, 166, 159, DT, gr);
   // pontes
-  brg(84, 101, 87, 121); brg(46, 145, 63, 147); brg(95, 126, 108, 128); brg(96, 155, 115, 157); brg(125, 130, 128, 146); brg(147, 156, 164, 158); brg(167, 111, 170, 134); rect(163, 159, 173, 161, BR, t => t === WA || t === SD);
+  brg(46, 144, 63, 148); Br22.land(o); rect(163, 159, 173, 161, BR, t => t === WA || t === SD);
   rect(136, 159, 148, 171, DT, t => t === G || t === DT); 
 }
 function build9(add) {
   const L9 = (o, f) => { o.live = f; add(o); return o; }, rl = (a, b, x, y0, y1) => { for (let y = y0; y + 3 <= y1; y += 3) add(rail(.25, 3)(a, y), rail(.25, 3)(b, y)); }, rh = (a, b, x0, x1) => { for (let x = x0; x + 3 <= x1; x += 3) add(rail(3, .25)(x, a), rail(3, .25)(x, b)); };
-  const c = City.b; c.canil = bld('canil', 121, 122.4); c.moda = bld('moda', 130, 145); c.cabel = bld('cabel', 116.4, 146.4); c.penhor = bld('penhor', 139.6, 146.2); c.corta = bld('corta', 149.5, 61.5); add(c.corta); c.hotel = bld('hotel', 112.5, 21.5); add(c.hotel); c.negocio = bld('negocio', 151.5, 68.5); add(c.negocio); c.lab = bld('lab', 119, 112); c.pub = bld('pub', 82, 11.6); add(c.pub); for (let i = City.statics.length; i--;) { const s = City.statics[i]; if (/^(tree|pine|bush)/.test(s.k) && s.x > 80.6 && s.x < 90 && s.y > 9.6 && s.y < 19.5) City.statics.splice(i, 1); } add(cask21(82.3, 18.3), lampost21(88.3, 18.3)); c.lab.live = labLive; add(c.canil, c.moda, c.cabel, c.penhor, c.lab);
+  const c = City.b; c.canil = bld('canil', 121, 122.4); c.moda = bld('moda', 130, 145); c.cabel = bld('cabel', 116.4, 146.4); c.penhor = bld('penhor', 139.6, 146.2); c.corta = bld('corta', 11.9, 12.6); add(c.corta); c.hotel = bld('hotel', 127, 34.9); add(c.hotel); c.negocio = bld('negocio', 153.6, 65.4); add(c.negocio); c.lab = bld('lab', 119, 112); c.pub = bld('pub', 82, 11.6); add(c.pub); for (let i = City.statics.length; i--;) { const s = City.statics[i]; if (/^(tree|pine|bush)/.test(s.k) && s.x > 80.6 && s.x < 90 && s.y > 9.6 && s.y < 19.5) City.statics.splice(i, 1); } for (const b of [c.corta, c.hotel, c.negocio]) for (let i = City.statics.length; i--;) { const s = City.statics[i]; if (!s.bld && !s.big && s.x < b.x + b.w + .5 && s.x + s.w > b.x - .5 && s.y < b.y + b.d + .5 && s.y + s.d > b.y - .5) City.statics.splice(i, 1); } add(cask21(82.3, 18.3), lampost21(88.3, 18.3)); c.lab.live = labLive; add(c.canil, c.moda, c.cabel, c.penhor, c.lab);
   c.canil.live = (g, t) => { if (typeof dogArt === 'undefined') return; [['dalmata', 7.6, 2.4], ['salsicha', 7.6, 3.7]].forEach(([br, x, y], i) => { const u = Math.sin(t * .5 + i * 2), p = iso(x + u * 1.3, y); g.save(); g.translate(p[0], p[1]); dogArt(g, { br, f: Math.cos(t * .5 + i * 2) > 0 ? 1 : -1, ph: t * 14, mv: Math.abs(Math.cos(t * .5 + i * 2)) > .3 ? 1 : 0, x: i, idle: 0 }); g.restore(); }); };
   // parque
   L9(wheel(63, 126.4), wheelLive); L9(caro(76.5, 139), caroLive); L9(coaster(61, 150), coastLive); L9(drop(91, 134), dropLive); add(archP(82, 123.4), (City.b.circo = tent9(88.4, 144.6)));
@@ -183,7 +199,7 @@ function build9(add) {
   // floresta: muito mais fechada do que o resto do mundo
   add(City.b.ranger = cabin9(8, 134.6), lookout(43.4, 131.4), logS(0)(11.6, 151.4), logS(1)(10, 153), logS(0)(12, 155.6), tentC('#e2573a')(6.6, 148.2), tentC('#3f7fe0')(14.6, 147.4), tentC('#ffae00')(6.4, 156), lamp(20.2, 126 + 14.6), lamp(28.8, 128), bench(0)(30, 166.6), bench(1)(26, 157), bin(29, 140), shroom('#d8432f', 1.7)(22, 160), shroom('#8a5bb0', 1.4)(23.6, 161.6), shroom('#3aa6a0', 1.3)(20.6, 162.4), shroom('#d8432f')(17, 143), shroom('#d8432f')(37, 146), shroom('#e8a72c')(42, 169.6), rowboat(29.2, 159.8), busStop(28.4, 131.4)); L9(fireC(12, 153), fireLive);
   { const cl = City.statics.filter(s => s.y > 120 && s.x < 54), ok = (x, y) => at(x, y) === G && at(x + 1, y + 1) === G && at(x + 1, y) === G && at(x, y + 1) === G && !cl.some(s => x + 1.3 > s.x && x - .3 < s.x + s.w && y + 1.3 > s.y && y - .3 < s.y + s.d) && !cl.some(s => /^(cabin|lookout|tentC)/.test(s.k) && x > s.x && x < s.x + s.w + 2.6 && y > s.y && y < s.y + s.d + 2.6); for (let y = 122; y < 182; y += 2.3) for (let x = 2; x < 54; x += 2.3) { const X = x + hash(x * 3 | 0, y | 0) * 1.5, Y = y + hash(y | 0, x * 5 | 0) * 1.5, h = hash(x * 7 | 0, y * 3 | 0); if (h < .3 || !ok(X, Y)) continue; const s = h > .62 ? pine(h > .8 ? 1 : .8)(X, Y) : h > .44 ? tree(1 + (h * 100 | 0) % 3, h > .53 ? 'a' : 'e')(X, Y) : bush('ab'[h * 50 & 1])(X, Y); add(s); cl.push(s); } }
-  rl(84, 86.75, 0, 104, 119); rh(145, 146.75, 52, 61); rh(126, 127.75, 99, 105); rh(155, 156.75, 99, 111); rl(125, 127.75, 0, 135, 144); rh(156, 157.75, 151, 160); rl(167, 169.75, 0, 116, 131);
+  rh(144, 147.75, 52, 61); Br22.build(add);
   // onde estavam a loja de roupa e o canil: jardins de bolso
   add(flowers(3, 1, 0)(82.4, 21.6), flowers(3, 1, 2)(86.4, 21.6), bench(0)(83, 19.4), bench(0)(86.2, 19.4), tree(1, 'd')(82.2, 16.6), tree(2, 'd')(87.6, 16.4), tree(3, 'd')(85, 15.4), bush('c')(89, 18.6), gazebo(58, 93.6), flowers(2, 1, 1)(56.4, 95.6));
   if (typeof eggs14 === 'function') eggs14(add); lights14(add); isle16(add); hides15(); stops17(add); brands15(add);

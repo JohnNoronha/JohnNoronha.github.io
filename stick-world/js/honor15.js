@@ -25,7 +25,7 @@ const Honor = {
     [['Prices go up. Someone’s big sister is looking for you.', 'Os preços sobem. A irmã mais velha de alguém anda à tua procura.']],
     [['Nobody knows you. Normal prices.', 'Ninguém te conhece. Preços normais.']],
     [['Small discounts. Some people wave.', 'Pequenos descontos. Algumas pessoas acenam.']],
-    [['Better discounts. The Baron agrees to sell you the castle.', 'Melhores descontos. O Barão aceita vender-te o castelo.']],
+    [['Better discounts, and the whole city greets you.', 'Melhores descontos, e a cidade toda cumprimenta-te.']],
     [['Up to 15% off everywhere. The whole city greets you.', 'Até 15% de desconto em todo o lado. A cidade inteira cumprimenta-te.']]],
   open() {
     const b = UI.show('honor', ['Reputation', 'Reputação'], 1), v = Rep.v, T = Rep.tier(), k = Rep.i(), h = el('div', 'hnh'), n = el('b', '', T[1]); n.style.color = T[2]; h.append(n, el('span', '', (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(Math.round(v)))); b.append(h, this.line(v, 1));
