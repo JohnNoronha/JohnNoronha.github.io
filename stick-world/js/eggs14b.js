@@ -157,7 +157,7 @@ function Roll14() {
 { const f = Fun.cave; Fun.cave = function () { const b = P1.sab; f.call(this); if (P1.sab || b) Eggs.got('sabre'); }; }
 { const f = G2.give; G2.give = function (k, ...a) { const r = f.call(this, k, ...a); if (r && k === 'sabre') Eggs.got('sabre'); return r; }; }
 // frigideira à venda no Super Rabisco e na loja de armas
-{ const f = UI.shop; UI.shop = function (n, t, l, ...a) { if (Array.isArray(l) && l.includes('taco') && !l.includes('frigideira')) l = [...l, 'frigideira']; return f.call(this, n, t, l, ...a); }; }
+{ const f = UI.shop; UI.shop = function (n, t, l, ...a) { if (Array.isArray(l) && l.includes('taco') && !l.includes('frigideira')) l = [...l, 'frigideira', 'estilingue', 'guarda', 'besta', 'fogos']; return f.call(this, n, t, l, ...a); }; }
 // ---------------------------------------------------------------- ver a folha escrita, e a neve
 {
   const f = Dog.draw; Dog.draw = function (g) { f.call(this, g); };

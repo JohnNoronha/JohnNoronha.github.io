@@ -30,7 +30,7 @@ function sigLamps(g, s, glow) {
 
 // posição de uma pessoa na fila de desenho: antes do primeiro sólido que lhe fica à frente
 function slot(e, vis) {
-  for (let i = 0; i < vis.length; i++) { const s = vis[i]; if (e.x < s.x1 && e.y < s.y1) { if (e.x > s.x && e.y > s.y) { if (e.pose === 'sit' || e.lift) continue; if (e.x + e.y > (s.x + s.x1 + s.y + s.y1) / 2) continue; } const sx = (e.x - e.y) * TW; if (sx < s.L - 40 || sx > s.Rr + 40) continue; return i; } } return vis.length;
+  for (let i = 0; i < vis.length; i++) { const s = vis[i]; if (e.x < s.x1 && e.y < s.y1) { if (e.x > s.x && e.y > s.y) { if (e.bk21) return i; if (e.pose === 'sit' || e.lift) continue; if (e.x + e.y > (s.x + s.x1 + s.y + s.y1) / 2) continue; } const sx = (e.x - e.y) * TW; if (sx < s.L - 40 || sx > s.Rr + 40) continue; return i; } } return vis.length;
 }
 function lightPools(g, nt, t, x0, y0, x1, y1, inV) {   // poças de luz no chão; os objetos à frente tapam-nas
   for (const l of City.lights) { const p = iso(l.x, l.y), r = l.r * TW * 1.414; if (p[0] + r < x0 || p[0] - r > x1 || p[1] + r < y0 || p[1] - r > y1) continue; g.globalAlpha = l.a * .62; g.drawImage(glowImg(l.c), p[0] - r, p[1] - r / 2, r * 2, r); }
