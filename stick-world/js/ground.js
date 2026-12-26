@@ -14,10 +14,12 @@ function contours(test, passes) {
 const tt = (x, y) => (x < 0 || y < 0 || x >= W || y >= H) ? V : T[y * W + x];
 const LAY = (() => {
   const is = (...l) => (x, y) => l.includes(tt(x, y)), deck = (x, y) => tt(x, y) === BR && !islAt(x, y);
+  // a calçada passa por baixo dos tabuleiros novos, para não acabar em bola antes de lá chegar
+  const sob = f => (x, y) => f(x, y) || tt(x, y) === BR && Br22.M[y * W + x] > 0;
   return {
     land: ISLANDS.map((I, n) => I ? contours((x, y) => islAt(x, y) === n, 7) : []), all: contours((x, y) => tt(x, y) !== V && !deck(x, y), 7), deck,
     dirt: contours(is(DT), 5), sand: contours(is(SD, WA), 8), wat: contours(is(WA), 8), deep: contours((x, y) => { for (let j = -1; j < 2; j++) for (let i = -1; i < 2; i++) if (tt(x + i, y + j) !== WA) return false; return true; }, 8),
-    pave: contours(is(SW, RD, PL, CC), 6), pl: contours(is(PL), 14), cc: contours(is(CC), 12), road: contours(is(RD), 7), br: contours(is(BR), 0) };
+    pave: contours(sob(is(SW, RD, PL, CC)), 6), pl: contours(sob(is(PL)), 14), cc: contours(is(CC), 12), road: contours(is(RD), 7), br: contours(is(BR), 0) };
 })();
 const pathIn = (l, x0, y0, x1, y1) => { let P = null; for (const c of l) if (c.x1 > x0 && c.x0 < x1 && c.y1 > y0 && c.y0 < y1) { P = P || new Path2D(); P.addPath(c.path); } return P; };
 
