@@ -4,7 +4,7 @@ const cv = $('#game'), ctx = cv.getContext('2d'), EC = document.createElement('c
 const cam = { x: 0, y: 0, z: 1.25, snap: 1 }; let CWd = 1, CHt = 1, dpr = 1, DCAP = 2, ECO = 0;
 function resize() { dpr = Math.min(DCAP, devicePixelRatio || 1); CWd = innerWidth; CHt = innerHeight; cv.width = Math.max(2, CWd * dpr); cv.height = Math.max(2, CHt * dpr); EC.width = cv.width >> 1; EC.height = cv.height >> 1; const s = document.body.classList.contains('touch') ? clamp(Math.round(dpr * 4) / 4, 1, 1.5) : clamp(Math.round(dpr * 1.25 * 4) / 4, 1, 2); if (s !== SS) { SS = s; SPR.clear(); chunks.clear(); } }
 addEventListener('resize', resize);
-const toWorld = (sx, sy) => unIso((sx - CWd / 2) / cam.z + cam.x, (sy - CHt / 2) / cam.z + cam.y + 22);
+const toWorld = (sx, sy) => unIso((sx - CWd / 2) / (cam.Z || cam.z) + cam.x, (sy - CHt / 2) / (cam.Z || cam.z) + cam.y + 22);
 // retângulo do mundo que cobre o que está no ecrã
 const viewBox = (x0, y0, x1, y1) => { const q = [unIso(x0, y0), unIso(x1, y0), unIso(x1, y1), unIso(x0, y1)], X = q.map(v => v[0]), Y = q.map(v => v[1]); return [Math.min(...X), Math.min(...Y), Math.max(...X), Math.max(...Y)]; };
 const key3 = (h, K) => { let i = 0; while (i < K.length - 1 && h >= K[i + 1][0]) i++; const a = K[i], b = K[Math.min(i + 1, K.length - 1)], t = b[0] > a[0] ? clamp((h - a[0]) / (b[0] - a[0]), 0, 1) : 0; return a.slice(1).map((c, j) => mix(c, b[j + 1], t)); };
@@ -66,7 +66,7 @@ function render1(t, dt) {
   let tx, ty; if (!running) { titleT += dt; const p = iso(74 + Math.sin(titleT * .06) * 14, 50 + Math.cos(titleT * .05) * 9); tx = p[0]; ty = p[1]; } else { [tx, ty] = iso(P1.x, P1.y); ty -= 26; if (!city) { const c = iso(scene.w / 2, scene.h / 2); tx = lerp(tx, c[0], .55); ty = lerp(ty, c[1] - 50, 1); tx = c[0]; if (typeof Deco !== 'undefined' && Deco.on) ty += 95 / (cam.z || 1); } }
   if (cam.look && city) { [tx, ty] = iso(...cam.look); ty += 40; }
   if (scene.follow && running) { [tx, ty] = iso(P1.x, P1.y); ty -= 26; } if (cam.snap) { cam.x = tx; cam.y = ty; cam.snap = 0; } let zi = clamp(Math.min(CWd / ((scene.w + scene.h) * TW + 70), CHt / ((scene.w + scene.h) * TH + (CWd < 700 ? 420 : 250))), .62, 1.75), q = 1 - Math.pow(.0008, dt); if (scene.follow) zi = Math.max(zi, CHt < 520 ? .72 : .98); else if (!city && CWd / zi < (scene.w + scene.h) * TW) { cam.x = tx = iso(P1.x, P1.y)[0]; } cam.dz = lerp(cam.dz === undefined ? 1 : cam.dz, G3.car ? 1 - Math.min(.3, .1 + Math.abs(G3.car.v || 0) * .014) : G3.fightT > 0 && city ? 1.08 : 1, 1 - Math.pow(.2, dt)); if (G3.car) { const o = iso(G3.car.dx * 1.6, G3.car.dy * 1.6), k = Math.min(1, Math.abs(G3.car.v || 0) / 10) * 1.5; tx += o[0] * k; ty += o[1] * k; } cam.x = lerp(cam.x, tx, q); cam.y = lerp(cam.y, ty, q); shake = Math.max(0, shake - dt * 22);
-  const Z = city ? cam.z * (running ? cam.dz : 1) : zi, vw = CWd / Z, vh = CHt / Z, x0 = cam.x - vw / 2, y0 = cam.y - vh / 2, x1 = x0 + vw, y1 = y0 + vh;
+  const dv = !city && running && typeof Deco !== 'undefined' && Deco.on && Deco.v; if (dv) { cam.x = dv.x; cam.y = dv.y; } const Z = cam.Z = dv ? dv.z : city ? cam.z * (running ? cam.dz : 1) : zi, vw = CWd / Z, vh = CHt / Z, x0 = cam.x - vw / 2, y0 = cam.y - vh / 2, x1 = x0 + vw, y1 = y0 + vh;
   g.setTransform(dpr, 0, 0, dpr, 0, 0); const sky = key3(h, SKY);
   if (city) {
     const G = g.createLinearGradient(0, 0, 0, CHt); G.addColorStop(0, sky[0]); G.addColorStop(1, sky[1]); g.fillStyle = G; g.fillRect(0, 0, CWd, CHt);
