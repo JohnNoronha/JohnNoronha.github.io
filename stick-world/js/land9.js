@@ -175,7 +175,7 @@ const pier = 0;
 
 // a terra: chamada por world.js com as ferramentas de pintar
 // tampas de esgoto, uma por ilha: servem o canhão do circo e a rede por baixo da cidade
-const MAN17 = [null, [19.5, 41.5], [81, 37.5], [74, 83], [128, 48.5], [115.5, 104.5], [32, 106.5], [175.5, 51.5], [174.6, 90.4], [27, 149], [76.5, 147], [132, 161.5], [177.5, 149.5]], outDoor17 = n => [MAN17[n][0] + .7, MAN17[n][1] + 2];
+const MAN17 = [null, [18, 42.5], [82.5, 36.5], [74, 83], [128, 48.5], [115.5, 104.5], [32, 106.5], [175.5, 51.5], [174.1, 88.7], [27, 149], [76.5, 147], [127.5, 161.5], [177.5, 149.5]], outDoor17 = n => [MAN17[n][0] + .7, MAN17[n][1] + 1.5];
 const manh17 = O('manh17', 1.4, 1.4, .3, g => onT(g, 0, 0, .03, g => { if (EMIT) { circ(g, .7, .7, .1, '#ffcf6a', 0); return; } circ(g, .7, .7, .68, '#8b867c', .05); circ(g, .7, .7, .55, '#4a4e57', .06); for (let i = -2; i <= 2; i++) for (let j = -2; j <= 2; j++) if (i * i + j * j < 6) rr(g, .7 + i * .19 - .06, .7 + j * .19 - .06, .12, .12, '#6d737e', .015); circ(g, .7, .7, .17, '#ffae00', .035); circ(g, .7, .7, .05, INK, 0); }), { solid: false });
 // labirinto de sebes: 8 por 8 corredores à volta de uma clareira, sempre com caminho até ao meio
 const mazeG = O('mazeG', 2, .5, 3.2, g => { for (const x of [0, 1.62]) { box(g, x, .03, 0, .38, .44, 2.3, '#4a8443', { top: '#62a254' }); ball(g, x + .19, .25, 2.45, .27, '#5a9c4c'); } box(g, -.1, .05, 2.2, 2.2, .4, .7, '#8a5a34'); onS(g, -.1, .45, 2.9, g => txt(g, ['THE HEDGE MAZE', 'O LABIRINTO'], 1.1, .37, .3, '#ffe9a8', 'Lilita One', 2)); }, { col: [0, 0, 0, 0], solid: false });

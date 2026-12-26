@@ -8156,5 +8156,7 @@ LX.it = {
 "Lean left!": "A sinistra!",
 "Hands up!": "Mani in alto!",
 "Collect the drops, dodge the pencils": "Prendi le gocce, schiva le matite",
-"Next time, smile": "La prossima volta sorridi"
+"Next time, smile": "La prossima volta sorridi",
+"Silver": "Argento",
+"Gold": "Oro"
 };

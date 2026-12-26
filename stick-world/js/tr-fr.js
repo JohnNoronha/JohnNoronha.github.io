@@ -8126,5 +8126,7 @@ LX.fr = {
 "Lean left!": "À gauche !",
 "Hands up!": "Mains en l’air !",
 "Collect the drops, dodge the pencils": "Attrape les gouttes, évite les crayons",
-"Next time, smile": "La prochaine fois, souris"
+"Next time, smile": "La prochaine fois, souris",
+"Silver": "Argent",
+"Gold": "Or"
 };
