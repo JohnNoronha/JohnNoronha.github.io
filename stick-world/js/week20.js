@@ -1,6 +1,6 @@
 'use strict';
 // ================================================================ A SEMANA EM INKWELL: uma tenda na praça e um acontecimento diferente por dia
-const HOST20 = { n: ['Dash, the announcer', 'Travessão, da animação'], c: '#ffcf6a', w: { t: 'suit', tc: '#e2402f', b: 'jeans', bc: '#23212a', s: '#fff', h: 'swoop', hc: '#5a78c8' } };
+const HOST20 = { n: ['Exclamation, the announcer', 'Exclamação, da animação'], c: '#ffcf6a', w: { t: 'suit', tc: '#e2402f', b: 'jeans', bc: '#23212a', s: '#fff', h: 'swoop', hc: '#5a78c8' } };
 const Week20 = {
   E: [
     { k: 'quiz', ic: 'book', n: ['Quiz Night', 'Noite do Quiz'], d: ['Eight questions, ten seconds each. Three wrong and you are out.', 'Oito perguntas, dez segundos cada. Três erradas e vais para casa.'], go: () => Quiz20.start() },
