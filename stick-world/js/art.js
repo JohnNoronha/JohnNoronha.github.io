@@ -361,4 +361,4 @@ const BLD = {
   }, 60],
 };
 const pickR = a => a[Math.floor(R() * a.length)];
-const bld = (k, x, y) => { const b = BLD[k]; if (BLADE[k] && !b.bl) { const f = b[3]; b.bl = 1; b[4] = Math.max(b[4] || 26, 64); b[3] = g => { f(g); blade(g, k, b[0], b[1]); }; } return { k: 'B' + k, bld: k, w: b[0], d: b[1], h: b[2], draw: b[3], m: b[4] || 26, x, y, solid: true, emit: true }; };
+const bld = (k, x, y) => { const b = BLD[k]; if (!b.f22) { b.f22 = 1; face22(k, b); } if (BLADE[k] && !b.bl) { const f = b[3]; b.bl = 1; b[4] = Math.max(b[4] || 26, 64); b[3] = g => { f(g); blade(g, k, b[0], b[1]); }; } return { k: 'B' + k, bld: k, w: b[0], d: b[1], h: b[2], draw: b[3], m: b[4] || 26, x, y, solid: true, emit: true }; };

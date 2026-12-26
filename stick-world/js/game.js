@@ -13,7 +13,7 @@ const pop = (x, y, s, c = '#fff', z = 62) => pops.push({ x, y, z, s, c, t: 1.2 }
 let toastT; function toast(s, bad) { const e = $('#toast'); e.textContent = L(s); e.className = bad ? 'on bad' : 'on'; clearTimeout(toastT); toastT = setTimeout(() => e.className = '', 2800); }
 
 // ---------------------------------------------------------------- portas
-for (const k in DOORS) { const b = City.b[k], d = DOORS[k]; b.door = d[0] === 'S' ? [b.x + d[1], b.y + b.d + .55] : [b.x + b.w + .55, b.y + b.d - d[1]]; if (k === 'mansao') b.door[1] += .7; if (k === 'uni') b.door[1] += .9; if (k === 'circo') b.door[1] -= 1.2; if (k === 'esquadra') b.door[1] += 1; if (k === 'camara') b.door[1] += 1.75; City.lights.push({ x: b.door[0], y: b.door[1], r: 2.6, a: .6, c: '255,220,150' }); City.acts.push({ x: b.door[0], y: b.door[1], r: 1.15, door: k }); }
+for (const k in DOORS) { const b = City.b[k], d = DOORS[k]; b.door = d[0] === 'S' ? [b.x + d[1], b.y + b.d + .55] : [b.x + b.w + .55, b.y + b.d - d[1]]; if (k === 'mansao') b.door[1] += .7; if (k === 'uni') b.door[1] += .9; if (k === 'circo') b.door[1] -= .35; if (k === 'esquadra') b.door[1] += 1; if (k === 'camara') b.door[1] += 1.75; City.lights.push({ x: b.door[0], y: b.door[1], r: 2.6, a: .6, c: '255,220,150' }); City.acts.push({ x: b.door[0], y: b.door[1], r: 1.15, door: k }); }
 City.atms.forEach(a => City.acts.push({ x: a[0] + .25, y: a[1] + .9, r: .95, label: 'Usar ATM', fn: () => UI.atm() }));
 for (const s of City.statics) if (/^bench/.test(s.k)) City.acts.push({ x: s.x + s.w / 2 + (s.w < 1 ? .5 : 0), y: s.y + s.d / 2 + (s.d < 1 ? .5 : 0), r: 1, label: 'Sentar no banco', fn: () => UI.bench() });
 const HOUSE = k => HOUSES[k];
