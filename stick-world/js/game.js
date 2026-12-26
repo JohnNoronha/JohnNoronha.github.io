@@ -109,7 +109,7 @@ function die() {
 function fire(e, a, dmg, rg) { const g = hyp(1, 0); bullets.push({ x: e.x + Math.cos(a) * .5 * g, y: e.y + Math.sin(a) * .5, dx: Math.cos(a), dy: Math.sin(a), d: rg, dmg, from: e }); e.muz = .07; Snd.shot(); }
 const enemies = o => o.k === 'gang' || o.k === 'ped' || o.k === 'folk' || o.k === 'cop' || o.k === 'mark';
 function attack(aim) {
-  if (paused || P1.dead) return; if (scene !== City) { if (!attack.t || now - attack.t > 3) { attack.t = now; toast('Aqui dentro não. Há regras.'); } return; } const w = itemOf(P1.wpn); if (P1.cd > 0) return;
+  if (paused || P1.dead) return; if (scene !== City) { if (aim) return; if (!attack.t || now - attack.t > 3) { attack.t = now; toast('Aqui dentro não. Há regras.'); } return; } const w = itemOf(P1.wpn); if (P1.cd > 0) return;
   let a; if (aim) a = Math.atan2(aim[1] - P1.y, aim[0] - P1.x); else { let b = w.gun ? w.rg : 2.4, t = null; for (const o of ents) if ((o.k === 'gang' || o.crook || o.tgt) && !o.ko) { const d = hyp(o.x - P1.x, o.y - P1.y); if (d < b) { b = d; t = o; } } a = t ? Math.atan2(t.y - P1.y, t.x - P1.x) : P1.dir || 0; }
   P1.dir = a; const [sx, sy] = scr2(Math.cos(a), Math.sin(a)); P1.f = sx >= 0 ? 1 : -1; P1.aimA = Math.atan2(sy, Math.abs(sx)); P1.cd = w.cd; P1.atk = 1;
   if (w.gun) { if (P1.ammo <= 0) { P1.cd = .4; Snd.tick(); return toast('Sem munições. Compra na Bang & Traço ou muda de arma com Q.', 1); } P1.ammo--; for (let i = 0; i < (w.n2 || 1); i++) fire(P1, a + rand(-w.sp, w.sp), w.dmg, w.rg); shake = 3; for (const o of ents) if (o.k === 'ped' && sees(P1, o, 11)) { o.scare = 4; o.sx = P1.x; o.sy = P1.y; o.fx = 0; } return; }
@@ -186,7 +186,7 @@ function update(dt) {
     if (P1.danceT > 0) { P1.danceT -= dt; if (P1.danceT <= 0 || l > .2) { P1.pose = 0; P1.danceT = 0; } }
     if (l > .2 && !P1.danceT) { const run = (keys.shift || joy && (Go.me ? l > .92 : Ride.run && l > .5)) && P1.en > 3, sk = G3.on(), sp = P1.swim ? (run ? 3.6 : 2.5) * (P1.wear && P1.wear.b === 'trunks' ? 1.35 : 1) : sk ? G3.boardV(dt) : (run ? 6.6 * (P1.wear && P1.wear.b === 'joggers' ? 1.08 : 1) : 4.1) * (Vice.on === 't_arco' ? 1.25 : Vice.on === 't_po' ? 1.4 : 1) * (Ig24b.on === 'pes' ? 1.3 : 1); if (run && !sk) P1.en = Math.max(0, P1.en - dt * (P1.swim ? .3 * Math.max(.3, 1 - (P1.lung || 0) * .08) : .1 * Math.max(.4, 1 - (P1.legs || 0) * .05))); ix /= l; iy /= l; let [wx, wy] = unIso(ix * 1, iy * .62); const q = hyp(wx, wy); wx /= q; wy /= q; if (P1.alc > 14) [wx, wy] = Beer21.walk(wx, wy); tryMove(P1, wx * sp * dt, wy * sp * dt); P1.mv = sk ? 0 : 1; P1.ph += sk ? 0 : dt * sp * 3 - dt * 5; if (!(P1.atk > 0)) { P1.dir = Math.atan2(wy, wx); if (Math.abs(ix) > .15) P1.f = ix > 0 ? 1 : -1; P1.aimA = Math.atan2(iy * .5, Math.abs(ix) + .01) * .6; } }
     // um toque rápido vale sempre, mesmo que comece e acabe entre dois desenhos ou caia no fim do golpe anterior
-    const tap = now - fireTap < .3 && !(P1.cd > 0); if (tap) fireTap = -9; if (fireHeld || tap) attack(mouse && !joy ? toWorld(mouse[0], mouse[1]) : null); else if (keys[' ']) G3.on() ? G3.ollie() : attack();
+    const tap = now - fireTap < .5 && !(P1.cd > 0); if (tap) fireTap = -9; if (fireHeld || tap) attack(mouse && !joy ? toWorld(mouse[0], mouse[1]) : null); else if (keys[' ']) G3.on() ? G3.ollie() : attack();
   }
   for (const e of [P1, ...ents]) { if (e.atk > 0) e.atk -= dt * 4.5; if (e.flash > 0) e.flash -= dt; if (e.muz > 0) e.muz -= dt; if (e.ko && e.ko < 1 && !e.still) e.ko = Math.min(1, e.ko + dt * 4); }
   if (scene === City) {

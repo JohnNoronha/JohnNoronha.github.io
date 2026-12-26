@@ -8358,5 +8358,12 @@ LX.fr = {
 "Drunk": "En état d'ivresse",
 "Tipsy": "Un petit coup dans le nez",
 "Exhausted: sleep or eat": "Plus d'énergie : dors ou mange",
-"Badly hurt: eat or heal": "Mal en point : mange ou soigne-toi"
+"Badly hurt: eat or heal": "Mal en point : mange ou soigne-toi",
+"Leave full screen": "Quitter le plein écran",
+"SNIP!": "CLAC !",
+"CUT OUT!": "DÉCOUPÉ !",
+"TWO COPIES!": "EN DEUX !",
+"HOME RUN!": "HOME RUN !",
+"OUT OF THE PAGE!": "HORS DE LA PAGE !",
+"SEE YOU!": "À PLUS !"
 };

@@ -8427,5 +8427,12 @@ LX.es = {
 "Drunk": "Con copas de más",
 "Tipsy": "Con alegría",
 "Exhausted: sleep or eat": "Sin energía: duerme o come",
-"Badly hurt: eat or heal": "Con poca vida: come o cúrate"
+"Badly hurt: eat or heal": "Con poca vida: come o cúrate",
+"Leave full screen": "Salir de pantalla completa",
+"SNIP!": "¡ZAS!",
+"CUT OUT!": "¡RECORTADO!",
+"TWO COPIES!": "¡DOS MITADES!",
+"HOME RUN!": "¡HOME RUN!",
+"OUT OF THE PAGE!": "¡FUERA DE LA HOJA!",
+"SEE YOU!": "¡HASTA LUEGO!"
 };
