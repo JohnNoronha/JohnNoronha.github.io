@@ -73,7 +73,7 @@ const rug = (x, y, w, d, a, b) => g => { rr(g, x, y, w, d, a, .08); rr(g, x + .2
 // o.wS(g) desenha na parede do fundo direita (ao longo de x); o.wE(g) na da esquerda (ao longo de y)
 function room(id, w, d, o) {
   const pt = P1.paint && P1.paint[id]; if (pt) { if (pt.w) o.wall = pt.w; if (pt.f && FLOORS[pt.f]) o.floor = FLOORS[pt.f].f(); }
-  const w0 = w; if (typeof WINGS !== 'undefined' && WINGS[id]) { w += WINGS[id].grow; o.items = [...o.items, F.plant('#ffae00')(w - .95, 2.4), F.sofa('#3a3744', 1, 2.2)(w - 1.1, d - 3.6)]; }
+  const w0 = w; if (typeof WINGS !== 'undefined' && WINGS[id]) { w += WINGS[id].grow; o.items = [...o.items, F.plant('#ffae00')(w - .95, 2.4), F.sofa('#3a3744', 1, 2.2)(w - 1.1, d - 3.6), ...(typeof nook18 === 'function' ? nook18(id, w0, w, d, o) : [])]; }
   const wh = o.wh || 3.2, sc = { id, name: o.n, w, h: d, statics: [...o.items], acts: [], npcs: o.npcs || [], indoor: true, exit: [o.ex || w0 / 2, d - .5], fx: o.fx, post: o.post, music: o.music, amb: o.amb, dark: o.dark };
   sc.room = {
     k: 'R' + id, w, d, h: wh + .4, m: 40, x: 0, y: 0, draw: g => {
