@@ -31,7 +31,7 @@ const HG = {
   C: { w: '#6f8f5a', f: ['#cdbb93', '#bda97e'], wp: 'tesourao', mv: ['charge', 'charge', 'rain'], it: ['crate', 'paper', 'paper'], q: ['Cut along the dotted fool!', 'Recorta-se pelo tracejado!'] },
 };
 const HF = {
-  barrel: c => O('hbar' + c, .9, .9, 1.3, g => { cyl(g, .45, .45, 0, .4, 1.1, shade(c, -.1)); cyl(g, .45, .45, .3, .42, .1, '#3a3744', { lw: 1 }); cyl(g, .45, .45, .8, .42, .1, '#3a3744', { lw: 1 }); }),
+  barrel: c => O('hbar' + c, .9, .9, 1.3, g => { H23.drum(g, .45, .45, 0, .4, 1.1, shade(c, -.1), '#3a3744', [.28, .74]); }),
   crate: () => O('hcra', 1.3, 1.2, 1.2, g => { box(g, 0, 0, 0, 1.3, 1.2, 1, '#b58550'); onS(g, 0, 1.2, 1, g => { line(g, [[.05, .05], [1.25, .95]], '#7a5230', .1); rr(g, .05, .05, 1.2, .9, null, .08, '#7a5230'); }); onE(g, 1.3, 1.2, 1, g => rr(g, .05, .05, 1.1, .9, null, .08, '#7a5230')); }),
   tyre: () => O('htyr', 1, 1, 1.1, g => { for (let i = 0; i < 3; i++) { cyl(g, .5, .5, i * .3, .45, .28, '#2b2a33'); } ell(g, .5, .5, .9, .2, '#17151a'); }),
   tank: c => O('htan' + c, 1.2, 1.2, 2, g => { cyl(g, .6, .6, 0, .5, .25, '#3a3744'); cyl(g, .6, .6, .25, .45, 1.2, shade(c, .15)); cyl(g, .6, .6, 1.45, .5, .2, '#3a3744'); }),
