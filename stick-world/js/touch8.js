@@ -73,4 +73,4 @@ const Quality = {
   tick(ms) { if (!running || paused || document.hidden || ms > 250) return; this.sum += ms; if (++this.n < 45) return; const a = this.sum / this.n; this.n = this.sum = 0; if (a > 27 && this.lv < 4) { this.bad = (this.bad || 0) + 1; if (this.bad > 1) { this.bad = 0; this.set(this.lv + 1); } } else this.bad = 0; },
   set(l) { this.lv = l; DCAP = this.cap[l]; ECO = l > 1 ? 1 : 0; resize(); try { localStorage.setItem('stickworld-q', l); } catch (e) { } },
 };
-{ let q = 0; try { q = +localStorage.getItem('stickworld-q') || 0; } catch (e) { } q = Math.max(0, q - 1); if (!q && document.body.classList.contains('touch')) q = 1; if (q) Quality.set(q); let l = 0; const f = t => { Quality.tick(t - l); l = t; requestAnimationFrame(f); }; requestAnimationFrame(f); }
+{ let q = 0; try { q = +localStorage.getItem('stickworld-q') || 0; } catch (e) { } q = document.body.classList.contains('touch') ? Math.max(2, q) : Math.max(0, q - 1); if (q) Quality.set(q); let l = 0; const f = t => { Quality.tick(t - l); l = t; requestAnimationFrame(f); }; requestAnimationFrame(f); }

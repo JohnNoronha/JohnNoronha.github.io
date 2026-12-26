@@ -13,12 +13,12 @@ const Ink = {
     this.init(); const w = c.width, h = c.height, g = c.getContext('2d'), room = /^R/.test(o.k), big = o.bld || o.w + o.d > 6; g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.globalCompositeOperation = 'source-atop';
     if (!room) {
       const L1 = g.createLinearGradient(0, h * .1, w, h * .9); L1.addColorStop(0, 'rgba(255,232,176,.2)'); L1.addColorStop(.42, 'rgba(255,232,176,0)'); L1.addColorStop(.6, 'rgba(56,26,104,0)'); L1.addColorStop(1, `rgba(56,26,104,${big ? .3 : .2})`); g.fillStyle = L1; g.fillRect(0, 0, w, h);
-      if (big) { const m = this.mk(w, h, q => { const p = q.createPattern(this.dots, 'repeat'); p.setTransform(new DOMMatrix().scale(sc / 2.2)); q.fillStyle = p; q.fillRect(0, 0, w, h); q.globalCompositeOperation = 'destination-in'; const G = q.createLinearGradient(w * .25, h * .15, w, h); G.addColorStop(.4, 'rgba(0,0,0,0)'); G.addColorStop(1, 'rgba(0,0,0,.34)'); q.fillStyle = G; q.fillRect(0, 0, w, h); }); g.drawImage(m, 0, 0); }
+      if (big) { const m = this.mk(w, h, q => { const p = q.createPattern(this.dots, 'repeat'); p.setTransform(new DOMMatrix().scale(sc / 2.2)); q.fillStyle = p; q.fillRect(0, 0, w, h); q.globalCompositeOperation = 'destination-in'; const G = q.createLinearGradient(w * .25, h * .15, w, h); G.addColorStop(.4, 'rgba(0,0,0,0)'); G.addColorStop(1, 'rgba(0,0,0,.34)'); q.fillStyle = G; q.fillRect(0, 0, w, h); }); g.drawImage(m, 0, 0); m.width = m.height = 0; }
     }
     const p = g.createPattern(this.grainC, 'repeat'); p.setTransform(new DOMMatrix().scale(sc / 1.6)); g.fillStyle = p; g.fillRect(0, 0, w, h);
     if (!room) {   // silhueta; as sombras transparentes não contam (alfa elevado à quarta)
-      const t = this.mk(w, h, q => q.drawImage(c, 0, 0)); const q = t.getContext('2d'); for (let i = 0; i < 2; i++) { const k = this.mk(w, h, z => z.drawImage(t, 0, 0)); q.globalCompositeOperation = 'destination-in'; q.drawImage(k, 0, 0); } q.globalCompositeOperation = 'source-in'; q.fillStyle = '#1c1428'; q.fillRect(0, 0, w, h);
-      g.globalCompositeOperation = 'destination-over'; const r = (o.bld ? 2 : big ? 1.7 : o.thin ? .4 : 1.35) * sc; for (let i = 0; i < 8; i++) g.drawImage(t, Math.cos(i * .7854) * r, Math.sin(i * .7854) * r + (i === 2 ? r * .4 : 0));
+      const t = this.mk(w, h, q => q.drawImage(c, 0, 0)); const q = t.getContext('2d'); for (let i = 0; i < 2; i++) { const k = this.mk(w, h, z => z.drawImage(t, 0, 0)); q.globalCompositeOperation = 'destination-in'; q.drawImage(k, 0, 0); k.width = k.height = 0; } q.globalCompositeOperation = 'source-in'; q.fillStyle = '#1c1428'; q.fillRect(0, 0, w, h);
+      g.globalCompositeOperation = 'destination-over'; const r = (o.bld ? 2 : big ? 1.7 : o.thin ? .4 : 1.35) * sc; for (let i = 0; i < 8; i++) g.drawImage(t, Math.cos(i * .7854) * r, Math.sin(i * .7854) * r + (i === 2 ? r * .4 : 0)); t.width = t.height = 0;
     }
     g.restore();
   },

@@ -50,7 +50,7 @@ function wonk(src, o, l, t, sc) {
   const w = src.width, h = src.height, seed = o.k.length * 7 + o.k.charCodeAt(1) * 3 + o.k.charCodeAt(o.k.length - 1), a = .035 + hash(seed, 1) * .03, f = 1 + hash(seed, 2) * 1.2, ph = hash(seed, 3) * 6.3, lean = (hash(seed, 4) - .5) * 26, W0 = -o.d * TW, W1 = o.w * TW, m = Math.round(h * .1), A = document.createElement('canvas'); A.width = w; A.height = h + m; const g = A.getContext('2d'), sl = 2;
   for (let X = 0; X < w; X += sl) { const x = X / sc + l, u = clamp((x - W0) / (W1 - W0), 0, 1), by = (x < (o.w - o.d) * TW ? (o.d * TH + (x - W0) / (2 * 1) * 1) : ((o.w + o.d) * TH - (x - (o.w - o.d) * TW) / 2)), B = clamp(Math.round((by - t) * sc), 1, h), k = 1 + a * Math.sin(u * Math.PI * f + ph), top = B * k; g.drawImage(src, X, 0, sl, B, X, B + m - top, sl, top); if (B < h) g.drawImage(src, X, B, sl, h - B, X, B + m, sl, h - B); }
   const C = document.createElement('canvas'); C.width = w; C.height = h + m; const q = C.getContext('2d'), y0 = (Math.min(o.w, o.d) * TH * .5 + Math.abs(o.w - o.d) * 0 - t) * sc + m, H0 = Math.max(60, y0), st = 3; for (let Y = 0; Y < h + m; Y += st) { const v = Math.max(0, (y0 - Y) / H0), dx = lean * sc * v * v; q.drawImage(A, 0, Y, w, st, dx, Y, w, st); }
-  return [C, m / sc];
+  src.width = src.height = 0; A.width = A.height = 0; return [C, m / sc];
 }
 // ---------------------------------------------------------------- posto de tinta, oficina, garagem e esconderijos
 const posto = O('posto', 3.6, 1.2, 4.2, g => {
