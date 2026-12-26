@@ -27,7 +27,7 @@ const tixArt = (s = 26) => { const c = document.createElement('canvas'); c.width
 // ---------------------------------------------------------------- telemóvel: qualidade à escolha e desenho adiantado, para não haver soluços
 Quality.pin = null; try { const q = localStorage.getItem('stickworld-qp'); if (q !== null && q !== 'a') Quality.pin = +q; } catch (e) { }
 { const f = Quality.tick; Quality.tick = function (ms) { if (this.pin === null) f.call(this, ms); }; if (Quality.pin !== null) Quality.set(Quality.pin); }
-Quality.pick = function (k) { try { localStorage.setItem('stickworld-qp', k); } catch (e) { } this.pin = k === 'a' ? null : +k; this.set(k === 'a' ? (document.body.classList.contains('touch') ? 1 : 0) : +k); };
+Quality.pick = function (k) { try { localStorage.setItem('stickworld-qp', k); } catch (e) { } this.pin = k === 'a' ? null : +k; this.set(k === 'a' ? (document.body.classList.contains('touch') ? 2 : 0) : +k); };
 // a cada imagem, se sobrar tempo, desenha-se já uma peça que está quase a entrar no ecrã
 const Warm = {
   n: 0, l: null, at: '',
