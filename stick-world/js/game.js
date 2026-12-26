@@ -126,7 +126,7 @@ const G2 = {
   },
   pay(n, why) { if (P1.cash < n) { Snd.no(); toast(P1.bank >= n ? L`Precisas de ${eur(n)} em dinheiro. Há um ATM por perto.` : L`Precisas de ${eur(n)} em dinheiro.`, 1); return false; } P1.cash -= n; Snd.cash(); return true; },
   off: () => Math.min(.2, P1.ch * .01) + (has('charm') ? .1 : 0), price: k => Math.max(1, Math.ceil(ITEMS[k].p * (1 - G2.off()) * (scene !== City && isTop(scene.id) ? .5 : 1))), house: k => Math.round(HOUSES[k].p * (has('saver') ? .95 : 1) * (isTop('obras') ? .9 : 1)),
-  give(k, n = 1) { if (k === 'muni') { P1.ammo += 20 * n; return true; } const s = P1.inv.find(i => i.k === k && i.n < 10 && ITEMS[k].k !== 'arma'); if (s) { s.n += n; return true; } if (P1.inv.length >= 20) { toast('A mochila está cheia.', 1); return false; } P1.inv.push({ k, n }); return true; },
+  give(k, n = 1) { if (k === 'muni') { P1.ammo += 20 * n; return true; } const s = P1.inv.find(i => i.k === k && i.n < 10 && ITEMS[k].k !== 'arma'); if (s) { s.n += n; return true; } if (P1.inv.length >= 40) { toast('A mochila está cheia.', 1); return false; } P1.inv.push({ k, n }); return true; },
   buy(k) { const p = G2.price(k); if (ITEMS[k].k === 'arma' && P1.inv.some(i => i.k === k)) return toast('Já tens esta arma.', 1); if (P1.inv.length >= 20 && k !== 'muni' && !P1.inv.some(i => i.k === k && i.n < 10)) return toast('A mochila está cheia.', 1); if (!G2.pay(p)) return; G2.give(k); toast(L`${ITEMS[k].n} na mochila.`); if (ITEMS[k].k === 'arma') objective(5); },
   use(i) {
     const s = P1.inv[i]; if (!s) return; const it = ITEMS[s.k];

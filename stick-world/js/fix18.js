@@ -13,7 +13,7 @@ G2.pay = (n, why, cash) => {
   Snd.no(); toast(cash && P1.bank >= n ? Q(`They only take cash here: ${eur(n)}. Find an ATM.`, `Aqui só aceitam notas: ${eur(n)}. Procura um multibanco.`) : Q(`You need ${eur(n)}.`, `Precisas de ${eur(n)}.`), 1); return false;
 };
 G2.buy = k => {
-  const p = G2.price(k); if (ITEMS[k].k === 'arma' && P1.inv.some(i => i.k === k)) return toast('Já tens esta arma.', 1); if (P1.inv.length >= 20 && k !== 'muni' && !P1.inv.some(i => i.k === k && i.n < 10)) return toast('A mochila está cheia.', 1);
+  const p = G2.price(k); if (ITEMS[k].k === 'arma' && P1.inv.some(i => i.k === k)) return toast('Já tens esta arma.', 1); 
   const card = P1.cash < p; if (!G2.pay(p, '', Pay.shady(k))) return; G2.give(k); toast(L`${ITEMS[k].n} na mochila.` + (card ? Q(' Paid by card.', ' Pago com cartão.') : '')); if (ITEMS[k].k === 'arma') objective(5);
 };
 // ---------------------------------------------------------------- senhas do parque sempre à vista
