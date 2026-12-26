@@ -8129,5 +8129,6 @@ LX.de = {
 "Lean left!": "Nach links!",
 "Hands up!": "Hände hoch!",
 "Collect the drops, dodge the pencils": "Sammle die Tropfen, weich den Stiften aus",
-"Next time, smile": "Nächstes Mal lächeln"
+"Next time, smile": "Nächstes Mal lächeln",
+"Silver": "Silber"
 };

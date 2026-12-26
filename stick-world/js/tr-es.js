@@ -8194,5 +8194,7 @@ LX.es = {
 "Lean left!": "¡A la izquierda!",
 "Hands up!": "¡Manos arriba!",
 "Collect the drops, dodge the pencils": "Coge las gotas, esquiva los lápices",
-"Next time, smile": "La próxima vez, sonríe"
+"Next time, smile": "La próxima vez, sonríe",
+"Silver": "Plata",
+"Gold": "Oro"
 };
