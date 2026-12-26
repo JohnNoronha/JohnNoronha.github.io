@@ -27,7 +27,7 @@ const Fast21 = {
   },
   // tarefa de fundo: uma peça de cada vez, com folga entre elas; parado ou num menu, mais depressa
   warm() {
-    if (!running || scene !== City || IA !== 1 || IB !== 1 || this.on) return; const still = UI.open || !P1.mv; if (++this.n % (still ? 3 : 6)) return; const key = Math.round(P1.x / 2) + ',' + Math.round(P1.y / 2) + SS; if (this.at !== key || !this.l) { this.at = key; this.l = this.near(1.35); const f = frame; for (const c of chunks.values()) if (c.c && f - c.f > 60) c.w = 1; } const q = this.l.shift(); if (q) this.make(q); if (this.n % 240 === 0) this.trim(120);
+    if (!running || scene !== City || IA !== 1 || IB !== 1 || this.on) return; const still = UI.open || !P1.mv; if (++this.n % (still ? 3 : 6)) return; const key = Math.round(P1.x / 2) + ',' + Math.round(P1.y / 2) + SS; if (this.at !== key || !this.l) { this.at = key; this.l = this.near(1.35); } const q = this.l.shift(); if (q) this.make(q); if (this.n % 240 === 0) this.trim(120);
   },
   // a placa gráfica perdeu a tela: esperar que volte; se não voltar, gravar e recomeçar no mesmo sítio
   watch() {
