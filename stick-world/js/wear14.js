@@ -89,7 +89,7 @@ const giveHat = k => { P1.clo = P1.clo || []; if (!P1.clo.includes('hat:' + k)) 
 {
   const f = UI.clothes; UI.clothes = function (only) {
     const shop = only !== 'ward'; f.call(this, only); const R = document.querySelector('#panel .clor'), tb = R.querySelector('.tabs'), g = R.querySelector('.clog'), sw = R.querySelector('.sw'), hb = () => [...tb.children].pop();
-    const mini = (hat, wear) => { const c = el('canvas'); c.width = 120; c.height = 130; const x = c.getContext('2d'); x.translate(58, 228); x.scale(3.1, 3.1); person(x, { c: P1.c, hat, wear, f: 1, ph: 1 }); return c; };
+    const mini = (hat, wear) => { const c = el('canvas'); c.width = 240; c.height = 264; const x = c.getContext('2d'); x.translate(116, 440); x.scale(5.6, 5.6); person(x, { c: P1.c, hat, wear, f: 1, ph: 1 }); return c; };
     // chapéus com preço e miniatura
     const hats = () => { g.replaceChildren(...HATL.filter(q => ownHat(q[0]) || shop && (q[2] || 0) > 0).map(q => { const o = ownHat(q[0]), p = Math.max(1, Math.ceil((q[2] || 0) * (1 - G2.off()))), x = btn('', () => { if (!o) { if (!G2.pay(p)) return; (P1.clo = P1.clo || []).push('hat:' + q[0]); Snd.cash(); } P1.hat = q[0]; save(); hud(); hats(); }, 'cbtn' + ((P1.hat || '') === q[0] ? ' on' : '')); x.append(mini(q[0], P1.wear), el('b', '', q[1]), el('small', '', o ? (P1.hat || '') === q[0] ? ['Wearing', 'Vestido'] : ['Yours', 'É teu'] : eur(p))); return x; })); sw.replaceChildren(); };
     const mo = new MutationObserver(() => { if (hb() && hb().classList.contains('on') && g.firstChild && !g.querySelector('canvas')) hats(); }); mo.observe(g, { childList: true });
