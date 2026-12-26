@@ -8424,5 +8424,6 @@ LX.fr = {
 "You ate well: +{0} energy": "Bien mangé : +{0} d’énergie",
 "They dropped their wallet. Your conscience noticed too.": "Son portefeuille est tombé. Ta conscience l’a remarqué aussi.",
 "Press the arrow when the note reaches the line, or tap it. Eight in a row raises the multiplier": "Appuie sur la flèche quand la note atteint la ligne, ou touche-la. Huit d’affilée montent le multiplicateur",
-"One arrow for each spot, or tap it. Flip when it is golden, then serve when the other side is golden too": "Une flèche par place, ou touche-la. Retourne quand c’est doré, puis sers quand l’autre côté l’est aussi"
+"One arrow for each spot, or tap it. Flip when it is golden, then serve when the other side is golden too": "Une flèche par place, ou touche-la. Retourne quand c’est doré, puis sers quand l’autre côté l’est aussi",
+"AISLE 3": "RAYON 3"
 };

@@ -8494,5 +8494,6 @@ LX.es = {
 "You ate well: +{0} energy": "Comiste bien: +{0} de energía",
 "They dropped their wallet. Your conscience noticed too.": "Se le ha caído la cartera. Tu conciencia también se ha dado cuenta.",
 "Press the arrow when the note reaches the line, or tap it. Eight in a row raises the multiplier": "Pulsa la flecha cuando la nota llegue a la línea, o tócala. Ocho seguidas suben el multiplicador",
-"One arrow for each spot, or tap it. Flip when it is golden, then serve when the other side is golden too": "Una flecha para cada sitio, o tócalo. Dale la vuelta cuando esté dorado y sirve cuando el otro lado también lo esté"
+"One arrow for each spot, or tap it. Flip when it is golden, then serve when the other side is golden too": "Una flecha para cada sitio, o tócalo. Dale la vuelta cuando esté dorado y sirve cuando el otro lado también lo esté",
+"AISLE 3": "PASILLO 3"
 };

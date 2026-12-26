@@ -8452,5 +8452,6 @@ LX.it = {
 "You ate well: +{0} energy": "Hai mangiato bene: +{0} di energia",
 "They dropped their wallet. Your conscience noticed too.": "Ha perso il portafoglio. Se n’è accorta anche la tua coscienza.",
 "Press the arrow when the note reaches the line, or tap it. Eight in a row raises the multiplier": "Premi la freccia quando la nota arriva alla linea, o toccala. Otto di fila alzano il moltiplicatore",
-"One arrow for each spot, or tap it. Flip when it is golden, then serve when the other side is golden too": "Una freccia per ogni posto, o toccalo. Gira quando è dorato, poi servi quando lo è anche l’altro lato"
+"One arrow for each spot, or tap it. Flip when it is golden, then serve when the other side is golden too": "Una freccia per ogni posto, o toccalo. Gira quando è dorato, poi servi quando lo è anche l’altro lato",
+"AISLE 3": "CORSIA 3"
 };
