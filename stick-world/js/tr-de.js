@@ -8118,5 +8118,16 @@ LX.de = {
 "Six slips of paper": "Sechs Zettelchen",
 "Draw all six fortunes in the pagoda": "Ziehe alle sechs Orakel in der Pagode",
 "A friend of the kettle": "Freundschaft mit dem Kessel",
-"Have tea in the pagoda 5 times": "Trinke 5 Mal Tee in der Pagode"
+"Have tea in the pagoda 5 times": "Trinke 5 Mal Tee in der Pagode",
+"Left and right lean, down ducks, Space puts your hands up": "Links und rechts lehnen, runter duckt, Leertaste hebt die Hände",
+"CLOSE! +60": "KNAPP! +60",
+"BONK!": "BUMM!",
+"{0} drops · {1} km/h": "{0} Tropfen · {1} km/h",
+"DUCK": "DUCKEN",
+"Duck!": "Ducken!",
+"Lean right!": "Nach rechts!",
+"Lean left!": "Nach links!",
+"Hands up!": "Hände hoch!",
+"Collect the drops, dodge the pencils": "Sammle die Tropfen, weich den Stiften aus",
+"Next time, smile": "Nächstes Mal lächeln"
 };

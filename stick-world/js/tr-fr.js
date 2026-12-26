@@ -8115,5 +8115,16 @@ LX.fr = {
 "Six slips of paper": "Six petits papiers",
 "Draw all six fortunes in the pagoda": "Tire les six fortunes dans la pagode",
 "A friend of the kettle": "L’amitié de la bouilloire",
-"Have tea in the pagoda 5 times": "Prends le thé dans la pagode 5 fois"
+"Have tea in the pagoda 5 times": "Prends le thé dans la pagode 5 fois",
+"Left and right lean, down ducks, Space puts your hands up": "Gauche et droite pour se pencher, bas pour se baisser, Espace pour lever les mains",
+"CLOSE! +60": "DE JUSTESSE ! +60",
+"BONK!": "BOUM !",
+"{0} drops · {1} km/h": "{0} gouttes · {1} km/h",
+"DUCK": "EN BAS",
+"Duck!": "Baisse-toi !",
+"Lean right!": "À droite !",
+"Lean left!": "À gauche !",
+"Hands up!": "Mains en l’air !",
+"Collect the drops, dodge the pencils": "Attrape les gouttes, évite les crayons",
+"Next time, smile": "La prochaine fois, souris"
 };
