@@ -123,3 +123,4 @@ const Atlas = {
 };
 UI.map = () => Atlas.open();
 { const K = 'wasdqe', ok = k => K.includes(k) || k.startsWith('arrow'); addEventListener('keydown', e => { if (UI.open !== 'map') return; const k = e.key.toLowerCase(); if (k === '+' || k === '=') Atlas.zoom(1.4); else if (k === '-') Atlas.zoom(1 / 1.4); else if (k.length === 1 ? ok(k) : k.startsWith('arrow')) { Atlas.keys[k] = 1; e.preventDefault(); } }); addEventListener('keyup', e => { if (Atlas.keys) Atlas.keys[e.key.toLowerCase()] = 0; }); addEventListener('blur', () => Atlas.keys = {}); addEventListener('resize', () => { if (UI.open === 'map') { Atlas.size(); Atlas.rows(); } }); }
+{ const f = Atlas.sel; Atlas.sel = function () { f.apply(this, arguments); this.rows(); }; const g = Atlas.filters; Atlas.filters = function () { g.apply(this, arguments); [...this.F.children].forEach((x, i) => { x.title = L(this.FL[i][2]); x.setAttribute('aria-label', x.title); }); }; }

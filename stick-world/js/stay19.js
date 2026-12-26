@@ -143,3 +143,7 @@ AMB.push(['broa', ['Daily bread', 'O pão de cada dia'], ['Bake 20 loaves at the
 // portas da estufa e do moinho: não são edifícios, por isso entram como portas à parte
 { const E0 = [['estufa', 116.4, 167.2, ['Enter the greenhouse', 'Entrar na estufa']], ['moinho', 143.5, 178.6, ['Enter the windmill', 'Entrar no moinho']]]; const old = City.acts.findIndex(a => Math.abs(a.x - 116.6) < .1 && Math.abs(a.y - 167.2) < .1); if (old >= 0) City.acts.splice(old, 1);
   for (const [k, x, y, n] of E0) City.acts.push({ x, y, r: 1.3, label: n, fn: () => { if (G3.skating) G3.skate(); outPos = [x, y + .5]; gotoRoom(k); } }); }
+
+// ícones do laboratório e das folhas (mapa)
+ICN.flask = Icon.polish(g => { const f = new Path2D('M19 5 H29 V18 L40 37 Q42 43 36 43 H12 Q6 43 8 37 L19 18 Z'); g.fillStyle = '#dff3f5'; g.fill(f); g.save(); g.clip(f); g.fillStyle = '#6fdc8c'; g.fillRect(4, 28, 40, 18); g.fillStyle = '#c9ffd8'; for (const [x, y, r] of [[18, 34, 2.6], [27, 38, 1.8], [29, 31, 2.2]]) { g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); } g.restore(); g.lineWidth = 3; g.strokeStyle = INK; g.stroke(f); g.beginPath(); g.moveTo(16, 5); g.lineTo(32, 5); g.stroke(); });
+ICN.leaf = Icon.polish(g => { const f = new Path2D('M8 40 Q4 10 42 6 Q44 42 14 38 Z'); g.fillStyle = '#5fb04a'; g.fill(f); g.lineWidth = 3; g.strokeStyle = INK; g.stroke(f); g.beginPath(); g.moveTo(6, 44); g.quadraticCurveTo(18, 26, 34, 15); g.moveTo(19, 28); g.lineTo(18, 18); g.moveTo(24, 24); g.lineTo(34, 25); g.lineWidth = 2.4; g.stroke(); });
