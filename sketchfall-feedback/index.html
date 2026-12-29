@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sketchfall, bugs and reviews – João Noronha Barros</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Found a bug in Sketchfall, or want to say what you think of it? Tell João here. No account needed.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.joao-noronha.com/sketchfall-feedback/">
+<meta property="og:title" content="Sketchfall, bugs and reviews">
+<meta property="og:description" content="Report a bug or write a review. No account needed.">
+<meta property="og:image" content="https://www.joao-noronha.com/images/sketchfall-share.jpg">
+<meta name="theme-color" content="#101112">
+<link rel="icon" type="image/png" sizes="32x32" href="../sketchfall-demo/icon-32.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Play:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="feedback.css?v=2">
+</head>
+<body>
+<header>
+<a href="../"><img src="../images/JNlogo.png" alt="" width="26" height="26">João Noronha Barros</a>
+<div class="lang"><button type="button" data-lang="en" aria-label="English">EN</button><button type="button" data-lang="pt" aria-label="Português">PT</button></div>
+</header>
+<main>
+<h1>Sketchfall</h1>
+<div class="tabs">
+<button type="button" id="tab-bug" aria-pressed="true" data-t="tabBug">Report a bug</button>
+<button type="button" id="tab-review" aria-pressed="false" data-t="tabReview">Write a review</button>
+</div>
+<p class="small chat"><span data-t="chat">Rather talk, or have an idea for the game?</span> <a href="https://discord.gg/CPgRBBJXKQ" target="_blank" rel="noopener" data-t="discord">Join the Discord</a></p>
+
+<form id="form" novalidate>
+<p id="intro"></p>
+
+<fieldset id="stars" data-only="review">
+<legend data-t="stars">Your rating</legend>
+<div class="stars">
+<input type="radio" name="stars" id="s5" value="5"><label for="s5" title="5"><span>5</span></label>
+<input type="radio" name="stars" id="s4" value="4"><label for="s4" title="4"><span>4</span></label>
+<input type="radio" name="stars" id="s3" value="3"><label for="s3" title="3"><span>3</span></label>
+<input type="radio" name="stars" id="s2" value="2"><label for="s2" title="2"><span>2</span></label>
+<input type="radio" name="stars" id="s1" value="1"><label for="s1" title="1"><span>1</span></label>
+</div>
+</fieldset>
+
+<label for="text" id="textLabel"></label>
+<textarea id="text" name="text" rows="6" maxlength="1500" aria-describedby="error"></textarea>
+
+<label for="name" id="nameLabel"></label>
+<input id="name" name="name" type="text" maxlength="40" autocomplete="nickname">
+
+<div data-only="bug">
+<label for="email" data-t="email">Your email, only if you want an answer (optional)</label>
+<input id="email" name="email" type="email" maxlength="120" autocomplete="email" inputmode="email">
+<label class="check"><input id="tech" type="checkbox" checked><span><span data-t="tech">Include my device, to help find the bug:</span> <b id="device"></b></span></label>
+</div>
+
+<label class="check" data-only="review"><input id="agree" type="checkbox"><span data-t="agree">João can show this review, with the name above, on his website.</span></label>
+
+<input class="trap" type="text" name="website" id="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p id="error" role="alert"></p>
+<button type="submit" id="send"></button>
+<p class="small" data-t="privacy">Your message goes to João by email, through Web3Forms, which also keeps a copy and may log your IP address. It is only used to improve the game and to show reviews. To have something deleted, just ask here.</p>
+</form>
+
+<section id="done" hidden tabindex="-1">
+<h2 data-t="thanks">Thank you!</h2>
+<p id="doneText"></p>
+<div class="b"><a class="p" href="../sketchfall-demo/" data-t="play">Play the demo</a><button type="button" id="again" data-t="again">Send another</button></div>
+</section>
+
+<section id="reviews" hidden>
+<h2 data-t="reviews">Reviews</h2>
+<div class="sf-reviews" data-reviews="reviews.json"></div>
+</section>
+</main>
+<script src="reviews.js?v=1"></script>
+<script src="feedback.js?v=2"></script>
+</body>
+</html>

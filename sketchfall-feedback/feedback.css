@@ -1,0 +1,55 @@
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;min-height:100vh;background:#101112;color:#fff;font:400 17px/1.5 Play,system-ui,sans-serif;padding:18px 16px 48px}
+header,main{max-width:680px;margin:0 auto}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:26px}
+header a{display:inline-flex;align-items:center;gap:10px;min-height:44px;color:#fff;text-decoration:none}
+header a:hover{color:#ffae00}
+header img{filter:brightness(0) invert(1)}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.1;margin:0 0 18px}
+h2{font-size:26px;line-height:1.2;margin:0 0 10px}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+.lang{display:flex;gap:4px}
+.lang button{min-width:44px;min-height:44px;background:none;border:0;border-bottom:2px solid transparent;color:#b9b9b5}
+.lang button[aria-pressed=true]{color:#fff;border-color:#ffae00}
+.tabs{display:grid;grid-template-columns:1fr 1fr;border:2px solid #ffae00;border-radius:5px;overflow:hidden;margin-bottom:22px}
+.tabs button{min-height:52px;padding:6px 10px;background:none;border:0;font-weight:700}
+.tabs button[aria-pressed=true]{background:#ffae00;color:#101112}
+#intro{margin:0 0 20px;color:#d2d2ce}
+label,legend{display:block;padding:0;margin:0 0 7px;font-weight:700}
+input[type=text],input[type=email],textarea{display:block;width:100%;margin:0 0 20px;padding:12px 14px;background:#1c1d1f;border:1px solid #6d6d6a;border-radius:5px;font-size:17px}
+textarea{resize:vertical;min-height:140px}
+input:focus,textarea:focus{outline:2px solid #ffae00;outline-offset:1px}
+fieldset{border:0;margin:0 0 16px;padding:0}
+.stars{display:inline-flex;flex-direction:row-reverse;margin-left:-6px;position:relative}
+.stars input{position:absolute;opacity:0;width:1px;height:1px}
+.stars label{margin:0;padding:4px 6px;cursor:pointer;font-size:0}
+.stars label:before{content:"★";font-size:40px;line-height:1;color:#4a4b4d}
+.stars input:checked~label:before,.stars label:hover:before,.stars label:hover~label:before{color:#ffae00}
+.stars input:focus-visible+label{outline:2px solid #fff;border-radius:5px}
+.check{display:flex;gap:12px;align-items:flex-start;font-weight:400;margin-bottom:20px;cursor:pointer}
+.check input{flex:none;width:22px;height:22px;margin:2px 0 0;accent-color:#ffae00}
+.check b{overflow-wrap:anywhere}
+.trap{position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important}
+#error{margin:0 0 14px;color:#ff9c8a;font-weight:700}
+#error:empty{display:none}
+#send,.b a,.b button{display:flex;align-items:center;justify-content:center;width:100%;min-height:56px;padding:8px 20px;border:2px solid #ffae00;border-radius:5px;background:#ffae00;color:#101112;font-weight:700;text-decoration:none}
+#send:disabled{opacity:.55;cursor:default}
+.b{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.b a,.b button{flex:1 1 200px;width:auto}
+.b button{background:none;color:#fff}
+#send:not(:disabled):hover,.b a:hover,.b button:hover{background:#fff;border-color:#fff;color:#101112}
+button:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.tabs button:focus-visible{outline-offset:-5px}
+.small{font-size:14px;color:#b9b9b5;margin:16px 0 0}
+.chat{margin:14px 0 22px}
+.chat a{color:#ffae00}
+.chat a:hover{color:#fff}
+#done:focus{outline:0}
+#reviews{margin-top:52px}
+.sf-review{padding:18px 0;border-top:1px solid #3a3b3d}
+.sf-review__stars{color:#ffae00;letter-spacing:2px}
+.sf-review__stars i{color:#4a4b4d;font-style:normal}
+.sf-review p{margin:6px 0;overflow-wrap:anywhere;white-space:pre-line}
+.sf-review small{color:#b9b9b5;font-size:14px}
