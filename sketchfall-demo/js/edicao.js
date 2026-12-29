@@ -1,0 +1,1 @@
+"use strict";const DEMO=true;const Rei37k={quandoLivre(e,t=0){setTimeout(()=>{if(t<240&&(UI.open||Cine.on||paused||Sg.S))return this.quandoLivre(e,t+1);e()},t?1e3:2500)}};

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sketchfall: move your saves</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" type="image/png" sizes="32x32" href="icon-32.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Play:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100dvh;background:#101112;color:#fff;font:400 17px/1.5 Play,system-ui,sans-serif;padding:24px 16px 40px}
+main{max-width:640px;margin:0 auto}
+h1{font-size:clamp(26px,5vw,38px);line-height:1.15;margin:0 0 12px}
+h2{font-size:20px;margin:0 0 4px}
+p{margin:0 0 14px}
+section{border:1px solid #3a3b40;border-radius:6px;padding:16px;margin:18px 0}
+section p{color:#c9c9cf}
+textarea{display:block;width:100%;height:84px;background:#1b1c1f;border:1px solid #55565c;border-radius:5px;color:#fff;font:13px/1.4 ui-monospace,monospace;padding:10px;resize:vertical}
+button,a.b{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:6px 20px;border:2px solid #ffae00;border-radius:5px;background:#ffae00;color:#101112;font:700 17px Play,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+button{margin-top:12px}
+a.s{background:none;color:#fff}
+button:hover,a.b:hover{background:#fff;border-color:#fff;color:#101112}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.l{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+</style>
+</head>
+<body>
+<main>
+<h1 data-t="h"></h1>
+<p data-t="p"></p>
+<div id="s"></div>
+<div class="l"><a class="b" data-t="b" href="https://joaonoronha.itch.io/sketchfall"></a><a class="b s" data-t="d" href="../sketchfall-demo/"></a></div>
+</main>
+<script>
+"use strict";
+// O jogo completo saiu deste endereço. As gravações continuam neste browser: esta página transforma-as no código que o jogo aceita em «Levar gravações» (formato de carry7.js)
+const get = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+const PT = (get("stickworld-lang") || navigator.language || "en").startsWith("pt"), L = (en, pt) => PT ? pt : en;
+document.documentElement.lang = PT ? "pt" : "en";
+const T = {
+  h: L("The full game has moved", "O jogo completo mudou de sítio"),
+  p: L("Sketchfall is no longer played at this address. Your saves are still in this browser and you can take them with you.", "O Sketchfall já não se joga neste endereço. As tuas gravações continuam neste browser e podes levá-las."),
+  b: L("Get the full game", "Ver o jogo completo"), d: L("Play the free demo", "Jogar a demo grátis")
+};
+document.querySelectorAll("[data-t]").forEach(e => { e.textContent = T[e.dataset.t]; });
+const parse = t => { try { const s = JSON.parse(t); return s && typeof s === "object" && !Array.isArray(s) && s.day > 0 ? s : null; } catch (e) { return null; } };
+const saves = id => [1, 2, 3, 4, 5].map(n => { const k = `stickworld-save-${id ? id + "-" : ""}${n}`; return parse(get(k)) || parse(get(k + "-copia")); }).filter(Boolean);
+const code = async l => { const r = new Response(new Blob([JSON.stringify(l)]).stream().pipeThrough(new CompressionStream("deflate-raw"))), a = new Uint8Array(await r.arrayBuffer()); let o = ""; for (let i = 0; i < a.length; i += 8192) o += String.fromCharCode(...a.subarray(i, i + 8192)); return "SW1." + btoa(o).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, ""); };
+const el = (t, x) => { const e = document.createElement(t); if (x) e.textContent = x; return e; };
+let P = []; try { P = JSON.parse(get("stickworld-players")) || []; } catch (e) { }
+if (!P.some(p => !p.id)) P.unshift({ n: "", id: "" });
+let ha = 0;
+for (const p of P) {
+  const l = saves(p.id); if (!l.length) continue; ha = 1; const s = el("section"), t = el("textarea"), b = el("button", L("Copy code", "Copiar código"));
+  s.append(el("h2", p.n || L("Your saves", "As tuas gravações")), el("p", L(`${l.length === 1 ? "1 save" : l.length + " saves"}. Copy this code. In the game, enter your name, choose “Move saves” and paste it.`, `${l.length === 1 ? "1 gravação" : l.length + " gravações"}. Copia este código. No jogo, entra com o teu nome, escolhe «Levar gravações» e cola-o.`)), t, b);
+  t.readOnly = true; t.setAttribute("aria-label", L("Your code", "O teu código")); code(l).then(c => { t.value = c; });
+  b.addEventListener("click", async () => { let ok = 0; try { await navigator.clipboard.writeText(t.value); ok = 1; } catch (e) { t.focus(); t.select(); try { ok = document.execCommand("copy"); } catch (e2) { } } b.textContent = ok ? L("Copied", "Copiado") : L("Press Ctrl+C", "Carrega em Ctrl+C"); });
+  document.getElementById("s").append(s);
+}
+if (!ha) document.getElementById("s").append(el("p", L("There are no saves in this browser.", "Não há gravações neste browser.")));
+</script>
+</body>
+</html>
