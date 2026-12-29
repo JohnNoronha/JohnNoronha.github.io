@@ -8,20 +8,20 @@ LX.fr = {
 
 
 "Buy it here and it goes to your storage. Then, at home, press “Decorate” (the little house button) to place it.": "Ce que tu achètes ici va dans ta réserve. Ensuite, chez toi, appuie sur « Décorer » (le bouton avec la petite maison) pour le placer.",
-"The light goes strange. Something enormous passes between you and the moon.": "La lumière devient étrange. Quelque chose d’énorme passe entre toi et la lune.",
+
 "That only happens after 20:00. A shift, or your bed (“Until night”), makes the time go by.": "Ça n’arrive qu’après 20 h. Un service ou ton lit (« Jusqu’au soir ») font passer le temps.",
-"+15 respect": "+15 respect",
-"−8 respect": "−8 respect",
+
+
 
 
 "SCRIBBLE": "GRIBOUILLE",
-"Home is on that side.": "Chez moi, c’est de ce côté-là.",
-"Then the ground shakes. The crack is pulling at the islands. Line by line, the bridges are coming undone.": "Alors le sol tremble. La fissure tire sur les îles. Trait après trait, les ponts se défont.",
-"Comet! If that stays open, there will be no square left!": "Comète ! Si ça reste ouvert, il n’y aura plus de place !",
-"That was your way home. You closed it.": "C’était ton chemin vers la maison. Tu l’as refermé.",
-"I am home. Move over, Uncle.": "Je suis à la maison. Pousse-toi, Oncle.",
-"And high above, just before the last gap closes, the hand puts down the yellow pencil and picks up a red one.": "Et tout là-haut, juste avant que la dernière fente se referme, la main pose le crayon jaune et en prend un rouge.",
-"The bridges held, and the sky is closed. The whole square passed round a hat for you: mostly coins, two buttons and half a sandwich.": "Les ponts ont tenu et le ciel est refermé. Toute la place a fait passer un chapeau pour toi : surtout des pièces, deux boutons et un demi-sandwich.",
+
+
+
+
+
+
+
 
 
 "Shift done: +{0}": "Service terminé : +{0}",
@@ -49,7 +49,7 @@ LX.fr = {
 "Click to change the colour": "Clique pour changer la couleur",
 "Click again to clear it and start over": "Clique encore pour l’effacer et recommencer",
 "Press Space to continue": "Espace pour continuer",
-"Hands or digits? Hands point at things. Digits just shout. Click the watch on your screen to swap it any time.": "Aiguilles ou chiffres ? Les aiguilles montrent. Les chiffres crient. Clique sur la montre à l’écran pour la changer quand tu veux.",
+
 "Click to wear": "Clique pour le mettre",
 "missions": "missions",
 "next mission": "mission suivante",
@@ -336,7 +336,7 @@ LX.fr = {
 "Beat a gang boss": "Bats un chef de gang",
 "Take the castle on the Torn Isle": "Prends le château de l’Île Déchirée",
 "Goal complete: +{0}": "Objectif rempli : +{0}",
-"From a park bench to the Baron’s throne. The city is yours. So tell me, what will you draw next?": "D’un banc public au trône du Baron. La ville est à toi. Alors dis-moi, que vas-tu dessiner maintenant ?",
+
 "Weapon: {0}": "Arme : {0}",
 "Nothing useful to eat.": "Rien d’utile à manger.",
 "You’re exhausted! Eat or sleep before it’s too late.": "Tu es à bout ! Mange ou dors avant qu’il soit trop tard.",
@@ -588,18 +588,18 @@ LX.fr = {
 "Plus {0} a day, straight to your account, even if you stay in bed.": "Plus {0} par jour, direct sur ton compte, même si tu restes au lit.",
 "Work another shift ({0})": "Faire un autre service ({0})",
 "Leave work": "Quitter le travail",
-"Every one of these was drawn with a ruler. You pay from your account first, then your wallet, and it waits for you outside.": "Toutes dessinées à la règle. On paie avec le compte, puis le portefeuille, et elle t’attend dehors.",
-"You have {0} in total. Garage: {1}/{2}": "Tu as {0} en tout. Garage : {1}/{2}",
+
+
 "Speed": "Vitesse",
 "Grip off-road": "Tout-terrain",
 "Colour ": "Couleur ",
-"{0} (short of {1})": "{0} (il manque {1})",
-"It is yours!": "C’est à toi !",
-"The {0} is parked right outside. Walk up to it and press E.": "{0} t’attend juste dehors. Approche-toi et appuie sur E.",
-"The {0} is parked right outside. Walk up to it and tap Drive.": "{0} t’attend juste dehors. Approche-toi et touche Conduire.",
-"Walking is for pigeons. V to ride, Space to pop.": "Marcher, c’est pour les pigeons. V pour rouler, Espace pour sauter.",
-"Riding this one": "Tu roules avec",
-"Use this one": "Prendre celle-ci",
+
+
+
+
+
+
+
 
 "Lovely, but you have no home to put it in. We do not deliver to benches.": "Joli, mais tu n’as pas de maison où le mettre. On ne livre pas sur les bancs.",
 
@@ -786,10 +786,10 @@ LX.fr = {
 "WASD to steer, Space to brake, H for the horn, E to get out.": "WASD pour diriger, Espace pour freiner, H pour klaxonner, E pour sortir.",
 "Get out of the car": "Sortir de la voiture",
 "Slow down first.": "Ralentis d’abord.",
-"You do not own a skateboard. Kickline, on Motor Mile, sells them.": "Tu n’as pas de skate. Kickline, sur Motor Mile, en vend.",
-"Space to ollie, V to put it away.": "Espace pour un ollie, V pour le ranger.",
+
+
 "Ink grind!": "Grind d’encre !",
-"Air scribble!": "Gribouillis aérien !",
+
 "Too tired to roll.": "Trop de fatigue pour rouler.",
 "Perfect dodge!": "Esquive parfaite !",
 "Ink Burst is not ready. Land hits to fill it.": "L’Explosion d’Encre n’est pas prête. Frappe pour la remplir.",
@@ -877,10 +877,10 @@ LX.fr = {
 "Not again.": "Pas encore.",
 "Good for them.": "Grand bien lui fasse.",
 "Someone has decided clothes are optional today.": "Quelqu’un a décidé que les vêtements étaient en option aujourd’hui.",
-"Don’t. Move.": "Ne. Bouge. Pas.",
-"It’s looking for something…": "Elle cherche quelque chose…",
-"Is that… a pencil?": "C’est… un crayon ?",
-"The light goes strange. Something enormous passes between you and the sun.": "La lumière devient étrange. Quelque chose d’énorme passe entre toi et le soleil.",
+
+
+
+
 "The thief got away.": "Le voleur s’est enfui.",
 "Got the bag back! The owner gives you {0} and a very long thank you.": "Sac récupéré ! On te donne {0} et un très long merci.",
 "Thank you! THANK YOU!": "Merci ! MERCI !",
@@ -905,26 +905,26 @@ LX.fr = {
 "Evening and night shifts pay 40% more.": "Le soir et la nuit paient 40 % de plus.",
 "Foodie": "Gourmand",
 "Food and drinks work 50% better.": "Nourriture et boissons 50 % plus efficaces.",
-"Container Home": "Maison Conteneur",
-"A shipping container with curtains. Sea view not included, there is no sea.": "Un conteneur avec des rideaux. Vue sur mer non comprise, il n’y a pas de mer.",
+
+
 "Student Dorm": "Chambre d’Étudiant",
 "Bunk bed, loud neighbours, two minutes from class.": "Lits superposés, voisins bruyants, à deux minutes des cours.",
 "Half price at McStick, for life": "Moitié prix chez McStick, à vie",
-"Half price at the pizzeria": "Moitié prix à la pizzeria",
+
 "Half price at SuperScribble": "Moitié prix chez SuperScribble",
 "Half price at Inkbucks": "Moitié prix chez Inkbucks",
-"Free giant pencil in your backpack": "Un crayon géant offert dans ton sac",
-"10% off every house": "−10 % sur chaque maison",
-"Free training": "Entraînement gratuit",
+
+
+
 "Free classes at the school": "Cours gratuits à l’école",
 "Double interest on your savings": "Intérêts doublés sur ton épargne",
 "+1 charm every day": "+1 charme chaque jour",
 "Free treatment, always": "Soins gratuits, toujours",
-"A corner office and the biggest daily cut in town": "Un bureau d’angle et la plus grosse part de la ville",
+
 "Free university classes": "Cours gratuits à l’université",
-"The police look the other way once: one star less": "La police ferme les yeux une fois : une étoile en moins",
-"25% off every car": "−25 % sur chaque voiture",
-"Half price on furniture": "Meubles à moitié prix",
+
+
+
 "“There’s a hair in my burger.” It is clearly the customer’s own hair. It is purple.": "« Il y a un cheveu dans mon burger. » C’est clairement le sien. Il est violet.",
 "Charm them with free fries": "Le charmer avec des frites offertes",
 "They leave a tip and a five-star review.": "Un pourboire et un avis cinq étoiles.",
@@ -1282,10 +1282,10 @@ LX.fr = {
 
 "Drag the left circle to walk. Go and talk to Uncle Sketch.": "Fais glisser le cercle de gauche pour marcher. Va parler à Oncle Trait.",
 "Log in": "Connexion",
-"Player name": "Nom du joueur",
-"Who is playing?": "Qui joue ?",
-"Already here": "Déjà ici",
-"Each player gets five saves, kept in this browser. No password needed.": "Chaque joueur a cinq sauvegardes, gardées dans ce navigateur. Sans mot de passe.",
+
+
+
+
 "Switch player": "Changer de joueur",
 "Delete?": "Supprimer ?",
 "Delete save {0}": "Supprimer la partie {0}",
@@ -1376,16 +1376,16 @@ LX.fr = {
 "Snow": "Neige",
 "Sun after rain": "Soleil après la pluie",
 "Go to: ": "Aller à : ",
-"slice €7 · family €22": "part 7 € · familiale 22 €",
+
 "Shop at the till": "Acheter à la caisse",
 "Everything in the shop, one queue. Or work here, I am not proud.": "Tout le magasin, une seule file. Ou travaille ici, je ne suis pas fier.",
 
 
 
 
-"Every push-up makes you tougher and hit harder. Pick a machine and walk up to it. The ring is through the back.": "Chaque pompe te rend plus solide et plus fort. Choisis une machine et approche. Le ring est au fond.",
-"Lift dumbbells": "Soulever des haltères",
-"Run on the treadmill": "Courir sur le tapis",
+
+
+
 "be nice": "sois gentil",
 "Miss Margin": "Mademoiselle Marge",
 "Talk to Miss Margin": "Parler à Mademoiselle Marge",
@@ -1412,10 +1412,10 @@ LX.fr = {
 "Foreman HB": "Contremaître HB",
 
 
-"HARD HATS ON": "CASQUE OBLIGATOIRE",
+
 "Foreman Plumb": "Contremaître Fil-à-plomb",
-"Talk to Foreman Plumb": "Parler à Fil-à-plomb",
-"It will be a hotel. Or a very tall wall. Depends how you hold the plan. Can you lift?": "Ce sera un hôtel. Ou un très grand mur. Ça dépend du sens du plan. Tu sais porter ?",
+
+
 "Roommate Blob": "Coloc Blob",
 "Talk to your roommate": "Parler à ton coloc",
 "I have an exam in ten minutes. I have been here since Tuesday.": "J’ai un examen dans dix minutes. Je suis là depuis mardi.",
@@ -1483,7 +1483,7 @@ LX.fr = {
 
 
 
-"Talk at the desk": "Parler au guichet",
+
 "Holding Cell": "Cellule",
 "I WAS FRAMED": "ON M’A PIÉGÉ",
 "Sleep off the sentence": "Dormir jusqu’au bout",
@@ -1494,14 +1494,14 @@ LX.fr = {
 "Library": "Bibliothèque",
 "Laboratory": "Laboratoire",
 "Swimming pool": "Piscine",
-"Boxing ring": "Ring de boxe",
+
 "Treasury": "Trésorerie",
 "Observatory": "Observatoire",
-"Cinema room": "Salle de cinéma",
-"Winter garden": "Jardin d’hiver",
+
+
 "Ward": "Service",
 "High rollers": "Gros joueurs",
-"Trading floor": "Salle des marchés",
+
 "Canteen": "Cantine",
 "University Library": "Bibliothèque Universitaire",
 "Dewey, librarian": "Dewey, bibliothécaire",
@@ -1511,14 +1511,14 @@ LX.fr = {
 "Dr. Volt": "Dr Volt",
 "Help with an experiment": "Aider à une expérience",
 
-"Talk to Coach Finn": "Parler à Coach Finn",
+
 "Knuckles": "Phalanges",
 "Mick, trainer": "Mick, entraîneur",
-"Step into the ring": "Monter sur le ring",
-"Ledger, steward": "Ledger, intendant",
-"Collect the island taxes": "Percevoir les impôts des îles",
-"Look through the telescope": "Regarder au télescope",
-"Watch a film": "Regarder un film",
+
+
+
+
+
 "Pick a bouquet": "Cueillir un bouquet",
 "Sit with a patient": "Tenir compagnie à un patient",
 "Give ink (€45, −25 life)": "Donner de l’encre (45 €, −25 vie)",
@@ -1532,12 +1532,12 @@ LX.fr = {
 
 
 
-"stay damp": "reste humide",
-"Order something cold": "Commander quelque chose de frais",
-"Swimwear": "Maillots de bain",
-"Nap in the hammock": "Sieste dans le hamac",
+
+
+
+
 "Ms. Blank": "Mme Blanc",
-"Talk to Ms. Blank": "Parler à Mme Blanc",
+
 "Garden Bouquet": "Bouquet du Jardin",
 "Coconut with a Straw": "Noix de Coco et Paille",
 "Engagement Ring": "Bague de Fiançailles",
@@ -1546,30 +1546,30 @@ LX.fr = {
 "Dumbbells": "Haltères",
 "Punching bag": "Sac de frappe",
 "Treadmill": "Tapis de course",
-"Good session": "Bonne séance",
+
 "Well, you showed up": "Bon, tu es venu",
 "+{0} strength": "+{0} force",
 "Running costs {0}% less energy": "Courir coûte {0} % de moins",
 "−{0} energy": "−{0} énergie",
 "The green one": "Le vert",
 "The pink one": "Le rose",
-"The one that hums": "Celui qui bourdonne",
+
 "For science": "Pour la science",
 "+€60 for your trouble": "+60 € pour la peine",
-"The telescope": "Le télescope",
+
 "High card": "Carte haute",
 "Take {0}": "Prendre {0}",
-"Double or nothing": "Quitte ou double",
+
 "Bet {0}": "Miser {0}",
 "Buy chips": "Acheter des jetons",
 "Leave the table": "Quitter la table",
 "Elbows McGee": "McGee les Coudes",
 "Flat Tony": "Tony le Plat",
-"CHAMPION OF THE PAGE": "CHAMPION DE LA PAGE",
-"Down for the count": "Au tapis",
+
+
 "Beaten": "Battu",
 "Prize {0}": "Prime {0}",
-"Rematch": "Revanche",
+
 "Fight": "Combattre",
 "Tops": "Hauts",
 "Tank top": "Débardeur",
@@ -1773,7 +1773,7 @@ LX.fr = {
 "SCHOOL": "ÉCOLE",
 "UNIVERSITY OF INK": "UNIVERSITÉ DE L’ENCRE",
 "DORMS": "RÉSIDENCE",
-"PENCIL FACTORY": "USINE DE CRAYONS",
+
 "SITE OFFICE": "BUREAU DE CHANTIER",
 "Big Scratch": "Grande Griffe",
 "Madame Blot": "Madame Tache",
@@ -1781,8 +1781,8 @@ LX.fr = {
 "Doctor Rubout": "Docteur Efface",
 "The Staples": "Les Agrafes",
 "Iron Clip": "Trombone de Fer",
-"0% interest in walking": "0 % d’intérêt à marcher",
-"(needle included)": "(clé incluse)",
+
+
 "FUEL": "ESSENCE",
 "REPAIR & RESPRAY": "RÉPARATION ET PEINTURE",
 "LOCK-UP GARAGE": "BOX FERMÉ",
@@ -1791,7 +1791,7 @@ LX.fr = {
 "CUT & PASTE": "COPIER-COLLER",
 "STORAGE · NO QUESTIONS": "GARDE-MEUBLE · SANS QUESTIONS",
 "BACK IN 5 MIN": "DE RETOUR DANS 5 MIN",
-"HOTEL ELLIPSIS": "HÔTEL POINTS DE SUSPENSION",
+
 "THE BENT NIB": "LA PLUME TORDUE",
 "pool · beer · regret": "billard · bière · regrets",
 "ALWAYS": "TOUJOURS",
@@ -1806,7 +1806,7 @@ LX.fr = {
 "The Gilded Cellar": "La Cave Dorée",
 "The Paper Nest": "Le Nid de Papier",
 "LOBBY": "HALL",
-"THE BLANK PAGE": "LA PAGE BLANCHE",
+
 "OURS": "À NOUS",
 "THE RED LINE": "LA LIGNE ROUGE",
 "THE INKWELL BELOW": "L’ENCRIER D’EN BAS",
@@ -1823,7 +1823,7 @@ LX.fr = {
 "BUMPER DRAWERS": "AUTOS TAMPONNEUSES",
 "WHACK-A-BLOT": "TAPE-TACHES",
 "TOWN HALL": "MAIRIE",
-"LAST LINE PAWN": "DERNIÈRE LIGNE",
+
 "TICKETS": "BILLETS",
 "DOODLELAND": "GRIBOUILLAND",
 "RANGER": "GARDE",
@@ -1834,32 +1834,32 @@ LX.fr = {
 "PLUSH PALACE": "PALAIS DES PELUCHES",
 "BUS STOP": "ARRÊT DE BUS",
 "Beach House": "Maison de Plage",
-"Dotted Line": "Pointillés",
+
 "Sir Scribble": "Sir Gribouille",
 "Smudge": "Bavure",
-"Permanent Marker": "Feutre Permanent",
-"Paper Cut": "Coupure de Papier",
+
+
 "Slow Draw": "Trait Lent",
-"Chips {0} · On the table {1}": "Jetons {0} · Sur la table {1}",
-"1st 12": "1re 12",
-"2nd 12": "2e 12",
-"3rd 12": "3e 12",
+
+
+
+
 "Even": "Pair",
 "Black": "Noir",
 "Odd": "Impair",
 "Spin": "Lancer",
-"Dealer ": "Croupier ",
+
 "You ": "Toi ",
-"Chips {0} · Bet {1}": "Jetons {0} · Mise {1}",
+
 "Hit": "Carte",
 "Stand": "Rester",
 "Double": "Doubler",
-"Same bet ({0})": "Même mise ({0})",
+
 "Deal": "Distribuer",
-"Horse racing": "Courses de chevaux",
-"Chips {0} · Pays {1}": "Jetons {0} · Rapporte {1}",
+
+
 "Bet {0} and start": "Miser {0} et lancer",
-"Next race": "Course suivante",
+
 "Stranger": "Inconnu",
 "Friend": "Ami",
 "Something there": "Il y a quelque chose",
@@ -1876,12 +1876,12 @@ LX.fr = {
 "It is a bit loud": "C’est un peu fort",
 "Get on the stage": "Monter sur scène",
 "Check your phone": "Regarder ton téléphone",
-"Theo, lifeguard": "Theo, sauveteur",
-"Race you to the islet": "On fait la course jusqu’à l’îlot",
-"Tell me about the duck": "Parle-moi du canard",
-"I can’t really swim": "En fait, je ne sais pas nager",
-"Count them with him": "Les compter avec lui",
-"Say you are cold and leave": "Dire que tu as froid et partir",
+
+
+
+
+
+
 "Kit, bookbinder": "Kit, reliure",
 "Read me your favourite line": "Lis-moi ta phrase préférée",
 "I waited for the film": "J’ai attendu le film",
@@ -1922,9 +1922,9 @@ LX.fr = {
 "Bonus: after 20:00": "Bonus : après 20 h",
 "Contract": "Contrat",
 "Bodyguard": "Garde du corps",
-"Step back and do the job": "Reculer et faire le travail",
-"Contract closed": "Contrat rempli",
-" with bonus": " avec bonus",
+
+
+
 "The Blank Page Agency": "L’Agence Page Blanche",
 "Your rank: {0} · {1} contracts": "Ton rang : {0} · {1} contrats",
 "Give the contract back": "Rendre le contrat",
@@ -1958,7 +1958,7 @@ LX.fr = {
 "The Critic": "Le Critique",
 
 
-"He is here": "Il est là",
+
 "The page is signed": "La page est signée",
 "Sign with your own name": "Signer de ton nom",
 "Sign with Stub’s name": "Signer du nom de Mégot",
@@ -2127,12 +2127,12 @@ LX.fr = {
 "Room 4": "Chambre 4",
 "The suite": "La suite",
 "Vending machine": "Distributeur de snacks",
-"PLEASE DO NOT DRAW ON THE WALLS": "MERCI DE NE PAS DESSINER SUR LES MURS",
-"SWEET DREAMS": "FAITES DE BEAUX RÊVES",
+
+
 "Breakfast": "Petit déjeuner",
 "{0} night{1}, {2}": "{0} nuits, {2}",
-"Three-hour nap, {0}": "Sieste de trois heures, {0}",
-"Zzz… (paid by the hour)": "Zzz… (payé à l’heure)",
+
+
 "Hungry": "Affamé",
 "The Smudger": "La Baveuse",
 "Blot Cannon": "Canon à Taches",
@@ -2165,7 +2165,7 @@ LX.fr = {
 "E-Stroke": "E-Trait",
 "Dora Chain": "Dora Chaîne",
 "Half price on every bicycle": "Moitié prix sur chaque vélo",
-"Off-road": "Tout-terrain",
+
 
 
 
@@ -2208,8 +2208,8 @@ LX.fr = {
 "{0}% of voters": "{0} % des électeurs",
 "Rally held here today": "Meeting déjà tenu ici aujourd’hui",
 "Put up posters {0}/3 ({1})": "Coller des affiches {0}/3 ({1})",
-"Someone at the door": "On frappe à la porte",
-"Back to the campaign": "Retour à la campagne",
+
+
 "Rally in {0}": "Meeting : {0}",
 "Solid applause": "Bons applaudissements",
 "Tough crowd": "Public difficile",
@@ -2225,69 +2225,69 @@ LX.fr = {
 "Ballot box": "Urne",
 "Count the votes": "Compter les votes",
 "Election night": "Soirée électorale",
-"Office unlocked": "Bureau débloqué",
-"+€1,500 a day": "+1 500 € par jour",
+
+
 "President of Sketchfall": "Président de Sketchfall",
 "Not this time": "Pas cette fois",
-"New election in 4 days": "Nouvelle élection dans 4 jours",
+
 "Free classes": "Cours gratuits",
-"Half-price taxis": "Taxis à moitié prix",
-"Tax holiday": "Vacances fiscales",
-"Higher wages": "Salaires plus élevés",
-"Forgiving police": "Police indulgente",
-"A party every night": "Une fête chaque soir",
-"Give the pigeon a job": "Embaucher le pigeon",
-"Move the whole city two hours": "Décaler la ville de deux heures",
-"Buy a second clock": "Acheter une deuxième horloge",
-"Refuse in public": "Refuser en public",
-"Take it for the city": "Accepter pour la ville",
-"What bag? (keep it)": "Quel sac ? (le garder)",
+
+
+
+
+
+
+
+
+
+
+
 "Fix it": "Réparer",
-"Declare the squeak heritage": "Classer le grincement",
-"Ban squeaking": "Interdire de grincer",
-"Introduce them to each other": "Les présenter",
-"Buy imported pencils": "Acheter des crayons importés",
-"Teach without pencils": "Enseigner sans crayons",
-"Give them a raise": "Les augmenter",
-"Wait it out": "Attendre que ça passe",
+
+
+
+
+
+
+
 "Leave it": "Laisser",
 "Clean it": "Nettoyer",
-"Moustaches on all statues": "Des moustaches sur toutes les statues",
+
 "Investigate": "Enquêter",
 "Cut it": "Couper",
-"Approve it, louder": "Approuver, plus fort",
-"Same building, two shifts": "Même bâtiment, deux équipes",
-"Side with the club": "Soutenir la boîte",
-"Side with the bakery": "Soutenir la boulangerie",
-"Charge entry": "Faire payer l’entrée",
+
+
+
+
+
 "Fill it in": "Le combler",
-"Jump in to set an example": "Sauter pour l’exemple",
-"Full pension": "Pleine retraite",
-"Hire him to stamp forms": "L’engager pour tamponner",
-"Emergency supplies": "Aide d’urgence",
-"Ask the gangs to hit less": "Demander aux gangs de moins taper",
-"Raise hospital prices": "Augmenter les prix de l’hôpital",
+
+
+
+
+
+
 "Never": "Jamais",
 "Only on Tuesdays": "Seulement le mardi",
 "Sign": "Signer",
-"The president’s desk": "Le bureau présidentiel",
-"Approval": "Approbation",
-"City treasury": "Trésor de la ville",
-"Term {0}, {1} day{2} left": "Mandat {0}, reste {1} jours",
-"Laws in force {0}/2": "Lois en vigueur {0}/2",
+
+
+
+
+
 "{0} a day": "{0} par jour",
-"Desk clear for today": "Bureau vide pour aujourd’hui",
-"Decide today’s files ({0} left)": "Traiter les dossiers du jour ({0})",
-"Balcony speech given": "Discours au balcon déjà fait",
-"Speak from the balcony": "Parler du balcon",
-"The square cheers. +{0} approval": "La place acclame. +{0} approbation",
-"Send the bodyguard home": "Renvoyer le garde du corps",
-"Call a bodyguard": "Appeler un garde du corps",
-"Presidential file": "Dossier présidentiel",
-"{0}{1} approval": "{0}{1} approbation",
-"treasury": "trésor",
-"Stamped": "Tamponné",
-"Agent Bold": "Agent Gras",
+
+
+
+
+
+
+
+
+
+
+
+
 "You have been thrown out": "On t’a démis",
 "You lost re-election": "Tu as perdu la réélection",
 "The Daily Doodle": "Le Gribouillis Quotidien",
@@ -2499,10 +2499,10 @@ LX.fr = {
 "The phase": "La phase",
 "The Elder": "L’Ancien",
 "Cloud": "Nuage",
-"Shaved": "Rasé",
+
 "Beard": "Barbe",
-"Pick something new": "Choisis du nouveau",
-"Cut it ({0})": "Couper ({0})",
+
+
 
 
 
@@ -2519,43 +2519,43 @@ LX.fr = {
 "White-Out": "Blanco",
 "Wobble Drops": "Gouttes Tremblote",
 "Found: {0}. {1}": "Trouvé : {0}. {1}",
-"Sell my findings": "Vendre mes trouvailles",
-"See what you have": "Voir ce que tu as",
-"Ask about the shelf below": "Parler de l’étagère du bas",
-"Good day to sell": "Bon jour pour vendre",
-"Bad day for these": "Mauvais jour pour ça",
+
+
+
+
+
 "Normal price": "Prix normal",
 "Sell {0}": "Vendre {0}",
-"Haggle": "Marchander",
-"Sell everything ({0})": "Tout vendre ({0})",
-"Name your price": "Dis ton prix",
-"“Fine. FINE.” +35%": "« Bon. BON. » +35 %",
-"“Cute.” +5%": "« Mignon. » +5 %",
+
+
+
+
+
 "The shelf below": "L’étagère du bas",
 "Cough": "Tousser",
 "Candy Floss": "Barbe à Papa",
-"Toffee Apple": "Pomme d’Amour",
-"Forest Mushroom": "Champignon des Bois",
-"Highlighter Sabre": "Sabre Surligneur",
+
+
+
 "Duck, Duck, Ink": "Canard, Canard, Encre",
 "RELOADING": "RECHARGE",
 "Ring Toss": "Lancer d’Anneaux",
-"PERFECT ": "PARFAIT ",
-"Clink": "Cling",
+
+
 "Miss": "Raté",
 "The Scribbler": "Le Gribouilleur",
-"HANDS UP ON THE WAY DOWN": "MAINS EN L’AIR DANS LA DESCENTE",
-"The Big Round One": "La Grande Ronde",
+
+
 "Get off": "Descendre",
 "Madame Margin": "Madame Marge",
 "+14 energy": "+14 énergie",
-"Campers": "Campeurs",
+
 "A voice in the stone": "Une voix dans la pierre",
-"The Hermit of the Cave": "L’Ermite de la Grotte",
-"Change the colour": "Changer la couleur",
+
+
 "The line": "La ligne",
 "Me": "Moi",
-"The circle": "Le cercle",
+
 "Scratched into the stone": "Gravé dans la pierre",
 "Scratch Lane Lock-Up": "Box de l’Allée Griffure",
 "Motor Mile Unit 7": "Box 7, Motor Mile",
@@ -2624,28 +2624,28 @@ LX.fr = {
 "Sir Nobody": "Sire Personne",
 "Hit the bag": "Frapper le sac",
 "free gym sessions at home": "entraînement gratuit chez toi",
-"The attic": "Le grenier",
-"Rummage in the trunk": "Fouiller dans la malle",
+
+
 "Rooftop terrace": "Toit-terrasse",
 "Lie down for an hour": "S’allonger une heure",
 
 
 
-"See what the tide brought": "Voir ce que la marée a apporté",
 
-"Take a dip": "Piquer une tête",
-"Sunbathe for an hour": "Bronzer une heure",
-"First floor gallery": "Galerie du premier étage",
-"Look at the portraits": "Regarder les portraits",
-"The gallery": "La galerie",
-"Host a ball": "Donner un bal",
-"Taste something old": "Goûter un vieux cru",
-"Ring for a banquet": "Sonner pour un banquet",
-"Put on armour": "Enfiler l’armure",
-"Fill up on ammo": "Faire le plein de munitions",
-"The dungeon": "Le cachot",
-"Prisoner Dash": "Prisonnier Tiret",
-"Talk to the prisoner": "Parler au prisonnier",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "Bed": "Lit",
 "Fridge": "Frigo",
 "Kitchen": "Cuisine",
@@ -2716,7 +2716,7 @@ LX.fr = {
 "Lettuce": "Salade",
 "Tomato": "Tomate",
 "Onion": "Oignon",
-"Mamma Mia Machine": "Machine Mamma Mia",
+
 "Mushroom": "Champignon",
 "Pepper": "Poivron",
 "Basil": "Basilic",
@@ -2741,7 +2741,7 @@ LX.fr = {
 "PIGEON LICENCE": "PERMIS DE PIGEON",
 "PERMIT TO SIT": "PERMIS DE S’ASSEOIR",
 "HAT TAX": "TAXE SUR LES CHAPEAUX",
-"Inbox Zero": "Zéro Mail",
+
 "Reply": "Répondre",
 "The boss": "Le patron",
 "New message": "Nouveau message",
@@ -2759,31 +2759,31 @@ LX.fr = {
 "Wobbly Wheel": "Roue Voilée",
 "High Rise": "Haute Tour",
 "Some Assembly Required": "À Monter Soi-Même",
-"Arrow keys, or tap the arrows": "Flèches, ou touche les flèches",
+
 "Waiting Room": "Salle d’Attente",
 "They got worse": "Ça a empiré",
 "Plaster": "Pansement",
 "Fever pill": "Cachet contre la fièvre",
 "Cast": "Plâtre",
 "Syrup": "Sirop",
-"The Usual Suspects": "Les Suspects Habituels",
-"Wheeler Dealer": "Affaire qui Roule",
+
+
 "They walked away": "Partis sans acheter",
 "Two Double Doodles": "Deux Doubles Gribouillis",
-"A family pizza": "Une pizza familiale",
+
 "A bag of shopping": "Un sac de courses",
 "Two energy drinks": "Deux boissons énergisantes",
-"Ink for your weapons, 20 shots": "De l’encre pour tes armes, 20 coups",
-"A hard hat: +40 armour": "Un casque : +40 armure",
-"A private session: +1 strength": "Séance privée : +1 force",
+
+
+
 "A small bonus from the vault: €600": "Une petite prime du coffre : 600 €",
 "A VIP table: +3 respect": "Table VIP : +3 respect",
 "Full check-up, wherever you are": "Bilan complet, où que tu sois",
-"The company jet of money: €900": "Le jet d’argent de la boîte : 900 €",
-"Lose your record: no more stars": "Casier perdu : plus d’étoiles",
-"Every car repaired and full": "Toutes les voitures réparées, plein fait",
-"Free delivery of energy: +40": "Énergie livrée : +40",
-"Legs of steel: full energy": "Jambes d’acier : énergie au max",
+
+
+
+
+
 "A favour at city hall: +4 respect": "Un service à la mairie : +4 respect",
 "Boss cards": "Cartes de patron",
 "Reach {0}": "Atteins {0}",
@@ -2834,7 +2834,7 @@ LX.fr = {
 "Bucket hat": "Bob",
 "Straw hat": "Chapeau de paille",
 "Cowboy hat": "Chapeau de cow-boy",
-"Flower crown": "Couronne de fleurs",
+
 "Propeller cap": "Casquette à hélice",
 "Party hat": "Chapeau de fête",
 "Santa hat": "Bonnet de Père Noël",
@@ -2956,14 +2956,14 @@ LX.fr = {
 "Do a dance with me": "Danse avec moi",
 "Maximus Blot": "Maximus Tache",
 "Finch, courier": "Finch, coursier",
-"Follow Blot from a distance": "Suis Tache de loin",
-"Beat the Erasers ({0}/4)": "Bats les Gommes ({0}/4)",
-"A blank one": "Une vierge",
-"BURST! Press the ink button": "EXPLOSION ! Appuie sur le bouton d’encre",
-"BURST! Press X": "EXPLOSION ! Appuie sur X",
+
+
+
+
+
 "Wave {0} of 3": "Vague {0} sur 3",
-"Hold the plaza": "Tiens la place",
-"Run! The page is being rubbed out": "Cours ! On efface la page",
+
+
 "It Rained People": "Il a Plu des Gens",
 "The Second Plate": "La Deuxième Assiette",
 "Take his envelope money (€250)": "Prendre son enveloppe (250 €)",
@@ -2976,7 +2976,7 @@ LX.fr = {
 
 
 
-"The White Night": "La Nuit Blanche",
+
 
 "New chapter": "Nouveau chapitre",
 "Reward: {0}": "Récompense : {0}",
@@ -3008,7 +3008,7 @@ LX.fr = {
 "Harvest: {0}": "Récolter : {0}",
 "{0}: {1} days to go": "{0} : encore {1} jours",
 "Water: {0}": "Arroser : {0}",
-"Ready tomorrow": "Prêt demain",
+
 "{0} days": "{0} jours",
 "Plant {0}": "Planter {0}",
 "Eraser Bunny": "Lapin Gomme",
@@ -3032,44 +3032,44 @@ LX.fr = {
 "Lake": "Lac",
 "Photograph: ": "Photographier : ",
 "Wave {0}": "Vague {0}",
-"{0} Smudges": "{0} Bavures",
-"+ wood": "+ bois",
+
+
 "Fire · wave {0}{1}": "Feu · vague {0}{1}",
 "Get ready": "Prépare-toi",
-"The fire went out": "Le feu s’est éteint",
+
 "{0} waves · {1}": "{0} vagues · {1}",
 "Throw wood on the fire": "Jeter du bois dans le feu",
 "Defend the fire tonight": "Défendre le feu cette nuit",
 "Paper Glider": "Planeur en Papier",
-"TOO MANY CREASES": "TROP DE PLIS",
-"SOFT LANDING": "ATTERRISSAGE EN DOUCEUR",
-"HOLD TO CLIMB, LET GO TO DIVE": "MAINTIENS POUR MONTER, LÂCHE POUR PLONGER",
+
+
+
 "Fly the paper glider": "Voler en planeur",
 "Giant Plush Pingo": "Pingo Géant en Peluche",
 "Duck, Enormous": "Canard, Énorme",
 "Bear With Opinions": "Ours à Opinions",
 "Plush Palace": "Palais des Peluches",
 "You have {0} tickets": "Tu as {0} tickets",
-"Mystery capsule": "Capsule mystère",
+
 "Plush Palace: swap tickets": "Palais des Peluches : échanger",
-"Sell my harvest ({0})": "Vendre ma récolte ({0})",
-"Sell my harvest": "Vendre ma récolte",
+
+
 "Ranger Fern": "Garde Fougère",
-"Open the album": "Ouvrir l’album",
-"Take the camera": "Prendre l’appareil photo",
+
+
 "Defend the fire": "Défendre le feu",
-"Fly the glider": "Piloter le planeur",
-"Trail mix": "Mélange de randonnée",
-"Campfire coffee": "Café du feu de camp",
-"Forest honey": "Miel de forêt",
-"Moss boots": "Bottes de mousse",
+
+
+
+
+
 "Long lens": "Téléobjectif",
-"Bird whistle": "Appeau",
-"See what is for sale": "Voir ce qui est à vendre",
-"Two jars of honey and a coffee": "Deux pots de miel et un café",
-"LOOKOUT TOWER": "TOUR DE GUET",
-"Fires only. Not campers or bears": "Feux seulement. Ni campeurs ni ours",
-"Smoke Signals": "Signaux de Fumée",
+
+
+
+
+
+
 
 
 
@@ -3093,11 +3093,11 @@ LX.fr = {
 "Plush": "Peluche",
 "For the house": "Pour la maison",
 "Snacks and luck": "En-cas et chance",
-"The Human Cannon": "Le Canon Humain",
-"Surprise me": "Surprends-moi",
+
+
 "The Pencil Line": "Le Trait de Crayon",
-"THE NET HOLDS": "LE FILET TIENT",
-"LEAN AGAINST THE FALL": "PENCHE-TOI CONTRE LA CHUTE",
+
+
 "TONIGHT": "CE SOIR",
 
 
@@ -3107,69 +3107,69 @@ LX.fr = {
 
 
 
-"Watch the show (€15)": "Voir le spectacle (15 €)",
-"Volunteer for the show": "Te porter volontaire",
-"The cannon, please": "Le canon, s’il te plaît",
-"The tent roars": "Le chapiteau rugit",
-"Well. They laughed": "Bon. Ils ont ri",
-"−10 health": "−10 vie",
-"Lift the strongman (strength)": "Soulever l’hercule (force)",
-"Tell a joke (charisma)": "Raconter une blague (charme)",
-"Honk the nose": "Pouêt sur le nez",
-"Train with him (15 energy)": "T’entraîner avec lui (15 énergie)",
-"Time: {0} s{1}": "Temps : {0} s{1}",
-"The golden Baron": "Le Baron doré",
+
+
+
+
+
+
+
+
+
+
+
+
 "Touch the statue": "Toucher la statue",
 "Open the box under the statue": "Ouvrir la boîte sous la statue",
-"Sewers · {0}": "Égouts · {0}",
-"THE FLOOR IS SKY": "LE SOL EST UN CIEL",
-"TURN LEFT AT THE SMELL": "À GAUCHE À L’ODEUR",
-"MIND THE GATOR": "ATTENTION AU CROCO",
-"UNDER-MARKET": "SOUS-MARCHÉ",
-"Climb the ladder": "Monter à l’échelle",
-"Take the raft (sewer map)": "Prendre le radeau (carte)",
-"Guarded: {0} left": "Gardé : reste {0}",
-"Open the chest": "Ouvrir le coffre",
-"New chamber: under {0}": "Nouvelle salle : sous {0}",
-"The whole underneath": "Tout le dessous",
-"+12 bullets": "+12 balles",
-"Found below": "Trouvé en bas",
-"Sewer map": "Carte des égouts",
-"Not visited": "Pas visité",
-"Cleared today": "Nettoyée aujourd’hui",
-"Gang and a chest": "Un gang et un coffre",
-"Smudges and a chest": "Des Bavures et un coffre",
-"Someone is there": "Il y a quelqu’un",
 
-"Under-Market": "Sous-Marché",
-"The erased room": "La salle effacée",
+
+
+
+
+
+
+
+"Open the chest": "Ouvrir le coffre",
+
+
+
+
+
+
+
+
+
+
+
+
+
 "Mister Drip": "Monsieur Goutte",
-"Moth": "Mite",
+
 "Doctor Mould": "Docteur Moisi",
-"Mister Drip: weapons and bullets": "Monsieur Goutte : armes et balles",
-"Doctor Mould: cures and soup": "Docteur Moisi : soins et soupe",
-"Patch me up ({0})": "Soigne-moi ({0})",
-"Mushroom soup ({0})": "Soupe aux champignons ({0})",
-"Pet Gerald": "Caresser Gerald",
-"Talk to Gerald, the gator": "Parler à Gerald, le croco",
-"Feed him: {0}": "Le nourrir : {0}",
-"Pet him": "Le caresser",
-"Someone, once": "Quelqu’un, autrefois",
-"Look at the outline": "Regarder le contour",
-"Rubbed out": "Effacé",
-"Talk to the pale one": "Parler à la forme pâle",
-"Draw them a new line (10 energy)": "Lui dessiner un trait neuf (10 énergie)",
-"Show the way to the ladder": "Montrer le chemin de l’échelle",
-"Sell the official tour ({0})": "Vendre la visite officielle ({0})",
-"The Rat King": "Le Roi des Rats",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "Offer {0}": "Offrir {0}",
-"Echo, the cellist": "Écho, au violoncelle",
-"Listen and tip ({0})": "Écouter et laisser un pourboire ({0})",
-"A plumber with a problem": "Un plombier avec un souci",
-"Force the valve (strength)": "Forcer la vanne (force)",
-"Read the manual (intelligence)": "Lire le manuel (intelligence)",
-"Three Cups": "Trois Gobelets",
-"Cup {0} ({1})": "Gobelet {0} ({1})",
+
+
+
+
+
+
+
 "Go down the manhole": "Descendre par la bouche d’égout",
 "Sewers": "Égouts",
 "Tunnels to every island": "Des tunnels vers chaque île",
@@ -3249,19 +3249,19 @@ LX.fr = {
 "Every line where it was": "Chaque trait à sa place",
 "+{0} life": "+{0} vie",
 "+15 ammo": "+15 balles",
-"Forty Years, One Friday": "Quarante Ans, un Vendredi",
-"The Page Below": "La Page d’en Dessous",
+
+
 "Draft One": "Premier Brouillon",
-"The Old Man on the Bench": "Le Vieil Homme du Banc",
-"The First Line": "La Première Ligne",
-"It Is Always Thursday": "C’est Toujours Jeudi",
+
+
+
 "THURSDAY": "JEUDI",
 "again": "encore",
 
 
-"Little Crumb": "Petite Miette",
-"It is waiting for you": "Elle t’attend",
-"Follow the crumbs": "Suis les miettes",
+
+
+
 "FRI": "VEN",
 
 "Assistant no. 14": "Assistant nº 14",
@@ -3271,14 +3271,14 @@ LX.fr = {
 " charisma": " charme",
 "Ink Burst ready": "Explosion d’Encre prête",
 "Experiment": "Expérience",
-"The umbrella": "Le parapluie",
+
 "The plate": "L’assiette",
-"The red coat": "Le manteau rouge",
-"The laboratory bell": "La cloche du labo",
+
+
 "A Friday, forty years ago": "Un vendredi, il y a quarante ans",
-"Touch: {0}": "Toucher : {0}",
-"Clear the scribbles": "Nettoie les gribouillis",
-"Memories in order ({0}/4)": "Souvenirs dans l’ordre ({0}/4)",
+
+
+
 "The Margins": "Les Marges",
 "The Unfinished Street": "La Rue Inachevée",
 "Go deeper": "Aller plus loin",
@@ -3287,19 +3287,19 @@ LX.fr = {
 "our street": "notre rue",
 "Tap the ink bottle": "Touche la bouteille d’encre",
 "Listen again": "Réécouter",
-"You, but earlier": "Toi, mais avant",
+
 "Unfinished things ({0}/3)": "Choses inachevées ({0}/3)",
 "Nobody coloured them in": "Personne ne les a coloriés",
 "They only want an ending": "Ils veulent juste une fin",
 "The Margins · {0}/3 · {1} left": "Les Marges · {0}/3 · reste {1}",
 "Play it back ({0}/{1})": "Rejoue-le ({0}/{1})",
 "Try again": "Réessayer",
-"{0} remembers you! ({1})": "{0} se souvient de toi ! ({1})",
+
 "I think I left the": "Je crois que j’ai laissé la",
 "Is it Thurs": "C’est jeud",
 "Climb down (part {0} of 3)": "Descendre (partie {0} sur 3)",
 "Climb down the hole": "Descendre dans le trou",
-"Come to the plaza. ({0})": "Viens sur la place. ({0})",
+
 "THU": "JEU",
 
 
@@ -3312,17 +3312,17 @@ LX.fr = {
 
 
 
-"a story about a line": "l’histoire d’une ligne",
-"The one who fell": "La personne tombée",
-"The first line": "La première ligne",
-"The ninth person": "La neuvième personne",
-"The hand": "La main",
-"The mustard": "La moutarde",
-"The entire skate park": "Tout le skatepark",
-"An eraser, polite": "Une gomme, polie",
-"Forgiven": "Pardonné",
 
-"Days lived here": "Jours vécus ici",
+
+"The first line": "La première ligne",
+
+"The hand": "La main",
+
+
+
+
+
+
 
 
 "Marathon Kit": "Tenue de Marathon",
@@ -3367,7 +3367,7 @@ LX.fr = {
 "Dressed to impress": "Tenue d’exception",
 "Earn 7 outfits with powers": "Gagne 7 tenues à pouvoirs",
 "Overflow": "Débordement",
-"+€10,000, once a day": "+10 000 €, une fois par jour",
+
 "Boldface": "Gras",
 "+10 to every stat, once a day": "+10 partout, une fois par jour",
 "Good Egg": "Bonne Pâte",
@@ -3411,111 +3411,111 @@ LX.fr = {
 "Locksmith": "Serrurerie",
 "Clutch": "Embrayage",
 "Driver": "Au volant",
-"Mimi the Mime": "Mimi le Mime",
+
 "Distraction": "Diversion",
 "Caps Lock": "Verr Maj",
-"Hacker": "Piratage",
+
 "Muscle": "Gros bras",
-"Doctor Bubblewrap": "Docteur Bulles",
+
 "Medic": "Soins",
-"The Pawn Shop": "Le Prêteur sur Gages",
-"After closing time": "Après la fermeture",
-"PAWN": "GAGES",
-"The Secret Sauce": "La Sauce Secrète",
-"McStick head office": "Siège de McStick",
-"The Counting Room": "La Salle des Comptes",
-"Under the casino": "Sous le casino",
+
+
+
+
+
+
+
 "THE HOUSE": "LA MAISON",
-"The Original Files": "Les Fichiers Originaux",
-"InkCorp, 40th floor": "Ink Corp, 40e étage",
-"The Big One": "Le Gros Coup",
-"Bold Line Bank, the vault": "Bold Line Bank, la chambre forte",
+
+
+
+
 "Quiet": "Discret",
 "Disguise": "Déguisé",
 "Loud": "Bruyant",
 "Lookout": "Guetteur",
 "Burglar": "Cambrioleur",
-"Cat burglar": "Monte-en-l’air",
+
 "Specialist": "Spécialiste",
-"Mastermind": "Cerveau",
-"Scout the building": "Repérer le bâtiment",
-"A clean van": "Une camionnette propre",
-"Good tools": "De bons outils",
-"The planning table": "La table des plans",
-"Finish the one before": "Finis celui d’avant",
-"Guarded until day {0}": "Gardé jusqu’au jour {0}",
+
+
+
+
+
+
+
 "How": "Comment",
-"Crew {0}/2": "Équipe {0}/2",
-"Preparation": "Préparation",
-"Wait for day {0}": "Attends le jour {0}",
-"Do it tonight": "On le fait ce soir",
-"THE VAN": "LA CAMIONNETTE",
-"Leave with {0}": "Partir avec {0}",
-"Leave with nothing": "Partir sans rien",
-"ALARM! Police in {0} s · {1}": "ALARME ! Police dans {0} s · {1}",
-"POLICE OUTSIDE! Run! · {0}": "POLICE DEHORS ! Cours ! · {0}",
-"In the bag: {0}{1}": "Dans le sac : {0}{1}",
-"Captain Staple": "Capitaine Agrafe",
-"A quick exit": "Une sortie rapide",
-"In the bag: {0}": "Dans le sac : {0}",
-"Ghost: +25%": "Fantôme : +25 %",
-"Crew and boss: −{0}%": "Équipe et patron : −{0} %",
-"Yours: {0}": "Pour toi : {0}",
-"Police: {0}": "Police : {0}",
-"New rank: {0}": "Nouveau rang : {0}",
-"The crew pulled you out": "L’équipe t’a sorti de là",
-"PINS": "GOUPILLES",
-"NOISE": "BRUIT",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "Miss Set-Square": "Mademoiselle Équerre",
-"FRESH FLOWERS": "FLEURS FRAÎCHES",
-"DONE": "FAIT",
-"PLAN B IS PLAN A": "LE PLAN B, C’EST LE PLAN A",
-"Look at the plans": "Regarder les plans",
-"Show me the plans": "Montre-moi les plans",
-"Tiptoe Blues": "Blues sur la Pointe des Pieds",
+
+
+
+
+
+
 "Clean gloves": "Gants propres",
-"Pull off 3 heists": "Réussis 3 casses",
-"Nobody was here": "Personne n’est passé",
-"Finish a heist without being seen": "Finis un casse sans être vu",
-"Rob the Bold Line Bank": "Braque la Banque Trait Fort",
+
+
+
+
 "King Serif": "Roi Serif",
 "Old Oar": "Vieux Rame",
 "The Royal Nib": "La Plume Royale",
 "The Torn Isle": "L’Île Déchirée",
 "BOAT": "BATEAU",
-"Sail back": "Rentrer en bateau",
-"Enter the castle": "Entrer dans le château",
-"Knights at the gate: {0}": "Chevaliers à la porte : {0}",
-"The gate is open": "La porte est ouverte",
-"Serif Castle: the great hall": "Château Serif : la grande salle",
-"GATE": "PORTE",
-"Back outside": "Ressortir",
-"Open the throne room": "Ouvrir la salle du trône",
-"The door needs the royal seal": "La porte demande le sceau royal",
-"Go to the throne room": "Va à la salle du trône",
-"Find the royal seal · {0} knights": "Trouve le sceau royal · {0} chevaliers",
-"+60 armour": "+60 armure",
-"The throne room": "La salle du trône",
-"His knights protect him": "Ses chevaliers le protègent",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "KNEEL": "À GENOUX",
-"Take the crown": "Prendre la couronne",
-"Take him to the plaza": "L’emmener sur la place",
-"The Torn Isle is yours": "L’Île Déchirée est à toi",
-"The Crown": "La Couronne",
-"+€700 of tribute every day": "+700 € de tribut par jour",
-"+15 respect, +{0} charisma": "+15 respect, +{0} charme",
-"+{0} strength, −8 respect": "+{0} force, −8 respect",
-"Take me to my castle": "Emmène-moi à mon château",
-"Back to the throne room": "Retour à la salle du trône",
-"Take me to the Torn Isle": "Emmène-moi à l’Île Déchirée",
+
+
+
+
+
+
+
+
+
+
 "Boat to your castle": "Bateau vers ton château",
 "Boat to the Torn Isle": "Bateau vers l’Île Déchirée",
 "To my castle": "À mon château",
 "To the Torn Isle": "À l’Île Déchirée",
-"The Royal Accountant": "Le Comptable Royal",
+
 "Long live the you": "Vive toi",
-"Defeat King Serif on the Torn Isle": "Bats le Roi Serif sur l’Île Déchirée",
-"A castle and a rude king": "Un château et un roi malpoli",
+
+
 "Clear the floor": "Nettoie l’étage",
 "Cut the three fuse boxes": "Coupe les trois boîtiers",
 "Find the key": "Trouve la clé",
@@ -3530,94 +3530,94 @@ LX.fr = {
 "Cut the wires": "Couper les fils",
 "Untie them": "Détacher",
 "Hostage": "Otage",
-"The Golden Plunger": "La Ventouse en Or",
-"Someone’s wedding ring": "L’alliance de quelqu’un",
-"A glass eye": "Un œil de verre",
-"A trumpet full of mud": "Une trompette pleine de boue",
+
+
+
+
 "The plumber": "Le plombier",
-"Go down to the bottom": "Descendre au fond",
-"Not without a mask": "Pas sans masque",
+
+
 "WHAT YOU FLUSH IS WHAT YOU MEET": "CE QUE TU JETTES T’ATTEND",
-"The Overflow": "Le Trop-Plein",
-"Dive into the drain": "Plonger dans l’égout",
-"Close the valves ({0}/3)": "Ferme les vannes ({0}/3)",
-"Close the valve": "Fermer la vanne",
-"Jump into the drain": "Sauter dans l’égout",
-"The Lost and Never Found": "Perdu et Jamais Retrouvé",
-"Follow the bubbles": "Suivre les bulles",
-"Dig up what people lost ({0}/3)": "Déterre les objets perdus ({0}/3)",
+
+
+
+
+
+
+
+
 "Dig": "Creuser",
-"Go down to the thing": "Descendre jusqu’à la chose",
-"The Bottom": "Le Fond",
-"Everything you ever flushed": "Tout ce que tu as jeté aux toilettes",
-"HHHAIR… MORE HHHAIR": "CHEVEUUUX… PLUS DE CHEVEUUUX",
-"FLUUUSH": "FLOUUUCH",
-"Unblocked": "Débouché",
+
+
+
+
+
+
 "The Clog": "Le Bouchon",
 "The hatch to the bottom": "La trappe du fond",
 "Talk to the plumber": "Parler au plombier",
 "Royal Flush": "Chasse Royale",
-"Sunset Spritz": "Spritz du Couchant",
-"Room Service Lobster": "Homard du Room Service",
-"Millstone Loaf": "Miche de la Meule",
+
+
+
 "Polite Cactus": "Cactus Poli",
-"Vanilla Orchid": "Orchidée Vanille",
-"Paper Dragonfruit": "Pitaya en Papier",
+
+
 "Room 303": "Chambre 303",
 "The Penthouse": "Le Penthouse",
-"Front desk": "Réception",
+
 "Lift": "Ascenseur",
-"Rooftop pool and bar": "Piscine et bar sur le toit",
-"Rooms": "Chambres",
-"Lobby": "Hall",
-"Day pass": "Pass à la journée",
+
+
+
+
 "Pay {0}": "Payer {0}",
 "Room 207": "Chambre 207",
 "Room 312": "Chambre 312",
 "Room 101": "Chambre 101",
-"The conference room": "La salle de conférence",
+
 "Room 500": "Chambre 500",
 "Room 118": "Chambre 118",
 "The chef": "Le chef",
 "Room 220": "Chambre 220",
 "Room 451": "Chambre 451",
-"Concierge: guest requests": "Conciergerie : demandes des clients",
-"Deliver: {0} (+{1})": "Livrer : {0} (+{1})",
-"You need: {0}": "Il te faut : {0}",
+
+
+
 "On the house": "Offert par la maison",
-"+2 charisma": "+2 charme",
-"Floor not found": "Étage introuvable",
-"ELLIPSIS": "POINTS DE SUSPENSION",
-
-"Semicolon": "Point-Virgule",
 
 
 
-"Room service": "Service d’étage",
-"Steal the small soap": "Voler le petit savon",
-"Jacuzzi with a view (1h)": "Jacuzzi avec vue (1 h)",
-"Take the lobster": "Prendre le homard",
-"The spa": "Le spa",
-"Comma, the masseuse": "Virgule, la masseuse",
-"Hot tub": "Bain chaud",
-"Rooftop pool": "Piscine sur le toit",
-"Asterisk, the barman": "Astérisque, au bar",
-"*snores in five stars*": "*ronfle en cinq étoiles*",
 
-"Sunbathe (1h)": "Bronzer (1 h)",
-"Rooftop bar": "Bar sur le toit",
-"Asterisk": "Astérisque",
-"Floor 4: not found": "Étage 4 : introuvable",
-"window (todo)": "fenêtre (à faire)",
-"Talk to… it": "Parler à… ça",
-"Take whatever is in its hand": "Prendre ce qu’il tient",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "Do not disturb": "Ne pas déranger",
 "Nibbles": "Grignote",
-"Nibbles grew up": "Grignote a grandi",
-"2 dragonfruits": "2 pitayas",
-"+3 charisma": "+3 charme",
-"CHOMP. It spits out {0}. ({1}/7)": "CROC. Elle recrache {0}. ({1}/7)",
-"You have no food": "Tu n’as rien à manger",
+
+
+
+
+
 
 
 
@@ -3625,14 +3625,14 @@ LX.fr = {
 "Feed ": "Nourrir ",
 
 "Fern": "Fougère",
-"Deliver ({0}/{1})": "Livrer ({0}/{1})",
-"Buy automatic sprinklers ({0})": "Acheter des arroseurs ({0})",
+
+
 "Feed me": "Nourris-moi",
-"Feed the greenhouse plant 7 times": "Nourris la plante de la serre 7 fois",
-"Grinding": "On moud",
-"+{0} bags of flour": "+{0} sacs de farine",
+
+
+
 "Old Husk": "Vieux Son",
-"No more wheat today": "Plus de blé aujourd’hui",
+
 "Sell {0} loaves ({1})": "Vendre {0} pains ({1})",
 
 "Grind wheat": "Moudre du blé",
@@ -3646,10 +3646,10 @@ LX.fr = {
 
 
 
-"Daily bread": "Pain quotidien",
-"Bake 20 loaves at the windmill": "Fais 20 pains au moulin",
-"Enter the greenhouse": "Entrer dans la serre",
-"Enter the windmill": "Entrer dans le moulin",
+
+
+
+
 "Cake": "Gâteau",
 "Ice cream": "Glace",
 "Flower shop": "Fleuriste",
@@ -3657,84 +3657,84 @@ LX.fr = {
 "Games & comics": "Jeux et BD",
 "Comic": "BD",
 "Dice": "Dés",
-"Board game": "Jeu de société",
-"Tattoo studio": "Salon de tatouage",
+
+
 "Small line": "Petit trait",
 "Heart": "Cœur",
 "Mum’s name": "Le prénom de maman",
-"Neon sign": "Enseigne au néon",
-"+15% customers": "+15 % de clients",
+
+
 "Fast till": "Caisse rapide",
-"Staff serve 30% more people": "Le personnel sert 30 % de plus",
-"Proper decoration": "Vraie décoration",
-"People accept higher prices": "On accepte des prix plus élevés",
-"Camera and alarm": "Caméra et alarme",
-"No more thieves, inside or outside": "Plus de voleurs, dedans comme dehors",
+
+
+
+
+
 "Bigger storeroom": "Réserve plus grande",
-"Holds twice the stock": "Contient le double",
-"Supplier’s van": "Camionnette du fournisseur",
-"Restocks by itself every morning": "Réassort tout seul chaque matin",
+
+
+
 "Cheap": "Pas cher",
 "Fair": "Correct",
 "Steep": "Cher",
 "Level {0} business": "Commerce niveau {0}",
-"Inkwell Shopkeepers": "Commerçants d’Inkwell",
-"Name of your shop": "Nom de ta boutique",
-"Buy the shop, {0}": "Acheter la boutique, {0}",
+
+
+
 "My shop": "Ma boutique",
-"Open for business": "Ouvert",
+
 "Today": "Aujourd’hui",
-"Shelves": "Rayons",
+
 "Team": "Équipe",
 "Improve": "Améliorer",
-"Till: {0}": "Caisse : {0}",
+
 "Take the money": "Prendre l’argent",
 "Yesterday: {0}{1}": "Hier : {0}{1}",
-"No report yet": "Pas encore de rapport",
-"{0} left because it was sold out": "{0} partis : rupture de stock",
-"{0} gave up on the queue": "{0} ont quitté la file",
-"Everybody wants this today: {0}": "Aujourd’hui, tout le monde veut : {0}",
-"Shop of the week": "Boutique de la semaine",
-"Serve at the counter (1h)": "Servir au comptoir (1 h)",
-"Leaflets ordered": "Prospectus commandés",
-"Leaflets for tomorrow, {0}": "Prospectus pour demain, {0}",
+
+
+
+
+
+
+
+
 "+{0} for {1}": "+{0} pour {1}",
-"Fill everything, {0}": "Tout remplir, {0}",
-"Everything is full": "Tout est plein",
+
+
 "Let go": "Renvoyer",
 "Hire": "Embaucher",
-"Installed": "Installé",
+
 "Buy, {0}": "Acheter, {0}",
-"Change the kind of shop, {0}": "Changer de type de boutique, {0}",
-"Health inspector": "Inspection sanitaire",
+
+
 "Pay the fine ({0})": "Payer l’amende ({0})",
-"Offer cake and charm": "Offrir gâteau et charme",
-"Reputation up": "Réputation en hausse",
-"Reputation down": "Réputation en baisse",
-"Two men in matching jackets": "Deux hommes aux vestes assorties",
+
+
+
+
 "Pay ({0} in cash)": "Payer ({0} en liquide)",
-"Throw them out (strength)": "Les jeter dehors (force)",
-"−35 life": "−35 vie",
-"A child with a coin": "Un enfant avec une pièce",
-"One euro buys a smile": "Un euro pour un sourire",
-"Food blogger, 2M followers": "Blog culinaire, 2 M d’abonnés",
-"Fine. Smile for the camera": "Bon. Souris à la caméra",
-"+60% customers tomorrow": "+60 % de clients demain",
-"We take money here": "Ici on paie avec de l’argent",
-"Mr. Bold, of MegaMart": "M. Gras, de MegaMart",
 
 
-"Laugh in his moustache": "Lui rire à la moustache",
+
+
+
+
+
+
+
+
+
+
 "Your own staff": "Ton propre personnel",
 "Buy the radio ({0})": "Acheter la radio ({0})",
-"Whistle yourselves": "Qu’ils sifflent",
-"Caught! +€25": "Attrapé ! +25 €",
-"Stolen! −€20": "Volé ! −20 €",
-"Closing the counter": "Fermeture du comptoir",
-"{0} served, {1} lost": "{0} servis, {1} perdus",
+
+
+
+
+
 "{0} in the till": "{0} en caisse",
-"{0} in tips": "{0} de pourboires",
-"Best streak ×{0}": "Meilleure série ×{0}",
+
+
 
 
 "TO LET": "À LOUER",
@@ -3743,10 +3743,10 @@ LX.fr = {
 
 
 "SHOP TO LET": "BOUTIQUE À LOUER",
-"Buy your own shop": "Achète ta propre boutique",
-"Household name": "Nom de référence",
-"Take your shop to level 5": "Amène ta boutique au niveau 5",
-"Service with a smile": "Service avec le sourire",
+
+
+
+
 "Exclamation, the announcer": "Exclamation, au micro",
 "Quiz Night": "Soirée Quiz",
 "Paint War": "Guerre de Peinture",
@@ -3844,7 +3844,7 @@ LX.fr = {
 "Card collector": "Collection de cartes",
 "Fill 3 weekly cards": "Remplis 3 cartes de la semaine",
 "OUT": "DEHORS",
-"Alarm! {0} s": "Alarme ! {0} s",
+
 "Give up": "Abandonner",
 "Mrs. Filament": "Mme Filament",
 "The driver of 13": "Le chauffeur du 13",
@@ -3865,99 +3865,99 @@ LX.fr = {
 "Look at the crime scene": "Examiner la scène du crime",
 "Talk to the kid with one glove": "Parle au gamin à un seul gant",
 "Go in": "Entrer",
-"The Vowel Warehouse": "L’Entrepôt des Voyelles",
-"Find the office key": "Trouve la clé du bureau",
-"Bring down the buyer": "Fais tomber l’acheteur",
-"Mr. Bold’s buyer": "L’acheteur de M. Gras",
+
+
+
+
 "Talk to Ypsilon": "Parler à Ypsilon",
-"Lock the kid up": "L’enfermer",
-"Get Mrs. Filament an apprentice": "Trouver un apprenti à Mme Filament",
+
+
 "The Number 13": "Le Numéro 13",
 "Question the passenger": "Interroger le passager",
 "Get on": "Monter",
-"Take the keys": "Prendre les clés",
+
 "The Comma Killer": "Le Tueur de Virgules",
 "Take the statement": "Prendre la déposition",
 "Confront the professor": "Affronter le professeur",
 "Storm the theatre": "Prendre d’assaut le théâtre",
-"The Theatre of No Pauses": "Le Théâtre Sans Pauses",
-"Find the stage key": "Trouve la clé de la scène",
-"Stop the professor": "Arrête le professeur",
+
+
+
 "Take him to the hospital garden": "Emmène-le au jardin de l’hôpital",
 "Sit with him": "T’asseoir avec lui",
 "Exactly Like You": "Exactement Comme Toi",
 "Explain yourself": "T’expliquer",
 "Search the 13th floor of InkCorp": "Fouille le 13e étage d’Ink Corp",
 "Use the badge": "Utiliser le badge",
-"The Copy Room": "La Salle des Copies",
-"Find the toner key": "Trouve la clé du toner",
-"Face your copy": "Affronte ta copie",
+
+
+
 "Your copy": "Ta copie",
 "Talk to yourself": "Te parler à toi-même",
-"Arrest it": "L’arrêter",
-"Give it a name and a colour": "Lui donner un nom et une couleur",
+
+
 "Between Brackets": "Entre Crochets",
 "Meet Dash": "Retrouve Tiret",
 "Sneak in": "Se faufiler",
-"The Chief’s Villa": "La Villa du Chef",
-"Find the study key. Do not be seen": "Trouve la clé du bureau sans être vu",
-"The study is open. Go in": "Le bureau est ouvert. Entre",
-"Confront the Chief": "Affronter le Chef",
-"Read the rights, out loud": "Lire les droits à voix haute",
+
+
+
+
+
 "Back to the station": "Retour au commissariat",
 "Report": "Faire ton rapport",
 "Opening Night": "Soir de Première",
 "Use the stage door": "Passer par l’entrée des artistes",
-"Aria is on stage, alone": "Aria est seule en scène",
-"Walk onto the stage": "Monter sur scène",
-"Finish the job": "Finir le travail",
+
+
+
 "Collect from Ms. Blank": "Se faire payer par Mme Blanc",
 "Report to Ms. Blank": "Faire un rapport à Mme Blanc",
 "Seat 9": "Siège 9",
 "Board the night train at the docks": "Prends le train de nuit aux docks",
 "Jump on the train": "Sauter dans le train",
-"The Night Train": "Le Train de Nuit",
-"Seat 9 is in the last carriage": "Le siège 9 est dans la dernière voiture",
-"Sit next to him": "T’asseoir à côté de lui",
-"Close his ledger for good": "Fermer son registre pour de bon",
-"Take the invoice, let him snore": "Prendre la facture, le laisser ronfler",
+
+
+
+
+
 "Climb the wall": "Escalader le mur",
-"The Widow’s House": "La Maison de la Veuve",
-"Find the kitchen key": "Trouve la clé de la cuisine",
-"Somebody is baking in there": "Quelqu’un fait de la pâtisserie là-dedans",
-"Enter the kitchen": "Entrer dans la cuisine",
-"Do what she asked": "Faire ce qu’elle a demandé",
-"Pay the debt ({0})": "Payer la dette ({0})",
+
+
+
+
+
+
 "The Architect": "L’Architecte",
 "Take the service lift": "Prendre le monte-charge",
-"The Drawing Board": "La Planche à Dessin",
-"Find the key card": "Trouve le badge",
-"Her light is still on": "Sa lumière est encore allumée",
-"Open the office": "Ouvrir le bureau",
-"Close the line": "Fermer la ligne",
+
+
+
+
+
 "The Last Page": "La Dernière Page",
 "Read the address again": "Relire l’adresse",
-"The White House": "La Maison Blanche",
-"She left the door unlocked for you": "Elle t’a laissé la porte ouverte",
-"Open the last door": "Ouvrir la dernière porte",
+
+
+
 "Two hundred and twelve": "Deux cent douze",
-"Tear up the agency, not her": "Détruire l’agence, pas elle",
+
 "Sit at the desk": "T’asseoir au bureau",
 "Letters to Row 14": "Lettres au Rang 14",
 "Give the first letter": "Donner la première lettre",
 "Take the answer to the car dealer": "Porte la réponse au vendeur de voitures",
 "Ask for the popcorn eater": "Demander l’amateur de pop-corn",
 "Hand over the pages": "Remettre les pages",
-"Send them, with an apology": "Les envoyer, avec des excuses",
+
 "The Dog That Waited": "Le Chien qui Attendait",
 "Ask at reception": "Demander à la réception",
 "Offer food to the dog": "Offrir à manger au chien",
 "The Last Picture Show": "La Dernière Séance",
 "Buy the “clock” ({0})": "Acheter l’« horloge » ({0})",
 "Take the table": "Prendre la table",
-"The Scrap Train": "Le Train de Ferraille",
-"Find the wagon key": "Trouve la clé du wagon",
-"The table owner": "Le propriétaire de la table",
+
+
+
 "Dig next to the greenhouse": "Creuse près de la serre",
 "The last show, at the old cinema": "La dernière séance, au vieux cinéma",
 "Turn off the lights": "Éteindre les lumières",
@@ -3966,19 +3966,19 @@ LX.fr = {
 "Return a medal at the gym, unseen": "Rends une médaille à la salle, sans être vu",
 "Leave the medal": "Laisser la médaille",
 "Ask about the last object": "Demander le dernier objet",
-"Keep the spoon": "Garder la cuillère",
+
 "The One Who Was Never Finished": "Le Dessin Jamais Fini",
 "Ask for the file": "Demander le dossier",
 "Take the ink": "Prendre l’encre",
 "Finish the drawing, at the campus": "Finis le dessin, au campus",
 "Pick up the brush": "Prendre le pinceau",
-"A gardener, with dirty hands": "Un jardinier aux mains sales",
-"A dancer, never still": "Une danse, jamais immobile",
-"Give them the brush": "Lui donner le pinceau",
+
+
+
 "The Station That Is Not There": "La Station qui N’Existe Pas",
 "Climb up and turn the antenna": "Monter et tourner l’antenne",
 "Listen": "Écouter",
-"Just let the sea play": "Laisser jouer la mer",
+
 "Officer": "Agent",
 "Detective": "Détective",
 "Inspector": "Inspecteur",
@@ -3995,15 +3995,15 @@ LX.fr = {
 "Somebody selling fake Fridays": "Quelqu’un qui vend de faux vendredis",
 "An illegal busker": "Un musicien de rue illégal",
 "A pickpocket in roller skates": "Un pickpocket en patins",
-"Armed robbery": "Vol à main armée",
-"*wheeze*": "*souffle court*",
+
+
 "Dispatch: {0} · {1} s": "Central : {0} · {1} s",
 "The case board": "Le tableau des affaires",
 "Sealed envelopes": "Enveloppes scellées",
 "{0} points to {1}": "{0} points pour {1}",
 "{0} arrests": "{0} arrestations",
-"Stop patrolling": "Arrêter la patrouille",
-"Go on patrol": "Partir en patrouille",
+
+
 "Sealed": "Scellé",
 "Closed": "Classé",
 "Following": "Suivi",
@@ -4136,31 +4136,31 @@ LX.fr = {
 "Old Ampersand": "Vieux Esperluette",
 "Pool": "Billard",
 "Beaten {0}×": "Battu {0}×",
-"Not beaten yet": "Pas encore battu",
-"Play for {0}": "Jouer pour {0}",
-"Just for fun": "Juste pour rire",
+
+
+
 "Eight Ball": "Bille Huit",
-"YOU WIN": "GAGNÉ",
-"YOU LOSE": "PERDU",
+
+
 "Lost {0}": "Tu as perdu {0}",
-"open table": "table ouverte",
+
 "a red": "une rouge",
-"any colour": "n’importe quelle couleur",
+
 "next:": "suivant :",
 "Darts": "Fléchettes",
-"THE WALL": "LE MUR",
-"TREBLE {0}": "TRIPLE {0}",
-"Tilde, behind the bar": "Tilde, derrière le bar",
-"Sober": "Sobre",
-"Drunk: the floor moves": "Ivre : le sol bouge",
+
+
+
+
+
 "Free": "Gratuit",
-"A bottle to take away (€4)": "Une bouteille à emporter (4 €)",
-"Round paid": "Tournée payée",
-"A round for everybody (€60)": "Une tournée générale (60 €)",
-"TODAY: YES": "AUJOURD’HUI : OUI",
-"Play snooker": "Jouer au snooker",
-"Play darts": "Jouer aux fléchettes",
-"Play something sad": "Jouer un truc triste",
+
+
+
+
+
+
+
 "Hustler": "Requin du billard",
 "Win 10 games of pool or snooker": "Gagne 10 parties de billard ou snooker",
 "The legend sits down": "La légende s’assoit",
@@ -4188,8 +4188,8 @@ LX.fr = {
 
 
 
-"Serif Castle": "Château Serif",
-"Golden Hill Council": "Conseil de la Colline Dorée",
+
+
 "Old trainers": "Vieilles baskets",
 "Try them on": "Les essayer",
 "Pile of books": "Pile de livres",
@@ -4212,47 +4212,47 @@ LX.fr = {
 "Move": "Déplacer",
 "Turn": "Tourner",
 "Store": "Ranger",
-"CASHIER": "CAISSE",
-"ASK NICELY": "DEMANDEZ GENTIMENT",
-"FROZEN DOODLES": "GRIBOUILLIS GLACÉS",
-"SHAKES": "MILK-SHAKES",
+
+
+
+
 "MORE INK": "PLUS D’ENCRE",
 "RANGE": "STAND DE TIR",
 "READ": "LIS",
 
-"LINE 0": "LIGNE 0",
+
 "The Furnace": "La Fournaise",
-"KEEP IT BURNING": "QUE ÇA BRÛLE",
-"Shovel coal (€25)": "Pelleter du charbon (25 €)",
-"The Under-Market": "Le Sous-Marché",
-"The Root Gallery": "La Galerie des Racines",
-"Lick the big mushroom": "Lécher le gros champignon",
-"The Gilded Drain": "L’Égout Doré",
-"ONLY THE FINEST WASTE": "DÉCHETS DE LUXE UNIQUEMENT",
-"Take a champagne bath": "Prendre un bain de champagne",
-"The Forgotten Lab": "Le Labo Oublié",
-"DO NOT TAP THE GLASS": "NE PAS TAPER SUR LA VITRE",
-"Drink a random vial": "Boire une fiole au hasard",
-"Gerald’s Den": "L’Antre de Gerald",
-"GERALD WAS HERE": "GERALD ÉTAIT LÀ",
+
+
+
+
+
+
+
+
+
+
+
+
+
 "Line Zero": "Ligne Zéro",
-"Read the timetable": "Lire les horaires",
-"Smugglers’ Cove": "Crique des Contrebandiers",
-"FINDERS KEEPERS": "QUI TROUVE GARDE",
-"Open a smuggled crate": "Ouvrir une caisse de contrebande",
+
+
+
+
 "The White Room": "La Pièce Blanche",
-"The Lost Toy Room": "La Salle des Jouets Perdus",
-"Ride the broken horse": "Monter le cheval cassé",
-"The Rat Theatre": "Le Théâtre des Rats",
-"TONIGHT: CHEESE, A TRAGEDY": "CE SOIR : FROMAGE, UNE TRAGÉDIE",
-"Watch the show (€6)": "Voir le spectacle (6 €)",
-"The Drowned Temple": "Le Temple Englouti",
-"Read the stone": "Lire la pierre",
-"The stone says": "La pierre dit",
-"Nowhere Central": "Nulle Part Centrale",
-"VISIT": "VISITEZ",
-"FLY": "VOLEZ",
-"New chamber: {0}, under {1}": "Nouvelle salle : {0}, sous {1}",
+
+
+
+
+
+
+
+
+
+
+
+
 "Scribble": "Gribouillis",
 "Sketchy": "Croquis",
 "Sharp": "Affûté",
@@ -4269,7 +4269,7 @@ LX.fr = {
 "Back to the game": "Retour au jeu",
 "Lucky Lines": "Lignes de Chance",
 "LUCKY LINES": "LIGNES DE CHANCE",
-"first two the same ×1.5": "les deux premiers pareils ×1,5",
+
 "Chips {0}": "Jetons {0}",
 "Pull ({0})": "Tirer ({0})",
 "Drink": "Boire",
@@ -4287,8 +4287,8 @@ LX.fr = {
 "Ruler Chrono": "Chrono Règle",
 "Half Moon": "Demi-Lune",
 "The Skeleton": "Le Squelette",
-"With hands": "À aiguilles",
-"Digital": "Numérique",
+
+
 "My watches": "Mes montres",
 "On your screen": "Sur ton écran",
 "Tap to wear": "Touche pour le mettre",
@@ -4318,20 +4318,20 @@ LX.fr = {
 "FRUIT": "FRUITS",
 "TINS": "CONSERVES",
 "OPEN": "OUVERT",
-"EMPLOYEE OF THE MONTH": "EMPLOYÉ DU MOIS",
-"(also last month)": "(du mois dernier aussi)",
-"STAY WET": "RESTE MOUILLÉ",
-"(the ink. obviously.)": "(l’encre. évidemment.)",
-"painting (gone)": "tableau (disparu)",
-"Fingerprints": "Empreintes",
+
+
+
+
+
+
 "Witnesses": "Témoins",
-"That one photo": "Cette photo-là",
-"DAYS WITHOUT ACCIDENT": "JOURS SANS ACCIDENT",
-"PLEASE DO NOT TOUCH THE MONEY": "MERCI DE NE PAS TOUCHER L’ARGENT",
+
+
+
 "CUT HERE": "COUPER ICI",
-"100% REAL MONEY*": "100 % VRAI ARGENT*",
-"*not": "*non",
-"EVIDENCE": "PREUVES",
+
+
+
 "GLASS & REGRETS": "VERRE ET REGRETS",
 "POST": "POSTE",
 "TELEPHONE": "TÉLÉPHONE",
@@ -4406,8 +4406,8 @@ LX.fr = {
 "Help her sign her own name": "L’aider à signer son propre nom",
 "Tell him about a mistake of yours": "Lui raconter une de tes erreurs",
 "Say the crown suits him anyway": "Lui dire que la couronne lui va",
-"Table for six": "Table pour six",
-"Peace on every corner": "La paix à chaque coin",
+
+
 "Table for Six": "Table pour Six",
 "Hear them out": "Les écouter",
 "Sit together for a while": "S’asseoir un moment",
@@ -4472,24 +4472,24 @@ LX.fr = {
 
 
 
-"NO RUNNING. NO DIVING. NO BLEEDING.": "INTERDIT DE COURIR, DE PLONGER, DE SAIGNER.",
 
 
-"Blot Bay has a chest on its little island. Nobody can swim that far. Can you?": "À la Baie de la Tache, il y a un coffre sur le petit îlot. Personne ne nage aussi loin. Et toi ?",
-"Taxes in: +{0}. People who like you pay more.": "Impôts perçus : +{0}. Ceux qui t’aiment paient plus.",
-"The coffers are empty until tomorrow.": "Les coffres sont vides jusqu’à demain.",
-"You watched it together. Someone cried. Not you, obviously.": "Vous l’avez vu ensemble. Quelqu’un a pleuré. Pas toi, évidemment.",
-"“The Line That Wouldn’t End”, part 9": "« La ligne sans fin », partie 9",
-"A bouquet in your bag. Somebody will like it.": "Un bouquet dans ton sac. Il plaira à quelqu’un.",
+
+
+
+
+
+
+
 "They will talk about you all week.": "On parlera de toi toute la semaine.",
 "“And then the eraser said…”": "« Et là, la gomme a dit… »",
 "You are too pale already.": "Tu es déjà bien trop pâle.",
-"The Dealer": "Le Croupier",
+
 "Dona Colher": "Mme Cuillère",
 "Beige, but filling. +28 energy.": "Beige, mais ça cale. +28 d’énergie.",
 
 
-"Ice cream, coconut, or life advice. Only two of those are good.": "Glace, coco ou conseils de vie. Seuls deux sont bons.",
+
 "Everyone likes it. Yes, everyone.": "Il plaît à tout le monde. Oui, tout le monde.",
 "A cup that grew on a tree.": "Une tasse qui a poussé sur un arbre.",
 "One diamond, drawn with a very sharp pencil.": "Un diamant, dessiné au crayon très bien taillé.",
@@ -4498,39 +4498,39 @@ LX.fr = {
 "It never hits back. Enjoy that while it lasts.": "Il ne rend jamais les coups. Profites-en.",
 "Running from nothing, towards a wall.": "Courir sans rien fuir, vers un mur.",
 "Four sessions today. Your muscles have left a formal complaint. Come back tomorrow.": "Quatre séances aujourd’hui. Tes muscles ont déposé plainte. Reviens demain.",
-"Day pass: €8.": "Pass journée : 8 €.",
-"{0} Hit the amber zone. Session {1} of 4 today, −{2} energy.": "{0} Vise la zone ambrée. Séance {1} sur 4 aujourd’hui, −{2} d’énergie.",
-"Perfect set!": "Série parfaite !",
-"That will hurt tomorrow. That is how you know.": "Demain ça fera mal. C’est bon signe.",
-"The weights stayed where they were. They send their regards.": "Les poids n’ont pas bougé. Ils te saluent.",
-"I need a volunteer. The last one is fine! Mostly fine. Transparent, but fine. Pick a flask.": "Il me faut un cobaye. Le dernier va bien ! Presque bien. Transparent, mais bien. Choisis une fiole.",
-"You can taste numbers now. Seven is minty.": "Tu sens le goût des chiffres. Le sept est mentholé.",
-"Your arms fizz pleasantly.": "Tes bras pétillent agréablement.",
-"Nothing happens. Then everything does. Then nothing.": "Il ne se passe rien. Puis tout. Puis rien.",
-"You turn a slightly different colour. It suits you.": "Tu changes légèrement de couleur. Ça te va bien.",
-"Your liver has asked for a day off.": "Ton foie demande un jour de congé.",
+
+
+
+
+
+
+
+
+
+
+
 "A hand. A very big one. There was a sketchbook too, but it got lost. The librarian before me went to look for it.": "Une main. Une très grande. Il y avait aussi un carnet, mais il s’est perdu. Quelqu’un est parti le chercher, avant moi.",
 "One person, no ruler. The name was scratched out of every plan. Somebody in this city still sleeps under their own work.": "Une seule personne, sans règle. Son nom a été rayé de tous les plans. Quelqu’un dans cette ville dort encore sous son propre ouvrage.",
 "A chest on an islet. The old maps mark it with a splat and the words “not yet”.": "Un coffre sur un îlot. Les vieilles cartes le marquent d’une tache et des mots « pas encore ».",
 "One. It writes itself. Today it says somebody with a very round head is asking about rare books.": "Un seul. Il s’écrit tout seul. Aujourd’hui il dit que quelqu’un à la tête très ronde demande des livres rares.",
 "Whisper, please. The dictionaries are asleep. What would you like to know?": "Chuchote, s’il te plaît. Les dictionnaires dorment. Que veux-tu savoir ?",
-"The desk again. The lamp is on. On the chair there is a coat, and in the pocket, a note: “Back in five minutes. Keep drawing.”": "Encore le bureau. La lampe est allumée. Sur la chaise, un manteau, et dans la poche, un mot : « De retour dans cinq minutes. Continue à dessiner. »",
-"A very large coffee cup, orbiting slowly.": "Une très grande tasse de café, en orbite lente.",
-"Past the clouds, an edge of white. Paper. It goes on much further than you hoped.": "Derrière les nuages, un bord blanc. Du papier. Ça va bien plus loin que tu ne l’espérais.",
-"For a second, something blinks back. It has very long eyelashes.": "Une seconde, quelque chose cligne en retour. Avec de très longs cils.",
-"Another island, far off, unfinished. Someone only did the outline.": "Une autre île, au loin, inachevée. Quelqu’un n’a fait que le contour.",
-"One card each. The higher one wins. No skill, no mercy.": "Une carte chacun. La plus haute gagne. Ni talent, ni pitié.",
-"You win. The pot is {0}. Take it, or let it ride?": "Tu gagnes. Le pot est de {0}. Tu prends, ou tu laisses courir ?",
-"The Dealer does not smile. The Dealer is a drawing. But still.": "Le Croupier ne sourit pas. Le Croupier est un dessin. Mais quand même.",
-"Too tired to box. Eat or sleep first.": "Trop de fatigue pour boxer. Mange ou dors d’abord.",
-"Three fights a day. Doctor’s orders.": "Trois combats par jour. Ordre du médecin.",
-"Fists only. Hit with click or Space, roll away with R when they wind up.": "Aux poings seulement. Frappe avec clic ou Espace, roule avec R quand ils arment leur coup.",
-"Dodged!": "Esquivé !",
+
+
+
+
+
+
+
+
+
+
+
+
 "You win!": "Gagné !",
-"{0} shakes your hand. Slowly.": "{0} te serre la main. Lentement.",
-"No harm done: gloves, a bucket and a bit of pride. Losing teaches too.": "Rien de grave : des gants, un seau et un peu de fierté. Perdre apprend aussi.",
-"The belt is yours. Anyone still wants a go? Everyone still wants a go.": "La ceinture est à toi. Quelqu’un veut encore essayer ? Tout le monde veut encore.",
-"Fists only, nobody gets hurt for real. Beat all five and the belt is yours. Every fight builds strength and eats energy: three a day at most.": "Aux poings, personne n’est vraiment blessé. Bats les cinq et la ceinture est à toi. Chaque combat donne de la force et coûte de l’énergie : trois par jour au plus.",
+
+
+
+
 "Nothing here yet. Thread & Ink, in the Centre, sells everything.": "Rien ici pour l’instant. Fil & Encre, au Centre, vend de tout.",
 "Pay once and it is yours. Change its colour whenever you like, here or in your wardrobe.": "Tu paies une fois et c’est à toi. Change la couleur quand tu veux, ici ou dans ta garde-robe.",
 "Without a watch you have only opinions about time. Wear one of these and the hour stays on your screen.": "Sans montre, tu n’as que des avis sur l’heure. Portes-en une et l’heure reste à l’écran.",
@@ -4593,11 +4593,11 @@ LX.fr = {
 "Bring your car to Motor Mile first. The Garage app can do it.": "Amène d’abord ta voiture à Motor Mile. L’appli Garage peut le faire.",
 "Get in your car! Follow the amber rings.": "Monte en voiture ! Suis les anneaux ambrés.",
 "Go! Follow the amber rings.": "Go ! Suis les anneaux ambrés.",
-"The crack is closed. The bronze is warm, as if someone were drawing on the other side.": "La fissure est fermée. Le bronze est tiède, comme si quelqu’un dessinait de l’autre côté.",
-"The crack only shows after dark. Come back after 20:00.": "La fissure n’apparaît que la nuit. Reviens après 20 h.",
-"There is a hairline crack in the sky right above it. Corners found: {0} of 4.": "Il y a une fine fissure dans le ciel, juste au-dessus. Coins trouvés : {0} sur 4.",
 
-"The page folds.": "La page se plie.",
+
+
+
+
 
 
 
@@ -4628,16 +4628,16 @@ LX.fr = {
 "Terrible since McStick opened. They have a clown. I have a stool.": "Terrible depuis l’ouverture de McStick. Ils ont un clown. J’ai un tabouret.",
 "Did you see me fall?": "Tu m’as vu tomber ?",
 "See? You cleared my umbrella by this much. I sold nine hot dogs to the crowd. Fall again whenever you like.": "Si je t’ai vu ? Tu as frôlé mon parasol de ça. J’ai vendu neuf hot-dogs à la foule. Retombe quand tu veux.",
-"Shh. The fish are thinking.": "Chut. Les poissons réfléchissent.",
-"Caught anything?": "Ça mord ?",
-"Twenty years. Two boots, one crown and a letter addressed to “whoever is under us”. No fish.": "Vingt ans. Deux bottes, une couronne et une lettre adressée « à qui se trouve sous nous ». Aucun poisson.",
-"Where does the waterfall go?": "Où va la cascade ?",
-"Down. I tied a bell to a fish once. It rang for nine days.": "En bas. J’ai attaché une clochette à un poisson, une fois. Elle a sonné neuf jours.",
-"Do mind the lawn, darling. Each blade was drawn separately.": "Attention à la pelouse, mon chou. Chaque brin a été dessiné séparément.",
-"How did you get rich?": "Comment es-tu devenue riche ?",
-"I bought the straight lines before anyone needed them. Now they all pay me rent.": "J’ai acheté les lignes droites avant que quiconque en ait besoin. Maintenant, tous me paient un loyer.",
-"Who used to live in the hotel?": "Qui vivait dans l’hôtel, avant ?",
-"The Baron, when it was his palace. Then his ink ran out and somebody added a pool. Vulgar.": "Le Baron, quand c’était son palais. Puis il a manqué d’encre et quelqu’un a ajouté une piscine. Vulgaire.",
+
+
+
+
+
+
+
+
+
+
 "It is loud in there. Mind the Blots, they get touchy at night.": "C’est bruyant là-dedans. Attention aux Taches, elles sont susceptibles la nuit.",
 "Doors at eight. The night starts when the sky says so.": "Ouverture à vingt heures. La nuit commence quand le ciel le dit.",
 "Can I work here?": "Je peux travailler ici ?",
@@ -4646,23 +4646,23 @@ LX.fr = {
 "What are you studying?": "Tu étudies quoi ?",
 "Everything. If I finish, I have to pay back the loan. So I will not finish.": "Tout. Si je finis, je dois rembourser le prêt. Donc je ne finirai pas.",
 "She flies, technically. I tied the rope too well.": "Techniquement, il vole. J’ai trop bien noué la corde.",
-"Where would you fly?": "Où volerais-tu ?",
-"Up. There is a hand up there, you know. I saw a thumbnail once, big as the casino.": "Vers le haut. Il y a une main là-haut, tu sais. J’ai vu un ongle, une fois, grand comme le casino.",
-"The court belongs to the Scratches. By day they growl, by night they bite. I stay on this side of the road.": "Le terrain est aux Griffures. Le jour elles grognent, la nuit elles mordent. Je reste de ce côté de la rue.",
-"What if I hit someone?": "Et si je frappe quelqu’un ?",
-"Gangs? I had something in my eye. Civilians? One star per bad idea, and three means they shoot. Lose us for a while or pay the fine at the station.": "Les gangs ? J’avais quelque chose dans l’œil. Les civils ? Une étoile par mauvaise idée, et à trois, on tire. Sème-nous un moment ou paie l’amende au poste.",
-"Yo! Falling from the sky without a board? Rookie.": "Yo ! Tomber du ciel sans planche ? Débutant, va.",
+
+
+
+
+
+
 "Any tips?": "Un conseil ?",
-"V to hop on, Space to pop. Near a ramp, a ledge or a bench it turns into a real trick, and people find that charming.": "V pour monter, Espace pour sauter. Près d’une rampe, d’un muret ou d’un banc, ça devient une vraie figure, et les gens trouvent ça charmant.",
-"Mind the oil. It is ink. Everything here is ink.": "Attention à l’huile. C’est de l’encre. Tout est de l’encre, ici.",
-"Which car should I buy?": "Quelle voiture acheter ?",
-"The 500 if you are broke. The pickup if you hate roads. The Vector if you hate money.": "La 500 si tu es à sec. Le pick-up si tu détestes les routes. La Vector si tu détestes l’argent.",
-"How do I drift?": "Comment on dérape ?",
-"Turn too hard, too fast, and act like you meant it.": "Tourne trop fort, trop vite, et fais comme si c’était voulu.",
-"You have some nerve. Walk in and pay, or start running.": "Tu as du cran. Entre et paie, ou mets-toi à courir.",
-"This city is drawn in pencil. My job is to keep it inside the lines.": "Cette ville est dessinée au crayon. Mon travail, c’est qu’elle ne dépasse pas.",
-"Have you seen the tear in the sky?": "Tu as vu la déchirure dans le ciel ?",
-"I filed a report. Under “weather”.": "J’ai fait un rapport. Classé dans « météo ».",
+
+
+
+
+
+
+
+
+
+
 "Good. Follow the arrow.": "Bien. Suis la flèche.",
 "What should I do now?": "Je fais quoi, maintenant ?",
 "McStick, just up there, is always hiring. Four hours, some grease, real money. Everyone here started by flipping something.": "McStick, juste là-haut, embauche toujours. Quatre heures, un peu de graisse, du vrai argent. Ici, tout le monde a commencé en retournant quelque chose.",
@@ -4822,28 +4822,28 @@ LX.fr = {
 "Look sharp.": "Du style.",
 "PAWS & PENCILS": "PATTES & CRAYONS",
 "CURL UP & DYE": "BOUCLES & TEINTES",
-"WE BUY ANYTHING.": "ON ACHÈTE TOUT.",
+
 "Do not ask why.": "Ne demande pas pourquoi.",
-"The lagoon starts at the front door. So does the sand. And the sand never leaves.": "La lagune commence à la porte. Le sable aussi. Et le sable ne part jamais.",
-"Place your chips.": "Place tes jetons.",
+
+
 "Not enough chips. The cashier sells them.": "Pas assez de jetons. La caisse en vend.",
-"No more bets…": "Rien ne va plus…",
-"{0} {1}! You collect {2}.": "{0} {1} ! Tu touches {2}.",
-"{0} {1}. The house thanks you.": "{0} {1}. La maison te remercie.",
-"Closest to 21 without going over. The dealer stops at 17.": "Au plus près de 21 sans dépasser. Le croupier s’arrête à 17.",
-"Your move.": "À toi.",
-"{0}. Bust!": "{0}. Perdu, tu dépasses !",
-"Blackjack! You collect {0}.": "Blackjack ! Tu touches {0}.",
-"The dealer busts with {0}. You collect {1}.": "Le croupier dépasse avec {0}. Tu touches {1}.",
-"{0} beats {1}. You collect {2}.": "{0} bat {1}. Tu touches {2}.",
-"{0} each. You get your bet back.": "{0} partout. Tu récupères ta mise.",
-"{0} beats {1}. The dealer wins.": "{0} bat {1}. Le croupier gagne.",
-"Pick a horse. Anything can happen, and usually does.": "Choisis un cheval. Tout peut arriver, et arrive souvent.",
-"And they’re off!": "Et c’est parti !",
-"{0} takes the lead!": "{0} prend la tête !",
-"{0} wins! You collect {1}.": "{0} gagne ! Tu touches {1}.",
-"{0} wins. Yours stopped to smell the ink.": "{0} gagne. Le tien s’est arrêté pour sentir l’encre.",
-"New race, new odds.": "Nouvelle course, nouvelles cotes.",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "Hold still. No, stiller. You have a very drawable head.": "Ne bouge pas. Non, encore moins. Tu as une tête très dessinable.",
 "I am out of blue. Which is bad, I live in the sky.": "Je n’ai plus de bleu. C’est embêtant, je vis dans le ciel.",
 "You again! Good. The light is better when you are around.": "Encore toi ! Bien. La lumière est meilleure quand tu es là.",
@@ -4867,17 +4867,17 @@ LX.fr = {
 "She plays a set for eleven people and dedicates it to one.": "Elle mixe pour onze personnes et dédie tout à une seule.",
 "Wrote a track with your footsteps in it. Walk louder.": "J’ai fait un morceau avec tes pas dedans. Marche plus fort.",
 "Come to the club tonight. Bring your ears and your face.": "Viens au club ce soir. Apporte tes oreilles et ta tête.",
-"Water is warm, sky is close, life is good.": "Eau tiède, ciel tout près, la vie est belle.",
-"I have saved nine people and one inflatable duck. The duck was worse.": "J’ai sauvé neuf personnes et un canard gonflable. Le canard, c’était pire.",
-"Hey! I saved you a bit of shade.": "Hé ! Je t’ai gardé un peu d’ombre.",
-"You are ON. Loser buys coconuts.": "TENU. Qui perd paie les noix de coco.",
-"Do you ever get bored here?": "Tu ne t’ennuies jamais ici ?",
-"Bored? Look at it. LOOK at it.": "M’ennuyer ? Regarde ça. REGARDE.",
-"It took two hours. It bit me. I visit it on Sundays.": "Ça a pris deux heures. Il m’a mordu. Je lui rends visite le dimanche.",
-"Then I will teach you. Kick like you owe the sea money.": "Alors je t’apprends. Bats des pieds comme si tu devais de l’argent à la mer.",
-"A fire on the beach, a guitar with sand in it, more stars than he can count.": "Un feu sur la plage, une guitare pleine de sable, plus d’étoiles qu’il ne sait en compter.",
-"Found a shell shaped like your head. So, a round one.": "J’ai trouvé un coquillage en forme de ta tête. Rond, donc.",
-"Red flag at the beach today. The other kind of red flag: none.": "Drapeau rouge à la plage aujourd’hui. Chez toi : aucun.",
+
+
+
+
+
+
+
+
+
+
+
 "You’re blocking my reading light. Stay, though.": "Tu me caches la lumière. Mais reste.",
 "I glue pages back together. You would be amazed how many need it.": "Je recolle des pages. Tu serais surpris du nombre qui en ont besoin.",
 "Oh, it’s you. I bookmarked our last conversation.": "Ah, c’est toi. J’ai mis un marque-page à notre dernière conversation.",
@@ -4915,17 +4915,17 @@ LX.fr = {
 
 "The contract expired. Ms. Blank is not angry. That is worse.": "Le contrat a expiré. Mme Blanc n’est pas fâchée. C’est pire.",
 "I have a family tree! With branches!": "J’ai un arbre généalogique ! Avec des branches !",
-"Do I know you? You have the look of someone holding a very specific piece of paper.": "On se connaît ? On dirait que tu tiens un papier très précis.",
-"“Leave the city tonight.” (take {0}, let them go)": "« Quitte la ville ce soir. » (prendre {0}, laisser partir)",
-"They leave with one suitcase and a new haircut. Ms. Blank must never know.": "Départ avec une valise et une nouvelle coupe. Mme Blanc ne doit jamais le savoir.",
-"People keep staring at my outfit today. Is it the hat?": "Aujourd’hui, tout le monde fixe ma tenue. C’est le chapeau ?",
-"No, I am the OTHER one who dresses like this.": "Non, je suis l’AUTRE qui s’habille comme ça.",
-"Someone just asked if I was somebody else. I said: I wish.": "On vient de me prendre pour quelqu’un d’autre. J’ai dit : si seulement.",
-"Your new rank is {0}. Business cards are blank, obviously.": "Ton nouveau rang : {0}. Les cartes de visite sont vierges, évidemment.",
+
+
+
+
+
+
+
 
 "You already have a name in your pocket. Go and make it blank.": "Tu as déjà un nom en poche. Va le rendre blanc.",
 "Three names today. All of them earned it. Read the description carefully: people dress alike in this city.": "Trois noms aujourd’hui. Tous l’ont mérité. Lis bien la description : dans cette ville, les gens s’habillent pareil.",
-"Take it. It is the only page in this building with something on it. A bench, a bridge and a signature. I could never read the signature.": "Prends-la. C’est la seule page de cet immeuble où il y a quelque chose. Un banc, un pont et une signature. Je n’ai jamais pu lire la signature.",
+
 "Full tank. It smells of fresh marker.": "Plein fait. Ça sent le feutre neuf.",
 "Not with an officer on your bumper. Get some distance.": "Pas avec un agent au pare-chocs. Prends de la distance.",
 "New colour, new you. The police drove right past.": "Nouvelle couleur, nouvelle vie. La police est passée sans te voir.",
@@ -4956,7 +4956,6 @@ LX.fr = {
 
 
 
-"Stub, near the plaza: be generous, more than once": "Mégot, près de la place : sois généreux, plus d’une fois",
 
 
 
@@ -4967,10 +4966,11 @@ LX.fr = {
 
 
 
-"“Derivative. Clumsy. Erase it.”": "« Dérivé. Maladroit. Effacez. »",
+
+
 "Leave our page alone!": "Laisse notre page tranquille !",
 "We LIKE it wonky!": "On l’AIME bancale !",
-"Go on! Hit him for me!": "Vas-y ! Frappe-le de ma part !",
+
 "The bronze turns warm.": "Le bronze se réchauffe.",
 "The pencil is light now. One stroke from you and it stays that way, for everyone, for good.": "Le crayon est léger maintenant. Un trait de toi et ça reste ainsi, pour tous, pour toujours.",
 "{0}. It looks good up there. The islands hum. From today, the city pays its author: a statue in the square and {1} a day.": "{0}. Ça rend bien là-haut. Les îles bourdonnent. Dès aujourd’hui, la ville paie qui la signe : une statue sur la place et {1} par jour.",
@@ -4978,7 +4978,7 @@ LX.fr = {
 "No name. No owner. Just a place. People start adding their own small lines: a door here, a cat there. You feel lighter, and stronger, and very much at home.": "Pas de nom. Pas de propriétaire. Juste un lieu. Les gens ajoutent leurs propres petits traits : une porte ici, un chat là. Tu te sens plus léger, plus fort, et vraiment chez toi.",
 "Close 9 contracts, or spare 5 people": "Boucle 9 contrats, ou épargne 5 personnes",
 "You did every single thing on the list. I have run out of paper. Come and sit. We will draw a longer list.": "Tu as fait absolument tout ce qu’il y avait sur la liste. Je n’ai plus de papier. Viens t’asseoir. On dessinera une liste plus longue.",
-"The Baron sells only to someone with 50 respect who brought back the four corners.": "Le Baron ne vend qu’à qui a 50 de respect et a rapporté les quatre coins.",
+
 "The Countess only accepts neighbours who reached the top of a career.": "La Comtesse n’accepte que des voisins arrivés au sommet d’un métier.",
 "A castle! From my bench to a throne. Do not get comfortable. A castle is one line on the list, and I wrote you a long list. Look in your phone, under Goals.": "Un château ! De mon banc à un trône. Ne t’endors pas. Un château, c’est une ligne de la liste, et je t’ai écrit une longue liste. Regarde ton téléphone, dans Objectifs.",
 "Blub! (You are leaking. Eat, use a med kit or visit the hospital.)": "Blub ! (Tu fuis. Mange, prends une trousse de soins ou va à l’hôpital.)",
@@ -5190,19 +5190,19 @@ LX.fr = {
 
 
 
-"Weather: paper-white with a chance of ink.": "Météo : blanc papier, risque d’encre.",
-"A documentary about erasers. Terrifying.": "Un documentaire sur les gommes. Terrifiant.",
-"Breakfast is from 6 to 11.": "Le petit déjeuner est de 6 h à 11 h.",
-"Pancakes! +40 energy, +20 life.": "Des crêpes ! +40 d’énergie, +20 de vie.",
+
+
+
+
 "A bed, a TV, a stain shaped like an umbrella.": "Un lit, une télé, une tache en forme de parapluie.",
 "Canopy bed and breakfast. +20 maximum life the next day.": "Lit à baldaquin et petit déjeuner. +20 de vie max le lendemain.",
-"Your room is paid until day {0}, 11:00. Towels are decorative.": "Ta chambre est payée jusqu’au jour {0}, 11 h. Les serviettes sont décoratives.",
-"Welcome to the Blank Page. Pay by the night, dream for free. Dogs sleep at no charge.": "Bienvenue à La Page Blanche. On paie à la nuit, on rêve gratis. Les chiens dorment sans frais.",
-"Here is your key.": "Voici ta clé.",
-"Knock knock. Time is up.": "Toc toc. C’est l’heure.",
-"Locked. Pay for a night at the desk.": "Fermée. Paie une nuit à l’accueil.",
-"Your time is up. Pay for another night at the desk.": "Ton temps est écoulé. Paie une autre nuit à l’accueil.",
-"Good morning! 7:00, day {0}. Check-out is at 11.": "Bonjour ! 7 h, jour {0}. Départ à 11 h.",
+
+
+
+
+
+
+
 "Missed!": "Raté !",
 "Slow. Final.": "Lent. Définitif.",
 "One big blot at a time.": "Une grosse tache à la fois.",
@@ -5249,8 +5249,8 @@ LX.fr = {
 "You need a bicycle first.": "Il te faut d’abord un vélo.",
 "Lap finished!": "Tour terminé !",
 "You ride like someone is chasing you. I approve. One paid lap a day, whenever you like.": "Tu pédales comme si on te poursuivait. J’approuve. Un tour payé par jour, quand tu veux.",
-"Two wheels, zero petrol. B to ride, Shift to sprint, H for the bell.": "Deux roues, zéro essence. B pour monter, Maj pour sprinter, H pour la sonnette.",
-"You have {0} in total. Ridden so far: {1} km": "Tu en as {0} au total. Parcouru jusqu’ici : {1} km",
+
+
 
 
 "THIS IS MY SONG!": "C’EST MA CHANSON !",
@@ -5306,7 +5306,7 @@ LX.fr = {
 "Listen to the locals, {0} left (45 min, −8 energy)": "Écouter les habitants, reste {0} (45 min, −8 d’énergie)",
 "You are in {0}. Blot takes votes back wherever you do not show up.": "Tu es à {0}. Tache reprend des voix là où on ne te voit pas.",
 "Go outside: campaigning is done on the street.": "Sors : une campagne se fait dans la rue.",
-"Too tired to smile.": "Trop de fatigue pour sourire.",
+
 "Promise us anything, but please, not more “{0}”. We have had enough.": "Promets ce que tu veux, mais pitié, plus de « {0} ». On a eu notre dose.",
 "Knock, knock…": "Toc, toc…",
 "You need energy for a speech. Eat something.": "Il faut de l’énergie pour un discours. Mange.",
@@ -5337,33 +5337,33 @@ LX.fr = {
 "Good idea, clumsy words.": "Bonne idée, mots maladroits.",
 "{0} of 5 rounds won. Support in the city: {1}%": "{0} manches gagnées sur 5. Soutien en ville : {1} %",
 "Everyone has voted. Even the ones who came in for the free pen. Shall we count?": "Tout le monde a voté. Même ceux venus pour le stylo gratuit. On compte ?",
-"PRESIDENT!": "PRÉSIDENCE !",
-"{0}% of the votes. Nineteen years of Blot end tonight. The office upstairs is yours. The chair needs cleaning.": "{0} % des voix. Dix-neuf ans de Tache s’achèvent ce soir. Le bureau à l’étage est à toi. Le fauteuil a besoin d’un nettoyage.",
-"{0}% of the votes. Blot keeps the chair. But people know your name now: next time you start ahead.": "{0} % des voix. Tache garde le fauteuil. Mais on connaît ton nom : la prochaine fois, tu pars avec de l’avance.",
-"School and university cost nothing.": "L’école et l’université sont gratuites.",
-"Every Inkcab ride costs half.": "Chaque course en Inkcab coûte moitié prix.",
-"Everything in shops costs 10% less.": "Tout coûte 10 % de moins en magasin.",
-"Every job pays 15% more.": "Chaque métier paie 15 % de plus.",
-"The police lose interest in you twice as fast.": "La police se désintéresse de toi deux fois plus vite.",
-"+2 approval a day. The neighbours sigh.": "+2 d’approbation par jour. Les voisins soupirent.",
-"A pigeon has been sitting on the clock tower for a month. The clock is now two hours late.": "Un pigeon est posé sur l’horloge depuis un mois. Elle a maintenant deux heures de retard.",
-"The Red Markers want to “sponsor” the new playground. In cash. In a bag.": "Les Feutres Rouges veulent « sponsoriser » la nouvelle aire de jeux. En liquide. Dans un sac.",
-"The bridge to the Bay squeaks. Engineers want money. Poets want it to stay.": "Le pont vers la Baie grince. Les ingénieurs veulent de l’argent. Les poètes veulent qu’il reste ainsi.",
-"The school asks for new pencils. The factory next door makes pencils. Nobody has ever noticed.": "L’école demande des crayons neufs. L’usine d’à côté fabrique des crayons. Personne n’avait remarqué.",
-"Taxi drivers are on strike. They want longer roads.": "Les taxis sont en grève. Ils veulent des routes plus longues.",
-"Build a roundabout they can use twice": "Construire un rond-point qu’ils peuvent prendre deux fois",
-"Someone painted a moustache on the Baron’s statue. It looks better.": "Quelqu’un a peint une moustache à la statue du Baron. C’est mieux.",
-"The budget has a line that just says “ink???”. It is 4,000 euros a month.": "Le budget a une ligne qui dit juste « encre ??? ». C’est 4 000 euros par mois.",
-"The nightclub wants to stay open until noon. The bakery wants to open at noon.": "La boîte veut rester ouverte jusqu’à midi. La boulangerie veut ouvrir à midi.",
-"A hole opened in the pavement. It is very deep. People throw coins in it.": "Un trou s’est ouvert dans le trottoir. Très profond. Les gens y jettent des pièces.",
-"Your old rival Blot asks for a pension. And his chair back.": "Ton vieux rival Tache demande une pension. Et son fauteuil.",
-"Give him the chair, keep the office": "Lui donner le fauteuil, garder le bureau",
-"The hospital is out of bandages. The gangs are not out of bats.": "L’hôpital n’a plus de bandages. Les gangs ont encore des battes.",
-"A company offers 9,000 euros to rename the city “InkCorp World”.": "Une entreprise offre 9 000 euros pour rebaptiser la ville « InkCorp World ».",
-"Files, laws and speeches are handled in your office at the town hall.": "Dossiers, lois et discours se traitent dans ton bureau à la mairie.",
-"The papers love you today.": "Les journaux t’adorent aujourd’hui.",
-"Reasonable. Nobody is dancing, nobody is throwing things.": "Raisonnable. Personne ne danse, personne ne jette rien.",
-"There is a small crowd outside. They brought vegetables.": "Il y a une petite foule dehors. Avec des légumes.",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "The council voted. Then the citizens voted. Then the pigeons voted. It was unanimous. Please return the stapler.": "Le conseil a voté. Puis les citoyens. Puis les pigeons. À l’unanimité. Merci de rendre l’agrafeuse.",
 "Re-elected with {0}% of the votes! Here is a 10,000 euro bonus and a slightly newer chair.": "Réélection avec {0} % des voix ! Voici une prime de 10 000 euros et un fauteuil un peu plus neuf.",
 "The people have spoken. They said “next”.": "Le peuple a parlé. Il a dit « suivant ».",
@@ -5382,7 +5382,7 @@ LX.fr = {
 "Your posters are crooked. Like your future.": "Tes affiches sont de travers. Comme ton avenir.",
 "Nineteen years, little doodle. This chair and I are one object.": "Dix-neuf ans, petit gribouillis. Ce fauteuil et moi, on ne fait qu’un.",
 "Autographs on Thursdays. Complaints never.": "Autographes le jeudi. Réclamations jamais.",
-"Presidential nap…": "Sieste présidentielle…",
+
 "You are too tired for that. Eat or sleep first.": "Trop de fatigue pour ça. Mange ou dors d’abord.",
 "It wants a coin. You have pocket fluff.": "Ça veut une pièce. Tu as des peluches de poche.",
 "Arrows move, up turns, down is faster, Space drops": "Flèches : bouger, haut : tourner, bas : plus vite, Espace : lâcher",
@@ -5393,7 +5393,7 @@ LX.fr = {
 "Three of a colour and they burst.": "Trois de la même couleur et ça éclate.",
 "Erasers from space. They want you gone.": "Des gommes de l’espace. Elles veulent t’effacer.",
 "Down gains speed, up climbs and jumps off the lip. In the air, left and right spin. Land flat": "Bas pour la vitesse, haut pour monter et décoller. En l’air, gauche et droite tournent. Retombe à plat",
-"WIPEOUT!": "GAMELLE !",
+
 "Go down for speed, then up over the lip": "Descends pour la vitesse, puis remonte par-dessus la lèvre",
 "Hold Space for power, let go to shoot. Up and down change the angle": "Maintiens Espace pour la force, relâche pour tirer. Haut et bas changent l’angle",
 "Space casts and hooks. Then hold it to lift the green bar and keep the fish inside": "Espace lance et ferre. Puis maintiens pour lever la barre verte et garder le poisson dedans",
@@ -5491,11 +5491,11 @@ LX.fr = {
 "There are no saves here to copy.": "Il n’y a pas de sauvegarde à copier ici.",
 "Open the game there, come to this screen and paste the code.": "Ouvre le jeu là-bas, viens sur cet écran et colle le code.",
 "Each player gets five saves, kept only in this browser and on this site. To take them elsewhere, enter and choose “Move saves”.": "Chaque joueur a cinq sauvegardes, gardées uniquement dans ce navigateur et sur ce site. Pour les emmener ailleurs, entre et choisis « Déplacer les sauvegardes ».",
-"New hair, new outline. +1 charm.": "Nouvelle coupe, nouveau contour. +1 de charme.",
-"New hair, new outline.": "Nouvelle coupe, nouveau contour.",
-"Snip. Snip. Oh no. Snip.": "Clic. Clic. Oh non. Clic.",
 
-"Who did this to you? Was it you? It was you.": "Qui t’a fait ça ? C’est toi ? C’est toi.",
+
+
+
+
 
 
 
@@ -5510,17 +5510,17 @@ LX.fr = {
 "Forbidden ink. You feel half of every hit for a minute, and quite a lot of the fog for longer.": "Encre interdite. Une minute durant, tu ne sens que la moitié des coups ; le brouillard, lui, dure bien plus.",
 "Forbidden ink. The city changes colour, you run faster and rolling is free. Do not drive.": "Encre interdite. La ville change de couleur, tu cours plus vite et rouler est gratuit. Ne conduis pas.",
 "Word travels. You found something shiny. I buy shiny. Last Line Pawn, on Margin Row, south of the campus. No questions. I mean it, I hate questions.": "Les nouvelles vont vite. Tu as trouvé un truc brillant. J’achète le brillant. Prêts sur gages Dernière Ligne, Margin Row, au sud du campus. Pas de questions. Vraiment, je déteste les questions.",
-"Everything has a price. Yours is on the left.": "Tout a un prix. Le tien est à gauche.",
-"I do not judge. I weigh.": "Je ne juge pas. Je pèse.",
-"If it is stolen, say “inherited”.": "Si c’est volé, dis « hérité ».",
-"Ask about the shelf below (at night)": "Demander l’étagère du bas (la nuit)",
-"Prices change every day. You can haggle once for each item, once a day.": "Les prix changent chaque jour. Tu peux marchander une fois par objet et par jour.",
-"Nothing to sell yet. Gangs carry things, and shiny spots appear around the city every day.": "Rien à vendre pour l’instant. Les gangs transportent des choses, et des objets brillants apparaissent chaque jour en ville.",
-"Stop in the gold zone. Past it, she is offended.": "Arrête-toi dans la zone dorée. Au-delà, elle se vexe.",
-"“I have been insulted by professionals.” −15%": "« Des professionnels m’ont insultée. » −15 %",
+
+
+
+
+
+
+
+
 "All of it has a past. None of it has a receipt.": "Tout a un passé. Rien n’a de reçu.",
-"What shelf? There is no shelf. Come back when it is dark and there is a shelf.": "Quelle étagère ? Il n’y a pas d’étagère. Reviens quand il fera nuit et qu’il y aura une étagère.",
-"Forbidden ink. It works. That is the problem with it. Never two at once.": "Encre interdite. Ça marche. C’est bien le problème. Jamais deux à la fois.",
+
+
 "Cough. That is one. Every one of these costs you 1 maximum life.": "Kof. Et d’une. Chacune te coûte 1 de vie maximale.",
 "You have smoked {0}. Your maximum life is {1} lower. The hospital sells patches.": "Tu en as fumé {0}. Ta vie maximale a baissé de {1}. L’hôpital vend des patchs.",
 "Everything is red. Good.": "Tout est rouge. Bien.",
@@ -5534,56 +5534,56 @@ LX.fr = {
 "You hold it up. A cloud disappears.": "Tu la lèves. Un nuage disparaît.",
 "Sell it at Last Line Pawn, on Margin Row.": "Vends-le chez Dernière Ligne, sur Margin Row.",
 "You breathe in. Mostly air this time.": "Tu inspires. Surtout de l’air, cette fois.",
-"A small pink cloud. It was probably a real cloud.": "Un petit nuage rose. C’était sûrement un vrai nuage.",
-"Four minutes of eating, two days of teeth.": "Quatre minutes à manger, deux jours dans les dents.",
-"Most of them are fine. Most.": "La plupart sont bonnes. La plupart.",
-"An elegant marker, for a more civilised page. It hums.": "Un feutre élégant, pour une page plus civilisée. Il bourdonne.",
-"Aim with the mouse and click. Arrows and Space also work. Gold ducks pay triple, bombs cost points": "Vise à la souris et clique. Flèches et Espace marchent aussi. Les canards dorés paient triple, les bombes font perdre des points",
-"Hold Space for power, let go to throw. Left and right pick the lane. Far bottles pay more": "Maintiens Espace pour la force, relâche pour lancer. Gauche et droite choisissent la ligne. Les bouteilles éloignées paient plus",
-"Hold Space for hands up on the drops. Hold Down to duck under the signs. Brave riders score more": "Maintiens Espace pour lever les mains dans les descentes. Maintiens Bas pour passer sous les panneaux. Le courage rapporte plus",
-"DUCK!": "BAISSE-TOI !",
-"It creaks. That is the ink drying.": "Ça grince. C’est l’encre qui sèche.",
-"{0} takes your hand.": "{0} te prend la main.",
-"From here you can see where you fell.": "D’ici, tu vois où tu es tombé.",
-"The top. Every window down there is someone who drew a nice day.": "Le sommet. Chaque fenêtre en bas, c’est quelqu’un qui a dessiné une belle journée.",
-"The top. The islands do have an order. From above they look like a word.": "Le sommet. Les îles ont bien un ordre. D’en haut, on dirait un mot.",
-"And down again. It always goes down again.": "Et on redescend. On redescend toujours.",
-"Someone with a crown will hit you. Hit back.": "Quelqu’un avec une couronne va te frapper. Rends le coup.",
-"I see a cave. I see something humming in it. I see you, tripping.": "Je vois une grotte. Je vois quelque chose qui y bourdonne. Je te vois trébucher.",
-"Look for what shines in the grass. Somebody up there drops things.": "Cherche ce qui brille dans l’herbe. Quelqu’un, là-haut, fait tomber des choses.",
-"The hand that drew you was in a hurry on a Friday.": "La main qui t’a dessiné était pressée, un vendredi.",
-"Two at once will erase you. You know what I mean.": "Deux à la fois t’effaceront. Tu sais de quoi je parle.",
-"The clown at the market is not a clown. I will say no more.": "Le clown du marché n’est pas un clown. Je n’en dirai pas plus.",
-"Sell on the day they are kind, not on the day you are poor.": "Vends le jour où ils sont gentils, pas le jour où tu es sans le sou.",
-"I already told you. The cards get annoyed.": "Je te l’ai déjà dit. Les cartes s’agacent.",
-"Good luck today: better findings.": "De la chance aujourd’hui : meilleures trouvailles.",
-"The next show starts at 16:00. Last one at 22:00.": "Prochain spectacle à 16 h. Le dernier à 22 h.",
-"A man folded himself into a paper boat, and sailed across a glass of water. Standing ovation. He could not unfold.": "Un homme s’est plié en bateau en papier et a traversé un verre d’eau. Standing ovation. Il n’a pas pu se déplier.",
-"The lion was three people. All of them were good.": "Le lion, c’était trois personnes. Toutes étaient bonnes.",
-"The tightrope was a single pencil line. Halfway, someone sneezed.": "La corde raide n’était qu’un trait de crayon. À mi-chemin, quelqu’un a éternué.",
-"Ladies, gentlemen and outlines…": "Mesdames, messieurs et contours…",
-"They say the forest was a mistake. Somebody was testing a green pen. Then they could not stop.": "On dit que la forêt était une erreur. Quelqu’un testait un stylo vert. Puis impossible d’arrêter.",
-"At midnight the stones hum. My cousin leaned on one and spoke backwards for a week.": "À minuit, les pierres bourdonnent. Mon cousin s’est appuyé sur l’une et a parlé à l’envers une semaine.",
-"We came for a weekend. In 1994.": "On est venus pour un week-end. En 1994.",
-"The fire crackles…": "Le feu crépite…",
-"Cold stones. A note scratched on one: “midnight”.": "Des pierres froides. Un mot gravé sur l’une : « minuit ».",
-"…is this thing on? Hello? If you can hear this, do not let them close the notebook. I left the lid off. I am coming back. I think.": "…c’est allumé ? Allô ? Si tu entends ça, ne les laisse pas fermer le carnet. J’ai laissé le capuchon ouvert. Je reviens. Je crois.",
-"The stones hum. You understand one more thing. +2 intelligence.": "Les pierres bourdonnent. Tu comprends une chose de plus. +2 d’intelligence.",
-"It hums louder near you. That is either destiny or the batteries.": "Il bourdonne plus fort près de toi. C’est le destin, ou les piles.",
-"Click. New colour.": "Clic. Nouvelle couleur.",
-"Short you are not. Ready, also not. Twelve of strength, twelve of intelligence, twelve of charm. You have {0} of the three. Do, or do more.": "Petit, tu n’es pas. Prêt, non plus. Douze de force, douze d’intelligence, douze de charme. Tu en as {0} sur trois. Fais, ou fais plus.",
-"Hm. Balanced, you are. There is a marker in this cave that no paper can hold. One question. A line and a circle walk into the dark. Who comes out?": "Hm. Équilibré, tu es. Il y a dans cette grotte un feutre qu’aucun papier ne supporte. Une question. Un trait et un cercle entrent dans le noir. Qui ressort ?",
-"Straight, but wrong. Come back tomorrow.": "Droit, mais faux. Reviens demain.",
-"An elegant marker, for a more civilised page": "Un feutre élégant, pour une page plus civilisée",
-"Round, but wrong. Come back tomorrow.": "Rond, mais faux. Reviens demain.",
-"Breathe in, breathe out. The habit gets quieter. +1 intelligence.": "Inspire, expire. L’habitude se fait plus discrète. +1 d’intelligence.",
-"For an hour you think of nothing. It is harder than it looks. +1 intelligence.": "Une heure durant, tu ne penses à rien. C’est plus dur qu’il n’y paraît. +1 d’intelligence.",
-"Picked: {0}.": "Cueilli : {0}.",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "Nothing left here today.": "Plus rien ici aujourd’hui.",
 "It was floating.": "Ça flottait.",
-"You rowed in a circle. A very good circle.": "Tu as ramé en rond. Un très beau rond.",
-"A fish looked at you for a long time.": "Un poisson t’a longuement regardé.",
-"Splash… splash…": "Plouf… plouf…",
+
+
+
 "Your horse was called Kevin. He won.": "Ton cheval s’appelait Kevin. Il a gagné.",
 "Round and round. The world does the same, only slower.": "Ça tourne, ça tourne. Le monde fait pareil, en plus lent.",
 "You left your stomach at the top. +40 Ink Burst.": "Tu as laissé ton estomac là-haut. +40 d’Explosion d’Encre.",
@@ -5630,32 +5630,32 @@ LX.fr = {
 "Lights up. So do the guests.": "S’illumine. Les invités aussi.",
 "There is nobody inside. You checked twice.": "Il n’y a personne dedans. Tu as vérifié deux fois.",
 "A real session, at home, with no queue and no mirrors.": "Une vraie séance, à la maison, sans file ni miroirs.",
-"It was under a wedding dress.": "C’était sous une robe de mariée.",
-"Moths. Very well-dressed moths.": "Des mites. Des mites très bien habillées.",
+
+
 "You heard the whole city breathe. +15 energy.": "Tu as entendu toute la ville respirer. +15 d’énergie.",
 
 
 
-"Salty, but intact.": "Salé, mais intact.",
-"Only seaweed. It says hello.": "Juste des algues. Elles te saluent.",
-"The boat hummed you to sleep.": "Le bateau t’a bercé en fredonnant.",
 
 
-"You are now one shade more orange. +15 energy.": "Tu es maintenant un ton plus orange. +15 d’énergie.",
-"Every portrait is the same person with a different hat. The signature was erased.": "Tous les portraits montrent la même personne avec un autre chapeau. La signature a été effacée.",
-"One frame is empty. The plate already has your name on it.": "Un cadre est vide. La plaque porte déjà ton nom.",
-"Notes of cherry, oak and poor decisions.": "Notes de cerise, de chêne et de mauvaises décisions.",
-"1911. A good year for vinegar.": "1911. Une bonne année pour le vinaigre.",
-"Glug…": "Glou, glou…",
-"Nine courses. You recognised four. You are completely full.": "Neuf plats. Tu en as reconnu quatre. Tu n’en peux plus.",
-"The bell rings…": "La cloche sonne…",
-"It squeaks with dignity. +80 armour.": "Elle grince avec dignité. +80 d’armure.",
-"The others are at the polisher.": "Les autres sont au polissage.",
-"+30 rounds.": "+30 balles.",
-"The quartermaster says tomorrow.": "L’intendant dit demain.",
-"The door is open. It has been open for years. The soup is good here.": "La porte est ouverte. Depuis des années. La soupe est bonne, ici.",
-"The Baron locked me up for drawing him with small hands. They ARE small.": "Le Baron m’a enfermé pour l’avoir dessiné avec de petites mains. Elles SONT petites.",
-"I fell on the same Friday as you. I heard the pencil break.": "Je suis tombé le même vendredi que toi. J’ai entendu le crayon casser.",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "It came with the house.": "C’était fourni avec la maison.",
 "Everything is in storage. What an echo.": "Tout est en réserve. Quel écho.",
 "I moved the sofa two centimetres. You noticed. I knew you would.": "J’ai bougé le canapé de deux centimètres. Tu as remarqué. Je le savais.",
@@ -5679,35 +5679,35 @@ LX.fr = {
 "Mind the heads!": "Attention aux têtes !",
 "Follow the order. Click, tap, or use the arrows and Space": "Suis la commande. Clique, touche ou utilise les flèches et Espace",
 "Build each burger in the order on the ticket, from top to bottom.": "Monte chaque burger dans l’ordre de la commande, de haut en bas.",
-"Put the toppings on each pizza in the order on the ticket.": "Mets les garnitures de chaque pizza dans l’ordre de la commande.",
+
 "Pour each layer into the cup in the order on the ticket.": "Verse chaque couche dans la tasse dans l’ordre de la commande.",
 "Left, down and right arrows, or tap a box": "Flèches gauche, bas et droite, ou touche une caisse",
 "Cold things go in the fridge, the rest on the shelf. Anything with flies goes in the bin.": "Le froid va au frigo, le reste sur l’étagère. Tout ce qui a des mouches va à la poubelle.",
 "Fake notes always have one mistake: the number, the name, the hat, the seal, or someone upside down.": "Les faux billets ont toujours une erreur : le chiffre, le nom, le chapeau, le sceau, ou quelqu’un à l’envers.",
 "Approve a form only if it has all three: photo, signature and the red stamp.": "N’approuve un formulaire que s’il a les trois : photo, signature et tampon rouge.",
-"Left: spam. Down: reply. Right: to the boss": "Gauche : spam. Bas : répondre. Droite : au chef",
-"Scams go in the bin, clients and colleagues get a reply, and real trouble goes to the boss.": "Les arnaques à la poubelle, une réponse aux clients et collègues, et les vrais ennuis au chef.",
+
+
 "Left: right answer. Right: wrong answer": "Gauche : juste. Droite : faux",
 "Mark the class homework. Is the sum right or wrong?": "Corrige les devoirs. Le calcul est-il juste ou faux ?",
 "Facts and sums arrive from the lab. Publish the true ones and bin the rest.": "Des faits et des calculs arrivent du labo. Publie les vrais et jette le reste.",
 "Left: come in. Right: go home. The rule changes!": "Gauche : entre. Droite : rentre chez toi. La règle change !",
 "Read the rule on the neon sign, then decide who gets in. It changes every few people.": "Lis la règle sur le néon et décide qui entre. Elle change toutes les quelques personnes.",
-"Click, tap or Space when the marker is in the green": "Clique, touche ou Espace quand le repère est dans le vert",
-"Stop the sharpener at the right moment. Too long and there is no pencil left.": "Arrête le taille-crayon au bon moment. Trop tard, et il n’y a plus de crayon.",
-"Shout at the right moment and your client lifts the bar. Shout at the wrong one and they drop it.": "Crie au bon moment et ton client lève la barre. Crie au mauvais et elle tombe.",
-"PUSH!": "POUSSE !",
-"Turn the wheel and tighten each spoke when the bend passes the mark.": "Tourne la roue et serre chaque rayon quand le voile passe le repère.",
-"Click, tap or Space to drop the floor": "Clique, touche ou Espace pour lâcher l’étage",
-"Drop each floor on top of the last one. Dead centre is worth more.": "Lâche chaque étage sur le précédent. En plein centre, ça vaut plus.",
-"Look at the instructions, then repeat them from memory. There are always more screws than you think.": "Regarde les instructions, puis répète-les de mémoire. Il y a toujours plus de vis qu’on croit.",
+
+
+
+
+
+
+
+
 "Click or tap the right treatment. Arrows and Space also work": "Clique ou touche le bon traitement. Flèches et Espace marchent aussi",
 "Listen to the patient and pick the right treatment.": "Écoute le patient et choisis le bon traitement.",
-"Click or tap the culprit. Arrows and Space also work": "Clique ou touche le coupable. Flèches et Espace marchent aussi",
-"Wrong person!": "Mauvaise personne !",
-"The witness describes the culprit. Only one person in the line fits every detail.": "Le témoin décrit le coupable. Une seule personne correspond à tous les détails.",
-"“{0} top, {1}, {2}. I will never forget that face.”": "« Haut {0}, {1}, {2}. Je n’oublierai jamais ce visage. »",
-"Click or tap the right car. Arrows and Space also work": "Clique ou touche la bonne voiture. Flèches et Espace marchent aussi",
-"Listen to the customer and show the car they are asking for: the colour and the type.": "Écoute le client et montre la voiture demandée : la couleur et le type.",
+
+
+
+
+
+
 
 "A quiet hour in the library: +1 intelligence": "Une heure calme à la bibliothèque : +1 d’intelligence",
 "A sleepless seminar: +1 intelligence": "Un séminaire sans sommeil : +1 d’intelligence",
@@ -5934,18 +5934,18 @@ LX.fr = {
 "I have a bad knee!": "J’ai un genou en vrac !",
 "He got away. Finch always comes back to the town hall. Try again.": "Il s’est échappé. Finch revient toujours à la mairie. Réessaie.",
 
-"He is looking. Do not move!": "Il regarde. Ne bouge pas !",
-"Too close!": "Trop près !",
 
-"He saw your shoes. Start again at the factory.": "Il a vu tes chaussures. Recommence à l’usine.",
-"You lost him in the fog. Start again at the factory.": "Tu l’as perdu dans le brouillard. Recommence à l’usine.",
-"You ran. They are still at the docks.": "Tu as fui. Ils sont encore aux docks.",
-"Hold on, the ink is rising…": "Tiens bon, l’encre monte…",
-"The stones go quiet.": "Les pierres se taisent.",
-"The giant pencil · wave {0}/3 · {1} left": "Le crayon géant · vague {0}/3 · reste {1}",
-"They rubbed the pencil down to a stub. It grew back. Try again.": "Ils ont usé le crayon jusqu’au bout. Il a repoussé. Réessaie.",
-"You left the plaza alone.": "Tu as laissé la place sans défense.",
-"You were almost erased. Start again at the town hall.": "Tu as failli être effacé. Recommence à la mairie.",
+
+
+
+
+
+
+
+
+
+
+
 "Uncle Sketch sets the table for two every Friday. Today he wants to tell you why.": "Oncle Trait met la table pour deux chaque vendredi. Aujourd’hui, il veut te dire pourquoi.",
 "Ask Mrs. Stamp for the register, at the town hall": "Demande le registre à Mme Tampon, à la mairie",
 "I need the town register. A Friday, forty years ago.": "Il me faut le registre de la ville. Un vendredi, il y a quarante ans.",
@@ -6038,29 +6038,29 @@ LX.fr = {
 
 
 "I have news. Come to the square. ({0})": "J’ai des nouvelles. Viens sur la place. ({0})",
-"The crumbs lift off the ground, one by one, and remember what they used to be.": "Les miettes se soulèvent du sol, une à une, et se rappellent ce qu’elles étaient.",
-"…mind the mustard! Oh. Did I miss it? Why is everyone crying? Is it the onions?": "…attention à la moutarde ! Oh. J’ai raté quelque chose ? Pourquoi tout le monde pleure ? Ce sont les oignons ?",
-"And from under the bridge, out of the clouds, comes a red coat with somebody inside.": "Et de sous le pont, des nuages, surgit un manteau rouge avec quelqu’un dedans.",
-"Forty years on the page below. Do you know what is down there? Accounting.": "Quarante ans sur la page du dessous. Tu sais ce qu’il y a, en bas ? De la comptabilité.",
-"You kept my plate.": "Tu as gardé mon assiette.",
-"They told me you were gone. Somebody was kind enough to lie to me about the rest.": "On m’a dit que tu étais partie. Quelqu’un a eu la gentillesse de me mentir sur le reste.",
-"I kept your plate, your chair and half of nine hundred sandwiches.": "J’ai gardé ton assiette, ta chaise et la moitié de neuf cents sandwichs.",
-"And you. You have ink on you. Good. It suits you.": "Et toi. Tu as de l’encre sur toi. Bien. Ça te va bien.",
+
+
+
+
+
+
+
+
 "I have eaten half of his sandwich again. He pretends not to notice.": "J’ai encore mangé la moitié de son sandwich. Il fait semblant de ne rien voir.",
 "Down there everything has a border. I missed the birds.": "En bas, tout a une bordure. Les oiseaux me manquaient.",
 "Learn to whistle. It is the one thing I regret.": "Apprends à siffler. C’est mon seul regret.",
 "Someone left a flower. Someone else left a hot dog.": "Quelqu’un a laissé une fleur. Quelqu’un d’autre, un hot-dog.",
-"Too much light. Come back after 20:00.": "Trop de lumière. Reviens après 20 h.",
-"The old ballroom, closed to guests. Two torches, one throne, and a portrait of nobody.": "L’ancienne salle de bal, fermée aux clients. Deux torches, un trône et le portrait de personne.",
-"Baron? I have the four corners.": "Baron ? J’ai les quatre coins.",
-"The canvas clears its throat.": "La toile se racle la gorge.",
-"Close the door. He hates portraits. It is the only place he never looks.": "Ferme la porte. Il déteste les portraits. C’est le seul endroit où il ne regarde jamais.",
-"I gave the corners to the worst people I knew. Thieves guard things well. Nobody steals from thieves.": "J’ai donné les coins aux pires gens que je connaissais. Les voleurs gardent bien les choses. Personne ne vole un voleur.",
-"And Vera Crease?": "Et Vera Crease ?",
 
-"She did not walk off the edge. He pushed her. And I, who saw it, climbed into a painting.": "Elle n’a pas franchi le bord toute seule. Il l’a poussée. Et moi, qui l’ai vu, je me suis réfugié dans un tableau.",
-"Below this page there is another page. Whoever falls does not always break. Tell the old man. Or do not. I never had the courage.": "Sous cette page, il y a une autre page. Qui tombe ne se brise pas toujours. Dis-le au vieux. Ou pas. Je n’en ai jamais eu le courage.",
-"The kitchen smells of cold soup.": "La cuisine sent la soupe froide.",
+
+
+
+
+
+
+
+
+
+
 "Good. First, money. McStick is south-west of the plaza: walk to the door and work a shift. The better you play, the better they pay.": "Bien. D’abord, l’argent. McStick est au sud-ouest de la place : va à la porte et fais un service. Mieux tu joues, mieux ils paient.",
 
 "Next, a roof. The trailer costs €600, at the bank. It leaks, but only downwards.": "Ensuite, un toit. La caravane coûte 600 €, à la banque. Elle fuit, mais seulement vers le bas.",
@@ -6099,15 +6099,15 @@ LX.fr = {
 "Follows you with its face. Lovely gift. Slightly unsettling.": "Te suit du visage. Joli cadeau. Un peu dérangeant.",
 "Heavy, orange, and full of itself.": "Lourde, orange et imbue d’elle-même.",
 "Blooms in pure black. Collectors cry. The lily does not care.": "Fleurit en noir pur. Les collectionneurs pleurent. Le lys s’en fiche.",
-"A giant one! {0} × {1}.": "Un géant ! {0} × {1}.",
-"{0} × {1}. The radish man nods.": "{0} × {1}. L’homme aux radis hoche la tête.",
-"Green thumb! +2 intelligence. The island talks about you.": "La main verte ! +2 d’intelligence. L’île parle de toi.",
-"Already watered today. Plants can also get tired of people.": "Déjà arrosée aujourd’hui. Les plantes aussi peuvent se lasser des gens.",
-"What do we plant?": "On plante quoi ?",
-"Water it once a day. It only grows on the days you water it.": "Arrose une fois par jour. Ça ne pousse que les jours où tu arroses.",
-"{0} days · gives {1} · sells at {2}": "{0} jours · donne {1} · se vend {2}",
-"Planted. Now water it.": "Planté. Maintenant, arrose.",
-"You have nothing from the garden.": "Tu n’as rien du potager.",
+
+
+
+
+
+
+
+
+
 "Sold {0} pieces for {1}.": "{0} pièces vendues pour {1}.",
 "Leaves small clean patches on the grass.": "Laisse de petites taches propres sur l’herbe.",
 "Hides nuts. Forgets where. Plants a forest.": "Cache des noisettes. Oublie où. Plante une forêt.",
@@ -6126,71 +6126,71 @@ LX.fr = {
 "Six species! +2 intelligence, +1 charm.": "Six espèces ! +2 d’intelligence, +1 de charme.",
 "The whole set. Even the Blank Stag. We printed it on the cover. The cover came out empty. It is our best seller. €4,000.": "Toute la série. Même le Cerf Blanc. On l’a mis en couverture. La couverture est sortie vide. C’est notre meilleure vente. 4 000 €.",
 "{0} of {1} species. Walk slowly, stop often, get close. Some only come out at night.": "{0} espèces sur {1}. Marche lentement, arrête-toi souvent, approche. Certaines ne sortent que la nuit.",
-"They only come at night. After 20:00.": "Elles ne viennent que la nuit. Après 20 h.",
-"The wood is finished for today.": "Plus de bois pour aujourd’hui.",
-"Smudges hate light. Do not let them reach the fire. There are three piles of wood around the camp.": "Les Bavures détestent la lumière. Ne les laisse pas atteindre le feu. Il y a trois tas de bois autour du camp.",
+
+
+
 "Wave {0} beaten. {1} in the pot. Next one in a moment.": "Vague {0} battue. {1} dans la cagnotte. La suivante arrive.",
-"New record!": "Nouveau record !",
+
 "Hold Space to pull up, let go to dive and gain speed. Warm air lifts you. Fly through the rings": "Maintiens Espace pour monter, relâche pour piquer et prendre de la vitesse. L’air chaud te porte. Passe dans les anneaux",
 "CRUMPLED!": "FROISSÉ !",
-"STALLING! DIVE!": "DÉCROCHAGE ! PIQUE !",
+
 "The real one is jealous.": "Le vrai est jaloux.",
 "Won fair and square. It knows you cheated once.": "Gagné à la loyale. Il sait que tu as triché une fois.",
 "Says nothing. You can tell, though.": "Ne dit rien. Mais ça se voit.",
-"The shooting gallery, the ring toss and The Scribbler pay in tickets.": "Le stand de tir, le lancer d’anneaux et Le Gribouilleur paient en tickets.",
-"Could be junk. Could be a painting.": "Peut-être une vieillerie. Peut-être un tableau.",
-"Not enough tickets. The duck looks disappointed.": "Pas assez de tickets. Le canard a l’air déçu.",
-"It is in your furniture storage. Place it at home.": "C’est dans ta réserve de meubles. Place-le chez toi.",
+
+
+
+
 "Rufus Radish": "Rufus Radis",
-"Eight beds, all free. I am too old to bend and too proud to say so.": "Huit carrés, tous libres. Je suis trop vieux pour me baisser et trop fier pour l’avouer.",
-"Plants are simple. Water, patience, and never telling them your problems.": "Les plantes, c’est simple. De l’eau, de la patience, et ne jamais leur raconter tes problèmes.",
-"I grew a pumpkin once so big it had its own weather.": "J’ai fait pousser une citrouille si grosse qu’elle avait sa propre météo.",
+
+
+
 "How does the garden work?": "Comment marche le potager ?",
 "Pick an empty bed, plant a seed, water it once a day. It only grows on days you water. Then sell it to me, eat it, or give it to someone you like.": "Choisis un carré vide, plante une graine, arrose une fois par jour. Ça ne pousse que les jours où tu arroses. Ensuite, vends-moi la récolte, mange-la ou offre-la à quelqu’un que tu aimes bien.",
 "What sells best?": "Qu’est-ce qui se vend le mieux ?",
 "The Ink Lily. Seven days and a lot of nerve. My prices change daily, like my knees.": "Le Lys d’Encre. Sept jours et beaucoup de cran. Mes prix changent chaque jour, comme mes genoux.",
-"Slow feet. Slow breath. If you hear a twig, it was you.": "Pieds lents. Souffle lent. Si tu entends une brindille, c’était toi.",
-"I saw something white last night. It had no lines. None.": "J’ai vu quelque chose de blanc hier soir. Sans traits. Aucun.",
-"You walk quietly. Good. I have a spare camera and nobody to give it to. Until now.": "Tu marches sans bruit. Bien. J’ai un appareil photo en trop et personne à qui le donner. Jusqu’ici.",
-"You have a camera. Walk slowly near animals in the forest, the gardens and the lake, and press E.": "Tu as un appareil photo. Approche doucement les animaux de la forêt, des jardins et du lac, et appuie sur E.",
+
+
+
+
 "Are there animals here?": "Il y a des animaux, ici ?",
 
 "What happens at night?": "Que se passe-t-il la nuit ?",
 "Smudges come for the fire. Hold them off and the campers fill the pot with money. After five waves, someone always leaves something good.": "Les Bavures viennent pour le feu. Repousse-les et les campeurs remplissent la cagnotte. Après cinq vagues, quelqu’un laisse toujours quelque chose de bien.",
 "Amelia Fold": "Amelia Pli",
-"One sheet of paper, no engine, no brakes. What could go wrong? I have a list.": "Une feuille de papier, pas de moteur, pas de freins. Que pourrait-il arriver ? J’ai une liste.",
-"Dive first. Everybody wants to climb. Climb with what? Speed comes from falling.": "Pique d’abord. Tout le monde veut monter. Monter avec quoi ? La vitesse vient de la chute.",
+
+
 "Any advice?": "Un conseil ?",
 "Orange air goes up. Birds go everywhere. Rings in a row are worth more each time.": "L’air orange monte. Les oiseaux vont partout. Les anneaux enchaînés valent de plus en plus.",
-"Nuts, raisins and one mystery.": "Noix, raisins secs et un mystère.",
-"You can stand a spoon in it. The spoon is scared.": "La cuillère y tient debout. Elle a peur.",
-"The bees signed a contract. Tiny signatures.": "Les abeilles ont signé un contrat. Minuscules signatures.",
-"Animals hear you much later. Forever.": "Les animaux t’entendent bien plus tard. Pour toujours.",
-"Better photos from further away. Forever.": "De meilleures photos de plus loin. Pour toujours.",
-"Use it on a green island and animals come closer.": "Utilise-le sur une île verte et les animaux s’approchent.",
+
+
+
+
+
+
 "Bramble Twigg": "Ronce Brindille",
-"Everything here survived a winter. So did I.": "Tout ici a survécu à un hiver. Moi aussi.",
-"Wipe your feet. No, on the outside.": "Essuie-toi les pieds. Non, dehors.",
-"I watch the trees. The trees watch me. Nobody blinks.": "Je surveille les arbres. Les arbres me surveillent. Personne ne cligne des yeux.",
-"Smoke means fire. Unless it is my cooking.": "La fumée, c’est le feu. Sauf si c’est ma cuisine.",
-"What is that white thing in the forest?": "C’est quoi, cette chose blanche dans la forêt ?",
-"You saw it too? It comes after eleven at night. It has no lines. Take a photo, or nobody will believe you. Nobody believed me.": "Tu l’as vu aussi ? Il vient après onze heures du soir. Il n’a pas de traits. Prends une photo, ou personne ne te croira. Moi, personne ne m’a cru.",
-"The bunk is still warm. Once a day is enough.": "La couchette est encore chaude. Une fois par jour suffit.",
-"Two hours of pine-scented sleep. +45 energy.": "Deux heures de sommeil parfumé au pin. +45 d’énergie.",
-"Warm enough. Any closer and you are toast.": "Bien assez chaud. Un peu plus près et tu grilles.",
-"You warm your hands. +30 health.": "Tu te réchauffes les mains. +30 de vie.",
-"Nothing answers here. Try the forest, the gardens or the lake.": "Rien ne répond ici. Essaie la forêt, les jardins ou le lac.",
-"Silence. Take a few steps and try again.": "Silence. Fais quelques pas et réessaie.",
-"Something moves between the trees.": "Quelque chose bouge entre les arbres.",
+
+
+
+
+
+
+
+
+
+
+
+
+
 "{0}: yours, and always on.": "{0} : à toi, et toujours actif.",
-"Wild Lines pays double for your photos": "Traits Sauvages paie tes photos double",
+
 "Ranger bonus: +{0}.": "Prime de garde forestier : +{0}.",
-"Fast!": "Rapide !",
-"Hey! My marshmallow!": "Hé ! Ma guimauve !",
-"Wet bear!": "Ours mouillé !",
-"It spread!": "Ça s’est propagé !",
-"Click or tap a fire to put it out. Arrows and Space also work": "Clique ou touche un feu pour l’éteindre. Les flèches et Espace marchent aussi",
-"Put out every fire before it spreads. Do not soak the campers or the bears.": "Éteins chaque feu avant qu’il se propage. Ne trempe ni les campeurs ni les ours.",
+
+
+
+
+
+
 
 
 
@@ -6210,95 +6210,95 @@ LX.fr = {
 "Fell off the arch. Nobody asked.": "Tombée de l’arche. Personne n’a rien demandé.",
 "Plays the same three notes. You will learn to love them.": "Joue toujours les trois mêmes notes. Tu apprendras à les aimer.",
 "Half salt, half sugar, half floor.": "Moitié sel, moitié sucre, moitié plancher.",
-"{0}: waiting in your furniture storage.": "{0} : t’attend dans ta réserve de meubles.",
-"Every game at the fair, the circus and every arcade machine pays in tickets.": "Tous les jeux de la foire, du cirque et des bornes d’arcade paient en tickets.",
-"{0} is in your backpack. Give it away or take it home.": "{0} est dans ton sac à dos. Offre-le ou ramène-le chez toi.",
-"€10. Pick an island. The net is a rumour.": "10 €. Choisis une île. Le filet est une rumeur.",
-"Not in that state. Heal first.": "Pas dans cet état. Soigne-toi d’abord.",
-"Left and right lean the pole. Stay upright to walk faster": "Gauche et droite penchent la perche. Reste à la verticale pour avancer plus vite",
-"WHOOPS!": "OUPS !",
-"Ringmaster Crease": "Monsieur Loyal Pli",
-"Doodle the Clown": "Gribouille le Clown",
-"Bench, the strongman": "Banc, l’hercule",
 
-"Welcome! Everything here folds, except the prices.": "Bienvenue ! Ici tout se plie, sauf les prix.",
-"We lost a lion last week. He was three people. They all quit.": "On a perdu un lion la semaine dernière. C’étaient trois personnes. Elles ont toutes démissionné.",
-"Brave! Pick your act.": "Quel courage ! Choisis ton numéro.",
-"You lift Bench over your head. He asks to come down, politely, after a minute.": "Tu soulèves Banc au-dessus de ta tête. Au bout d’une minute, il demande poliment à redescendre.",
-"Bench does not move. Your back does.": "Banc ne bouge pas. Ton dos, si.",
-"Guess the number of beans (intelligence)": "Devine le nombre de haricots (intelligence)",
-"“Four hundred and twelve.” Silence. Four hundred and twelve.": "« Quatre cent douze. » Silence. Quatre cent douze.",
-"It was a jar of marbles. You ate one to check.": "C’était un bocal de billes. Tu en as mangé une pour vérifier.",
-"The third row falls off its bench. The clown takes notes.": "Le troisième rang tombe de son banc. Le clown prend des notes.",
-"Somewhere, a chair creaks. The clown throws the pie out of pity.": "Quelque part, une chaise grince. Le clown lance la tarte par pitié.",
-"Three balls in the air. Four if I count my confidence.": "Trois balles en l’air. Quatre si je compte mon assurance.",
-"I am crying on the inside. Outside too, the flower leaks.": "Je pleure à l’intérieur. À l’extérieur aussi, la fleur fuit.",
-"The rubber guy who took the Mayor’s office? Never laughed. Not once.": "Le type en gomme qui a pris le bureau du maire ? Jamais ri. Pas une fois.",
-"Two tickets fall out of his sleeve.": "Deux tickets tombent de sa manche.",
-"I lift things. Then I put them down. The second part is the art.": "Je soulève des choses. Puis je les repose. L’art est dans la deuxième partie.",
-"Tomorrow. Muscles sleep too.": "Demain. Les muscles dorment aussi.",
-"You lift a small pony. It approves. +1 strength.": "Tu soulèves un petit poney. Il approuve. +1 de force.",
+"Every game at the fair, the circus and every arcade machine pays in tickets.": "Tous les jeux de la foire, du cirque et des bornes d’arcade paient en tickets.",
+
+
+
+"Left and right lean the pole. Stay upright to walk faster": "Gauche et droite penchent la perche. Reste à la verticale pour avancer plus vite",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "The clock is running. Find the statue!{0}": "Le chrono tourne. Trouve la statue !{0}",
-"The box under the statue is empty. Someone clever was here today. It was you.": "La boîte sous la statue est vide. Quelqu’un de malin est passé aujourd’hui. C’était toi.",
-"There is a box under the statue. Inside: money, tickets and a note that says “now find the way out”.": "Il y a une boîte sous la statue. Dedans : de l’argent, des tickets et un mot, « maintenant, trouve la sortie ».",
-"You slip under the street. The sirens go quiet.": "Tu te glisses sous la rue. Les sirènes se taisent.",
-"Tunnels lead to every island. The ladder takes you back up.": "Les tunnels mènent à toutes les îles. L’échelle te fait remonter.",
-"Down…": "On descend…",
+
+
+
+
+
 "Up…": "On remonte…",
-"WHO ERASED BOB?": "QUI A EFFACÉ BOB ?",
-"You have walked every sewer in the city. Your shoes will never be the same.": "Tu as parcouru tous les égouts de la ville. Tes chaussures ne s’en remettront pas.",
-"Not while {0} of them are looking.": "Pas tant que {0} d’entre eux regardent.",
-"Damp, but it still counts as money.": "Humide, mais ça reste de l’argent.",
-"Somebody hid this well. Not well enough.": "Quelqu’un l’avait bien caché. Pas assez.",
-"The chest smells of rain and secrets.": "Le coffre sent la pluie et les secrets.",
-"All clear. The chest is yours.": "La voie est libre. Le coffre est à toi.",
-"Walk there first. The raft only knows places you know.": "Vas-y d’abord à pied. Le radeau ne connaît que les endroits que tu connais.",
-"Not with them throwing things at the raft.": "Pas tant qu’ils jettent des trucs sur le radeau.",
-"The raft goes to any chamber you have visited. What waits in each one changes every day.": "Le radeau va dans toute salle déjà visitée. Ce qui t’attend dans chacune change chaque jour.",
+
+
+
+
+
+
+
+
+
+
 "No receipts. No refunds. No surnames.": "Pas de reçus. Pas de remboursements. Pas de noms de famille.",
-"Moth buys loot (20% more than the pawn shop)": "Mite achète le butin (20 % de plus que le prêteur sur gages)",
-"My licence is real. Real damp.": "Mon permis est vrai. Vraiment humide.",
-"You are fine. Suspiciously fine.": "Tu vas bien. Bizarrement bien.",
-"Good as new. Do not lick the bandage.": "Comme neuf, tout ça. Ne lèche pas le pansement.",
-"+30 energy. The mushrooms wave back.": "+30 d’énergie. Les champignons te font signe.",
-"What is under the forest?": "Qu’y a-t-il sous la forêt ?",
-"A white room. Things that get rubbed out up there have to go somewhere. Do not stay long: you start forgetting your corners.": "Une salle blanche. Ce qu’on efface là-haut doit bien aller quelque part. N’y reste pas longtemps : on commence à oublier ses coins.",
-"Gerald recognises you. His tail knocks over a pipe. It is love.": "Gerald te reconnaît. Sa queue renverse un tuyau. C’est l’amour.",
-"An albino alligator the size of a sofa. He wears a little collar: “GERALD. FLUSHED, NOT FORGOTTEN.”": "Un alligator albinos gros comme un canapé. Il porte un petit collier : « GERALD. TIRÉ LA CHASSE, PAS OUBLIÉ ».",
-"He is full. He burps a shoe.": "Il est repu. Il rote une chaussure.",
-"Gerald coughed it up.": "Gerald l’a recraché.",
-"He purrs. Nobody told him alligators do not.": "Il ronronne. Personne ne lui a dit que les alligators ne font pas ça.",
-"Snap! Bring food first. Friendship later.": "Clac ! D’abord à manger. L’amitié après.",
-"The outline of a bakery. If you stand inside it, you can smell the bread.": "Le contour d’une boulangerie. En te mettant dedans, tu sens le pain.",
-"The outline of a dog. It is still wagging.": "Le contour d’un chien. Il remue encore la queue.",
-"The outline of a whole street. The lamps hum, but there are no lamps.": "Le contour d’une rue entière. Les lampadaires bourdonnent, mais il n’y a pas de lampadaires.",
-"The outline of a door. It is locked from the other side.": "Le contour d’une porte. Elle est verrouillée de l’autre côté.",
-"You found the white room. So it is true: nothing is ever really deleted. It is only moved to where nobody looks. Remember that when you face the one with the rubber.": "Tu as trouvé la salle blanche. C’est donc vrai : rien n’est jamais vraiment effacé. C’est juste déplacé là où personne ne regarde. Souviens-t’en face à celui qui a la gomme.",
-"I had a name. It was short. I think it had a line in it.": "J’avais un nom. Il était court. Je crois qu’il y avait un trait dedans.",
-"Up there it was a Friday when they reached me. They said I was “clutter”.": "Là-haut, c’était un vendredi quand ils sont arrivés à moi. Ils ont dit que j’étais « du fouillis ».",
-"You have such dark edges. Keep them.": "Tu as des bords si foncés. Garde-les.",
-"Who did this?": "Qui a fait ça ?",
-"Someone who wanted a clean page. They never ask what the page wanted.": "Quelqu’un qui voulait une page propre. On ne demande jamais ce que voulait la page.",
-"One line a day. That is how anyone gets better.": "Un trait par jour. C’est comme ça qu’on va mieux.",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "You are too tired to draw straight.": "Trop de fatigue pour dessiner droit.",
-"They look a little more there. {0} of 5.": "On le voit un peu mieux. {0} sur 5.",
-"“Bob! My name is Bob!” They hug you. It almost has weight.": "« Bob ! Je m’appelle Bob ! » Il te serre dans ses bras. On sent presque un poids.",
-"The guidebook said “hidden gem”. Is this the gem?": "Le guide disait « perle cachée ». C’est ça, la perle ?",
-"They leave five stars. For the sewer.": "Ils mettent cinq étoiles. Aux égouts.",
-"“On your left, more brown.”": "« Sur votre gauche, encore du marron. »",
-"Bring me cheese, or anything with calories. I pay in shiny.": "Apporte-moi du fromage, ou n’importe quoi de calorique. Je paie en trucs brillants.",
-"The rats clap. All of them.": "Les rats applaudissent. Tous.",
-"Best acoustics in the city. Worst audience.": "La meilleure acoustique de la ville. Le pire public.",
-"+1 charisma, +12 energy. A rat is crying.": "+1 de charme, +12 d’énergie. Un rat pleure.",
-"This valve has not moved since the first draft. Got arms?": "Cette vanne n’a pas bougé depuis le premier brouillon. T’as des bras ?",
-"It turns! +€110, +1 strength.": "Elle tourne ! +110 €, +1 de force.",
-"It bites back. −8 life.": "Elle mord. −8 de vie.",
-"Other way round. +€110, +1 intelligence.": "Dans l’autre sens. +110 €, +1 d’intelligence.",
-"Page 40 is missing. So is page 41.": "La page 40 manque. La 41 aussi.",
-"Find the ink drop. Fifty in, hundred and twenty out.": "Trouve la goutte d’encre. Cinquante pour jouer, cent vingt à gagner.",
-"It was there! They look genuinely surprised.": "Elle était là ! Ils ont l’air vraiment surpris.",
-"Empty. The drop was in the sleeve.": "Vide. La goutte était dans la manche.",
-"We are done here. Tomorrow, maybe.": "On a fini. Demain, peut-être.",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "Window Over the Tagus": "Fenêtre sur le Tage",
 "Loud Neighbours": "Voisins bruyants",
 "Waltz for Clean Socks": "Valse pour chaussettes propres",
@@ -6362,7 +6362,7 @@ LX.fr = {
 "It is only pencil for now, but it is there. Come back tomorrow for the next layer.": "Ce n’est que du crayon pour l’instant, mais c’est là. Reviens demain pour la couche suivante.",
 "You ran out of ink. The paper swallowed the drawing. Tomorrow you try again.": "Plus d’encre. Le papier a avalé le dessin. Tu réessaieras demain.",
 "Colour comes back…": "La couleur revient…",
-"Everything the Critic erased is on the page again.": "Tout ce que le Critique avait effacé est de nouveau sur la page.",
+
 "You climb back up.": "Tu remontes.",
 "Leave now and this part starts over. Walk out again to go.": "Si tu pars maintenant, cette partie recommence. Ressors pour confirmer.",
 "Somebody draws you again. The line shakes a little.": "Quelqu’un te redessine. Le trait tremble un peu.",
@@ -6410,127 +6410,119 @@ LX.fr = {
 
 
 
-"The first thing ever drawn here. It hums in your hand.": "La toute première chose dessinée ici. Ça vibre dans ta main.",
-"It leaves a trail: pencil, eraser, pencil…": "Il laisse une trace : crayon, gomme, crayon…",
-"It stops at a bench, dusts it, and goes on.": "Il s’arrête à un banc, l’époussette et repart.",
-"It is humming. You know that tune. Everyone in the plaza knows it.": "Il fredonne. Tu connais cet air. Tout le monde le connaît, sur la place.",
-"It keeps looking back, to check that you are coming.": "Il n’arrête pas de se retourner, pour vérifier que tu suis.",
-"The crumbs went back to the plaza.": "Les miettes sont retournées sur la place.",
 
 
 
 
 
-"I have kept one Friday, one hat and one crumb. The crumb sends you his regards.": "J’ai gardé un vendredi, un chapeau et une miette. La miette te passe le bonjour.",
-"Science is drawing with consequences.": "La science, c’est dessiner avec des conséquences.",
-"I need somebody to drink this. For science. And because I am curious.": "Il me faut quelqu’un pour boire ça. Pour la science. Et parce que je suis curieux.",
-"Taste an experiment (they pay {0}, once a day)": "Goûter une expérience (ils paient {0}, une fois par jour)",
-"You feel like a Monday, but a good one.": "Tu te sens comme un lundi, mais un bon.",
-"Your bones hum in tune. Very pleasant.": "Tes os fredonnent juste. Très agréable.",
-"It tastes of battery. Your thoughts now have subtitles.": "Un goût de pile. Tes pensées ont maintenant des sous-titres.",
-"You burp a small cloud. It rains on you.": "Tu rotes un petit nuage. Il te pleut dessus.",
-"The ink inside you boils over!": "L’encre en toi déborde !",
-"For a second you see everybody’s construction lines.": "Une seconde, tu vois les traits de construction de tout le monde.",
-"Rain, and people in the rain. One of them is a red coat, laughing on the way down.": "De la pluie, et des gens dans la pluie. L’un d’eux est un manteau rouge, qui rit en tombant.",
-"Is this seat taken?": "Cette place est prise ?",
-"It has been waiting.": "Elle vous attendait.",
 
-"You do that on purpose.": "Tu le fais exprès.",
-"I am a line. I have no sense of volume.": "Je suis un trait. Je n’ai pas le sens du volume.",
-"A Friday. The bridge. Blot, a stolen page, a shove. The red coat goes over the edge without a sound.": "Un vendredi. Le pont. Tache, une page volée, une bousculade. Le manteau rouge bascule par-dessus bord sans un bruit.",
-"And ten metres away, on the bench, an old man who saw everything. And did not get up.": "Et à dix mètres, sur le banc, un vieil homme qui a tout vu. Et qui ne s’est pas levé.",
-"He told us he did not know. He was there.": "Il nous a dit qu’il ne savait pas. Il était là.",
-"A bell. A young professor opens the door. In the rain there is an old man with an empty plate.": "Une sonnette. Un jeune professeur ouvre la porte. Sous la pluie, un vieil homme avec une assiette vide.",
-"I want you to take a Friday out of my head.": "Je veux que tu m’enlèves un vendredi de la tête.",
-"Which part of it?": "Quelle partie ?",
-"All of it. I was there. I had legs. I did not use them. I cannot sit next to that every day.": "Tout. J’étais là. J’avais des jambes. Je ne m’en suis pas servi. Je ne peux pas m’asseoir à côté de ça tous les jours.",
-"I would have to build something that erases. I do not know if it would stop.": "Il faudrait que je construise quelque chose qui efface. Je ne sais pas si ça s’arrêterait.",
-"Then let it not stop.": "Alors que ça ne s’arrête pas.",
-"First it rained people.": "D’abord, il plut des gens.",
-"Then we shared the bread.": "Puis on partagea le pain.",
-"Then the coat fell.": "Puis le manteau tomba.",
-"Last, I rang the bell.": "Enfin, je sonnai à la porte.",
-"Read the floor. Touch the memories in the right order.": "Lis le sol. Touche les souvenirs dans le bon ordre.",
-"The machine smells of rain.": "La machine sent la pluie.",
-"First, those things.": "D’abord, ces choses.",
-"That is not how it went. The memory scribbles over itself!": "Ça ne s’est pas passé comme ça. Le souvenir se gribouille lui-même !",
-"It was Uncle Sketch. He ordered the Critic. All of it, the white nights, Joe, the town hall… started with a plate.": "C’était Oncle Trait. C’est lui qui a commandé le Critique. Tout, les nuits blanches, Jo, la mairie… a commencé par une assiette.",
-"Now you know. I am so sorry. Please do not hit him very hard.": "Maintenant tu sais. Je suis tellement désolé. S’il te plaît, ne le frappe pas trop fort.",
-"The machine goes quiet.": "La machine se tait.",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "Everything he started and never finished ended up here.": "Tout ce qu’il a commencé sans jamais le finir a échoué ici.",
 "A street in outline. Somebody drew it for two people and never went back to colour it in.": "Une rue en contour. Quelqu’un l’a dessinée pour deux et n’est jamais revenu la colorier.",
 "Four ink bottles are humming. It is the tune he hums on his bench.": "Quatre encriers fredonnent. C’est l’air qu’il chantonne sur son banc.",
 "That is not how it goes. Listen.": "Ce n’est pas ça. Écoute.",
-"The last note opens a door in the paper. Under it, in small red letters, there is a second verse. He never sings the second verse.": "La dernière note ouvre une porte dans le papier. Dessous, en petites lettres rouges, il y a un deuxième couplet. Il ne chante jamais le deuxième couplet.",
-"“If you should fall, I will not call. I will sit down, and draw a wall.”": "« Si tu tombais, je n’appellerais pas. Je m’assiérais, un mur en bas. »",
+
+
 "Yes. There is more.": "Oui. Il y en a d’autres.",
-"Oh, look. Me, but coloured in.": "Oh, regarde. Moi, mais en couleurs.",
 
-"He was very sorry. He was very sorry the whole time he was rubbing me out.": "Il était vraiment désolé. Il s’est excusé tout du long, pendant qu’il m’effaçait.",
-"If I had your colours I could go back up. It is nothing personal. Well. It is exactly personal.": "Si j’avais tes couleurs, je pourrais remonter. Rien de personnel. Enfin. C’est exactement personnel.",
-"Fine. Both hands, then.": "Très bien. À deux mains, alors.",
-"Ha. You fight like I used to. With your elbows.": "Ha. Tu te bats comme je me battais. Avec les coudes.",
-"That is enough. Both of you.": "Ça suffit. Tous les deux.",
-"Uncle Sketch. You waved at me.": "Oncle Trait. Tu m’as fait signe.",
-"I did. You looked kind. I am not a wicked man, comet. I am a line. I only know how to go from one place to another.": "Oui. Tu avais l’air gentil. Je ne suis pas un méchant homme, comète. Je suis un trait. Je ne sais qu’aller d’un point à un autre.",
-"With your ink I can go back to the Thursday. She will sit down. I will stand up, this time. And then there will be no Friday. There will be no after.": "Avec ton encre, je peux revenir au jeudi. Elle s’assiéra. Moi, cette fois, je me lèverai. Et alors il n’y aura pas de vendredi. Il n’y aura pas d’après.",
-"Everyone up there is the after.": "Tous ceux d’en haut sont l’après.",
-"I know. I have their names in my notebook. I am so very sorry.": "Je sais. J’ai leurs noms dans mon carnet. Je suis tellement, tellement désolé.",
-"He takes a cupful of ink from the puddle you left on the floor. It is enough. He tips his hat, and walks up the wall as if it were a page.": "Il prend une tasse d’encre dans la flaque que tu as laissée au sol. Cela suffit. Il soulève son chapeau et grimpe au mur comme si c’était une page.",
-"So. Now you know. What are you going to do with me?": "Voilà. Maintenant tu sais. Qu’est-ce que tu vas faire de moi ?",
-"Lend a little colour: “Come up with me”": "Prêter un peu de couleur : « Remonte avec moi »",
-"I am standing in the sun. I had forgotten it was warm. Whatever happens up that pencil, I owe you a colour.": "Je suis au soleil. J’avais oublié que c’était chaud. Quoi qu’il arrive là-haut sur le crayon, je te dois une couleur.",
-"“Stay here. It is safer.”": "« Reste ici. C’est plus sûr. »",
-"You climb for a long time.": "Tu grimpes longtemps.",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "Listen to the tune…": "Écoute l’air…",
-"A new face! Hot dog? First one is… do I know you?": "Une nouvelle tête ! Un hot-dog ? Le premier est… on se connaît ?",
-"I once saw your cart, with a white shape in front of it. You said “mind the mustard”.": "Un jour, j’ai vu ton chariot, avec une forme blanche devant. Tu as dit « attention à la moutarde ».",
-"You are my long-lost uncle.": "Tu es mon oncle disparu.",
-"You still owe me ten euros.": "Tu me dois encore dix euros.",
-"…the mustard. I pushed Ollie out of the way. That was ME? I am coming. I will bring the whole cart.": "…la moutarde. J’ai poussé Ollie hors du chemin. C’était MOI ? J’arrive. J’amène tout le chariot.",
-"Whoa, cool shoes. Are you, like, new?": "Waouh, classe, tes chaussures. T’es, genre, d’ici ?",
-"I fell on a newspaper and you asked me to teach you.": "Tu m’as vu tomber sur un journal et tu m’as demandé de t’apprendre.",
-"We stood together at the giant pencil, the whole skate park. Well. You.": "On s’est battus ensemble au crayon géant, tout le skatepark. Enfin. Toi.",
-"I am your skateboard.": "Je suis ton skateboard.",
-"The White Night! We were AWESOME. Hey… am I see-through? Let us go. Now. Fast.": "La Nuit Blanche ! On a été ÉNORMES. Hé… on voit à travers moi ? On y va. Maintenant. Vite.",
-"Garage is closed. It is always closed on Thursdays. Why is it always Thursday?": "Le garage est fermé. Il est toujours fermé le jeudi. Pourquoi c’est toujours jeudi ?",
-"I like your hat.": "J’aime bien ton chapeau.",
-"Because the calendar is broken.": "Parce que le calendrier est cassé.",
-"You raced me round this island for a lap record you still say is yours.": "Tu as fait la course contre moi autour de l’île, pour un record du tour que tu prétends toujours tien.",
-"It IS mine. …Oh! It is YOU. Get in, comet, I am bringing the heavy tyres.": "Il EST à moi. …Oh ! C’est TOI. Monte, comète, je prends les gros pneus.",
-"I had a name for this place. It is on the tip of my pencil.": "J’avais un nom pour cet endroit. Je l’ai sur le bout du crayon.",
 
-"It is called Kevin.": "Il s’appelle Kevin.",
-"You are the mayor.": "Tu es la mairesse.",
-"Hello. Yes. HELLO! I made a bridge there, and a bird, and him… He was the first line I ever drew. I should be there.": "Bonjour. Oui. BONJOUR ! J’ai fait un pont là, et un oiseau, et lui… C’est le premier trait que j’ai dessiné. Je devrais y être.",
-"Name. Date of arrival. …It says here you do not arrive for another forty years.": "Nom. Date d’arrivée. …D’après ceci, tu n’arrives que dans quarante ans.",
-"Then I am very early.": "Alors je suis très en avance.",
-"The register has a page missing. Friday. You have been looking at the gap for years.": "Il manque une page au registre. Vendredi. Tu regardes ce trou depuis des années.",
-"I am the new inspector.": "Je viens pour l’inspection.",
-"The gap! Forty years I measured that gap. If someone is stealing days, it is a crime, and I have a very long ruler.": "Le trou ! Quarante ans que je mesure ce trou. Si quelqu’un vole des jours, c’est un crime, et j’ai une très longue règle.",
-"The disco opens in thirty years, love. Come back then.": "La discothèque ouvre dans trente ans, trésor. Reviens à ce moment-là.",
-"Do you know any waltzes?": "Tu connais des valses ?",
-"I am from the insurance.": "Je viens de l’assurance.",
-"Listen: seven, ten, twelve, ten, five. It is the song the whole city hums.": "Écoute : sept, dix, douze, dix, cinq. C’est la chanson que toute la ville fredonne.",
-"That tune… I sampled it. I sampled an old man on a bench! Right. I am bringing the big speakers.": "Cet air… je l’ai samplé. J’ai samplé un vieux sur un banc ! Bon. J’amène les grosses enceintes.",
-"I painted a crowd this morning. This afternoon the canvas was half empty.": "J’ai peint une foule ce matin. Cet après-midi, la toile était à moitié vide.",
-"Someone is taking them out. Paint them back, before he reaches the last one.": "Quelqu’un les enlève. Repeins-les, avant qu’il n’arrive au dernier.",
-"Maybe it is modern art.": "C’est peut-être de l’art moderne.",
-"Did you try turning it upside down?": "Tu as essayé de la retourner ?",
-"You were in it. In the corner, falling, with your mouth open. I remember! I have six brushes and I am furious.": "Tu étais dedans. Dans le coin, en pleine chute, la bouche ouverte. Je m’en souviens ! J’ai six pinceaux et je suis hors de moi.",
-"Hm. No. That does not ring any bell. Sorry, stranger.": "Hm. Non. Ça ne me dit rien. Pardon.",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "Who was I…": "Qui étais-je…",
 "Three plates. He burnt the bread. It is perfect.": "Trois assiettes. Il a brûlé le pain. C’est parfait.",
 "He gets up now, when somebody falls. Every time. Even for pigeons.": "Maintenant il se lève quand quelqu’un tombe. À chaque fois. Même pour les pigeons.",
 "Go. I am right behind you. Slowly, but behind you.": "Va. Je suis juste derrière toi. Lentement, mais derrière.",
-"What is on the page below?": "Qu’y a-t-il sur la page d’en dessous ?",
-"Everything somebody started and gave up on. Half a horse. A bridge with one end. I taught the horse to read.": "Tout ce que quelqu’un a commencé puis abandonné. Un demi-cheval. Un pont à un seul bout. J’ai appris à lire au cheval.",
-"How did you survive forty years?": "Comment as-tu survécu quarante ans ?",
-"Accounting. If you count things every day they do not disappear. It works for people too.": "La comptabilité. Si on compte les choses tous les jours, elles ne disparaissent pas. Ça marche aussi avec les gens.",
-"And Uncle Sketch?": "Et Oncle Trait ?",
-"He cuts sandwiches badly and he loves me. He thinks the first one is a secret.": "Il coupe mal les sandwichs et il m’aime. Il croit que la première chose est un secret.",
-
-"It is Vera. Come to the plaza when he is not looking. Something is wrong with the crumbs.": "C’est Vera. Viens sur la place quand il ne regarde pas. Quelque chose cloche avec les miettes.",
 
 
 
@@ -6545,7 +6537,15 @@ LX.fr = {
 
 
 
-"Eat! That is an order!": "Mange ! C’est un ordre !",
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6584,7 +6584,7 @@ LX.fr = {
 
 
 
-"Somebody, somewhere, picks up the pencil.": "Quelqu’un, quelque part, prend le crayon.",
+
 
 
 
@@ -6621,7 +6621,7 @@ LX.fr = {
 
 "Mark a place on the map first, outdoors and on foot.": "Marque d’abord un lieu sur la carte, dehors et à pied.",
 "You already use that one.": "Tu l’utilises déjà.",
-"Too much of what you were drawn with.": "Trop de ce avec quoi on t’a dessiné. En anglais : déborder.",
+
 "What letters do at the gym.": "Ce que font les lettres à la gym. Le gras, en anglais.",
 "Breakfast with manners.": "Un petit-déjeuner bien élevé. Une bonne personne, en anglais.",
 "A clock that hates clouds.": "Une horloge qui déteste les nuages, en anglais.",
@@ -6655,102 +6655,102 @@ LX.fr = {
 "Key card! It opens the blue doors.": "Carte d’accès ! Elle ouvre les portes bleues.",
 "A camera saw you!": "Une caméra te voit !",
 "You walked into a laser!": "Tu as touché un laser !",
-"Doors open in one second. The safe has fewer pins.": "Les portes s’ouvrent en une seconde. Le coffre a moins de goupilles.",
-"I knit. I pick. Same wrists.": "Je tricote. Je crochète. Mêmes poignets.",
-"The police arrive 25 seconds later and you leave with two stars fewer.": "La police arrive 25 secondes plus tard et tu repars avec deux étoiles de moins.",
-"I do not brake. It is a lifestyle.": "Je ne freine pas. C’est un mode de vie.",
-"Guards take twice as long to be sure they saw you.": "Les gardes mettent deux fois plus de temps à être sûrs de t’avoir vu.",
-"Terminals take a second, and the cameras never come back.": "Les terminaux prennent une seconde, et les caméras ne se rallument jamais.",
-"I AM NOT SHOUTING.": "JE NE CRIE PAS.",
-"Goes in with you and hits whoever hits you.": "Entre avec toi et frappe quiconque te frappe.",
-"Brick carry bag. Brick not ask what in bag.": "Brique porter sac. Brique pas demander quoi dans sac.",
-"If you fall, he puts you back on your feet once.": "Si tu tombes, il te remet sur pied une fois.",
-"Technically I am a doctor of packaging.": "Techniquement, je suis docteur en emballage.",
-"Two sleepy guards and one old safe. Good for learning.": "Deux gardes endormis et un vieux coffre. Bien pour apprendre.",
-"Somewhere in McStick there is a barrel worth more than the burgers. Cameras watch the corridor. The terminal turns them off.": "Quelque part chez McStick, il y a un baril qui vaut plus que les burgers. Des caméras surveillent le couloir. Le terminal les éteint.",
-"The house always wins. Tonight you are the house. Lasers blink: count, then walk.": "La maison gagne toujours. Ce soir, la maison, c’est toi. Les lasers clignotent : compte, puis marche.",
-"InkCorp keeps the first drawing of every citizen. People pay to get theirs back. Armed guards, two vents, one key card.": "InkCorp garde le premier dessin de chaque citoyen. Les gens paient pour récupérer le leur. Gardes armés, deux conduits, une carte d’accès.",
-"Nobody has ever robbed the Bold Line Bank. Captain Staple makes sure of it. Everything you have learned, all at once.": "Personne n’a jamais braqué la Banque Trait Fort. La capitaine Agrafe y veille. Tout ce que tu as appris, d’un seul coup.",
-"Guards patrol. Stay out of the light. Nobody sees you: +25%.": "Les gardes patrouillent. Évite la lumière. Si personne ne te voit : +25 %.",
-"Costs €400. Cameras ignore you and guards need longer. No bonus.": "Coûte 400 €. Les caméras t’ignorent et les gardes sont plus lents. Pas de bonus.",
-"The alarm rings from the start. Everyone comes. Loot +40%.": "L’alarme sonne dès le début. Tout le monde arrive. Butin +40 %.",
-"Stand outside {0} and count the guards. One guard stays home.": "Poste-toi devant {0} et compte les gardes. L’un d’eux reste chez lui.",
-"Pay {0} for plates that do not exist. The police take 15 seconds longer.": "Paie {0} pour des plaques qui n’existent pas. La police met 15 secondes de plus.",
-"Pay {0}. Safe pins are easier and you start with bandages.": "Paie {0}. Les goupilles du coffre sont plus faciles et tu commences avec des bandages.",
-"Pick up to two people. Each one takes a cut.": "Choisis jusqu’à deux personnes. Chacune prend sa part.",
-"Marked on your map. Go and look.": "C’est marqué sur ta carte. Va voir.",
-"Up to {0} · crew and boss keep {1}%": "Jusqu’à {0} · l’équipe et la patronne gardent {1} %",
-"You are bleeding on the plans. Heal first.": "Tu saignes sur les plans. Soigne-toi d’abord.",
-"You would fall asleep in the vault. Rest first.": "Tu t’endormirais dans la chambre forte. Repose-toi d’abord.",
-"23:00. The van smells of {0}.": "23 h. La camionnette sent {0}.",
-"Subtle as a piano. Go!": "La discrétion d’un piano. Go !",
-"Stay out of the cones of light. From behind, one hit is enough.": "Évite les cônes de lumière. Par-derrière, un coup suffit.",
-"Well, that was the plan.": "Bon, c’était le plan.",
-"With an empty bag? Press again to leave.": "Avec un sac vide ? Appuie encore pour partir.",
-"Nobody will notice until Monday. Miss Set-Square almost smiled.": "Personne ne remarquera rien avant lundi. Mademoiselle Équerre a presque souri.",
-"The van leaves on two wheels.": "La camionnette part sur deux roues.",
-"Clean enough.": "Assez propre.",
-"There is nothing left in this city worth stealing. I am proud. Do not tell anyone I said that.": "Il ne reste rien dans cette ville qui vaille la peine d’être volé. Je suis fière. Ne le répète à personne.",
-"There is a new blueprint on the table. Come when you have slept.": "Il y a un nouveau plan sur la table. Viens quand tu auras dormi.",
-"Go, go, go!": "Go, go, go !",
-"Bubblewrap wraps you up. “Pop! Good as new.”": "Bulles t’emballe. « Pop ! Comme neuf. »",
-"The bag stayed behind. The plan is still on the table: try again whenever you like.": "Le sac est resté derrière. Le plan est toujours sur la table : réessaie quand tu veux.",
-"Nothing gained, nothing broken. Almost.": "Rien gagné, rien cassé. Presque.",
-"Click, tap or press Space when the needle crosses the gold mark.": "Clique, touche ou appuie sur Espace quand l’aiguille croise la marque dorée.",
-"The safe screamed.": "Le coffre a crié.",
-"Now walk away. Slowly. Like a person who pays taxes.": "Maintenant, éloigne-toi. Lentement. Comme quelqu’un qui paie ses impôts.",
-"You are the one who fell from the sky and did not break anything. Good. I need people who land well. I draw plans. You walk through them. We share.": "Une chute du ciel sans rien casser, c’était toi. Bien. Il me faut des gens qui atterrissent bien. Je dessine des plans. Tu les traverses. On partage.",
-"A right angle never lied to anyone.": "Un angle droit n’a jamais menti à personne.",
-"I used to design banks. They forgot to pay me. I did not forget the drawings.": "Je concevais des banques. Ils ont oublié de me payer. Je n’ai pas oublié les plans.",
-"Guards look forward. That is their whole tragedy.": "Les gardes regardent devant eux. C’est toute leur tragédie.",
-"How does this work?": "Comment ça marche ?",
-"Choose a target, two people and a way in. Prepare if you are clever. Inside, stay out of the light, take the bags, open the safe and get back to the van. If a guard sees you, you have a second and a half before he uses the radio. Use it well.": "Choisis une cible, deux personnes et une entrée. Prépare le coup, c’est plus malin. Dedans, évite la lumière, prends les sacs, ouvre le coffre et reviens à la camionnette. Si un garde te voit, tu as une seconde et demie avant qu’il prenne sa radio. Utilise-la bien.",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "Counting guards…": "On compte les gardes…",
 "Noted. Their routes are on the blueprint now.": "Noté. Leurs trajets sont maintenant sur le plan.",
 "You have quiet feet. I have loud ideas. Motor Mile, the storage building with the scissors on the roof. Knock like you are selling something.": "Tu as les pieds silencieux. J’ai les idées bruyantes. Motor Mile, l’entrepôt avec des ciseaux sur le toit. Frappe comme si tu vendais quelque chose.",
-"A pen taller than you are. It signs things in half.": "Un stylo plus grand que toi. Il signe les choses en deux.",
-"The gate is shut ({0} knights left)": "La porte est fermée (reste {0} chevaliers)",
-"Somebody has to let you in. They will not. Convince them.": "Quelqu’un doit te laisser entrer. Ils ne veulent pas. Convaincs-les.",
-"The royal seal! It opens the throne room.": "Le sceau royal ! Il ouvre la salle du trône.",
-"A round hole, shaped like an S. Somebody in here is wearing the other half.": "Un trou rond, en forme de S. Quelqu’un ici porte l’autre moitié.",
-"The gate groans.": "La porte gémit.",
-"Royal bandages. Embroidered.": "Bandages royaux. Brodés.",
-"Last of the torn, first of his name": "Dernier des déchirés, premier du nom",
-"You walk on my carpet with those feet. Stick feet.": "Tu marches sur mon tapis avec ces pieds. Des pieds de bâton.",
-"They told me you tore your island off the page.": "On m’a dit que vous aviez arraché votre île de la page.",
-"They kept drawing. A swing here, a hot dog there. Every day the margin was thinner. A king needs white space.": "Ils n’arrêtaient pas de dessiner. Une balançoire ici, un hot-dog là. Chaque jour, la marge rétrécissait. Un roi a besoin d’espace blanc.",
-"So I pulled. It hurt the whole world, and the world deserved it.": "Alors j’ai tiré. Ça a fait mal au monde entier, et le monde le méritait.",
-"You could have just asked them to be quiet.": "Vous auriez pu simplement leur demander de se taire.",
-"Both doors open by themselves.": "Les deux portes s’ouvrent toutes seules.",
-"Protected!": "Protégé !",
-"Then NOBODY keeps the page!": "Alors PERSONNE ne garde la page !",
-"Guards! Remove this footnote!": "Gardes ! Supprimez cette note de bas de page !",
-"Exposed!": "À découvert !",
-"Crown slipped!": "Couronne de travers !",
-"By decree!": "Par décret !",
-"ROYAL SIGNATURE!": "SIGNATURE ROYALE !",
-"I will tear it again!": "Je la déchirerai encore !",
-"My crown is crooked, isn’t it.": "Ma couronne est de travers, n’est-ce pas ?",
-"A little.": "Un peu.",
-"It was very quiet, you know. All that white space. Forty years of nobody asking me anything.": "C’était très calme, tu sais. Tout cet espace blanc. Quarante ans sans que personne ne me demande rien.",
-"There is a bench in the plaza. People talk too much there.": "Il y a un banc sur la place. Les gens y parlent trop.",
-"…Do they have hot dogs?": "…Il y a des hot-dogs ?",
-"King Serif sits on the bench next to Uncle Sketch. They argue about commas until dark.": "Le roi Serif s’assoit sur le banc à côté d’Oncle Trait. Ils se disputent sur les virgules jusqu’à la nuit.",
-"The crown is heavy and a bit greasy. The knights now salute you, which is embarrassing at the supermarket.": "La couronne est lourde et un peu grasse. Les chevaliers te saluent désormais, ce qui est gênant au supermarché.",
-"Outfit unlocked at Bobbin’s: The King’s Own Plate": "Tenue débloquée chez Bobine : L’Armure du Roi",
-"The torn edge finally stops shaking.": "Le bord déchiré cesse enfin de trembler.",
-"The boat smells of glue and freedom.": "La barque sent la colle et la liberté.",
-"Old Oar does not carry sirens.": "Vieux Rame ne transporte pas de sirènes.",
-"Up, over the clouds, towards the torn bit.": "On monte, au-dessus des nuages, vers le bout déchiré.",
-"Who lives there?": "Qui vit là-bas ?",
-"King Serif. He tore his piece of the page off, forty years ago, because of the noise. Knights at the gate, a seal for the throne room, and then him. Bring your best weapon, bandages and somebody who will miss you.": "Le roi Serif. Il a arraché son bout de page, il y a quarante ans, à cause du bruit. Des chevaliers à la porte, un sceau pour la salle du trône, puis lui. Prends ta meilleure arme, des bandages et quelqu’un à qui tu manqueras.",
-"Your Majesty. Mind the wet bit.": "Votre Majesté. Attention, c’est mouillé, là.",
-"I will take you. But with that in your hand I am only selling you half a ticket.": "Je t’emmène. Mais avec ça en main, je ne te vends qu’un demi-billet.",
-"Paper boat, balloons, no insurance. Get in.": "Bateau en papier, ballons, pas d’assurance. Monte.",
-"Your Majesty.": "Votre Majesté.",
-"Forty years rowing on air. You get strong arms and no fish.": "Quarante ans à ramer dans l’air. On y gagne des bras costauds et aucun poisson.",
 
-"From my boat you can see a piece of the page that is not attached to anything. There is a light on in the castle. Lined Lake, west shore, if you are curious.": "Depuis ma barque, on voit un bout de page qui ne tient à rien. Il y a de la lumière au château. Lac Ligné, rive ouest, si ça t’intrigue.",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"A little.": "Un peu.",
+
+
+
+
+
+
+
+"The boat smells of glue and freedom.": "La barque sent la colle et la liberté.",
+
+
+
+
+
+
+
+"Your Majesty.": "Votre Majesté.",
+
+
+
 "The key! The way down is behind the bars.": "La clé ! La descente est derrière les barreaux.",
 "Leave now and you start over next time. Press again to go.": "Si tu pars maintenant, tu recommences la prochaine fois. Appuie encore pour partir.",
 "Red or blue…": "Rouge ou bleu…",
@@ -6763,62 +6763,33 @@ LX.fr = {
 "Two more came down behind you!": "Deux de plus sont descendus derrière toi !",
 "You climb back up, breathing hard.": "Tu remontes, à bout de souffle.",
 
-"It has unblocked things nobody should name. Sends people flying.": "A débouché des choses que nul ne devrait nommer. Envoie les gens valser.",
-"Inside: “to the end of the page”.": "À l’intérieur : « jusqu’au bout de la page ».",
-"It winks. You decide that it does not.": "Il fait un clin d’œil. Tu décides que non.",
-"One sad note comes out by itself.": "Une note triste en sort toute seule.",
-"It is flowing beautifully. Give it {0} more days and it will be a monster again.": "Ça coule à merveille. Donne-lui encore {0} jours et ce sera de nouveau un monstre.",
-"It grew back. It always grows back. It asked about you.": "Il a repoussé. Il repousse toujours. Il a demandé de tes nouvelles.",
-"Thirty years I unblock this city. There is something at the bottom that unblocks back. When the horn sounds, get on the yellow grates, or you will meet the river.": "Trente ans que je débouche cette ville. Il y a tout au fond un truc qui débouche en retour. Quand la corne sonne, monte sur les grilles jaunes, ou tu verras la rivière.",
-"You climb towards the smell of lunch.": "Tu remontes vers l’odeur du déjeuner.",
-"FLOOD!": "INONDATION !",
-"Get on a yellow grate!": "Monte sur une grille jaune !",
-"Righty-tighty…": "À droite, ça serre…",
-"The water drops. Something below burps.": "L’eau descend. En bas, quelque chose rote.",
-"Close the three valves. Watch the horn.": "Ferme les trois vannes. Gare à la corne.",
-"Things keep falling from the pipes. Watch the shadows.": "Des trucs tombent sans cesse des tuyaux. Surveille les ombres.",
-"Please be metal…": "Pourvu que ce soit du métal…",
-"A drain gurgles at the far end.": "Une évacuation gargouille tout au bout.",
-"Everything the city ever lost ends up here.": "Tout ce que la ville a perdu finit ici.",
-"Deeper…": "Plus profond…",
-"The pipe ends. The smell does not.": "Le tuyau s’arrête. Pas l’odeur.",
-"BLORP. YOU. FLUSHED. ME.": "BLORP. TOI. TIRER. CHASSE.",
-"Choking!": "Il s’étouffe !",
-"COME. IN.": "ENTRE. DONC.",
-"Every tap in Inkwell coughs at the same time, and then the water runs clear. In the market they lift you onto their shoulders and regret it immediately.": "Tous les robinets d’Encrier toussent en même temps, puis l’eau coule claire. Au marché, on te porte en triomphe et on le regrette aussitôt.",
-"Clean pipes for a week. The plumber sheds one tear. Of water, clean.": "Tuyaux propres pour une semaine. Le plombier verse une larme. D’eau propre.",
-"GLUG. GLUG. Glug.": "GLOU. GLOU. Glou.",
-"Defeat the Clog at the bottom of the sewers": "Bats le Bouchon au fond des égouts",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "Every tap in the Plaza is making a noise like a cow. Something is stuck at the bottom of the sewers. Take the raft to the Market Below and look for the hatch with the yellow ring.": "Tous les robinets de la place font un bruit de vache. Quelque chose est coincé au fond des égouts. Prends le radeau jusqu’au Marché d’en Bas et cherche la trappe à l’anneau jaune.",
-"Tastes like a holiday you cannot afford.": "A le goût de vacances hors budget.",
-"Arrives under a silver lid. So does the bill.": "Arrive sous une cloche d’argent. L’addition aussi.",
-"Still warm. Weighs as much as a small regret.": "Encore chaud. Pèse autant qu’un petit regret.",
-"Apologises after every sting.": "S’excuse après chaque piqûre.",
-"Smells like a cake that went to university.": "Sent le gâteau qui a fait des études.",
-"Pink, spiky, and signed by the artist.": "Rose, piquant et signé par l’artiste.",
-"Clouds for pillows, a view, a very small soap. +25 maximum life the next day.": "Des nuages en guise d’oreillers, une vue, un tout petit savon. +25 de vie maximale le lendemain.",
-"The whole top floor. A bath with a view. +50 maximum life the next day and lobster at the door.": "Tout le dernier étage. Un bain avec vue. +50 de vie maximale le lendemain et du homard à la porte.",
-"Welcome back. Your room is yours until day {0}, 11:00. Spa and pool are included…": "Bon retour. La chambre est à toi jusqu’au jour {0}, 11 h. Spa et piscine compris…",
-"Welcome to the Ellipsis… We never finish a sentence, and we never finish a pillow either.": "Bienvenue aux Points de Suspension… On ne finit jamais une phrase, ni un oreiller.",
-"Your key. The lift knows the way.": "Ta clé. L’ascenseur connaît le chemin.",
-"There is no fourth floor.": "Il n’y a pas de quatrième étage.",
-"The button is painted on.": "Le bouton est peint.",
-"The lift sighs.": "L’ascenseur soupire.",
-"Penthouse guests only.": "Réservé aux clients du penthouse.",
-"You need a room key. Ask at the front desk.": "Il te faut une clé de chambre. Demande à la réception.",
-"The spa and the rooftop are free for guests. For everybody else, {0} for the whole day.": "Le spa et le toit sont gratuits pour les clients. Pour les autres, {0} la journée.",
-"The food critic is hungry and must never be seen eating a burger. Bring me one. In a flower pot, if possible.": "Le critique culinaire a faim et personne ne doit le voir manger un burger. Apporte-m’en un. Dans un pot de fleurs, si possible.",
-"A honeymoon with only one person so far. The other is stuck on the bridge. Flowers would buy us an hour.": "Une lune de miel avec une seule personne pour l’instant. L’autre est coincée sur le pont. Des fleurs nous feraient gagner une heure.",
-"A cactus checked in. It paid in advance. It asked for water “just to look at”.": "Un cactus est arrivé. Il a payé d’avance. Il a demandé de l’eau « juste pour regarder ».",
-"Forty lawyers, one slice. They have been arguing about it since Tuesday.": "Quarante avocats, une part. Ils en débattent depuis mardi.",
-"A writer. She has typed “It was a” and nothing else for nine days. Marker Juice, urgently.": "Une écrivaine. Elle a tapé « C’était un » et rien d’autre depuis neuf jours. Du Jus de Marqueur, d’urgence.",
-"A retired boxer who is afraid of the dark. Ice cream helps. Do not mention that I told you.": "Un boxeur à la retraite qui a peur du noir. La glace aide. Ne dis pas que ça vient de moi.",
-"The chef only accepts bread from the old mill. He cried the last time. Good crying.": "Le chef n’accepte que le pain du vieux moulin. Il a pleuré la dernière fois. De joie.",
-"A painter who cut nothing off, thank you for asking. She needs a sunflower before the light goes.": "Une peintre qui ne s’est rien coupé, merci de demander. Il lui faut un tournesol avant que la lumière baisse.",
-"He reads one book per night and then forgets it, on purpose. He ran out.": "Il lit un livre par nuit puis l’oublie, exprès. Il n’en a plus.",
-"I am Semicolon; I connect people. Requests done: {0}. Every 5, the hotel says thank you properly.": "Je suis Point-Virgule ; je relie les gens. Demandes faites : {0}. Toutes les 5, l’hôtel dit merci comme il faut.",
-"A free night in room 303, and a small soap with your name spelled almost right.": "Une nuit gratuite chambre 303, et un petit savon avec ton nom presque bien écrit.",
-"The fourth floor of the hotel does not exist. You have been there.": "Le quatrième étage de l’hôtel n’existe pas. Tu y as été.",
 
 
 
@@ -6826,56 +6797,85 @@ LX.fr = {
 
 
 
-"Everything arrives under a silver lid.": "Tout arrive sous une cloche d’argent.",
-"Seven soaps. You now smell like a hotel. +3 charisma.": "Sept savons. Tu sens maintenant l’hôtel. +3 de charme.",
-"Soap number {0}. It is tiny and it is yours.": "Savon numéro {0}. Il est minuscule et il est à toi.",
-"TO BE CONTINUED…": "À SUIVRE…",
-"You watched the city shrink. Everything healed.": "Tu as vu la ville rétrécir. Tout est guéri.",
-"It was under the silver lid, as promised.": "C’était sous la cloche d’argent, comme promis.",
-"breathe…": "respire…",
-"Shhh… I am being a cucumber.": "Chut… Je suis un concombre.",
-"You sweat out two cigarettes. +2 maximum life back.": "Tu transpires deux cigarettes. +2 de vie maximale récupérés.",
-"You sweat out a whole Monday. +15 energy.": "Tu transpires un lundi entier. +15 d’énergie.",
-"Full life. Your fingers look like raisins.": "Vie au maximum. Tes doigts ressemblent à des raisins secs.",
-"Crack. Energy full, +1 strength, and a new neck.": "Crac. Énergie au maximum, +1 de force et un cou tout neuf.",
-"This is my third sunset today!": "C’est mon troisième coucher de soleil aujourd’hui !",
-"I own a boat. It is a towel, but I own it.": "J’ai un bateau. C’est une serviette, mais il est à moi.",
 
 
-"Splash…": "Plouf…",
-"It is night. Moonbathing is upstairs, and there is no upstairs.": "Il fait nuit. Les bains de lune, c’est à l’étage, et il n’y a pas d’étage.",
-"+1 charisma, +25 energy, one white mark shaped like a phone.": "+1 de charme, +25 d’énergie et une marque blanche en forme de téléphone.",
-"Everything has small print. The small print is delicious.": "Tout a ses petits caractères. Les petits caractères sont délicieux.",
-"[object Stickman]": "[object Bonhomme]",
-"HELLO, {player_name}. YOU ARE STANDING IN A FLOOR THAT WAS CUT FROM THE GAME.": "BONJOUR, {player_name}. TU ES À UN ÉTAGE QUI A ÉTÉ COUPÉ DU JEU.",
-"I had a quest for you. It is in another branch.": "J’avais une quête pour toi. Elle est sur une autre branche.",
-"Do not look behind the wall. We never drew it.": "Ne regarde pas derrière le mur. On ne l’a jamais dessiné.",
-"€404. It says “sample”, but shops accept it.": "404 €. C’est écrit « spécimen », mais les boutiques l’acceptent.",
-"Complete 10 guest requests at the hotel": "Réalise 10 demandes de clients à l’hôtel",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "The sprinklers water everything here for you.": "Ici, les arroseurs arrosent tout pour toi.",
 "Warm all year. Exotic plants only grow in here.": "Chaud toute l’année. Les plantes exotiques ne poussent qu’ici.",
-"*burp* …More tomorrow.": "*burp* …Encore demain.",
-"Friend. Friend brings food. Friend may keep fingers.": "Ami. Ami apporte à manger. Ami peut garder ses doigts.",
-"FEED. ME. …Please.": "NOURRIS. MOI. …S’il te plaît.",
-"It coughs politely and gives you two dragonfruits it was “saving”. It also returns a shoe. Not yours.": "Elle tousse poliment et te donne deux fruits du dragon qu’elle « gardait ». Elle rend aussi une chaussure. Pas la tienne.",
-"It spits out {0} that belonged to somebody.": "Elle recrache {0} qui appartenaient à quelqu’un.",
-"Order delivered! The plants clapped. Slowly. They are plants.": "Commande livrée ! Les plantes ont applaudi. Lentement. Ce sont des plantes.",
-"Today somebody wants {0} × {1}. They pay {2}, nearly double.": "Aujourd’hui, quelqu’un veut {0} × {1}. On paie {2}, presque le double.",
-"You do not have enough yet.": "Tu n’en as pas encore assez.",
-"Everything in the greenhouse waters itself now.": "Tout s’arrose tout seul dans la serre, maintenant.",
-"You need a sack of wheat. The miller sells them.": "Il te faut un sac de blé. Le meunier en vend.",
-"Too tired to push a stone.": "Trop de fatigue pour pousser une meule.",
-"Press when the mark crosses the golden arc. Five turns, faster each time.": "Appuie quand le repère croise l’arc doré. Cinq tours, de plus en plus vite.",
-"Flour!": "De la farine !",
-"So fine that it floats. The miller takes his hat off.": "Si fine qu’elle flotte. Le meunier ôte son chapeau.",
-"Honest flour. A few stones, for character.": "Une farine honnête. Quelques cailloux, pour le caractère.",
-"Technically gravel.": "Techniquement, du gravier.",
-"No flour. The stone is waiting for you.": "Pas de farine. La meule t’attend.",
-"{0} warm loaves. The whole island turned its head.": "{0} pains chauds. Toute l’île a tourné la tête.",
-"It smells of Sunday…": "Ça sent le dimanche…",
-"Wheat goes in, noise happens, bread comes out. You have {0} sacks of wheat and {1} bags of flour. The cafés pay {2} a loaf.": "Le blé entre, ça fait du bruit, le pain sort. Tu as {0} sacs de blé et {1} sachets de farine. Les cafés paient {2} le pain.",
-"Buy a sack of wheat, {0} ({1} left today)": "Acheter un sac de blé, {0} (il en reste {1} aujourd’hui)",
-"Come back tomorrow. Wheat has opinions about hurry.": "Reviens demain. Le blé a son avis sur la précipitation.",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "Who?": "Qui ?",
 
 
@@ -6883,68 +6883,68 @@ LX.fr = {
 
 
 
-"Lots of customers, small profit on each.": "Beaucoup de clients, petit bénéfice sur chacun.",
-"Calm days, wild Fridays. Flowers in the bag sell best.": "Journées calmes, vendredis fous. Les fleurs dans le sac se vendent le mieux.",
-"Fewer customers, and they never leave.": "Moins de clients, et ils ne partent jamais.",
-"Few customers, big money, strong opinions.": "Peu de clients, gros sous, avis tranchés.",
-"Very fast. Forgets to say hello.": "Très rapide. Oublie de dire bonjour.",
-"Everybody’s best friend. Slow, because of that.": "L’ami de tout le monde. Lent, du coup.",
-"Cheap. Suspiciously cheap.": "Pas cher. Étrangement pas cher.",
-"Excellent at everything. Mentions it often.": "Excellent en tout. Le rappelle souvent.",
-"Does exactly what you did yesterday.": "Fait exactement ce que tu as fait hier.",
-"The shelves are almost empty. I have been selling the same spoon all day.": "Les étagères sont presque vides. Je vends la même cuillère depuis ce matin.",
-"Something came up at the shop. You should come and decide.": "Il s’est passé quelque chose à la boutique. Viens décider.",
-"Shop of the week: {0}! {1} euros and a plaque that is slightly too big.": "Boutique de la semaine : {0} ! {1} euros et une plaque un peu trop grande.",
-"Four walls, a counter and a smell of possibility. What will it be? You can change your mind later, for a price.": "Quatre murs, un comptoir et une odeur de possible. Ce sera quoi ? Tu peux changer d’avis plus tard, contre paiement.",
-"The till is empty.": "La caisse est vide.",
-"{0} customers · sales {1} · wages {2}{3}": "{0} clients · ventes {1} · salaires {2}{3}",
-"Hire somebody and the shop works while you live your life.": "Embauche quelqu’un et la boutique tourne pendant que tu vis ta vie.",
-"+60% customers tomorrow.": "+60 % de clients demain.",
-"Something came up…": "Il s’est passé quelque chose…",
-"{0} of {1} · costs {2} · sells at {3}": "{0} sur {1} · coûte {2} · se vend {3}",
-"Ordering by phone costs 15% more.": "Commander par téléphone coûte 15 % de plus.",
-"Three people fit behind the counter. Barely.": "Trois personnes tiennent derrière le comptoir. À peine.",
-"What will it be now?": "Ce sera quoi, maintenant ?",
-"What will it be now? You start with new stock: what is on the shelves goes away.": "Ce sera quoi, maintenant ? Tu repars avec un stock neuf : ce qui est sur les étagères disparaît.",
-"“I came for one thing and left with nine and a friend.”": "« Je suis venu pour une chose et reparti avec neuf et un ami. »",
-"“Five stars. I would give six but the sixth fell.”": "« Cinq étoiles. J’en mettrais six, mais la sixième est tombée. »",
-"“The person at the counter remembered my dog’s name. I do not have a dog. Still lovely.”": "« Au comptoir, on se souvenait du nom de mon chien. Je n’ai pas de chien. Charmant quand même. »",
-"“It is a shop. It has things.”": "« C’est une boutique. Il y a des choses. »",
-"“Fine. The door squeaks in E flat.”": "« Correct. La porte grince en mi bémol. »",
-"“Three stars: one for each time I had to say hello.”": "« Trois étoiles : une pour chaque fois que j’ai dû dire bonjour. »",
-"“I asked for help and the mannequin answered.”": "« J’ai demandé de l’aide et c’est le mannequin qui a répondu. »",
-"“The shelf was emptier than my fridge.”": "« L’étagère était plus vide que mon frigo. »",
-"“One star, because zero is not a button.”": "« Une étoile, parce que zéro n’est pas un bouton. »",
-"I found a hair. It is mine, but I found it here.": "J’ai trouvé un cheveu. C’est le mien, mais je l’ai trouvé ici.",
-"A stamp, a smile, a slightly smaller wallet.": "Un tampon, un sourire, un portefeuille un peu plus mince.",
-"They leave with cake and forget the pen.": "On repart avec du gâteau et on oublie le stylo.",
-"“Bribery with sponge cake.” It is on the front page.": "« Corruption à la génoise. » C’est en première page.",
-"Nice shop. It would be a shame if it stayed nice without our help. Four hundred.": "Jolie boutique. Ce serait dommage qu’elle reste jolie sans notre aide. Quatre cents.",
-"They leave. They take a plant.": "Ils partent. Ils emportent une plante.",
-"One lands in the flower box, the other in next week. The street claps.": "L’un atterrit dans la jardinière, l’autre dans la semaine prochaine. La rue applaudit.",
-"You lose the argument and some of the till.": "Tu perds la dispute et une partie de la caisse.",
-"It is my gran’s birthday and I have one euro and a button.": "C’est l’anniversaire de ma mamie et j’ai un euro et un bouton.",
-"You keep the button. It is a very good button. Gran tells the whole neighbourhood.": "Tu gardes le bouton. C’est un très bon bouton. Mamie le raconte à tout le quartier.",
-"The smile was cold. The button would have been a good investment.": "Le sourire était froid. Le bouton aurait été un bon investissement.",
-"Do you do “free, but for exposure”?": "Vous faites le « gratuit, contre de la visibilité » ?",
-"The video is about their hat, but your door is in it. Queue tomorrow!": "La vidéo parle de son chapeau, mais on voit ta porte. Demain, il y aura la queue !",
-"They post one photo of the ceiling.": "Une seule photo postée : le plafond.",
-"They pay. It hurts them. It is educational.": "Ça paie. Ça fait mal. C’est éducatif.",
 
-"The money is real. So is the silence at the counter.": "L’argent est vrai. Le silence au comptoir aussi.",
-"By evening the whole street is repeating your laugh.": "Le soir venu, toute la rue répète ton rire.",
-"The coffee machine learned to whistle and we have voted: we want a radio, too.": "La machine à café a appris à siffler et on a voté : on veut aussi une radio.",
-"Customers dance in the queue. The queue moves better.": "Les clients dansent dans la queue. La queue avance mieux.",
-"They do. All day. The same song.": "C’est ce qui se passe. Toute la journée. La même chanson.",
-"Three rounds a day. Even counters need rest.": "Trois tournées par jour. Même les comptoirs ont besoin de repos.",
-"Nothing to sell. Fill the shelves first.": "Rien à vendre. Remplis d’abord les étagères.",
-"Too tired to smile for an hour.": "Trop de fatigue pour sourire une heure.",
-"Some of them are still in the queue in their heads.": "Certains font encore la queue, dans leur tête.",
-"You were poetry with an apron.": "C’était de la poésie en tablier.",
-"Honest work, sore feet.": "Travail honnête, pieds en compote.",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 "There is an empty shop on Motor Mile with your face all over it. Not literally. That would be a crime.": "Il y a une boutique vide à Motor Mile avec ta tête partout. Pas littéralement. Ce serait un délit.",
-"Serve 10 people in a row at your counter": "Sers 10 personnes d’affilée à ton comptoir",
+
 "Eight questions, ten seconds each. Three wrong and you are out.": "Huit questions, dix secondes chacune. Trois erreurs et c’est fini.",
 "Four colours, one floor. Whoever covers the most in 70 seconds wins.": "Quatre couleurs, un sol. Qui en couvre le plus en 70 secondes gagne.",
 "Eight people and one bomb. Touch somebody to pass it on. Last one standing wins.": "Huit personnes et une bombe. Touche quelqu’un pour la passer. Qui reste debout gagne.",
@@ -7019,83 +7019,83 @@ LX.fr = {
 "It was {0}. They leave through the front door, with your coat.": "C’était {0}. Départ par la grande porte, avec ton manteau.",
 "{0} faints. It was not them. One accusation left.": "{0} s’évanouit. Ce n’était pas ça. Il reste une accusation.",
 "They fix you here, and then the bill breaks you again.": "On te répare ici, puis la facture te recasse.",
-"A palace built entirely by people who almost won.": "Un palais entièrement bâti par des gens qui ont failli gagner.",
+
 "It sleeps all day and shouts all night.": "Elle dort toute la journée et crie toute la nuit.",
 "It is full of money, and none of it says hello to you.": "Elle est pleine d’argent, et pas un billet ne te dit bonjour.",
 "Two lines of beef and a crown of salt.": "Deux traits de bœuf et une couronne de sel.",
-"People pay to pick things up and put them back in the same place.": "Les gens paient pour soulever des choses et les reposer au même endroit.",
+
 "You enter knowing everything and leave knowing better.": "On y entre en sachant tout et on en sort en sachant mieux.",
 "A bell rings and a hundred people run away, happy.": "Une cloche sonne et cent personnes s’enfuient, heureuses.",
-"Smoke, clocks and lunch at exactly noon.": "De la fumée, des horloges et le déjeuner à midi pile.",
-"Nobody wants a room here, and yet they give them away.": "Personne ne veut de chambre ici, et pourtant on les donne.",
+
+
 "It has one eye, it works at night and it never goes swimming.": "Il a un œil, travaille la nuit et ne va jamais nager.",
-"No vacancy in the heart, but plenty in the corridor.": "Complet dans le cœur, mais plein de place dans le couloir.",
-"Its name is three little dots…": "Son nom, c’est trois petits points…",
-"The staff bark. The customers melt.": "Le personnel aboie. Les clients fondent.",
+
+
+
 "Many steps, one mayor, zero decisions.": "Beaucoup de marches, un maire, zéro décision.",
-"A glass head on a building full of bubbles.": "Une tête de verre sur un bâtiment plein de bulles.",
-"You go in for a trim and come out a different person.": "On y entre pour une coupe et on en sort quelqu’un d’autre.",
-"Shoes on wheels, knees on plasters.": "Des chaussures à roulettes, des genoux à pansements.",
-"Round, cut in triangles, delivered in squares.": "Ronde, coupée en triangles, livrée en carrés.",
-"Everybody inside knows what time it is, and nobody can afford it.": "Dedans, tout le monde sait l’heure, et personne n’en a les moyens.",
+
+
+
+
+
 "It carries scissors on its head and never gets a haircut.": "Il porte des ciseaux sur la tête et ne va jamais chez le coiffeur.",
 "Stand at the door the riddle describes": "Place-toi devant la porte que décrit l’énigme",
 "Found it! Next riddle.": "Trouvé ! Énigme suivante.",
 "Inside the last door there was a small chest and a big sandwich.": "Derrière la dernière porte, il y avait un petit coffre et un gros sandwich.",
 "The riddles go back into their envelope, giggling.": "Les énigmes retournent dans leur enveloppe en gloussant.",
-"The key. One of those doors is not like the others.": "La clé. Une de ces portes n’est pas comme les autres.",
-"Get out!": "Dehors !",
-"Leave without finishing? Press again.": "Partir sans finir ? Appuie encore.",
-"Another day.": "Un autre jour.",
-"Got them! Head for the exit.": "C’est bon ! Va vers la sortie.",
+
+
+
+
+
 "They threw you out. Rest and try again.": "On t’a mis dehors. Repose-toi et réessaie.",
 "Aria Serif-Smith": "Aria Serif",
 "Ask Mrs. Filament about the broken signs, at SuperScribble": "Interroge Mme Filament sur les enseignes cassées, à SuperScribble",
 "Follow the smell of fries to McStick": "Suis l’odeur de frites jusqu’à McStick",
 "Raid the vowel warehouse, at the docks": "Fais une descente à l’entrepôt des voyelles, aux docks",
 "Decide what happens to Ypsilon, at the station": "Décide du sort d’Ypsilon, au commissariat",
-"By the book. The book is very thin on warmth.": "Selon le règlement. Le règlement manque un peu de chaleur.",
-"Ypsilon now repairs the signs. At night, one letter in the city always glows a bit warmer.": "Ypsilon répare désormais les enseignes. La nuit, une lettre de la ville brille toujours un peu plus chaudement.",
+
+
 "A bus that is on no timetable stopped at the hospital. Ask there": "Un bus qui n’est sur aucun horaire s’est arrêté à l’hôpital. Renseigne-toi là-bas",
 "Wait for the 13 at the campus, at night": "Attends le 13 au campus, la nuit",
-"The 13 is parked behind the station. On cold nights the engine turns itself on.": "Le 13 est garé derrière le commissariat. Les nuits froides, le moteur démarre tout seul.",
-"“I never saw a bus.”": "« Je n’ai jamais vu de bus. »",
-"Your report says: fog. The city sleeps a little better, one stop at a time.": "Ton rapport dit : brouillard. La ville dort un peu mieux, un arrêt après l’autre.",
+
+
+
 "Somebody at the university cannot stop talking": "Quelqu’un à l’université n’arrive plus à s’arrêter de parler",
 "The library card leads to the school theatre": "La carte de bibliothèque mène au théâtre de l’école",
 "Storm the theatre and break the jars": "Prends d’assaut le théâtre et casse les bocaux",
-"He pleads guilty, slowly, with all the commas in place.": "Il plaide coupable, lentement, avec toutes les virgules à leur place.",
+
 "Somebody with your face robbed the watch shop": "Quelqu’un avec ton visage a braqué l’horlogerie",
 "Your copy wants to talk, by the lighthouse": "Ta copie veut parler, près du phare",
-"The cell log shows your name. It is a strange thing to sign.": "Le registre de la cellule porte ton nom. C’est étrange à signer.",
-"It picks blue, and the name Second. Sometimes it waves at you from across the street.": "Elle choisit le bleu, et le nom de Seconde. Parfois, elle te fait signe depuis le trottoir d’en face.",
+
+
 "Dash wants to meet far from the station: the motel": "Tiret veut te voir loin du commissariat : au motel",
 "Crash the Chief’s private party, on Golden Hill": "Incruste-toi à la fête privée du chef, à Colline Dorée",
-"The evidence room now has a glass door.": "La salle des preuves a maintenant une porte en verre.",
-"Dash asks for a transfer the next morning.": "Tiret demande sa mutation le lendemain matin.",
+
+
 "Get into the theatre behind the school and find Aria": "Entre dans le théâtre derrière l’école et trouve Aria",
-"Take the dressing room key. Stay in the dark": "Prends la clé de la loge. Reste dans le noir",
-"“Sing her something. Then vanish.”": "« Chante-lui quelque chose. Puis disparais. »",
-"The Agency marks the file in white ink.": "L’Agence marque le dossier à l’encre blanche.",
-"The guard dropped the key in the third carriage": "Le garde a laissé tomber la clé dans la troisième voiture",
-"For the first time, there is a fingerprint on one of her cards.": "Pour la première fois, il y a une empreinte sur une de ses cartes.",
+
+
+
+
+
 "The villa on Loose Leaf coast. The client wants it done before breakfast": "La villa sur la côte des Feuilles Volantes. Le client veut que ce soit fait avant le petit-déjeuner",
-"You had no money, so you stayed and kneaded until morning.": "Tu n’avais pas d’argent, alors tu as pétri jusqu’au matin.",
-"The file is closed. There is flour on it.": "Le dossier est clos. Il y a de la farine dessus.",
+
+
 "InkCorp, top floor. She draws prisons": "InkCorp, dernier étage. Elle dessine des prisons",
-"Leave through her open line, together": "Partir avec elle par sa ligne ouverte",
-"The next envelope is heavier. And it is warm.": "L’enveloppe suivante est plus lourde. Et elle est tiède.",
+
+
 "The envelope has an address on Golden Hill, and no name": "L’enveloppe porte une adresse à Colline Dorée, et aucun nom",
-"Everything here is white. Except the key": "Ici, tout est blanc. Sauf la clé",
+
 "Go back to the agency one last time": "Retourne à l’agence une dernière fois",
-"The bell on the agency door rings. For the first time, it is somebody buying envelopes.": "La clochette de l’agence tinte. Pour la première fois, c’est quelqu’un qui achète des enveloppes.",
-"The agency is yours. The phone rings. You let it ring for a long time.": "L’agence est à toi. Le téléphone sonne. Tu le laisses sonner longtemps.",
-"Psst! You have legs. I have a letter with no stamp and forty years of guilt.": "Psst ! Tu as des jambes. J’ai une lettre sans timbre et quarante ans de culpabilité.",
+
+
+
 "Ask at the cinema seats of the old school": "Renseigne-toi aux fauteuils de cinéma de la vieille école",
 "Bring Stampy the three hundred pages": "Apporte à Timbré les trois cents pages",
-"On Sundays two people sit in Row 14. One laughs at the sad parts.": "Le dimanche, deux personnes s’assoient au rang 14. L’une rit aux passages tristes.",
-"“Invite them both to the cinema.”": "« Invite-les tous les deux au cinéma. »",
-"Stampy pays for the tickets, and for the popcorn, and cries through the adverts.": "Timbré paie les billets et le pop-corn, et pleure pendant les pubs.",
+
+
+
 "The dog looks at the hospital door. Then at you. Then at the door.": "Le chien regarde la porte de l’hôpital. Puis toi. Puis la porte.",
 "Ask inside the hospital who the dog is waiting for": "Demande dans l’hôpital qui le chien attend",
 "Buy something tasty: the dog will not leave the spot for less": "Achète quelque chose de bon : le chien ne bougera pas pour moins",
@@ -7106,44 +7106,44 @@ LX.fr = {
 "They are tearing down my cinema on Friday. Do you like films with happy endings? I need three reels.": "On démolit mon cinéma vendredi. Tu aimes les films qui finissent bien ? Il me faut trois bobines.",
 "Reel 1: the pawn shop has it as a wall clock": "Bobine 1 : le prêteur sur gages en a fait une horloge murale",
 "Reel 2: a gang uses it as a table, in the scrap yard at the docks": "Bobine 2 : un gang s’en sert de table, à la casse des docks",
-"Take the table from the one sitting at it": "Prends la table à qui y est assis",
+
 "Reel 3: Reel hid the last one in the greenhouse": "Bobine 3 : Pellicule a caché la dernière dans la serre",
-"Four hundred people came. Nobody demolishes a building with four hundred people crying in it.": "Quatre cents personnes sont venues. Personne ne démolit un bâtiment où quatre cents personnes pleurent.",
+
 "Good evening. I burgled forty homes in my youth and I would like to return everything. My knees say no. Yours?": "Bonsoir. J’ai cambriolé quarante maisons dans ma jeunesse et j’aimerais tout rendre. Mes genoux disent non. Et les tiens ?",
 "Return a music box to the loft, unseen": "Rapporte une boîte à musique au loft, sans te faire voir",
-"Somebody is watching. Wait for them to pass.": "Quelqu’un regarde. Attends qu’il passe.",
+
 "One object left. Talk to the Gentle Thief at the bank": "Il reste un objet. Parle au Gentil Voleur à la banque",
-"“Then sit.”": "« Alors assieds-toi. »",
-"They set seven places now. Somebody always counts the spoons, as a joke.": "On met sept couverts, maintenant. Il y a toujours quelqu’un pour compter les cuillères, pour rire.",
-"It is a good spoon. It is worth €400 and a small cold feeling.": "C’est une bonne cuillère. Elle vaut 400 € et un petit froid à l’intérieur.",
+
+
+
 "Hello. Sorry for my left side. They stopped drawing me at lunch.": "Bonjour. Désolé pour mon côté gauche. On a arrêté de me dessiner à midi.",
 "Ask at InkCorp for the original order": "Demande la commande d’origine chez InkCorp",
 "Get ink: three bottles are hidden behind the factory": "Trouve de l’encre : trois flacons sont cachés derrière l’usine",
-"The first thing they do with the new hand is touch a leaf.": "La première chose qu’il fait de sa nouvelle main, c’est toucher une feuille.",
-"They trip twice, bow three times and ask what day it is, happily.": "Il trébuche deux fois, salue trois fois et demande quel jour on est, tout heureux.",
-"It takes them all night. The nose is crooked. They would not change it for anything.": "Ça lui prend toute la nuit. Le nez est de travers. Il ne le changerait pour rien au monde.",
+
+
+
 "*kssh* …is anybody… *kssh* …on your side of the paper?": "*kssh* …y a-t-il quelqu’un… *kssh* …de ton côté du papier ?",
 "Point the antenna on the hotel roof: ask at the hotel": "Oriente l’antenne sur le toit de l’hôtel : demande à l’hôtel",
 "The signal is strongest on the pier by the lighthouse, at night": "Le signal est plus fort sur la jetée près du phare, la nuit",
-"“There is a dog here that waits by doors.”": "« Il y a un chien ici qui attend devant les portes. »",
-"A long silence. Then, very softly, the sound of a lamp being switched on.": "Un long silence. Puis, tout doucement, le bruit d’une lampe qu’on allume.",
-"“Come and see it. The water is warm.”": "« Viens voir ça. L’eau est bonne. »",
-"The next morning there is a new cloud over the bay. It is shaped like a hand, waving.": "Le lendemain matin, il y a un nouveau nuage sur la baie. Il a la forme d’une main qui fait signe.",
-"You both listen until the battery dies. Nobody throws anything away.": "Vous écoutez tous les deux jusqu’à ce que la pile meure. Personne ne jette rien.",
+
+
+
+
+
 "Come back after dark.": "Reviens à la nuit tombée.",
 "New cases on the board at the station": "De nouvelles affaires au tableau du commissariat",
 "A graffiti artist with bad spelling": "Un graffeur nul en orthographe",
-"On patrol. The radio will call.": "En patrouille. La radio appellera.",
-"Off duty.": "Fin de service.",
+
+
 "Dispatch: {0}. Follow the arrow.": "Central : {0}. Suis la flèche.",
-"It was already like that!": "C’était déjà comme ça !",
-"You will never take me in cursive!": "Tu ne m’auras jamais en italique !",
-"Run, legs, run!": "Courez, mes jambes, courez !",
+
+
+
 "They got away. It happens. Usually on Mondays.": "Envolé. Ça arrive. Surtout le lundi.",
-"Cuffed!": "Menotté !",
-"Arrest number {0}. +{1}.": "Arrestation numéro {0}. +{1}.",
-"{0} experience and the case before it": "{0} d’expérience et l’affaire précédente",
-"{0} contracts done and the envelope before it": "{0} contrats remplis et l’enveloppe précédente",
+
+
+
+
 "The board is for police only. Take a job at the desk, even parking warden, and it is all yours.": "Le tableau est réservé à la police. Prends un poste au guichet, même contractuel, et il est à toi.",
 "Stories and cases closed: {0} of {1}": "Histoires et affaires closes : {0} sur {1}",
 "Live six stories of the people of Inkwell": "Vis six histoires des gens d’Encrier",
@@ -7174,8 +7174,8 @@ LX.fr = {
 "Four chairs, one lamp, no clock. Take your chips with you whenever you like, between hands.": "Quatre chaises, une lampe, pas d’horloge. Repars avec tes jetons quand tu veux, entre deux mains.",
 "You leave with {0}.": "Tu repars avec {0}.",
 "You leave with {0}. The chair stays warm.": "Tu repars avec {0}. La chaise reste chaude.",
-"You are out of chips.": "Tu n’as plus de jetons.",
-"Two cards each.": "Deux cartes chacun.",
+
+
 "The flop.": "Le flop.",
 "The turn.": "Le turn.",
 "The river.": "La river.",
@@ -7310,36 +7310,36 @@ LX.fr = {
 "Holds the cue like a flute.": "Tient la queue comme une flûte.",
 "Plays here every night. Lives here some of them.": "Joue ici tous les soirs. Certains soirs, y habite.",
 "Has not missed since the invention of blue.": "N’a pas raté depuis l’invention du bleu.",
-"Six reds. Pot a red, then any colour, then a red again. At the end, the colours in order. Most points wins.": "Six rouges. Empoche une rouge, puis une couleur, puis encore une rouge. À la fin, les couleurs dans l’ordre. Le plus de points gagne.",
-"Eight ball. Clear your group, solids or stripes, then the black one. Black too early means you lose.": "Billard américain. Vide ton groupe, pleines ou rayées, puis la noire. La noire trop tôt et tu perds.",
+
+
 "Point to aim, hold, pull back and let go. Keys: arrows aim, hold Space for power": "Vise, maintiens, tire vers l’arrière et relâche. Touches : flèches pour viser, maintiens Espace pour la puissance",
-"Your break. Reds first.": "À toi de casser. Les rouges d’abord.",
-"Your break.": "À toi de casser.",
-"That is the match!": "Fin de la partie !",
-"{0} takes it.": "{0} l’emporte.",
-"Foul. {0} points to {1}.": "Faute. {0} points pour {1}.",
+
+
+
+
+
 "The white went in.": "La blanche est entrée.",
-"Hit nothing. Foul.": "Rien touché. Faute.",
-"Wrong ball first. Foul.": "Mauvaise bille d’abord. Faute.",
+
+
 "Move to aim, press to throw. Nine darts. One pint steadies the hand. Three do not": "Bouge pour viser, appuie pour lancer. Neuf fléchettes. Une pinte stabilise la main. Trois, non",
-"BULLSEYE!": "EN PLEIN CENTRE !",
-"What will it be? The beer is cold and the chairs are not.": "Ce sera quoi ? La bière est froide, les chaises non.",
-"Look at that smile. Same again?": "Regarde-moi ce sourire. La même chose ?",
-"You are leaning. The bar is straight, so it must be you.": "Tu penches. Le bar est droit, donc c’est toi.",
-"One more and I am carrying you home myself. Water is free.": "Un de plus et je te ramène chez toi sur mon dos. L’eau est gratuite.",
-"Cheerful: steady hands, better jokes": "Gaieté : main sûre, meilleures blagues",
-"Very drunk: one more and you black out": "Ivresse avancée : un de plus et c’est le trou noir",
-"Cheers!": "Santé !",
-"To you!": "À la tienne !",
-"Best customer ever!": "Meilleure clientèle du monde !",
-"+3 respect, +2 charm, and eight new best friends.": "+3 de respect, +2 de charme et huit nouveaux meilleurs amis.",
-"One coin, one song. Everyone will judge you.": "Une pièce, une chanson. Tout le monde te jugera.",
-"My wife says I live here. I pay rent here. I should check.": "Ma femme dit que j’habite ici. Je paie un loyer ici. Je devrais vérifier.",
-"I came in to ask for directions. That was in October.": "Je suis entré demander mon chemin. C’était en octobre.",
-"Chalk is free. Dignity is not.": "La craie est gratuite. Pas la dignité.",
-"In my day the balls were square. We got very good at geometry.": "De mon temps, les billes étaient carrées. On est devenus très forts en géométrie.",
-"I almost won once. The other person left.": "J’ai failli gagner, une fois. L’autre est parti.",
-"If the room spins, order water. If it stops, order the bill.": "Si la salle tourne, commande de l’eau. Si elle s’arrête, commande l’addition.",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 "Beat Old Ampersand at pool and at snooker": "Bats Vieux Esperluette au billard et au snooker",
 "Hit the centre of the dartboard 5 times": "Touche 5 fois le centre de la cible",
@@ -7349,7 +7349,6 @@ LX.fr = {
 "I heard you from up there. Where to?": "Je t’ai entendu de là-haut. Où va-t-on ?",
 
 
-"The gate opens before you knock.": "La porte s’ouvre avant que tu frappes.",
 
 
 
@@ -7363,9 +7362,10 @@ LX.fr = {
 
 
 
-"The whole isle, a moat, four towers and a stuffed dragon. Yours by conquest.": "Toute l’île, une douve, quatre tours et un dragon empaillé. À toi par conquête.",
-"Majesty, the castle is now registered as your home. Move the furniture, sleep in the big bed, and please feed the dragon. It is stuffed, but it notices.": "Votre Majesté, le château est désormais enregistré comme votre demeure. Déplacez les meubles, dormez dans le grand lit et, je vous prie, nourrissez le dragon. Il est empaillé, mais il le remarque.",
-"The old castle on the hill is now a hotel. We returned your {0} and put your furniture in storage. The real castle is on the Torn Isle: take the boat at Lined Lake.": "Le vieux château sur la colline est devenu un hôtel. On t’a rendu tes {0} et mis tes meubles en réserve. Le vrai château est sur l’Île Déchirée : prends la barque au lac Ligné.",
+
+
+
+
 "Do not smell them.": "Ne les sens pas.",
 "Two left feet. That explains the dancing.": "Deux pieds gauches. Ça explique la danse.",
 "You started all of them.": "Tu les as tous commencés.",
@@ -7375,9 +7375,9 @@ LX.fr = {
 "Never unpacked. It has moved house twice.": "Jamais déballé. A déjà vécu deux déménagements.",
 "Cables, a spoon and {0}.": "Des câbles, une cuillère et {0}.",
 "Only cables left.": "Il ne reste que des câbles.",
-"Parked indoors, against all advice.": "Garé à l’intérieur, contre tout avis.",
-"Kickflip! Nobody saw it.": "Kickflip ! Personne ne l’a vu.",
-"You landed it. On the floor.": "Tu as atterri. Par terre.",
+
+
+
 "Two umbrellas. Neither is yours.": "Deux parapluies. Aucun n’est à toi.",
 "Ideas, mostly crossed out.": "Des idées, presque toutes barrées.",
 "“Buy milk. Conquer city. Buy milk again.”": "« Acheter du lait. Conquérir la ville. Racheter du lait. »",
@@ -7393,30 +7393,30 @@ LX.fr = {
 
 
 
-"The whole Coal Quarter gets hot showers. +1 strength, +€25.": "Tout le Quartier du Fusain a des douches chaudes. +1 de force, +25 €.",
-"It tastes of thunder. Full energy.": "Un goût de tonnerre. Énergie au maximum.",
-"You can hear colours. Yellow is very loud. +1 intelligence.": "Tu entends les couleurs. Le jaune est très bruyant. +1 d’intelligence.",
-"It licks you back. −10 life, +1 charisma.": "Ça te lèche en retour. −10 de vie, +1 de charme.",
-"Bubbles, gold taps, no questions. +35 life, +15 energy.": "Des bulles, des robinets en or, pas de questions. +35 de vie, +15 d’énergie.",
-"Your hair stands up. +1 intelligence.": "Tes cheveux se dressent. +1 d’intelligence.",
-"Your arms feel like cranes. +1 strength.": "Tes bras te semblent des grues. +1 de force.",
-"You burp a small green cloud. It waves goodbye. −12 life.": "Tu rotes un petit nuage vert. Il te dit au revoir. −12 de vie.",
-"It was orange juice. +25 energy.": "C’était du jus d’orange. +25 d’énergie.",
-"Next train: soon. Last train: also soon. Please stand behind the yellow line. The train does not stop. The train has never stopped.": "Prochain train : bientôt. Dernier train : bientôt aussi. Restez derrière la ligne jaune. Le train ne s’arrête pas. Le train ne s’est jamais arrêté.",
-"Under the straw, slightly damp.": "Sous la paille, un peu humide.",
-"It plays half a song and pays in tickets. +6 fair tickets, +10 energy.": "Ça joue une demi-chanson et ça paie en tickets. +6 tickets de foire, +10 d’énergie.",
-"The cheese dies at the end. Nobody survives without crying. +1 charisma, +12 energy.": "Le fromage meurt à la fin. Personne n’y survit sans pleurer. +1 de charme, +12 d’énergie.",
-"“Before the first line there was a white silence.”": "« Avant le premier trait, il y eut un silence blanc. »",
-"“Then a hand got bored.”": "« Puis une main s’est ennuyée. »",
-"“It drew an island, and the island asked for company.”": "« Elle a dessiné une île, et l’île a demandé de la compagnie. »",
-"“Twelve times it asked. Twelve times the hand said yes.”": "« Douze fois elle a demandé. Douze fois la main a dit oui. »",
-"“When the thirteenth was asked for, the hand reached for the rubber.”": "« À la treizième, la main a pris la gomme. »",
-"“One line hid. It is still hiding. It may be you.”": "« Un trait s’est caché. Il se cache encore. C’est peut-être toi. »",
-"Something was behind the stone.": "Il y avait quelque chose derrière la pierre.",
-"It burns!": "Ça brûle !",
-"Yuck!": "Beurk !",
-"The water eats your ink. Use the little bridges, or roll across.": "L’eau mange ton encre. Prends les petits ponts, ou traverse en roulant.",
-"Mind the train!": "Attention au train !",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "CRUNCH!": "CRAC !",
 "FOLDED!": "PLIÉ !",
 "ERASED!": "EFFACÉ !",
@@ -7429,11 +7429,11 @@ LX.fr = {
 "When the ! turns blue, attack to counter.": "Quand le ! devient bleu, attaque pour contrer.",
 "“One euro, one chip. Same chip, one euro. It is the only fair thing in this building.”": "« Un euro, un jeton. Le même jeton, un euro. C’est la seule chose honnête de ce bâtiment. »",
 "“No chips, no games, darling. How brave do we feel today?”": "« Pas de jetons, pas de jeux, trésor. On a combien de courage, aujourd’hui ? »",
-"Pick a bet and pull the lever.": "Choisis une mise et tire le levier.",
+
 "You win {0}!": "Tu gagnes {0} !",
 "So close. The machine smirks.": "Si près. La machine ricane.",
 "One free spin a day. The wheel is resting.": "Un tour gratuit par jour. La roue se repose.",
-"One free spin a day, on the house.": "Un tour gratuit par jour, offert par la maison.",
+
 "A free drink. +20 energy.": "Un verre gratuit. +20 d’énergie.",
 "{0} for you!": "{0} pour toi !",
 "Nothing. Beautifully drawn, though.": "Rien. Très bien dessiné, cela dit.",
@@ -7445,7 +7445,7 @@ LX.fr = {
 "Three little dials. Nobody knows what for.": "Trois petits cadrans. Personne ne sait pourquoi.",
 "Shows the moon, in case you forget to look up.": "Affiche la lune, si tu oublies de lever les yeux.",
 "You can see it thinking.": "On la voit réfléchir.",
-"Hands or digits? Hands point at things. Digits just shout. Tap the watch on your screen to swap it any time.": "Aiguilles ou chiffres ? Les aiguilles montrent. Les chiffres crient. Touche la montre à l’écran pour la changer quand tu veux.",
+
 "You do not own a watch. Tick & Tock sells them.": "Tu n’as pas de montre. Tick & Tock en vend.",
 "I found a wallet. Forty euros and a photo of somebody’s nan. What would you do?": "J’ai trouvé un portefeuille. Quarante euros et la photo de la mamie de quelqu’un. Tu ferais quoi ?",
 "Take it to the police. The nan is waiting.": "Apporte-le à la police. La mamie attend.",
@@ -7661,21 +7661,21 @@ LX.fr = {
 "Two buttons, extra mustard! I am a genius!": "Deux boutons, supplément moutarde ! Je suis un génie !",
 "Next time, call me. I’ll shake him.": "La prochaine fois, appelle-moi. Je le secoue.",
 "No, no. The button is happy here.": "Non, non. Le bouton est heureux ici.",
-"The big fish winked at me. I let it go. Twenty years I wait for that fish.": "Le gros poisson m’a fait un clin d’œil. Je l’ai laissé partir. Vingt ans que j’attends ce poisson.",
-"Then now it’s waiting for you.": "Alors maintenant c’est lui qui t’attend.",
-"…I will bring it a worm. As a gift.": "…Je lui apporterai un ver. En cadeau.",
-"Did you get a photo, at least?": "Tu as pris une photo, au moins ?",
-"Of the splash. It is a very good splash.": "De l’éclaboussure. Une très belle éclaboussure.",
+
+
+
+
+
 "I’d have fried it.": "Moi, je l’aurais fait frire.",
-"And that is why it winked at me and not at you.": "Et c’est pour ça qu’il m’a fait un clin d’œil à moi et pas à toi.",
-"The gardener asked for a day off. On a Tuesday. Imagine.": "Le jardinier a demandé un jour de congé. Un mardi. Imagine.",
-"Give him two. The roses can hold their breath.": "Donne-lui-en deux. Les roses savent retenir leur souffle.",
-"Two! How modern. I feel positively revolutionary.": "Deux ! Que c’est moderne. Je me sens révolutionnaire.",
-"Two days by the sea. I hear it was your idea. The envelope is from me, not from her.": "Deux jours à la mer. Il paraît que c’était ton idée. L’enveloppe vient de moi, pas d’elle.",
-"Is it his birthday?": "C’est son anniversaire ?",
-"I never asked. …I never asked.": "Je n’ai jamais demandé. …Je n’ai jamais demandé.",
-"Dock his pay.": "Retiens-le sur sa paie.",
-"Mm. Even I thought that was a bit much.": "Mm. Même moi, j’ai trouvé ça un peu fort.",
+
+
+
+
+
+
+
+
+
 "Kid says he’s eighteen. His moustache is felt-tip.": "Le gamin dit qu’il a dix-huit ans. Sa moustache est au feutre.",
 "Send him home and don’t laugh.": "Renvoie-le chez lui et ne ris pas.",
 "I only laughed on the inside. It hurt.": "Je n’ai ri qu’à l’intérieur. Ça faisait mal.",
@@ -7690,45 +7690,45 @@ LX.fr = {
 "Finishing things. I know. I KNOW.": "De finir les choses. Je sais. JE SAIS.",
 "Sell it to someone lazier.": "Vends-la à quelqu’un de plus paresseux.",
 "There is nobody lazier than me.": "Il n’y a personne de plus paresseux que moi.",
-"A passenger wants to jump out over the lake. With a picnic. What do I tell them?": "Un passager veut sauter au-dessus du lac. Avec un pique-nique. Je lui dis quoi ?",
-"Land by the lake. Same picnic, dry sandwiches.": "Pose-toi près du lac. Même pique-nique, sandwichs secs.",
-"Sensible! Suspiciously sensible. Are you a pilot?": "Raisonnable ! Étrangement raisonnable. Tu pilotes ?",
-"Ask what’s in the sandwiches.": "Demande à quoi sont les sandwichs.",
-"Tuna. In a lake. The fish would never forgive us.": "Du thon. Dans un lac. Les poissons ne nous le pardonneraient pas.",
-"Charge double and open the door.": "Fais payer double et ouvre la porte.",
-"Remind me never to fly with you.": "Rappelle-moi de ne jamais voler avec toi.",
-"Between us, I gave a parking ticket to an ambulance.": "Entre nous, j’ai mis une amende à une ambulance.",
-"Take it back. And bring biscuits.": "Annule-la. Et apporte des biscuits.",
-"With cream inside. I’m not a monster.": "Avec de la crème dedans. Je ne suis pas un monstre.",
-"Was it parked badly?": "Elle était mal garée ?",
-"Beautifully, actually. That’s what hurts.": "Magnifiquement, en fait. C’est ça qui fait mal.",
-"I’ll keep quiet for €50.": "Je me tais pour 50 €.",
-"…Here. And I never want to hear the word ambulance again.": "…Tiens. Et je ne veux plus jamais entendre le mot ambulance.",
-"Little one over there wants to learn an ollie. She’s got no board.": "La petite là-bas veut apprendre le ollie. Elle n’a pas de planche.",
-"Lend her yours. I’ll catch her.": "Prête-lui la tienne. Je la rattrape.",
-"She landed it FIRST TRY. I’m retiring.": "Elle l’a posé DU PREMIER COUP. Je prends ma retraite.",
-"Start with a plank and some courage.": "Commence avec une planche en bois et du courage.",
-"That’s how I got this tooth. Lack of tooth.": "C’est comme ça que j’ai eu cette dent. Cette absence de dent.",
-"Not our problem.": "Pas notre problème.",
-"Cold, dude. Fridge cold.": "C’est froid, ça. Froid comme un frigo.",
-"This car’s fine. The owner thinks it’s broken. I could charge €400 for tightening nothing.": "Cette voiture va bien. Le proprio la croit cassée. Je pourrais prendre 400 € pour ne rien serrer.",
-"Charge him a coffee and tell him it’s perfect.": "Fais-lui payer un café et dis-lui qu’elle est parfaite.",
-"He cried. He brought cake. I hate how well that worked.": "Il a pleuré. Il a apporté du gâteau. Je déteste que ça marche si bien.",
-"Tighten something. Anything.": "Serre quelque chose. N’importe quoi.",
-"I tightened my shoelaces. In his presence.": "J’ai serré mes lacets. En sa présence.",
-"€500. He looks rich.": "500 €. Il a l’air riche.",
-"And that’s why people take the bus.": "Et voilà pourquoi les gens prennent le bus.",
-"Two reports for the same broken window. One says “ball”. The other says “ghost”.": "Deux rapports pour la même vitre cassée. L’un dit « ballon ». L’autre dit « fantôme ».",
-"Talk to whoever wrote “ghost”. They’re scared.": "Parle à la personne qui a écrit « fantôme ». Elle a peur.",
-"He was hiding under the bed. With the ball. Good instinct.": "Il se cachait sous le lit. Avec le ballon. Bon instinct.",
-"Arrest the window.": "Arrête la fenêtre.",
-"Do not tempt me. It is a slow week.": "Ne me tente pas. La semaine est calme.",
-"File both and go home.": "Classe les deux et rentre chez toi.",
-"That is what the last inspector did. He sells curtains now.": "C’est ce qu’a fait le dernier inspecteur. Il vend des rideaux, maintenant.",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "FREE!": "GRATUIT !",
 "INK COLA": "COLA D’ENCRE",
-"SOME ASSEMBLY REQUIRED. FOREVER.": "MONTAGE NÉCESSAIRE. POUR TOUJOURS.",
-"NO MARKS. NO MEMORIES.": "PAS DE MARQUES. PAS DE SOUVENIRS.",
+
+
 "Whose turn is it to feed the furnace?": "C’est à qui de nourrir la chaudière ?",
 "Coal in my sandwich. Again.": "Du charbon dans mon sandwich. Encore.",
 "The boss says straight lines are for cowards.": "Le chef dit que les lignes droites, c’est pour les lâches.",
@@ -7896,23 +7896,23 @@ LX.fr = {
 
 
 
-"Your backpack has nothing a person could eat. Hot Dog Joe is right there.": "Il n’y a rien de mangeable dans ton sac. Jo Hot-dog est juste là.",
-"I got the job! I start on Monday. I practised folding a napkin. It fell on the floor, but folded.": "J’ai eu le poste ! Je commence lundi. J’ai répété le pliage d’une serviette. Elle est tombée, mais pliée.",
-"I bought lunch with my first money. It is one sandwich. I cut it badly, so your half is bigger.": "J’ai acheté à manger avec mon premier argent. C’est un seul sandwich. Je l’ai mal coupé, pour que ta moitié soit plus grande.",
-"You know the one with the bandana? He pays ME twenty euros now. For the bench.": "Tu vois le type au bandana ? C’est LUI qui me paie vingt euros, maintenant. Pour le banc.",
-"I do not know if that is what you meant to teach me. But I sleep very well. Here, your share.": "Je ne sais pas si c’est ce que tu voulais m’apprendre. Mais je dors très bien. Tiens, ta part.",
-"I drew something. On the wall behind the bakery. It is you, falling. But in mine, you are waving.": "J’ai dessiné quelque chose. Sur le mur derrière la boulangerie. C’est toi, en train de tomber. Mais dans le mien, tu fais coucou.",
-"A lady stopped and looked at it for a whole minute. A minute! Is that a job?": "Une dame s’est arrêtée et l’a regardé une minute entière. Une minute ! C’est un métier, ça ?",
-"The bench. Friday. There is a coat folded over one of the seats, so that nobody takes it.": "Le banc. Vendredi. Un manteau est plié sur une des places, pour que personne ne la prenne.",
-"(So this is what it looked like, from his side.)": "(Voilà donc à quoi ça ressemblait, de son côté.)",
-"If somebody else falls… can I be the one who waits?": "Si quelqu’un d’autre tombe… c’est moi qui peux attendre ?",
-"Look up!": "Regarde en haut !",
-"Something comes through the sky, very fast, holding an umbrella that never opened.": "Quelque chose traverse le ciel, très vite, accroché à un parapluie qui ne s’est jamais ouvert.",
-"Ow. Ow. Is this… am I… why does everything have an outline?": "Aïe. Aïe. C’est… je suis… pourquoi tout a un contour ?",
-"Are you broken? No? Good. Sit.": "Quelque chose de cassé ? Non ? Bien. Assieds-toi.",
-"You hear yourself say it, and somewhere behind you an old man laughs into his moustache.": "Tu t’entends le dire, et quelque part derrière toi un vieil homme rit dans sa moustache.",
-"I do not remember my name. There was a pause in it.": "Je ne me rappelle plus mon nom. Il y avait une pause dedans.",
-"Then you are Comma. Until you remember, or until you like it.": "Alors tu t’appelles Virgule. Jusqu’à ce que tu t’en souviennes, ou que ça te plaise.",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "It was all scratches. Then somebody wrote back.": "Ce n’étaient que des griffures. Puis quelqu’un a répondu.",
 "You broke my furnace. And my door. My door had feelings.": "Tu as cassé ma chaudière. Et ma porte. Ma porte avait des sentiments.",
 "Do you know why I scratch things? I cannot write. Never could. A line is all that comes out.": "Tu sais pourquoi je griffe les choses ? Je ne sais pas écrire. Je n’ai jamais su. Il ne sort qu’un trait.",
@@ -7959,7 +7959,7 @@ LX.fr = {
 "I am giving colouring lessons. To children. They are ruthless.": "Je donne des cours de coloriage. À des enfants. Ils sont impitoyables.",
 "Shoes off, please. Joke. Partly.": "Sans chaussures, je vous prie. Je plaisante. En partie.",
 "I sold a real ring today. It felt fake.": "J’ai vendu une vraie bague aujourd’hui. Elle faisait faux.",
-"One straight cut. Forty years ago. A Friday.": "Une coupe droite. Il y a quarante ans. Un vendredi.",
+
 "Mind the floor. Those are tablecloths. Those are cousins.": "Attention au sol. Ça, ce sont des nappes. Ça, ce sont des cousins.",
 "A man in a top hat paid me once to cut one page out of one book. A register. Very straight, he said.": "Un homme en haut-de-forme m’a payée un jour pour couper une page d’un livre. Un registre. Bien droit, a-t-il dit.",
 "Friday. You cut out the Friday.": "Vendredi. C’est toi qui as découpé le vendredi.",
@@ -7972,15 +7972,15 @@ LX.fr = {
 "I glued something today. Me! With glue!": "J’ai collé quelque chose aujourd’hui. Moi ! Avec de la colle !",
 "Peace with {0}. They will not start fights with you.": "Paix avec {0}. Ils ne chercheront plus la bagarre avec toi.",
 "+€900. You feel it in your pocket, and somewhere else.": "+900 €. Tu le sens dans ta poche, et ailleurs.",
-"Six very frightening people are standing in the plaza holding a tablecloth. They asked for you. Come quickly, and come hungry.": "Six personnes très effrayantes sont sur la place avec une nappe. Elles te demandent. Viens vite, et viens le ventre vide.",
-"A long table, made of doors. Some of them you recognise. You broke them.": "Une longue table, faite de portes. Tu en reconnais certaines. Tu les as cassées.",
-"I brought the good plates. They are paper. She made them.": "J’ai apporté la belle vaisselle. Elle est en papier. C’est elle qui l’a faite.",
-"I wrote the menu. It says HELLO.": "J’ai écrit le menu. Il dit BONJOUR.",
-"The hum stopped. Did you hear? Listen. Nothing.": "Le bourdonnement s’est arrêté. Vous entendez ? Écoutez. Rien.",
-"I would like to remember this. It is the first time.": "J’aimerais me souvenir de ça. C’est la première fois.",
-"To the one who knocked. With a boot, but knocked.": "À la personne qui a frappé. À coups de botte, mais frappé quand même.",
-"One sandwich, seven pieces. I have never been so bad at cutting.": "Un sandwich, sept morceaux. Je n’ai jamais aussi mal coupé.",
-"There is an eighth plate. Nobody says who it is for. Everybody leaves it a crumb.": "Il y a une huitième assiette. Personne ne dit pour qui. Tout le monde y laisse une miette.",
+
+
+
+
+
+
+
+
+
 "Everyone wiped their feet.": "Tout le monde s’est essuyé les pieds.",
 "Are you here to break something else? No? Then we should talk.": "Tu viens casser autre chose ? Non ? Alors on devrait parler.",
 "Anything for me?": "Quelque chose pour moi ?",
@@ -8019,65 +8019,65 @@ LX.fr = {
 "St. Graphite’s Church": "Église Saint-Graphite",
 "Read the gravestones": "Lire les pierres tombales",
 "Light Feet": "Pieds légers",
-"You walk and run 30% faster.": "Tu marches et cours 30 % plus vite.",
-"Shield of Paper": "Bouclier de papier",
-"Every hit hurts half as much.": "Chaque coup fait deux fois moins mal.",
+
+
+
 "Healing Light": "Lumière qui soigne",
-"Life and energy come back by themselves.": "La vie et l’énergie reviennent toutes seules.",
+
 "Good Star": "Bonne étoile",
-"Your shifts pay 25% more.": "Tes services paient 25 % de plus.",
+
 "Peace": "Paix",
-"Gangs leave you alone and the police forget you sooner. Until you hit somebody.": "Les gangs te laissent tranquille et la police t’oublie plus vite. Jusqu’à ce que tu frappes quelqu’un.",
-"Guardian Angel": "Ange gardien",
-"If you fall, you get straight back up. Once.": "Si tu tombes, tu te relèves aussitôt. Une seule fois.",
+
+
+
 "Father Vellum": "Père Vélin",
-"Come in, come in. The door has no lock and the roof has not fallen on anybody yet.": "Entre, entre. La porte n’a pas de serrure et le toit n’est encore tombé sur personne.",
-"I have read about you. Newspapers write in ink. Here we work in pencil.": "J’ai lu des choses sur toi. Les journaux écrivent à l’encre. Ici, on travaille au crayon.",
-"The whole third pew talks about you. Nicely, for once.": "Tout le troisième banc parle de toi. En bien, pour une fois.",
-"Ah, good news on two legs. Sit wherever you like.": "Ah, une bonne nouvelle sur deux jambes. Assieds-toi où tu veux.",
-"Welcome. You look like someone who fell from somewhere. We all did.": "Bienvenue. On dirait que tu es tombé de quelque part, comme tout le monde.",
-"Mind the third step. It has been humbling people since 1712.": "Attention à la troisième marche. Elle rend les gens humbles depuis 1712.",
-"{0} is still with you": "{0} : toujours avec toi",
-"Ask for a blessing (come back tomorrow)": "Demander une bénédiction (reviens demain)",
-"Ask for a blessing": "Demander une bénédiction",
-"One a day. If I gave two, the second one would only get lonely.": "Une par jour. Si j’en donnais deux, la seconde se sentirait seule.",
-"Who was St. Graphite?": "Qui était saint Graphite ?",
-"Patron of small mistakes. He wrote the whole Book of Days in pencil, so that nobody would have to be ashamed of changing their mind.": "Patron des petites erreurs. Il a écrit tout le Livre des Jours au crayon, pour que personne n’ait honte de changer d’avis.",
-"I fell out of the sky": "Je suis tombé du ciel",
-"So the bell ringer told me. Up there I only have a roof. But somebody turned the page at the right moment, and I like to say thank you for that.": "C’est ce que m’a dit le sonneur de cloches. Là-haut, moi, je n’ai qu’un toit. Mais quelqu’un a tourné la page au bon moment, et j’aime dire merci pour ça.",
-"Hide me, the police are outside": "Cache-moi, la police est dehors",
-"Third pew, behind the hymn books. They never look there, it is too quiet. Then you go out and do better.": "Troisième banc, derrière les livres de chants. Ils ne regardent jamais là, c’est trop calme. Ensuite tu sors et tu fais mieux.",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "Something else": "Autre chose",
-"A blessing for today": "Une bénédiction pour aujourd’hui",
-"Pick one. It stays with you for eight hours.": "Choisis-en une. Elle reste avec toi huit heures.",
+
+
 "{0}h{1} left.": "Il reste {0}h{1}.",
-"The little window is shut. One long talk a day is plenty.": "La petite fenêtre est fermée. Une longue conversation par jour, ça suffit.",
-"I took something that was not mine": "J’ai pris quelque chose qui n’était pas à moi",
-"Then give something that is yours. It evens out faster than you think.": "Alors donne quelque chose qui est à toi. Ça s’équilibre plus vite que tu ne crois.",
-"I hit somebody": "J’ai frappé quelqu’un",
-"Hands are for holding pencils and other hands. Try both this week.": "Les mains servent à tenir des crayons et d’autres mains. Essaie les deux cette semaine.",
-"I said I was fine. I was not": "J’ai dit que ça allait. Ça n’allait pas",
-"That is the most common one. Next time say it to somebody. You just practised.": "C’est la plus courante. La prochaine fois, dis-le à quelqu’un. Tu viens de t’entraîner.",
-"I skipped the tutorial": "J’ai passé le tutoriel",
-"Ah. Well. Nobody is beyond help.": "Ah. Bon. Personne n’est irrécupérable.",
-"Behind the little window": "Derrière la petite fenêtre",
-"I cannot see who it is, and I would never say that I recognise the shoes. Go on.": "Je ne vois pas qui c’est, et je ne dirais jamais que je reconnais les chaussures. Vas-y.",
-"The flame stands up straight, as if somebody said its name.": "La flamme se dresse, comme si quelqu’un avait dit son nom.",
-"You think of somebody. The candle seems to know who.": "Tu penses à quelqu’un. La bougie semble savoir à qui.",
-"One more small light. The room notices.": "Une petite lumière de plus. La salle le remarque.",
-"All your candles for today are lit.": "Toutes tes bougies du jour sont allumées.",
-"Collection box": "Tronc des offrandes",
-"For the roof, the soup on Sundays and the organ, in that order.": "Pour le toit, la soupe du dimanche et l’orgue, dans cet ordre.",
-"The box says thank you in coins.": "La boîte dit merci en pièces.",
-"A quiet minute. +20 energy, +10 life.": "Une minute de calme. +20 énergie, +10 vie.",
-"The pipe organ": "Le grand orgue",
-"The hymn on the wall. Follow the lit pipe, or play whatever you like.": "Le cantique sur le mur. Suis le tuyau allumé, ou joue ce que tu veux.",
-"The whole third pew applauds. +2 charm.": "Tout le troisième banc applaudit. +2 charme.",
-"Somewhere outside, forty pigeons change their mind.": "Quelque part dehors, quarante pigeons changent d’avis.",
-"“HERE LIES RUBBER. Gave everything, a bit at a time.”": "« CI-GÎT GOMME. A tout donné, un peu à la fois. »",
-"“SHARPENED TOO OFTEN. Always to the point.”": "« TAILLÉ TROP SOUVENT. Toujours pointu. »",
-"“VERSION 1.0. Loved by all. Replaced on a Tuesday.”": "« VERSION 1.0. Aimée de tous. Remplacée un mardi. »",
-"“I TOLD YOU I WAS DRAWN BADLY.”": "« JE VOUS AVAIS DIT QUE J’ÉTAIS MAL DESSINÉ. »",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8096,10 +8096,10 @@ LX.fr = {
 "Not today. Somebody caught you by the collar.": "Pas aujourd’hui. Quelqu’un t’a rattrapé par le col.",
 "{0} fades. Father Vellum has another one tomorrow.": "{0} s’estompe. Le Père Vélin en aura une autre demain.",
 "Coloured Light": "Lumière de vitrail",
-"Six kinds of luck": "Six sortes de chance",
-"Receive all six blessings": "Recevoir les six bénédictions",
-"Small lights": "Petites lumières",
-"Light 15 candles in the church": "Allumer 15 bougies dans l’église",
+
+
+
+
 "Your backpack is full ({0}/{1}). Leave something in the chest at home.": "Ton sac est plein ({0}/{1}). Laisse quelque chose dans le coffre, à la maison.",
 "Your backpack is full ({0}/{1}). Flätpäk sells chests to keep things at home.": "Ton sac est plein ({0}/{1}). Flätpäk vend des coffres pour ranger tes affaires à la maison.",
 "No room left in the chest.": "Plus de place dans le coffre.",
@@ -8122,48 +8122,48 @@ LX.fr = {
 "Ask before buying: off": "Demander avant d’acheter : non",
 "Ask before buying: on": "Demander avant d’acheter : oui",
 "Tea, koi and a very quiet dragon": "Du thé, des carpes et un dragon très discret",
-"Master Hush": "Maîtresse Silence",
-"Leave the noise at the door. It will wait for you, it always does.": "Laisse le bruit à la porte. Il t’attendra, il attend toujours.",
-"You walked here instead of running. That is already half of it.": "Tu as marché au lieu de courir. C’est déjà la moitié.",
-"The kettle and I were just agreeing with each other.": "La bouilloire et moi étions justement d’accord.",
-"More tea (come back tomorrow)": "Encore du thé (reviens demain)",
-"Have tea with her": "Prendre le thé avec elle",
-"One pot a day. The second one only tastes of impatience.": "Une théière par jour. La deuxième n’a qu’un goût d’impatience.",
-"Who painted the dragon?": "Qui a peint le dragon ?",
-"Nobody. Someone spilled the ink, apologised, and it stayed. It moves when you are not in a hurry.": "Personne. Quelqu’un a renversé l’encre, s’est excusé, et elle est restée. Il bouge quand on n’est pas pressé.",
-"What is on the upper floors?": "Qu’y a-t-il aux étages ?",
-"The second floor is for thinking. The third is for having thought. I keep my umbrellas there.": "Le deuxième étage sert à réfléchir. Le troisième, à avoir déjà réfléchi. J’y range mes parapluies.",
-"I cannot stop some habits": "Il y a des vices que je n’arrive pas à lâcher",
-"You do not push a habit out of the house. You stop making its bed. Sit on the cushion a while each day.": "On ne pousse pas un vice hors de la maison. On arrête de lui faire son lit. Assieds-toi un moment sur le coussin chaque jour.",
-"It tastes of rain and roasted rice. Neither of you says anything, and it goes very well.": "Ça a un goût de pluie et de riz grillé. Personne ne dit rien, et ça se passe très bien.",
-"Green tea. +25 energy, +15 life.": "Thé vert. +25 d’énergie, +15 de vie.",
-"The sound walks once around the lake and comes back. +5 energy.": "Le son fait le tour du lac et revient. +5 d’énergie.",
-"All at once you are the most important person in the lake.": "D’un coup, tu es la personne la plus importante du lac.",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "Great luck": "Grande chance",
-"Somebody will smile at you for no reason. Smile first.": "Quelqu’un te sourira sans raison. Souris en premier.",
+
 "+3 charm": "+3 de charme",
 "Small luck": "Petite chance",
-"There is money in a coat you forgot. This one.": "Il y a de l’argent dans un manteau oublié. Celui-ci.",
+
 "Quiet luck": "Chance discrète",
-"You will finish something today. It counts even if it is a sandwich.": "Tu finiras quelque chose aujourd’hui. Ça compte même si c’est un sandwich.",
+
 "+20 energy": "+20 d’énergie",
 "Strong luck": "Chance solide",
-"A door that says pull. You will pull.": "Une porte où il est écrit tirez. Tu tireras.",
+
 "+2 strength": "+2 de force",
 "Clear luck": "Chance claire",
-"The answer was in the footnote. It usually is.": "La réponse était dans la note de bas de page. Comme souvent.",
+
 "+3 intelligence": "+3 d’intelligence",
 "Crooked luck": "Chance de travers",
-"You will get lost and find a better street.": "Tu vas te perdre et trouver une meilleure rue.",
-"+3 reputation": "+3 de réputation",
-"The fortune box": "La boîte à fortune",
-"That is today’s. Tomorrow there is another one.": "Voilà celle d’aujourd’hui. Demain, il y en aura une autre.",
+
+
+
+
 "Shake it": "Secouer",
-"Think of a question. Shake three times.": "Pense à une question. Secoue trois fois.",
-"The sand garden": "Le jardin de sable",
-"Drag to rake the sand. There is no wrong way.": "Glisse pour ratisser le sable. Il n’y a pas de mauvaise façon.",
-"Smooth it over": "Tout lisser",
-"Your head is as tidy as the sand. +10 energy, +1 intelligence.": "Ta tête est aussi bien rangée que le sable. +10 d’énergie, +1 d’intelligence.",
+
+
+
+
+
 
 
 
@@ -8179,12 +8179,12 @@ LX.fr = {
 
 
 
-"Enter the pagoda": "Entrer dans la pagode",
+
 "Water, Slowly": "De l’eau, lentement",
-"Six slips of paper": "Six petits papiers",
-"Draw all six fortunes in the pagoda": "Tire les six fortunes dans la pagode",
-"A friend of the kettle": "L’amitié de la bouilloire",
-"Have tea in the pagoda 5 times": "Prends le thé dans la pagode 5 fois",
+
+
+
+
 "Left and right lean, down ducks, Space puts your hands up": "Gauche et droite pour se pencher, bas pour se baisser, Espace pour lever les mains",
 "CLOSE! +60": "DE JUSTESSE ! +60",
 "BONK!": "BOUM !",
@@ -8217,133 +8217,133 @@ LX.fr = {
 "The Folded Crane": "La Grue Pliée",
 "The Rough Draft": "Le Brouillon",
 "Bull’s-Ink": "Dans le Mille",
-"THE FOLDED CRANE": "LA GRUE PLIÉE",
-"THE ROUGH DRAFT": "LE BROUILLON",
-"PAINT · AIM · SMILE": "PEINS · VISE · SOURIS",
-"BULL’S-INK": "DANS LE MILLE",
-"TRAINING ISLE": "ÎLE D’ENTRAÎNEMENT",
+
+
+
+
+
 "Master Crease": "Maître Pliure",
-"White belt": "Ceinture blanche",
-"Yellow belt": "Ceinture jaune",
-"Orange belt": "Ceinture orange",
-"Green belt": "Ceinture verte",
+
+
+
+
 "Blue belt": "Ceinture bleue",
 "Purple belt": "Ceinture violette",
-"Brown belt": "Ceinture marron",
-"Black belt": "Ceinture noire",
+
+
 "the action button": "le bouton d’action",
 
 
 
-"Roll like a pencil": "Rouler comme un crayon",
+
 "{0}: roll 3 times": "{0} : roule 3 fois",
-"A pencil never breaks when it rolls. While you roll, nothing can touch you.": "Un crayon qui roule ne casse pas. Pendant que tu roules, rien ne te touche.",
+
 "The flying crane": "La grue volante",
-"{0}, then {1} at once, near the dummy": "{0}, puis {1} aussitôt, près du mannequin",
-"Roll towards it and attack at once. The roll becomes a kick.": "Roule vers lui et attaque aussitôt. La roulade devient un coup de pied.",
-"Answer the question": "Répondre à la question",
-"{0} when the ! turns blue": "{0} quand le ! devient bleu",
-"My student will hit you, slowly. Wait for the blue mark. Then answer.": "Mon élève va te frapper, lentement. Attends le signe bleu. Puis réponds.",
-"Paper throw": "Projection de papier",
-"Get close and press {0}: Throw": "Approche-toi et utilise {0} : Projeter",
-"This one is already dizzy. He volunteered. Throw him, gently or not.": "Celui-ci est déjà sonné. Il s’est porté volontaire. Projette-le, doucement ou pas.",
+
+
+
+
+
+
+
+
 "Read the floor": "Lire le sol",
-"{0} when the red shape is almost full": "{0} quand la forme rouge est presque pleine",
-"Red on the floor means it is coming. Leave late, not early.": "Du rouge au sol, c’est que ça arrive. Pars tard, pas tôt.",
+
+
 "The exam": "L’examen",
 "Beat the three students": "Bats les trois élèves",
-"Three students. Everything you know. I will be drinking tea.": "Trois élèves. Tout ce que tu sais. Moi, je boirai du thé.",
-"There is nothing left to teach you. Practise anyway.": "Je n’ai plus rien à t’apprendre. Entraîne-toi quand même.",
-"Seven lessons, seven belts. Nobody gets hurt here, and nothing is lost.": "Sept leçons, sept ceintures. Ici, personne ne se blesse et on ne perd rien.",
-"Learned": "Apprise",
+
+
+
+
 "Start": "Commencer",
 "Later": "Plus tard",
-"Free practice": "Entraînement libre",
-"Dummies and a student": "Des mannequins et un élève",
-"Finish training": "Finir l’entraînement",
-"FOLD, DON’T CRUMPLE": "PLIER, PAS FROISSER",
-"Practise. I am not watching. I am watching.": "Entraîne-toi. Je ne regarde pas. Je regarde.",
-"As long as you like": "Autant que tu veux",
-"Lesson {0} of 7": "Leçon {0} sur 7",
-"Good. Again.": "Bien. Encore.",
-"Yes. Once more.": "Oui. Encore une fois.",
-"Neatly folded.": "Bien plié.",
+
+
+
+
+
+
+
+
+
+
 "+1 strength": "+1 en force",
-"Lesson done": "Leçon terminée",
-"Master Crease folds the belt around you. The knot is perfect. “Next door they fight for money,” she says. “Try not to enjoy it.”": "Maître Pliure plie la ceinture autour de toi. Le nœud est parfait. « À côté, on se bat pour de l’argent », dit-elle. « Essaie de ne pas aimer ça. »",
-"The knot is still perfect.": "Le nœud est toujours parfait.",
+
+
+
 "Doodle Dan": "Dan Gribouille",
-"It is my first fight too!": "C’est mon premier combat aussi !",
+
 "Soft Pencil": "Mine Grasse",
-"Fast and smudgy.": "Rapide et baveux.",
+
 "The Quotation Marks": "Les Guillemets",
-"“You are” “finished”": "« C’est » « fini »",
+
 "Big Blot": "Gros Pâté",
-"I only know one move. It is a good one.": "Je ne connais qu’un coup. C’est un bon.",
-"Carla Compass": "Carla Compas",
-"Everything I do is perfectly round.": "Tout ce que je fais est parfaitement rond.",
+
+
+
 "The Stapler": "L’Agrafeur",
 "Ka-chunk.": "Clac-tchak.",
-"Midnight Marker": "Feutre de Minuit",
-"Permanent. Not washable.": "Permanent. Ne part pas au lavage.",
-"The Final Draft": "La Version Finale",
-"There were forty versions of me. You are looking at the one that stayed.": "Il y a eu quarante versions de moi. Tu regardes celle qui est restée.",
-"The champion’s chair has your name on it, in pencil.": "La chaise du titre porte ton nom, au crayon.",
-"Fists only. Lose and you only lose your bet.": "Les poings seulement. Si tu perds, tu ne perds que ta mise.",
-"Your bet · {0} left today": "Ta mise · encore {0} aujourd’hui",
-"No more bets today": "Plus de paris aujourd’hui",
-"Beat the one before": "Bats le précédent",
-"Pays ×{0}": "Paie ×{0}",
+
+
+
+
+
+
+
+
+
+
 "DRAFT": "BROUILLON",
 "Fight {0} of 8": "Combat {0} sur 8",
-"The bell rings twice…": "La cloche sonne deux fois…",
-"Fine. Version forty-one.": "Très bien. Version quarante et un.",
-"Bet: +{0}": "Mise : +{0}",
-"Bet: −{0}": "Mise : −{0}",
-"Champion of the Rough Draft!": "Le titre du Brouillon est à toi !",
-"The Final Draft puts the golden tie around your neck. “I was only ever a draft,” they whisper. The whole room stamps its feet.": "La Version Finale te passe la cravate dorée au cou. « Je n’ai jamais été qu’un brouillon », murmure-t-elle. Toute la salle tape des pieds.",
-"{0}: one long handshake.": "{0} : une longue poignée de main.",
-"Somebody hands you a bucket and a biscuit. You lost nothing but the bet.": "Quelqu’un te tend un seau et un biscuit. Tu n’as perdu que ta mise.",
-"Dot, range officer": "Pastille, cheffe du stand",
+
+
+
+
+
+
+
+
+
 "No medal": "Pas de médaille",
-"The Ink Arena": "L’Arène d’Encre",
-"Target range": "Stand de tir",
-"Ten waves of scribbles. Stop when you want and keep the prize.": "Dix vagues de gribouillis. Arrête quand tu veux et garde le prix.",
-"Best: wave {0}.": "Record : vague {0}.",
-"45 seconds. Gold ones pay double. Never, ever shoot Pingo.": "45 secondes. Les dorées comptent double. Ne tire jamais, jamais sur Pingo.",
-"Guns and ammo are on the house.": "Les armes et les munitions sont offertes par la maison.",
-"Gold: {0}": "Or : {0}",
+
+
+
+
+
+
+
 "Steady": "Précis",
 "Up close": "De près",
-"Big blots": "Grosses taches",
+
 "Stop": "Arrêter",
-"Hold Attack: it aims at the closest target": "Maintiens Attaquer : ça vise la cible la plus proche",
-"Aim with the mouse": "Vise avec la souris",
-"−25 · Not Pingo!": "−25 · Pas Pingo !",
+
+
+
 "{0} targets": "{0} cibles",
-"Dot frames your target. She frames everything, but still.": "Pastille encadre ta cible. Elle encadre tout, mais quand même.",
-"Next medal at {0} points.": "Prochaine médaille à {0} points.",
-"Bronze starts at {0} points. The wall behind the targets is doing very well.": "Le bronze commence à {0} points. Le mur derrière les cibles, lui, est très réussi.",
-"THE INK ARENA": "L’ARÈNE D’ENCRE",
-"Wave {0}/10 · prize {1}": "Vague {0}/10 · prix {1}",
-"Wave 1": "Vague 1",
-"The Great Tangle": "Le Grand Enchevêtrement",
-"The Knot": "Le Nœud",
-"It was a signature once.": "C’était une signature, autrefois.",
-"Something big is coming": "Quelque chose de gros arrive",
-"Pick a side and hold it": "Choisis un coin et tiens bon",
-"Wave {0} is clean! {1} so far. Pick a crate, or take the money.": "Vague {0} nettoyée ! Déjà {1}. Choisis une caisse, ou prends l’argent.",
-"Swap to: {0}": "Échanger pour : {0}",
-"Plasters: +50% life": "Pansements : +50 % de vie",
-"Three red barrels": "Trois barils rouges",
-"{0} of 10 waves": "{0} vagues sur 10",
-"+5 respect": "+5 de respect",
-"Clean page!": "Page blanche !",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "Splat": "Splatch",
-"Not one scribble left. Dot is already drawing new ones.": "Plus un seul gribouillis. Pastille en dessine déjà d’autres.",
-"Knowing when to stop is also good aim.": "Savoir s’arrêter, c’est aussi bien viser.",
-"Dot peels you off the floor. You keep half the prize.": "Pastille te décolle du sol. Tu gardes la moitié du prix.",
-"BETS": "PARIS",
+
+
+
+
 
 
 
@@ -8365,61 +8365,61 @@ LX.fr = {
 
 
 "Neatly folded": "Bien plié",
-"Earn the black belt at the Folded Crane": "Obtiens la ceinture noire à la Grue Pliée",
+
 "Final version": "Version finale",
-"Beat all eight fighters at the Rough Draft": "Bats les huit adversaires du Brouillon",
+
 "Four golds": "Quatre médailles d’or",
-"Win gold with every gun at Bull’s-Ink": "Gagne l’or avec toutes les armes au stand de tir",
+
 "Clean page": "Page blanche",
-"Clear ten waves in the Ink Arena": "Passe dix vagues dans l’Arène d’Encre",
-"Too early. Wait for the button to flash.": "Trop tôt. Attends que le bouton clignote.",
-"Too late. Roll as soon as the button flashes.": "Trop tard. Roule dès que le bouton clignote.",
-"Too early. Let the red fill up first.": "Trop tôt. Laisse d’abord le rouge se remplir.",
-"Too late. Roll before it is full.": "Trop tard. Roule avant qu’il soit plein.",
-"Welcome home, Majesty.": "Votre Majesté est de retour.",
-"Sir Bold": "Sire Gras",
-"Halt! Oh. It’s you. Un-halt.": "Halte ! Oh. C’est toi. Dé-halte.",
-"Nobody attacked today. I did stop a duck.": "Personne n’a attaqué aujourd’hui. J’ai quand même arrêté un canard.",
-"Sir Italic": "Sire Italique",
-"I lean. It is not a problem, it is a style.": "Je penche. Ce n’est pas un problème, c’est un style.",
-"The moat has a snake. The snake has a crown. Nobody explains.": "Les douves ont un serpent. Le serpent a une couronne. Personne n’explique.",
-"Take that, straw!": "Prends ça, la paille !",
-"The dummy blinked. I saw it.": "Le mannequin a cligné des yeux. Je l’ai vu.",
-"Forty-one. Forty-two. What comes next?": "Quarante et un. Quarante-deux. Et après ?",
-"Comma, baker": "Virgule, boulangerie",
-"Fresh bread! It pauses in the mouth.": "Pain frais ! Il fait une pause en bouche.",
-"Old Vowel": "Vieille Voyelle",
-"Letters! Second-hand! Barely pronounced!": "Des lettres ! D’occasion ! À peine prononcées !",
-"Clang, smith": "Clang, à la forge",
-"Iron is just a very slow liquid.": "Le fer n’est qu’un liquide très lent.",
-"Bring me a dent, I will bring you an opinion.": "Apporte-moi une bosse, je te donnerai un avis.",
-"Third trip to the fountain. I forgot the bucket twice.": "Troisième aller à la fontaine. J’ai oublié le seau deux fois.",
-"The mill turns even without wind. Out of politeness.": "Le moulin tourne même sans vent. Par politesse.",
-"The black sheep writes poetry. I counted it twice.": "Le mouton noir écrit des poèmes. Je l’ai compté deux fois.",
-"You’re it!": "Touché, c’est toi !",
-"No fair, you have shorter legs!": "C’est pas juste, tes jambes sont plus courtes !",
-"Warm bread (€4)": "Pain chaud (4 €)",
-"+18 energy. The crust says your name.": "+18 d’énergie. La croûte prononce ton nom.",
-"Letters (tomorrow)": "Lettres (demain)",
-"Buy a used letter (€25)": "Acheter une lettre d’occasion (25 €)",
-"A capital Q. You feel cleverer just holding it. +1 intelligence.": "Un Q majuscule. Rien qu’en le tenant, tu réfléchis mieux. +1 d’intelligence.",
-"A curly S. It winks. +1 charm.": "Un S tout bouclé. Il te fait un clin d’œil. +1 de charme.",
-"A cast-iron H. It weighs a lot. +1 strength.": "Un H en fonte. Il pèse lourd. +1 de force.",
-"The forge (tomorrow)": "La forge (demain)",
-"Have your armour fixed": "Faire réparer l’armure",
-"Clang. Clang. +60 armour, on the crown’s account.": "Clang. Clang. +60 d’armure, aux frais de la couronne.",
-"Throw bread to the moat snake": "Jeter du pain au serpent des douves",
-"Its name is Tilde. It has decided you are family. +1 charm.": "Il s’appelle Tilde. Il a décidé que tu fais partie de la famille. +1 de charme.",
-"Fire the catapult": "Tirer à la catapulte",
-"A paper ball, gone. Somewhere, a cloud says ouch.": "Une boule de papier s’envole. Quelque part, un nuage dit aïe.",
-"Quack. Sorry.": "Coin. Pardon.",
-"Direct hit on absolutely nothing.": "En plein dans absolument rien.",
-"Three seconds later, a window breaks in the city.": "Trois secondes plus tard, une vitre casse en ville.",
-"Toss a coin (€1)": "Lancer une pièce (1 €)",
-"You wish for nothing and it comes true. Full life.": "Tu ne souhaites rien et ça se réalise. Vie au maximum.",
-"Pet a sheep": "Caresser un mouton",
-"Soft. Slightly judgemental. +8 energy.": "Doux. Légèrement critique. +8 d’énergie.",
-"STUFFED": "EMPAILLÉ",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "Screen effects": "Effets à l'écran",
 "Blur, sway and dark corners when tired, hurt or drunk": "Flou, balancement et coins sombres en cas de fatigue, de blessure ou d'ivresse",
 "Hangover": "Gueule de bois",
@@ -8435,31 +8435,31 @@ LX.fr = {
 "HOME RUN!": "HOME RUN !",
 "OUT OF THE PAGE!": "HORS DE LA PAGE !",
 "SEE YOU!": "À PLUS !",
-"Race in the pool": "Faire une course à la piscine",
 
-"Swim a race": "Nager une course",
+
+
 "Lane Three": "Couloir trois",
 "Left, right, left: pull when the ring closes. Up breathes, Space flips off the wall": "Gauche, droite, gauche : tire quand l’anneau se referme. Haut respire, Espace vire au mur",
-"Perfect turn!": "Virage parfait !",
-"Too far from the wall": "Trop loin du mur",
-"Other arm!": "L’autre bras !",
-"Rhythm ×{0}": "Rythme ×{0}",
-"FIRST TO THE WALL": "PREMIÈRE TOUCHE AU MUR",
+
+
+
+
+
 "LAST, BUT VERY CLEAN": "EN DERNIER, MAIS TOUT PROPRE",
-"Bonk! Space turns": "Boum ! Espace pour virer",
-"Breathe! ▲": "Respire ! ▲",
-"Better lungs: −{0}% energy when swimming": "Meilleur souffle : −{0}% d’énergie en nageant",
+
+
+
 "TURN": "VIRE",
-"SPLASH!": "PLOUF !",
+
 "The Mixtape": "La mixtape",
 "Angry Drums": "Batterie en colère",
 "Five Notes": "Cinq notes",
 "Dance Floor": "Piste de danse",
-"Combo lost": "Combo perdu",
-"FLAWLESS": "SANS FAUTE",
-"ON FIRE": "EN FEU",
-"THEY TAPPED A FOOT": "ILS ONT TAPÉ DU PIED",
-"EXPERIMENTAL JAZZ": "JAZZ EXPÉRIMENTAL",
+
+
+
+
+
 "Golden Side Up": "Doré à point",
 "Still raw!": "Encore cru !",
 "Golden!": "Doré !",
@@ -8482,7 +8482,7 @@ LX.fr = {
 "Blocked": "Paré",
 "Wrong side!": "Mauvais côté !",
 "THE KNIGHTS BOW": "LES CHEVALIERS S’INCLINENT",
-"DENTED": "CABOSSAGE COMPLET",
+
 "Too slow": "Trop tard",
 "GOOD SWEAT": "BONNE SUÉE",
 "STRIKE!": "FRAPPE !",
@@ -8825,7 +8825,7 @@ LX.fr = {
 "A gift. They add a small pause to any face.": "À offrir. Elles ajoutent une petite pause à n’importe quel visage.",
 "Charm Bracelet": "Bracelet à breloques",
 "A gift. One charm per island. It jingles when you lie.": "À offrir. Une breloque par île. Il tinte quand tu mens.",
-"Jewellery": "Bijoux",
+
 
 "With one star, the police arrest you if they touch you. With two or more, they fight you. Get out of sight, or hide in a skip, until the stars fade.": "Avec une étoile, la police t’arrête si elle te touche. À partir de deux, elle t’attaque. Disparais ou cache-toi dans une benne jusqu’à ce que les étoiles s’effacent.",
 "Careful. I will pretend I did not see that.": "Attention. Je vais faire comme si je n’avais rien vu.",
@@ -8911,7 +8911,7 @@ LX.fr = {
 "Open an account at the Bold Line Bank (8:00 to 18:00)": "Ouvre un compte à la Bold Line Bank (de 8 h à 18 h)",
 "Cash in the pocket, and the sun goes down every day. Go to the Bold Line Bank and open an account. Ms. Cipher will ask you to sign. Draw something nice.": "De l’argent dans la poche, et le soleil se couche tous les jours. Va à la Bold Line Bank et ouvre un compte. Mme Chiffre te demandera de signer. Dessine quelque chose de joli.",
 "Buy a shop": "Acheter un magasin",
-"Rats and a chest": "Des rats et un coffre",
+
 "Makes rulers, set squares and very calm customers. Slow and steady.": "Fait des règles, des équerres et des clients très calmes. Lentement mais sûrement.",
 "Every school orders new rulers": "Toutes les écoles commandent de nouvelles règles",
 "A batch of rulers turns out slightly round": "Un lot de règles s'avère un peu rond",
@@ -8945,7 +8945,7 @@ LX.fr = {
 "Rumour": "Rumeur",
 "News": "Info",
 "Quiet market. When there is news, it shows up here and pushes the price for a few hours.": "Marché calme. Les nouvelles s'affichent ici et poussent le prix pendant quelques heures.",
-"Pays {0}% a day": "Rapporte {0} % par jour",
+
 
 "You own {0}, bought at {1}.": "Tu en as {0}, achetées à {1}.",
 "Sell now and you win {0}": "Vends maintenant et tu gagnes {0}",
@@ -8963,61 +8963,61 @@ LX.fr = {
 "Your shares: {0}": "Tes actions : {0}",
 "Eight companies, prices moving all day": "Huit sociétés, des prix qui bougent toute la journée",
 "Look": "Voir",
-"Chocolate Ink": "Encre au Chocolat",
+
 "Pink Eraser": "Gomme Rose",
-"Mint Condition": "Menthe Impeccable",
+
 "Black Ink": "Encre Noire",
 "Blueprint": "Plan Bleu",
-"Highlighter Lemon": "Citron Fluo",
+
 "Bubble Speech": "Bulle de BD",
 "Pencil Shavings": "Copeaux de Crayon",
 "Cup": "Pot",
 "Ink cone": "Cornet d'encre",
 "Sprinkles": "Vermicelles",
-"Hot ink sauce": "Sauce d'encre chaude",
+
 "Cherry": "Cerise",
 "Tiny pencil": "Mini-crayon",
-"The Neapolitan Complex": "Le Complexe Napolitain",
-"Three flavours, no arguments. Rare.": "Trois parfums, zéro dispute. Rare.",
-"Full energy": "Énergie au maximum",
+
+
+
 "The Void": "Le Vide",
-"Your tongue is now a public service: people can write with it.": "Ta langue est désormais un service public : on peut écrire avec.",
+
 "The Doodle": "Le Gribouillis",
-"It tastes like the last day of school.": "Ça a le goût du dernier jour d'école.",
+
 "+2 charm": "+2 en charisme",
 "Final Exam": "Examen Final",
-"Ice cream should not be hot. This one did not read the rules.": "Une glace ne devrait pas piquer. Celle-ci n'a pas lu les règles.",
-"Desk Lunch": "Déjeuner au Bureau",
-"Crunchy. Slightly HB.": "Croustillant. Avec une pointe de HB.",
-"Small Talk": "Papotage",
-"You suddenly have things to say about the weather.": "Tu as soudain des choses à dire sur la météo.",
+
+
+
+
+
 "Good luck today": "Bonne chance aujourd'hui",
 "Dr. Sundae": "Docteur Sundae",
-"Brain Freeze": "Cerveau Gelé",
-"Choose a flavour": "Choisis un parfum",
-"Order, {0}": "Commander, {0}",
-"House recipes found: {0} of {1}": "Recettes maison trouvées : {0} sur {1}",
+
+
+
+
 "Start again": "Recommencer",
-"Energy up": "Plus d'énergie",
-"Cold, sweet and gone in nine seconds.": "Froid, sucré et disparu en neuf secondes.",
-"A drop lands on your shoe. The shoe seems happy.": "Une goutte tombe sur ta chaussure. Elle a l'air contente.",
-"You eat it too fast. Your brain sends a postcard from the North Pole.": "Tu manges trop vite. Ton cerveau envoie une carte postale du pôle Nord.",
+
+
+
+
 "Good choice": "Bon choix",
-"The effect works once a day": "L'effet ne marche qu'une fois par jour",
-"New house recipe": "Nouvelle recette maison",
-"You found them all. I have nothing left to teach you. Take a napkin.": "Tu les as toutes trouvées. Je n'ai plus rien à t'apprendre. Prends une serviette.",
-"Vanilla, chocolate and strawberry walk into a cone. In my shop they are called Blank Page, Chocolate Ink and Pink Eraser.": "Vanille, chocolat et fraise entrent dans un cornet. Chez moi : Page Blanche, Encre au Chocolat et Gomme Rose.",
-"There is a cone as dark as my first marriage. Fill it with three scoops of the same darkness.": "Il existe un cornet aussi sombre que mon premier mariage. Mets-y trois boules de la même obscurité.",
-"Yellow, blue, pink, and a storm of sprinkles. Children know this one.": "Jaune, bleu, rose et une tempête de vermicelles. Les enfants connaissent.",
-"Two reds and a yellow. Sign a paper first.": "Deux rouges et un jaune. Signe d'abord un papier.",
-"In a cup: two scoops of shavings, one blank page, and something to write with.": "Dans un pot : deux boules de copeaux, une page blanche et de quoi écrire.",
-"Speech, mint and blueprint, and put a cherry on the conversation.": "Bulle, menthe et plan bleu, et une cerise sur la conversation.",
-"Welcome to Brain Freeze. I am a doctor. Of ice cream. Mostly of sprinkles.": "Bienvenue au Cerveau Gelé. J'ai un doctorat. En glaces. Surtout en vermicelles.",
-"Make my ice cream": "Faire ma glace",
-"Any secret recipe?": "Une recette secrète ?",
-"Let me try": "Laisse-moi essayer",
-"Why is there a penguin?": "Pourquoi il y a un pingouin ?",
-"He came with the freezer. On paper he is the manager.": "Il est venu avec le congélateur. Sur le papier, c'est le patron.",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "BRAIN FREEZE": "CERVEAU GELÉ",
 
 
@@ -9028,55 +9028,55 @@ LX.fr = {
 
 
 
-"It presses a tiny flipper to the glass. You feel understood.": "Il pose une petite nageoire sur la vitre. Tu sens qu'on te comprend.",
+
 "The Sun": "Le Soleil",
-"Everything you touch today will be slightly warmer.": "Tout ce que tu toucheras aujourd'hui sera un peu plus tiède.",
+
 "The Wheel": "La Roue",
-"It turns, it squeaks, it pays.": "Elle tourne, elle grince, elle paie.",
-"A lion opens its mouth. You offer it a mint.": "Un lion ouvre la gueule. Tu lui offres une pastille.",
+
+
 "The Lovers": "Les Amoureux",
-"Someone will look at you today. Perhaps a pigeon.": "Quelqu'un va te regarder aujourd'hui. Peut-être un pigeon.",
+
 "The Hermit": "L'Ermite",
-"Stay home, read something, open the door to nobody.": "Reste chez toi, lis quelque chose, n'ouvre à personne.",
+
 "The Star": "L'Étoile",
-"{0} feels lucky until tomorrow": "{0} a de la chance jusqu'à demain",
+
 "The Tower": "La Tour",
-"Something falls. Sorry. It was my shelf.": "Quelque chose tombe. Pardon. C'était mon étagère.",
-"−8 life": "−8 de vie",
+
+
 "The Moon": "La Lune",
-"What shines tonight was dropped by somebody.": "Ce qui brillera cette nuit, quelqu'un l'a laissé tomber.",
-"Three cards": "Trois cartes",
-"The cards are tired. They say come back tomorrow, and bring biscuits.": "Les cartes sont fatiguées. Elles disent de revenir demain avec des biscuits.",
-"Pick one. The other two will pretend they were not important.": "Choisis-en une. Les deux autres feront semblant de ne pas compter.",
-"A reading costs {0}.": "Une lecture coûte {0}.",
-"{0} a reading, once a day": "{0} la lecture, une fois par jour",
-"A star falls on a graph. It lands on a line going up.": "Une étoile tombe sur un graphique. Elle atterrit sur une courbe qui monte.",
-"The cat already knew you would do that.": "Le chat savait déjà que tu ferais ça.",
-"Purr. It means either yes or lunch.": "Ronron. Ça veut dire oui, ou à table.",
-"The cat looks behind you. You look too. Nothing. Probably.": "Le chat regarde derrière toi. Toi aussi. Rien. Probablement.",
-"Madame Margin’s tent": "Tente de Madame Marge",
+
+
+
+
+
+
+
+
+
+
+
 "I KNEW IT": "JE LE SAVAIS",
 
 
 
 
-"Enter Madame Margin’s tent": "Entrer dans la tente de Madame Marge",
-"Doctor of sprinkles": "Doctorat en vermicelles",
-"Find the 6 house recipes at Brain Freeze": "Trouver les 6 recettes maison du Cerveau Gelé",
-"A full deck": "Jeu complet",
-"See all 8 of Madame Margin’s cards": "Voir les 8 cartes de Madame Marge",
+
+
+
+
+
 "Small, warm, always a queue.": "Petit, chaud, toujours une file.",
-"Sells cold things to happy people.": "Vend des choses froides à des gens heureux.",
-"Hair grows back. That is the business.": "Les cheveux repoussent. C'est tout le principe.",
-"Two wheels, one honest bell.": "Deux roues et une sonnette honnête.",
-"Dough makes dough.": "La pâte rapporte du blé.",
-"Last season’s coats, next season’s prices.": "Manteaux de l'an dernier, prix de l'an prochain.",
-"People pay in January and vanish in February.": "On paie en janvier et on disparaît en février.",
+
+
+
+
+
+
 "The fries alone would buy you a boat.": "Rien qu'avec les frites, tu t'achètes un bateau.",
 "Everybody needs milk. Everybody.": "Tout le monde a besoin de lait. Tout le monde.",
-"The missing screws are sold separately.": "Les vis manquantes sont vendues séparément.",
+
 "It earns more after midnight.": "Ça rapporte plus après minuit.",
-"The house always wins. Now the house is you.": "La maison gagne toujours. Maintenant, la maison, c'est toi.",
+
 "Your shops paid {0} into your account.": "Tes magasins ont versé {0} sur ton compte.",
 "about {0} every 6 hours": "environ {0} toutes les 6 heures",
 "Earned so far: {0} · next in {1}h{2}": "Déjà gagné : {0} · prochain dans {1}h{2}",
@@ -9228,8 +9228,8 @@ LX.fr = {
 "Knock on wood. No, not that wood. That is Kevin.": "Touche du bois. Non, pas ce bois-là. Lui, c’est Kevin.",
 "I have rings older than you.": "J’ai des cernes plus vieux que toi.",
 "Who sharpened my toothbrush?": "Qui a taillé ma brosse à dents ?",
-"age: rude": "âge : malpoli",
-"stapler, 1998": "agrafeuse, 1998",
+
+
 "THE BOSS": "LE BOSS",
 "back in {0} days": "de retour dans {0} jours",
 "back tomorrow": "de retour demain",
@@ -9260,7 +9260,7 @@ LX.fr = {
 "Controller": "Manette",
 "Keyboard and mouse": "Clavier et souris",
 "Steer with the left circle. The buttons brake, honk and let you out.": "Dirige avec le cercle de gauche. Les boutons freinent, klaxonnent et te font descendre.",
-"Jump does an ollie, Get off puts it away.": "Sauter fait un ollie, Descendre range le skate.",
+
 "So, how was your day?": "Alors, ta journée ?",
 "It had a beginning and a middle. I am hopeful about the end.": "Elle a eu un début et un milieu. J'ai bon espoir pour la fin.",
 "It was a day. They happen.": "C'était une journée. Ça arrive.",
@@ -9617,7 +9617,7 @@ LX.fr = {
 
 
 "+40 Ink Burst": "+40 d’Explosion d’encre",
-"You held hands": "Vous vous êtes tenu la main",
+
 "The Slow Gallop": "Le Galop lent",
 "Hold Space to stand up and reach the high rings, let go for the low ones. Left and right pick your ride": "Garde Espace pour te lever et attraper les anneaux hauts, lâche pour les bas. Gauche et droite choisissent la monture",
 "Quim the horse": "Le cheval Quim",
@@ -9649,19 +9649,19 @@ LX.fr = {
 "Damaged save": "Sauvegarde abîmée",
 "It could not be read. Nothing was deleted.": "Impossible de la lire. Rien n’a été effacé.",
 "Sell what I bought in storage ({0})": "Vendre ce que j’ai acheté et stocké ({0})",
-"That is Blot: top hat and an amber ring at his feet.": "C’est lui, Tache : haut-de-forme et cercle ambré aux pieds.",
-"Hm? A cat, surely.": "Hein ? Sûrement un chat.",
-"He heard something. Stand still when he turns.": "Il a entendu quelque chose. Ne bouge plus quand il se retourne.",
-"He heard you. Start again at the factory.": "Repéré ! Recommence près de l’usine.",
-"He is about to turn. Stop!": "Il va se retourner. Stop !",
-"He stopped. Catch up!": "Il s’est arrêté. Rapproche-toi !",
-"Too close. He nearly saw your shoes.": "Trop près. Il a failli voir tes chaussures.",
-"You are losing him. Follow the arrow.": "Tu le perds. Suis la flèche.",
+
+
+
+
+
+
+
+
 "Paid {0}: your wallet, and the rest by card": "Payé : {0}. Tout le portefeuille et le reste par carte",
-"There was no money for the wages, so the team went home. The keys are under the mat.": "Il n’y avait pas d’argent pour les salaires, alors l’équipe est rentrée. Les clés sont sous le paillasson.",
-"A slow day: the wages did not fit in the till, so {0} came out of your account.": "Petite journée : la caisse n’a pas suffi pour les salaires, et {0} sont sortis de ton compte.",
-"Sell him the whole shop": "Lui vendre toute la boutique",
-"The shop is no longer yours": "La boutique n’est plus à toi",
+
+
+
+
 "Your whole wallet, and the rest from your card. You keep {0}": "Tout le portefeuille et le reste par carte. Il te reste {0}",
 
 
@@ -9693,7 +9693,7 @@ LX.fr = {
 "Until the afternoon": "Jusqu’à l’après-midi",
 "Until night": "Jusqu’au soir",
 "Here we are.": "Nous y voilà.",
-"Slide to aim": "Glisse pour viser",
+
 "Slide on the table to aim. Pull the amber knob down and let go to shoot.": "Glisse sur la table pour viser. Tire le bouton ambre vers le bas et relâche pour jouer.",
 "Pingo’s tips": "Conseils de Pingo",
 "You are too tired to draw straight. Rest a little first.": "Sans énergie, tout est de travers. Repose-toi un peu d’abord.",
@@ -9765,13 +9765,13 @@ LX.fr = {
 "Amber": "Ambre",
 "Pure ink": "Encre pure",
 "Fly there, free": "Y voler, gratuit",
-"To the castle": "Vers le château",
-"Free as paper": "Libre comme le papier",
-"Castle colours": "Couleurs du château",
-"Roofs, flags, carpets and curtains, inside and out.": "Toits, drapeaux, tapis et rideaux, dedans et dehors.",
-"You took the king’s shield off the wall: The Torn King’s Shield.": "Tu as décroché le bouclier du roi : le Bouclier du Roi Déchiré.",
-"Fly on the paper plane": "Voler en avion de papier",
-"Pick any place. It is free.": "Choisis n’importe quel endroit. C’est gratuit.",
+
+
+
+
+
+
+
 "Castle": "Château",
 "Talk, use, get in": "Parler, utiliser, monter",
 "Hit or shoot": "Frapper ou tirer",
@@ -9892,16 +9892,16 @@ LX.fr = {
 "Space or click when the biscuit is over the gold.": "Espace ou clic quand le biscuit est sur le doré.",
 "Tap when the biscuit is over the gold.": "Touche quand le biscuit est sur le doré.",
 "Empty: just a bed": "Vide : juste un lit",
-"Fort Margin": "Fort Marge",
-
-"The Scribbled Land": "La Terre Gribouillée",
-"The Blotting Desert": "Le Désert Buvard",
-"The Tangled Forest": "La Forêt Emmêlée",
-"The White Page Peaks": "Les Pics de la Page Blanche",
-"Mount Inkfire": "Mont Encrefeu",
 
 
-"REJECTED": "REFUSÉ",
+
+
+
+
+
+
+
+
 "Discard Island": "Île des Ratures",
 
 
@@ -9927,7 +9927,6 @@ LX.fr = {
 
 
 
-"Stuck!": "Ça colle !",
 
 
 
@@ -9985,7 +9984,6 @@ LX.fr = {
 
 
 
-"Best: wave {0} of 10": "Record : vague {0} sur 10",
 
 
 
@@ -9997,7 +9995,9 @@ LX.fr = {
 
 
 
-"Wave {0} of 10": "Vague {0} sur 10",
+
+
+
 
 
 
@@ -10071,7 +10071,7 @@ LX.fr = {
 
 
 
-"Back to the city": "Retour en ville",
+
 
 
 
@@ -10109,87 +10109,87 @@ LX.fr = {
 "Take the train round the islands": "Prendre le train autour des îles",
 "The train round the islands": "Le train autour des îles",
 "Hold Space to push the bar up, let go to lower it. Left and right keep it level": "Maintiens Espace pour monter la barre, relâche pour la descendre. Gauche et droite l’équilibrent",
-"THE BAR IS BENT": "LA BARRE EST TORDUE",
-"SOLID WORK": "DU SÉRIEUX",
-"TOMORROW THERE IS MORE": "DEMAIN, ON REMET ÇA",
+
+
+
 "I have got you. Breathe.": "Je la tiens. Respire.",
-"Level! LEVEL!": "Droite ! DROITE !",
+
 "My foot was there.": "Mon pied était là.",
-"Clean!": "Propre !",
-"More plates!": "Plus de disques !",
-"Too easy. More.": "Trop facile. Encore.",
+
+
+
 "Again! Prettier!": "Encore ! Plus joli !",
 "Coach HB shows four moves. Then it is your turn: same arrows, same beat": "Coach HB montre quatre mouvements. Puis à toi : mêmes flèches, même rythme",
 "Watch me first.": "Regarde-moi d’abord.",
-"Not yet!": "Pas encore !",
-"Other move!": "C’était l’autre !",
-"Off beat": "Hors rythme",
+
+
+
 "Perfect": "Parfait",
 "Good": "Bien",
 "Left!": "Gauche !",
-"Right!": "Droite !",
+
 "Up!": "En haut !",
-"Down!": "En bas !",
-"Your turn!": "À toi !",
+
+
 "Missed": "Raté",
-"SET COMPLETE!": "SÉRIE COMPLÈTE !",
-"TWO DRAWINGS, ONE MOVE": "DEUX DESSINS, UN SEUL GESTE",
-"GOOD RHYTHM": "BON RYTHME",
-"THE MIRROR SAW THAT": "LE MIROIR A TOUT VU",
+
+
+
+
 "COPY. REPEAT. GROW.": "COPIE. RÉPÈTE. GRANDIS.",
 "Hit when the ring closes: up, Space or down. When the bag swings back, press left": "Frappe quand l’anneau se ferme : haut, Espace ou bas. Si le sac revient, appuie à gauche",
 "Too soon": "Trop tôt",
 "POW!": "PAF !",
-"THE BAG SURRENDERS": "LE SAC ABANDONNE",
-"GOOD HANDS": "BONNES MAINS",
-"THE BAG WINS ON POINTS": "LE SAC GAGNE AUX POINTS",
-"The bag hits back": "Le sac riposte",
+
+
+
+
 "Up jumps, down ducks. If you get knocked off the back, you climb on again": "Haut saute, bas se baisse. Si tu tombes derrière, tu remontes",
 "The Moon, probably": "La Lune, sans doute",
 "Legs! Those are legs!": "Des jambes ! Ça, ce sont des jambes !",
-"STILL STANDING": "TOUJOURS DEBOUT",
-"THE FLOOR SAYS HELLO": "LE SOL TE SALUE",
-"NOT ONE STUMBLE": "PAS UN FAUX PAS",
-"Ouch!": "Aïe !",
-"Bonk!": "Boum !",
-"My shin!": "Mon tibia !",
+
+
+
+
+
+
 "Everybody saw that.": "Tout le monde a vu ça.",
 "Get back on!": "Remonte là-dessus !",
-"Ten out of ten landing.": "Atterrissage : dix sur dix.",
+
 "Session {0} of 4 today": "Séance {0} sur 4 aujourd’hui",
 "High one coming.": "Un haut arrive.",
-"Mind the ribs.": "Attention aux côtes.",
-"He tells you before he hits. Listen.": "Il prévient avant de frapper. Écoute.",
-"Left, then left!": "Un, et encore un !",
-"Elbows are free.": "Les coudes sont offerts.",
-"After one hook there is another hook.": "Après un crochet vient un autre crochet.",
-"You cannot hit a line.": "On ne touche pas une ligne.",
+
+
+
+
+
+
 "Sideways!": "De profil !",
-"When he goes flat, wait. He comes back swinging.": "Quand il se met de profil, attends. Il revient en frappant.",
-"Have you eaten, dear?": "Tu as mangé, mon chou ?",
-"Stand up straight.": "Redresse ce dos.",
-"This is for the vase.": "Ça, c’est pour le vase.",
-"She pretends. Only dodge when the arm really comes.": "Elle feinte. Esquive seulement quand le bras part vraiment.",
+
+
+
+
+
 "Down you go.": "Au tapis.",
-"I have beaten walls.": "J’ai battu des murs.",
-"The red one goes through any guard. Step back.": "Le rouge passe toutes les gardes. Recule.",
-"Space hits. Down ducks high punches, left steps back from low and red ones, up guards, right spends a star": "Espace frappe. Bas esquive les coups hauts, gauche recule devant les bas et les rouges, haut protège, droite dépense une étoile",
-"No star yet: dodge first": "Pas d’étoile : esquive d’abord",
-"Flat!": "Tout plat !",
-"KAPOW!": "BADABOUM !",
-"Right there!": "En plein dedans !",
-"Hook!": "Crochet !",
-"Dodged": "Esquivé",
+
+
+
+
+
+
+
+
+
 "Guard": "Garde",
-"KNOCKOUT!": "K.-O. !",
-"DOWN FOR THE COUNT": "COMPTÉ JUSQU’À DIX",
-"BACK UP!": "DEBOUT !",
-"WIN ON POINTS": "VICTOIRE AUX POINTS",
-"LOST ON POINTS": "DÉFAITE AUX POINTS",
-"HIT!": "FRAPPE !",
-"Get up!": "Relève-toi !",
-"BOX!": "BOXE !",
-"Corner": "Coin",
+
+
+
+
+
+
+
+
+
 "Closed! Come back tomorrow.": "Fermé ! Reviens demain.",
 "Closing in {0} minutes": "Ferme dans {0} minutes",
 "Right click · F": "Clic droit · F",
@@ -10210,7 +10210,7 @@ LX.fr = {
 "North Yard": "Gare du Nord-Trait",
 "FOLD LINE": "LIGNE DU PLI",
 "Climb up to the pencil train": "Monter au train-crayon",
-"The castle is yours: “Manage my castle”, on the left": "Le château est à toi : « Gérer mon château », à gauche",
+
 "Manage my castle": "Gérer mon château",
 "Mill": "Moulin",
 
@@ -10323,7 +10323,7 @@ LX.fr = {
 
 
 
-"VOID": "NUL",
+
 
 
 "+{0} and {1} × {2}": "+{0} et {1} × {2}",
@@ -10353,7 +10353,7 @@ LX.fr = {
 
 
 
-"Hello?": "Allô ?",
+
 
 
 "The machine": "La machine",
@@ -10388,10 +10388,10 @@ LX.fr = {
 
 
 
-"A hole": "Un trou",
 
 
-"A bottle": "Une bouteille",
+
+
 "The mayor": "La mairie",
 
 
@@ -10442,7 +10442,6 @@ LX.fr = {
 
 
 
-"{0} pieces of meat in your bag": "{0} morceaux de viande dans ton sac",
 
 
 
@@ -10460,8 +10459,9 @@ LX.fr = {
 
 
 
-"End of part one": "Fin de la première partie",
-"Next: Uncle Sketch wants a word with you": "Ensuite : Oncle Trait veut te parler",
+
+
+
 "Buy the sketchbook page, {0}": "Acheter la page du carnet, {0}",
 "Come back stronger": "Revenir avec plus de force",
 
@@ -10470,8 +10470,8 @@ LX.fr = {
 
 
 "Part one: the fall": "Première partie : la chute",
-"Part two: the Critic": "Deuxième partie : le Critique",
-"Part three: Thursday": "Troisième partie : jeudi",
+
+
 "You fell through a rip in the sky and landed on Uncle Sketch’s newspaper. This whole city is a drawing, and somebody tore the corners off the page.": "Une déchirure dans le ciel t'a fait tomber sur le journal d'Oncle Trait. Toute cette ville est un dessin, et quelqu'un a arraché les coins de la feuille.",
 "Ask at the university what a rip in the sky means.": "Demande à l'université ce que veut dire une déchirure dans le ciel.",
 
@@ -10509,21 +10509,21 @@ LX.fr = {
 
 
 "He saw you fall. Lives on a bench and knows everybody.": "Il t'a vu tomber. Vit sur un banc et connaît tout le monde.",
-"The first line ever drawn. He paid to forget, and it almost cost a city.": "Le tout premier trait. Il a payé pour oublier, et ça a failli coûter une ville.",
 
-"Back after forty years. Keeps the accounts, and the peace.": "De retour après quarante ans. Tient les comptes, et la paix.",
-"Runs the town hall and sells the city by the page.": "Dirige la mairie et vend la ville à la page.",
-"Signed for a statue. Never got it.": "A signé pour une statue. Ne l'a jamais eue.",
-"A man in white. He erases what he does not like.": "Un homme en blanc. Il efface ce qui ne lui plaît pas.",
-"An eraser that somebody ordered. Now he is mostly crumbs.": "Une gomme faite sur commande. Surtout des miettes, maintenant.",
-"He gave the corners away. Lives in his own portrait.": "Il a donné les coins. Vit dans son propre portrait.",
-"Hums on a bench and draws in the dust. Has one of the pages.": "Fredonne sur un banc et dessine dans la poussière. A l'une des pages.",
-"Drew all of this, leaned too far over, and fell in.": "A dessiné tout ça, s'est trop penché au-dessus, et y est tombé.",
+
+
+
+
+
+
+
+
+
 "Sells warm hot dogs with great courage.": "Vend des hot-dogs tièdes avec grand courage.",
-"Skates, talks, and stays when it matters.": "Skate, parle, et reste quand ça compte.",
+
 "Knows a lot about rips in the sky.": "S'y connaît en déchirures dans le ciel.",
-"Built the Critic to pay the rent. Very sorry.": "A fabriqué le Critique pour payer le loyer. S'excuse beaucoup.",
-"WE LIKE IT WONKY": "ON L'AIME DE TRAVERS",
+
+
 "Chapter {0} of {1}": "Chapitre {0} sur {1}",
 "Go on": "Continuer",
 "The story so far": "L'histoire jusqu'ici",
@@ -10531,18 +10531,18 @@ LX.fr = {
 "Who is who": "Qui est qui",
 "Credits": "Crédits",
 "Your story starts on a bench in the square. Talk to Uncle Sketch.": "Ton histoire commence sur un banc de la place. Parle à Oncle Trait.",
-"Created by": "Créé par",
-"A signature, regretted": "Une signature, regrettée",
+
+
 "Your story": "Ton histoire",
-"Missions finished": "Missions terminées",
-"Secrets found": "Secrets trouvés",
-"Thank you for playing": "Merci d'avoir joué",
-"The story is over, but the city is still yours. Nothing closes, nothing resets, and there is still plenty to draw.": "L'histoire est finie, mais la ville est toujours à toi. Rien ne ferme, rien ne recommence, et il reste beaucoup à dessiner.",
+
+
+
+
 "Bosses of the Discard Islands": "Boss des îles des Ratures",
 "Animals in your album": "Animaux dans ton album",
 "Free city": "Ville libre",
-"Run! Do not let the eraser reach you": "Cours ! Ne laisse pas la gomme te rattraper",
-"The eraser got you. Start again at the town hall.": "La gomme est arrivée jusqu’à toi. Recommence devant la mairie.",
+
+
 
 
 
@@ -10553,7 +10553,7 @@ LX.fr = {
 
 "Pay the bail ({0})": "Payer la caution ({0})",
 
-"Walking is for pigeons. The skate button gets you rolling.": "Marcher, c’est pour les pigeons. Le bouton du skate te met en route.",
+
 "Finish this one first.": "Termine d’abord cette partie.",
 "We are a stationery company. We remove… typos. You are strong enough, but you came with empty hands. Bring a weapon.": "Nous sommes une papeterie. Nous supprimons… des coquilles. Tu as la force, mais tu viens les mains vides. Apporte une arme.",
 "We are a stationery company. We remove… typos. Come back with 8 strength (you have {0}) and a weapon.": "Nous sommes une papeterie. Nous supprimons… des coquilles. Reviens avec 8 de force (tu as {0}) et une arme.",
@@ -10563,45 +10563,45 @@ LX.fr = {
 
 
 "Somebody is coming. Get ready.": "Quelqu’un arrive. Prépare-toi.",
-"Two wheels, zero petrol. Tap the bike button to ride.": "Deux roues, zéro essence. Touche le bouton du vélo pour rouler.",
+
 "Your {0} are back in your pocket.": "Tes {0} sont revenus dans ta poche.",
 "You walked away: {0} lost.": "Tu pars en cours de route : {0} perdus.",
 "Furniture you buy goes to storage. Go into a home and press Decorate to place it.": "Les meubles achetés vont au dépôt. Entre dans un logement et appuie sur Décorer pour les poser.",
-"Tap the ducks to shoot. Gold ducks pay triple, bombs cost points": "Touche les canards pour tirer. Les dorés valent triple, les bombes coûtent des points",
-"Tap when the marker is in the green": "Touche quand l’aiguille est dans le vert",
-"Tap to drop the floor": "Touche pour lâcher l’étage",
+
+
+
 "Tap the arrows": "Touche les flèches",
 "Tap the right treatment": "Touche le bon traitement",
-"Tap the culprit": "Touche le coupable",
-"Tap the right car": "Touche la bonne voiture",
-"a red one": "une rouge",
-"a blue one": "une bleue",
-"a green one": "une verte",
-"a yellow one": "une jaune",
-"a purple one": "une violette",
-"a white one": "une blanche",
-"“I want {0}, {1}.”": "« J’en veux {0}, {1}. »",
-"Small car": "Petite voiture",
-"Pickup truck": "Pick-up",
-"Tall SUV": "Grand SUV",
-"Loud muscle": "Gros moteur",
-"Sports car": "Voiture de sport",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "It is about to start. Get ready.": "Ça va commencer. Prépare-toi.",
 "Eight got jobs. The ninth sat on my bench, stole half my sandwich and stayed eleven months.": "Huit ont trouvé du travail. La neuvième s’est assise sur mon banc, m’a volé la moitié de mon sandwich et est restée onze mois.",
 "Eleven months on this bench, and then nothing. I want to know who lied to me. Come back when you can, and be careful with Blot.": "Onze mois sur ce banc, et puis rien. Je veux savoir qui m’a menti. Reviens quand tu peux, et méfie-toi de Tache.",
 
 
-"She found out Blot was selling pages of the city. She was going to say it out loud in the square. On a Friday.": "Elle a découvert que Tache vendait des pages de la ville. Elle allait le dire tout haut sur la place. Un vendredi.",
+
 "Your first pay! Now hide it from yourself. Open an account at the Bold Line Bank, before six. At night, pockets have holes.": "Ta première paie ! Maintenant, cache-la de toi. Ouvre un compte à la Banque Trait Fort, avant six heures. La nuit, les poches ont des trous.",
 "Walk with WASD or the arrows, or click where you want to go. The arrow shows the way.": "Marche avec WASD ou les flèches, ou clique où tu veux aller. La flèche montre le chemin.",
 
 
 
-"The one before you. He waved at me too, and never let me out of the page. Such a friendly old man. Then he told me what the ink was for, and I said no.": "La version d’avant toi. Il m’a fait signe aussi, et ne m’a jamais laissé sortir de la page. Un vieux si gentil. Puis il m’a dit à quoi servait l’encre, et j’ai dit non.",
-"You again. Good. I had nobody to talk to.": "Encore toi. Tant mieux. Je n’avais personne à qui parler.",
-"Everything here is ink, even the oil. You told me that.": "Ici, tout est encre, même l’huile. C’est toi qui me l’as dit.",
-"I say that to everybody. …Oh! It is YOU. Get in, comet, I am bringing the heavy tyres.": "Je dis ça à tout le monde. …Oh ! C’est TOI. Monte, comète, j’apporte les gros pneus.",
-"You made the bridges. I stopped to say hello when nobody did.": "Tu as fait les ponts. Je me suis arrêté dire bonjour quand personne ne le faisait.",
+
+
+
+
+
 
 
 
@@ -10639,10 +10639,10 @@ LX.fr = {
 "Fry Master": "As des frites",
 "Shift Manager": "Chef d’équipe",
 "Franchise Boss": "Gérance de la franchise",
-"Delivery Rider": "Livraison à domicile",
-"Pizza Chef": "Pizzaïolo",
-"Head Pizzaiolo": "Maître pizzaïolo",
-"Pizzeria Owner": "Patron de la pizzeria",
+
+
+
+
 "Shelf Stacker": "Mise en rayon",
 "Store Manager": "Gérance du magasin",
 "Supermarket Tycoon": "Magnat des supermarchés",
@@ -10650,17 +10650,17 @@ LX.fr = {
 "Café Manager": "Gérance du café",
 "Café Chain Founder": "Fondation d’une chaîne de cafés",
 "Pencil Sharpener": "Taille des crayons",
-"Machine Operator": "Conduite de machines",
-"Graphite Engineer": "Ingénierie du graphite",
-"Factory Boss": "Direction de l’usine",
-"Labourer": "Manœuvre",
-"Crane Operator": "Conduite de grue",
-"Site Foreman": "Chef de chantier",
+
+
+
+
+
+
 "Architect": "Architecte",
-"Towel Folder": "Pliage de serviettes",
-"Personal Trainer": "Coach sportif",
-"Local Champion": "Gloire du quartier",
-"Gym Owner": "Patron de la salle",
+
+
+
+
 "Janitor": "Conciergerie",
 "Teaching Assistant": "Aide pédagogique",
 "Principal": "Direction de l’école",
@@ -10676,34 +10676,34 @@ LX.fr = {
 "Doctor": "Médecin",
 "Surgeon": "Chirurgie",
 "Hospital Director": "Direction de l’hôpital",
-"Unpaid-ish Intern": "Stage presque payé",
-"Office Clerk": "Travail de bureau",
+
+
 "Manager": "Gestion",
 "Lab Assistant": "Aide de laboratoire",
 "Professor": "Professorat",
 "Dean": "Décanat",
-"Parking Warden": "Contrôle du stationnement",
+
 "Constable": "Agent",
-"Chief of Police": "Chef de la police",
-"Car Washer": "Lavage de voitures",
-"Car Salesperson": "Vente de voitures",
-"Sales Manager": "Direction des ventes",
-"Dealership Owner": "Patron de la concession",
-"Flat-pack Assembler": "Montage de meubles",
-"Showroom Designer": "Décoration du showroom",
-"Store Director": "Direction du magasin",
-"Bike Courier": "Coursier à vélo",
-"Bike Mechanic": "Mécanique vélo",
-"Team Captain": "Capitaine d’équipe",
-"Shop Owner": "Patron de la boutique",
+
+
+
+
+
+
+
+
+
+
+
+
 "Stamp Clerk": "Service des tampons",
 "Civil Servant": "Fonction publique",
 "Head of Department": "Chef de service",
 "Councillor": "Conseil municipal",
-"Trail Sweeper": "Balayage des sentiers",
-"Forest Ranger": "Garde forestier",
-"Fire Lookout": "Guet des incendies",
-"Head of the Forest": "Direction de la forêt",
+
+
+
+
 "Silver spoon": "Cuillère en argent",
 "Someone was born with it.": "Quelqu’un est né avec.",
 "Scratched record": "Disque rayé",
@@ -10820,7 +10820,7 @@ LX.fr = {
 "Interest: {0}% a day, up to {1}, paid at midnight. To deposit or withdraw, use a cash machine or the bank.": "Intérêts : {0} % par jour, jusqu’à {1}, versés à minuit. Pour déposer ou retirer, va au distributeur ou à la banque.",
 "Your money is at the bank, but you have no card yet. Open an account at the counter.": "Ton argent est à la banque, mais tu n’as pas encore de carte. Ouvre un compte au guichet.",
 "You have {0} in cash and {1} on your card. In storage: {2}": "Tu as {0} en liquide et {1} sur ta carte. En réserve : {2}",
-"Wears {0} {1} {2} and {3}. Usually near {4}.": "Porte : {0} {1} {2} et {3}. Souvent près de {4}.",
+
 
 "Left": "Gauche",
 "Down": "Bas",
@@ -10830,14 +10830,14 @@ LX.fr = {
 "Only for looks": "Juste pour le style",
 "The square smells of rain and mustard. Uncle Sketch has set the table for two, and he only does that on Fridays. Today he could not wait.": "La place sent la pluie et la moutarde. Oncle Trait a mis la table pour deux, et il ne fait ça que le vendredi. Aujourd’hui, il n’a pas pu attendre.",
 "Talk to {0} ({1})": "Parle à {0} ({1})",
-"Talk to Vera, in the plaza ({0})": "Parle à Vera, sur la place ({0})",
-"Back to the great hall": "Retour à la grande salle",
-"Old Oar rowed you here in one piece, more or less.{0} {1}": "Vieux Rame t’a conduit ici en un morceau, plus ou moins.{0} {1}",
+
+
+
 "Three hits in a row send them flying. Stunned? Press E to throw them.": "Trois coups d’affilée les envoient valser. Sonnés ? Appuie sur E pour les jeter.",
 "Three hits in a row send them flying. Stunned? Tap the action button to throw them.": "Trois coups d’affilée les envoient valser. Sonnés ? Touche le bouton d’action pour les jeter.",
-"The three folds": "Les trois plis",
-"{0}: 3 hits in a row on the dummy": "{0} : 3 coups de suite sur le mannequin",
-"One, two… and the third fold sends them flying. Do not stop halfway.": "Un, deux… et le troisième pli les envoie valser. Ne t’arrête pas en chemin.",
+
+
+
 "Prologue: a new life": "Prologue : une nouvelle vie",
 "Every drop asks for a pose: Space is hands up, Left waves, Right flexes": "Chaque descente veut sa pose : Espace lève les mains, Gauche salue, Droite montre les muscles",
 "Show the muscles!": "Montre tes muscles !",
@@ -10868,65 +10868,65 @@ LX.fr = {
 "Sleep on the bench until morning (free)": "Dormir sur le banc jusqu’au matin (gratuit)",
 "It is late. Uncle Sketch has a fire in the square: sleep there": "Il est tard. Oncle Trait a un feu sur la place : dors là-bas",
 "Give a coin ({0})": "Donner une pièce ({0})",
-"Five whole euros. I will frame one of them.": "Cinq euros entiers. Je vais en encadrer un.",
+
 "Sit down for a minute": "M’asseoir une minute",
-"People stand when they talk to me. You sat. It is a very different view from down here, isn’t it?": "Les gens restent debout pour me parler. Toi, tu as pris place. La vue est très différente d’ici, non ?",
+
 "Ask about the drawing in the dust": "Demander ce qu’est ce dessin dans la poussière",
-"This? A bridge. No, a page. I used to know the difference. Mind your foot, that is the river.": "Ça ? Un pont. Non, une page. Avant, je savais la différence. Attention à ton pied, ça c’est la rivière.",
-"Half for you, half for me, and the crumbs for the pigeon. That is how you run a country.": "Une moitié pour toi, une pour moi, et les miettes pour le pigeon. C’est comme ça qu’on gouverne un pays.",
+
+
 "The Countess": "La Comtesse",
 "{0} of 3": "{0} sur 3",
 "{0} is with you": "{0} : avec toi",
 "The city stands up": "La ville se lève",
-"Shh. Not the fish this time. Those three. They are rubbing out my lake, from the edges in.": "Chut. Cette fois, ce n’est pas pour les poissons. C’est ces trois-là. Ils gomment mon lac, en partant des bords.",
-"I have waited twenty years for one fish. If they rub out the water, he will never find me.": "J’attends le même poisson depuis vingt ans. S’ils effacent l’eau, il ne me trouvera jamais.",
-"Hold my place in the queue.": "Garde-moi ma place dans la file.",
-"Try again, darling. With feeling.": "Recommence, mon chou. Avec du sentiment.",
-"So. Why should I stand in a square, with people, in the evening?": "Bien. Pourquoi irais-je me planter sur une place, avec des gens, le soir ?",
-"The Critic says your lawn is “derivative”": "Le Critique dit que ta pelouse, c’est du « déjà-vu »",
-"He said WHAT about my lawn?": "Il a dit QUOI de ma pelouse ?",
-"Each blade was drawn separately! Fetch my coat. The one that frightens bankers.": "Chaque brin a été dessiné séparément ! Mon manteau. Celui qui fait peur aux banquiers.",
-"I shall bring a folding chair and forty years of bad temper.": "J’apporterai une chaise pliante et quarante ans de mauvaise humeur.",
-"There will be free snacks": "Il y aura des amuse-gueules gratuits",
-"I own the snacks.": "Les amuse-gueules sont à moi.",
-"It is the right thing to do": "C’est ce qu’il faut faire",
-"How sweet. Someone should paint you on a plate.": "Comme c’est mignon. On devrait te peindre sur une assiette.",
-"You want me to join a crowd. Darling, I do not join. I am joined.": "Tu veux que je rejoigne une foule. Mon chou, je ne rejoins pas. On me rejoint.",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "I made posters! “We like it wonky.” I spelled wonky wrong, which is sort of the point.": "J’ai fait des affiches ! « On l’aime de travers. » J’ai écrit « travers » de travers, ce qui est un peu l’idée.",
 "But the glue dries in a minute and I have a lecture on lying down. Can you put them up? Run!": "Mais la colle sèche en une minute et j’ai un cours sur l’art de s’allonger. Tu peux les coller ? Fonce !",
-"Follow the rings. One poster at each.": "Suis les anneaux. Une affiche à chacun.",
-"All of them! One is upside down. Nobody touch it. It is perfect.": "Toutes ! Il y en a une à l’envers. Que personne n’y touche. Elle est parfaite.",
-"Eleven years of studying and today I finally did my homework.": "Onze ans d’études et aujourd’hui, enfin, j’ai fait mes devoirs.",
+
+
+
 "The glue dried. Talk to Dot to try again.": "La colle a séché. Parle à Point pour réessayer.",
-"Save the lake ({0}/3)": "Sauve le lac ({0}/3)",
-"They splashed. Water does not splash back unless it likes you.": "Ça a fait plouf. L’eau n’éclabousse que les gens qu’elle aime bien.",
-"I will come to the square. I will bring the rod. It is a very long rod.": "Je viendrai sur la place. J’apporterai la canne. C’est une très longue canne.",
-"The Erasers are still at the lake.": "Les Gommes sont encore au lac.",
+
+
+
+
 
 
 
 "Work, eat, sleep. In that order, comet. I have tried the others.": "Travailler, manger, dormir. Dans cet ordre, comète. J’ai essayé les autres.",
 "You are still here. Good. The sky and I have been having a word about you.": "Encore là. Bien. Le ciel et moi, on a parlé de toi.",
 "Do not touch that plate. No, the other one. Neither. Sit.": "Ne touche pas à cette assiette. Non, l’autre. Aucune des deux. Assieds-toi.",
-"Blot. I shared an umbrella with that man once. It was my umbrella.": "Tache. J’ai partagé un parapluie avec cet homme, une fois. C’était mon parapluie.",
-"You are dripping on my newspaper. In ink! Show me that arm.": "Tu gouttes sur mon journal. De l’encre ! Montre-moi ce bras.",
-"Four corners, four bullies. In my day we had one bully and we shared him.": "Quatre coins, quatre brutes. De mon temps, on avait une seule brute et on se la partageait.",
-"The Baron. He owes me a chess game. And possibly an explanation.": "Le Baron. Il me doit une partie d’échecs. Et peut-être une explication.",
-"Look up. No, higher. It has been humming since lunch.": "Lève les yeux. Non, plus haut. Ça fredonne depuis midi.",
-"Did you see that bench move? Two centimetres. I counted them twice.": "Tu as vu ce banc bouger ? Deux centimètres. Je les ai comptés deux fois.",
-"Three pages. I once lost a whole Wednesday, so I know the feeling.": "Trois pages. Moi, un jour, j’ai perdu un mercredi entier, alors je sais ce que c’est.",
-"Listen. No pigeons. When the pigeons leave, I put my shoes on.": "Écoute. Pas de pigeons. Quand les pigeons s’en vont, je mets mes chaussures.",
-"The cart is still there. I said good morning to it. Do not tell anyone.": "Le chariot est toujours là. Je lui ai dit bonjour. Ne le répète à personne.",
-"Blot did not sleep last night. I know, because his light was on. I did not sleep either.": "Tache n’a pas dormi cette nuit. Je le sais, sa lumière était allumée. Je n’ai pas dormi non plus.",
-"Tonight, then. Stand up straight. No, crooked. Crooked is better.": "Ce soir, alors. Le dos bien droit. Non, de travers. De travers, c’est mieux.",
-"Hm? Nothing. I was drawing. Always the same line, it turns out.": "Hm ? Rien. Je dessinais. Toujours le même trait, on dirait.",
-"I am not tired. My eyes are only resting their lids.": "Je ne suis pas fatigué. Mes yeux reposent leurs paupières, c’est tout.",
-"Go and see Stub. Bring a pencil and your best manners.": "Va voir Mégot. Prends un crayon et tes meilleures manières.",
-"Keep your voice down. He hears everything except what he should.": "Parle moins fort. Il entend tout, sauf ce qu’il devrait.",
-"One whole sandwich. In forty years I never saw him leave a whole one. Come on.": "Un sandwich entier. En quarante ans, je ne l’ai jamais vu en laisser un entier. Viens.",
-"What day is it? No, do not answer. That is the problem.": "Quel jour on est ? Non, ne réponds pas. C’est bien le problème.",
-"Up there. Take food. Take ammunition. Take something kind to say.": "Là-haut. Prends à manger. Prends des munitions. Prends quelque chose de gentil à dire.",
-"Stub has been looking at that pencil all morning. Go. I will mind the plates.": "Mégot regarde ce crayon depuis ce matin. Vas-y. Je surveille les assiettes.",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "They put my name on a bench. I still prefer sitting on it.": "On a mis mon nom sur un banc. Je préfère toujours m’asseoir dessus.",
 "A child asked me for an autograph. I drew her a door. She went in.": "Une enfant m’a demandé un autographe. Je lui ai dessiné une porte. Elle est entrée.",
 "I like your signature. The third line changes its mind. So did I.": "J’aime ta signature. Le troisième trait change d’avis. Moi aussi, j’ai changé d’avis.",
@@ -10938,9 +10938,9 @@ LX.fr = {
 "No hurry. I took forty years.": "Rien ne presse. J’ai mis quarante ans.",
 "You have been up there. So you have seen how small my handwriting is.": "Tu as vu là-haut. Tu sais donc comme mon écriture est petite.",
 "Mind the drawing on the ground. It is only dust, but it took me all morning.": "Attention au dessin par terre. Ce n’est que de la poussière, mais j’y ai passé la matinée.",
-"Rub out": "Gommer",
 
-"THE BARON": "LE BARON",
+
+
 "Paint the banner": "Peins la banderole",
 "Under the letters there is room for one more drawing. Yours.": "Sous les lettres, il y a de la place pour un dessin de plus. Le tien.",
 "Hang it up": "L’accrocher",
@@ -10948,37 +10948,37 @@ LX.fr = {
 "That is the best thing anyone has ever hung in this square. And I hung upside down here once.": "C’est la plus belle chose qu’on ait jamais accrochée sur cette place. Et pourtant, un jour, c’est moi qui y pendais la tête en bas.",
 "It is crooked. Leave it.": "Elle est de travers. N’y touchez pas.",
 "One window lights up. Then the one next to it. Then the whole street.": "Une fenêtre s’allume. Puis celle d’à côté. Puis toute la rue.",
-"You hold up the four corners. They pull towards the sky, like four small kites that know the way.": "Tu lèves les quatre coins. Ils tirent vers le ciel, comme quatre petits cerfs-volants qui connaissent le chemin.",
-"The crack opens. It sounds like somebody tearing a letter they have read too often.": "La fissure s’ouvre. On dirait quelqu’un qui déchire une lettre lue trop souvent.",
-"On the other side there is a desk. A lamp. A coffee, still steaming. And a hand as big as the square.": "De l’autre côté, il y a un bureau. Une lampe. Un café encore fumant. Et une main grande comme la place.",
-"Comet. Whatever you do, do not wave at it.": "Comète. Quoi que tu fasses, ne lui fais pas coucou.",
-"The hand stops in mid air. It has seen you.": "La main s’arrête en l’air. Elle sait que tu es là.",
 
 
 
 
 
-"You press the corners back into place, one by one. The islands stop shaking.": "Tu remets les coins en place, un par un. Les îles cessent de trembler.",
-"I am not crying. It is ink.": "Je ne pleure pas. C’est de l’encre.",
 
-"“Who moved my drawing?”": "« Qui a touché à mon dessin ? »",
 
-"You write it across the whole sky. It takes one breath.": "Tu l’écris en travers de tout le ciel. D’un seul souffle.",
-"Look at that third line. It changes its mind halfway. That is how you know it is real.": "Regarde ce troisième trait. Il change d’avis en chemin. C’est comme ça qu’on sait qu’il est vrai.",
-"Is that a sandwich? No? Well, I like it anyway!": "C’est un sandwich ? Non ? Bah, j’aime quand même !",
-"Four letters, very large, so that every bridge can read them.": "Cinq lettres, très grandes, pour que tous les ponts puissent les lire.",
-"…That is me. That is my name. Up there.": "…C’est moi. C’est mon nom. Là-haut.",
-"I had stopped answering to it.": "Je ne répondais plus à ce nom.",
-"You put the pencil down. For a while, nothing happens.": "Tu poses le crayon. Pendant un moment, il ne se passe rien.",
-"Then somebody draws a small red door. Somebody else, a cat. It was waiting for the door.": "Puis quelqu’un dessine une petite porte rouge. Quelqu’un d’autre, un chat. Il attendait la porte.",
-"No name on it. Then it is everybody’s turn.": "Aucun nom. Alors c’est au tour de tout le monde.",
-"Sign the page": "Signe la page",
-"Draw it right here. There is no wrong way.": "Dessine-la ici même. Il n’y a pas de mauvaise façon.",
-"Sketchfall, all of it": "Sketchfall, d’un bord à l’autre",
-"Write my name for me": "Écris mon nom pour moi",
-"{0}. It looks good up there. From today the city pays its author: a bronze statue in the square and {1} a day.": "{0}. Ça rend bien, là-haut. Dès aujourd’hui, la ville paie sa signature : une statue de bronze sur la place et {1} par jour.",
-"The whole city learns who drew its bridges, and who gave the credit back. Every bench now has a cushion.": "Toute la ville apprend qui a dessiné ses ponts, et qui a rendu à chacun son mérite. Chaque banc a maintenant un coussin.",
-"No name. No owner. Just a place. You feel lighter, and stronger, and very much at home.": "Pas de nom. Pas de propriétaire. Juste un endroit. Tu ressens de la légèreté, de la force, et tu es vraiment chez toi.",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -11006,49 +11006,49 @@ LX.fr = {
 "For Joe!": "Pour Jo !",
 "Your hat is derivative!": "Ton chapeau, c’est du déjà-vu !",
 "Boo! Two out of twenty!": "Hou ! Deux sur vingt !",
-"why a fountain?": "pourquoi une fontaine ?",
-"too happy": "trop joyeux",
-"Redo everything.": "Tout refaire.",
+
+
+
 "WORLD'S OK-EST": "LE CRITIQUE PLUS",
-"CRITIC": "OU MOINS BON",
-"He turns the square over, like a page.": "Il retourne la place, comme une page.",
-"The lamps in the square go out, one by one. Not dark. White.": "Les lampadaires de la place s’éteignent, un par un. Pas noir. Blanc.",
-"Derivative. Clumsy. And that dog has five legs.": "Du déjà-vu. Maladroit. Et ce chien a cinq pattes.",
-"That dog is called Lucky.": "Ce chien s’appelle Veinard.",
-"I do not hate this place. I only want it to be finished. Finished things are so quiet.": "Je ne déteste pas cet endroit. Je veux seulement qu’il soit fini. Les choses finies sont si calmes.",
-"Then hear THIS! We! Like! It! Wonky!": "Alors écoute ÇA ! On ! L’aime ! De ! Travers !",
-"Two out of twenty.": "Deux sur vingt.",
-"The Correction": "La Correction",
-"Second draft": "Deuxième brouillon",
-"The one with the red pen": "Celui au stylo rouge",
-"WE LIKE": "ON L’AIME",
-"IT WONKY": "DE TRAVERS",
-"MY LAWN": "MA PELOUSE",
-"MY RULES": "MES RÈGLES",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "FOR": "POUR",
 "JOE": "JO",
-"OF 20": "SUR 20",
-"Erased!": "Gommé !",
-"Tut. No.": "Tss. Non.",
-"Sloppy.": "Bâclé.",
-"Again? How dull.": "Encore ? Quel ennui.",
-"See me after class.": "Viens me voir après le cours.",
-"This part goes.": "Cette partie saute.",
-"Stuck! Hit him!": "Coincé ! Frappe-le !",
-"Catch!": "Attrape !",
-"Fine. FINE. Second draft.": "Bon. TRÈS BIEN. Deuxième brouillon.",
-"He presses harder": "Il appuie plus fort",
-"But it is… unfinished…": "Mais c’est… inachevé…",
-"I do not understand it. I do not understand any of it.": "Je ne comprends pas. Je n’y comprends rien.",
-"You are not supposed to. You are supposed to live here.": "Ce n’est pas fait pour être compris. C’est fait pour y vivre.",
-"He looks at his own hands. They have edges. Then they do not.": "Il regarde ses propres mains. Elles ont des contours. Puis plus.",
-"The colours come back from the middle, like spilled tea. Somebody starts to clap. It is a pigeon.": "Les couleurs reviennent par le milieu, comme du thé renversé. Quelqu’un se met à applaudir. C’est un pigeon.",
-"The square is the right way up again.": "La place est de nouveau à l’endroit.",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "He parries": "Il pare le coup",
-"The Critic · The pen is stuck! Hit him now": "Le Critique · Le stylo est coincé ! Frappe-le",
-"The Critic · He is going to lunge. Step aside": "Le Critique · Il va charger. Écarte-toi",
-"The Critic · Get out of the red circles": "Le Critique · Sors des cercles rouges",
-"The Critic · Dodge until the pen gets stuck": "Le Critique · Esquive jusqu’à ce que le stylo se coince",
+
+
+
+
 "Two Out of Twenty": "Deux sur Vingt",
 "A gift. Talk to somebody you like and choose “Give something”.": "Un cadeau. Parle à quelqu’un que tu aimes bien et choisis « Donner quelque chose ».",
 "Too pretty to use. Give it to somebody, or sell it with the rest of the garden.": "Trop joli pour s’en servir. Offre-le à quelqu’un, ou vends-le avec le reste du jardin.",
@@ -11078,8 +11078,8 @@ LX.fr = {
 "Apply where it hurts. If it hurts everywhere, buy two.": "Applique là où ça fait mal. Si c’est partout, prends-en deux.",
 "Point it away from the shop.": "Pointe ça ailleurs que sur la boutique.",
 "Nice grip. Please stop smiling like that.": "Belle prise en main. Arrête de sourire comme ça, s’il te plaît.",
-"The loud end goes forward.": "Le côté bruyant va devant.",
-"No refunds after the first bang.": "Ni repris ni échangé après le premier boum.",
+
+
 "Sold! I will miss it. A little.": "Vendu ! Ça va me manquer. Un peu.",
 "A person of taste. Finally.": "Quelqu’un qui a du goût. Enfin.",
 "I was hoping nobody would ask what it does.": "J’espérais que personne ne demanderait à quoi ça sert.",
@@ -11241,8 +11241,8 @@ LX.fr = {
 
 
 "Scribbles": "Gribouillis",
-"Desert": "Désert",
-"Peaks": "Pics",
+
+
 "Scribbled Land": "Terre Gribouillée",
 
 
@@ -11347,7 +11347,7 @@ LX.fr = {
 
 
 
-"{0} notes caught. The wallet stays anonymous.": "{0} billets attrapés. Le portefeuille reste anonyme.",
+
 
 
 
@@ -11390,33 +11390,33 @@ LX.fr = {
 "Nothing hits Tony while he stands sideways. Wait for him to turn.": "De profil, Tony est intouchable. Attends qu’il se tourne.",
 "Granny pretends. Move when the floor is almost full.": "Mamie fait semblant. Bouge quand la zone au sol est presque pleine.",
 "He bounces off the ropes. Let him go past, then hit.": "Il rebondit sur les cordes. Laisse-le passer, puis frappe.",
-"Out of breath!": "À bout de souffle !",
-"Too flat!": "Trop plat !",
+
+
 "WHAM!": "VLAN !",
-"RIGHT THERE!": "EN PLEIN DEDANS !",
-"Guard broken!": "Garde brisée !",
-"COUNTED OUT": "K.-O. COMPTÉ",
-"Big red one. Step back!": "Gros coup rouge. Recule !",
-"Tap Attack to get up!": "Touche Attaquer pour te relever !",
-"Press F again and again to get up!": "Appuie sur F sans arrêt pour te relever !",
-"Dodge": "Esquive",
-"HIT IT!": "FRAPPE !",
+
+
+
+
+
+
+
+
 "FIGHT NIGHT": "SOIR DE COMBAT",
-"JUDGES": "JURY",
-"THE BELT": "LA CEINTURE",
-"GLOVES ONLY": "GANTS SEULEMENT",
-"NO BITING": "NE PAS MORDRE",
-"NO ERASERS": "PAS DE GOMMES",
+
+
+
+
+
 "Holding the key makes them block. Tap three times, in rhythm.": "Si tu gardes la touche enfoncée, ils se protègent. Appuie trois fois, en rythme.",
 "The fries trust you. The fries trust nobody.": "Les frites te font confiance. Elles ne font confiance à personne.",
 "Here is the whistle. Never use it. It scares the nuggets.": "Voici le sifflet. Ne t’en sers jamais. Ça effraie les nuggets.",
 "You get a key and an office. The office is also the freezer.": "Tu as une clé et un bureau. Le bureau, c’est aussi le congélateur.",
 "It is all yours. I am off to eat a salad and tell nobody.": "Tout est à toi. Moi, je vais manger une salade en secret.",
 "Nonna Farinha": "Nonna Farine",
-"Off the scooter. Your hands were made for dough.": "Lâche le scooter. Ces mains sont faites pour la pâte.",
-"Today you shout in the kitchen. I will rest my throat.": "Aujourd’hui, c’est toi qui cries en cuisine. Je repose ma voix.",
-"The oven is older than me. Speak to it kindly.": "Le four est plus vieux que moi. Parle-lui gentiment.",
-"Take the recipe. Page two is a lie, to confuse thieves.": "Prends la recette. La page deux est fausse, pour tromper les voleurs.",
+
+
+
+
 "Mr Barcode": "M. Codebarre",
 "You may touch the till. Gently. It bites on Mondays.": "Tu peux toucher la caisse. Doucement. Elle mord le lundi.",
 "Aisle three is yours. Beware of the melons. They roll.": "Le rayon trois est à toi. Gare aux melons. Ils roulent.",
@@ -11426,20 +11426,20 @@ LX.fr = {
 "Now you do the schedule. Nobody will ever like you again.": "Maintenant, tu fais les plannings. Plus personne ne t’aimera.",
 "Smell this bean. No, really smell it. You are ready.": "Sens ce grain. Non, sens-le vraiment. Voilà, c’est bon.",
 "One café is a job. Eleven cafés are a personality.": "Un café, c’est un métier. Onze cafés, c’est une personnalité.",
-"Foreman Graphite": "Contremaître Graphite",
-"Ten fingers after a week? You get a machine.": "Dix doigts après une semaine ? Tu mérites une machine.",
-"The whole line listens to you now. Mostly it hums.": "Toute la chaîne t’écoute, maintenant. Surtout, elle bourdonne.",
-"You asked why the pencil is six-sided. Go upstairs.": "Tu as demandé pourquoi le crayon a six côtés. Monte.",
-"From sharpening to signing. Mind the pen, it is a rival.": "De la taille à la signature. Gare au stylo, c’est un concurrent.",
+
+
+
+
+
 "Tijolo, site boss": "Chef Brique",
-"Up you go. If you sneeze up there, warn us down here.": "Allez, grimpe. Si tu éternues là-haut, préviens-nous en bas.",
-"Here: whistle, radio, moustache. The moustache is optional.": "Tiens : sifflet, radio, moustache. La moustache est en option.",
-"Three sites, one phone. Never charge it on a Friday.": "Trois chantiers, un téléphone. Ne le charge jamais un vendredi.",
-"You draw it, we argue with it. That is architecture.": "Tu dessines, on se dispute avec le dessin. C’est ça, l’architecture.",
-"Good towels. Now fold people. I mean stretch. Stretch people.": "Belles serviettes. Maintenant, plie des gens. Euh, étire. Étire des gens.",
-"They cry, they thank you, they pay. Beautiful job.": "Ils pleurent, ils remercient, ils paient. Quel beau métier.",
-"Your photo goes on the wall. Between the fan and the exit.": "Ta photo va au mur. Entre le ventilateur et la sortie.",
-"The gym is yours. The smell comes with it.": "La salle est à toi. L’odeur est comprise.",
+
+
+
+
+
+
+
+
 "Principal Ruler": "Directrice Règle",
 "The mop will miss you. The children already draw you.": "Tu vas manquer à la serpillière. Les enfants te dessinent déjà.",
 "Mrs Ink is ill. Page forty. Do not turn your back.": "Mme Encre est malade. Page quarante. Ne tourne jamais le dos.",
@@ -11461,41 +11461,41 @@ LX.fr = {
 "Now they call you Doctor, and ask about their knee at parties.": "Maintenant, on t’appelle Docteur et on te montre son genou en soirée.",
 "Steady hands. The rest is choosing the music.": "Des mains sûres. Le reste, c’est choisir la musique.",
 "The whole hospital. The coffee machine is the real patient.": "Tout l’hôpital. Le vrai malade, c’est la machine à café.",
-"Director Blotter": "Directrice Buvard",
-"We found you a chair. It does not turn. Yet.": "On t’a trouvé une chaise. Elle ne tourne pas. Pas encore.",
-"You now attend meetings about meetings.": "Tu assistes maintenant à des réunions sur les réunions.",
-"Door with your name. Do not close it, it is decorative.": "Une porte à ton nom. Ne la ferme pas, elle est décorative.",
-"The lift now has a button only you can press.": "L’ascenseur a maintenant un bouton rien que pour toi.",
-"Nobody knows what we do here. Now it is your turn not to say.": "Personne ne sait ce qu’on fait ici. À ton tour de ne pas le dire.",
+
+
+
+
+
+
 "You asked a question I could not answer. I hate you. Hired.": "Tu as posé une question sans réponse. Je te déteste. Tu restes.",
 "Tweed for you. The elbows arrive already worn.": "Du tweed pour toi. Les coudes sont livrés déjà usés.",
 "Four professors, five opinions. Good luck with the timetable.": "Quatre profs, cinq avis. Bonne chance pour l’emploi du temps.",
 "The gown is heavy. It is full of other people’s homework.": "La toge est lourde. Elle est pleine des devoirs des autres.",
-"Chief Stamp": "Commissaire Cachet",
-"You fined my car. Correctly. Welcome to the patrol.": "Tu as verbalisé ma voiture. À raison. Bienvenue en patrouille.",
-"You get the good torch and the slow recruits.": "À toi la bonne lampe et les recrues lentes.",
-"No uniform, long coat, stare out of windows. You were born for it.": "Pas d’uniforme, un long manteau, le regard à la fenêtre. C’est tout toi.",
-"The big hat. Below it, all the problems of the city.": "Le grand chapeau. Dessous, tous les problèmes de la ville.",
+
+
+
+
+
 "Max Discount": "Max Remise",
-"You wash well, but you talk better. Come inside.": "Tu laves bien, mais tu parles mieux. Viens à l’intérieur.",
-"Sell this one. It only goes left. That is a feature.": "Vends celle-ci. Elle ne tourne qu’à gauche. C’est une option.",
-"Six sellers, one coffee mug. Lead them.": "Six vendeurs, une seule tasse. À toi de les diriger.",
-"Your name in lights. The bill for the lights too.": "Ton nom en néon. La facture d’électricité aussi.",
-"Björg Allen Key": "Björg Sixpans",
-"No screws left over. It is a miracle. You plan now.": "Pas une vis en trop. Un miracle. Maintenant, tu planifies.",
-"Make a living room nobody has ever lived in. Perfect.": "Fais un salon où personne n’a jamais vécu. Parfait.",
-"The floor has arrows. You decide where they point.": "Il y a des flèches au sol. Tu décides où elles vont.",
-"Name the next sofa. Nothing rude in Swedish, please.": "Baptise le prochain canapé. Pas de gros mots en suédois.",
+
+
+
+
+
+
+
+
+
 "Spoke": "Rayon",
-"You arrived before the message. Express for you.": "Tu es là avant le message. Tu passes en express.",
-"You hear the squeak, you know the bike. Here is the spanner.": "Au grincement, tu reconnais le vélo. Voici la clé.",
-"Yellow jersey. Wash it separately from everything.": "Maillot jaune. À laver loin de tout.",
-"The shop is yours. I am going downhill, for good.": "La boutique est à toi. Moi, je descends la pente, pour de bon.",
+
+
+
+
 "Bark, head ranger": "Mme Écorce",
-"You swept a path nobody could find. Now show it to people.": "Tu as balayé un sentier introuvable. Maintenant, montre-le aux gens.",
-"Badge, hat, whistle. The bear knows your name already.": "Badge, chapeau, sifflet. L’ours connaît déjà ton nom.",
-"Two hundred steps up. The view pays the rest.": "Deux cents marches. La vue paie le reste.",
-"Forty thousand trees. I counted them. Do not lose any.": "Quarante mille arbres. Je les ai comptés. N’en perds aucun.",
+
+
+
+
 "Dona Selo": "Mme Tampon",
 "You stamped my sandwich. With energy. You are going up.": "Tu as tamponné mon sandwich. Avec énergie. Tu vas monter.",
 "Here is a map and a ruler. Try not to move the river.": "Voici une carte et une règle. Essaie de ne pas déplacer la rivière.",
@@ -11542,17 +11542,17 @@ LX.fr = {
 "Days since somebody hit Pingo:": "Jours sans que personne ne frappe Pingo :",
 "SPARE BLOTS": "TACHES EN PLUS",
 "PLUSH FUND": "FONDS PELUCHE",
-"LOST? SAME": "TU TE PERDS ? MOI AUSSI",
-"Space takes a photo. Left and right rock the cabin, if you dare": "Espace prend une photo. Gauche et droite secouent la cabine, si tu oses",
-"Tap to take a photo": "Touche pour prendre une photo",
+
+
+
 "PLEASE DO NOT": "MERCI DE NE PAS",
-"rock the cabin": "secouer la cabine",
-"feed the clouds": "nourrir les nuages",
-"propose twice": "demander deux mains",
+
+
+
 "last time": "la dernière fois",
-"The very top": "Tout en haut",
-"Nearly the top": "Presque en haut",
-"Mostly roof": "Surtout du toit",
+
+
+
 "+{0} to +{1}": "+{0} à +{1}",
 "Correct. I had my doubts, and now I have fewer.": "Correct. J’avais des doutes, j’en ai moins.",
 "Yes! Write that on your hand. Not the test hand.": "Oui ! Écris-le sur ta main. Pas celle de l’examen.",
@@ -11591,12 +11591,12 @@ LX.fr = {
 "Oh dear. Anyway.": "Oh là là. Bref.",
 "The table says thank you.": "La table te remercie.",
 "So close. That is the whole business.": "Si près. C’est tout notre métier.",
-"HOT NUMBERS": "NUMÉROS CHAUDS",
-"(it is 21°)": "(il fait 21°)",
-"BLACKJACK PAYS 3 TO 2 · DEALER STOPS AT 17": "LE BLACKJACK PAIE 3 POUR 2 · LA BANQUE RESTE À 17",
-"THE HOUSE NEVER SLEEPS · IT NAPS": "LA MAISON NE DORT JAMAIS · ELLE SOMNOLE",
-"DEER: 2 KM": "CERFS : 2 KM",
-"QUIET. THEY READ LIPS": "SILENCE. ILS LISENT SUR LES LÈVRES",
+
+
+
+
+
+
 "I came out without my shadow. Do not stare.": "J’ai oublié mon ombre chez moi. Ne regarde pas.",
 "My lift is stuck between two paragraphs.": "Mon ascenseur est coincé entre deux paragraphes.",
 "I bought milk. I have no fridge. One thing at a time.": "J’ai acheté du lait. Je n’ai pas de frigo. Chaque chose en son temps.",
@@ -12562,31 +12562,31 @@ LX.fr = {
 "People walk past in stereo. Look.": "Les gens passent en stéréo. Regarde.",
 "If I dance now, do you dance?": "Si je danse maintenant, tu danses ?",
 "That dog barks in tune. Sign him.": "Ce chien aboie juste. Signez-le.",
-"Quiet beach today. I rescued a sandwich. Yours if you hurry.": "Plage calme. J’ai sauvé un sandwich. Il est à toi si tu fais vite.",
-"I wrote your name in the sand. The tide likes you too.": "J’ai écrit ton nom dans le sable. La marée t’aime bien aussi.",
-"The water is twenty-two degrees and missing you.": "L’eau est à vingt-deux degrés et tu lui manques.",
-"A kid asked if I have a hero. I said yes and showed a photo.": "Un gamin m’a demandé si j’avais un héros. J’ai dit oui et montré ta photo.",
-"I am teaching the duck to wave at you.": "J’apprends au canard à te faire coucou.",
-"Can the rings be waterproof? Professional question.": "Les alliances peuvent être étanches ? Question professionnelle.",
-"I asked the duck to be a witness. He is thinking about it.": "J’ai demandé au canard d’être témoin. Il réfléchit.",
-"I practised carrying you over the doorstep. With a log. Bring padding.": "J’ai répété pour te porter sur le seuil. Avec une bûche. Prévois des coussins.",
-"There is sand in the bed. I apologise for nothing.": "Il y a du sable dans le lit. Je ne m’excuse de rien.",
-"Sorry about the whistle. Dinner IS ready, though.": "Pardon pour le sifflet. Mais le dîner EST prêt.",
-"I put a red flag on the leftovers. Do not eat those.": "J’ai mis un drapeau rouge sur les restes. N’y touche pas.",
-"I dried your shoes. They are now slightly shorter.": "J’ai séché tes chaussures. Elles sont un peu plus courtes, maintenant.",
-"Home at six. I will be the wet one.": "Je rentre à six heures. Tu me reconnaîtras à la flaque.",
-"Do not run near that fountain. Sorry. Habit.": "On ne court pas près de la fontaine. Pardon. L’habitude.",
-"Dry land is odd. Nobody floats.": "C’est bizarre, la terre ferme. Personne ne flotte.",
-"I counted the people here. Everybody is breathing. Good.": "J’ai compté les gens. Tout le monde respire. Bien.",
-"Race you to that lamp post? I will go easy. No, I will not.": "On fait la course jusqu’au lampadaire ? J’irai doucement. En fait, non.",
-"You have a good stroke. Of the arm. When you walk.": "Tu as un beau mouvement de bras. En marchant, je veux dire.",
-"I still smell of sea. It is that or fish.": "Je sens encore la mer. Ou alors le poisson.",
-"If you fall off the edge, I jump. Just so you know.": "Si tu tombes du bord, je saute. Juste pour info.",
-"Hands out of pockets, in case we need to wave.": "Sors les mains des poches, au cas où il faudrait faire signe.",
-"Sun is lovely. Hat, though. Please.": "Quel beau soleil. Mais mets un chapeau. S’il te plaît.",
-"That puddle is safe. I checked.": "Cette flaque est sûre. J’ai vérifié.",
-"You laugh and I forget the tide.": "Tu ris et j’en oublie la marée.",
-"Shall I carry something? Your bag? You?": "Je porte quelque chose ? Ton sac ? Toi ?",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "I underlined a sentence for you. It was in a library book. I am wanted now.": "J’ai souligné une phrase pour toi. Dans un livre de la bibliothèque. On me recherche.",
 "Page 112 made me laugh and I had nobody next to me. Fix this.": "La page 112 m’a fait rire et il n’y avait personne à côté. Arrange ça.",
 "I bound a tiny blank book. It is for our small news.": "J’ai relié un petit livre vierge. C’est pour nos petites nouvelles.",
@@ -12789,10 +12789,10 @@ LX.fr = {
 "Is that THE pencil? Do not draw on me.": "C’est LE crayon ? Ne me dessine pas dessus.",
 "Big pencil. What is the homework?": "Gros crayon. C’est quoi, les devoirs ?",
 "Mind where you point that. Families live there.": "Attention où tu pointes ça. Des familles vivent là.",
-"I did not see it. I did not see you. I am a bush.": "Je n’ai rien vu. Toi non plus. Je suis un buisson.",
-"The bank is not that way. Oh no, it is. It is that way.": "La banque n’est pas par là. Oh non, si. C’est bien par là.",
-"Nice day to put that in a drawer.": "Belle journée pour ranger ça dans un tiroir.",
-"My hands are up. They like it there.": "J’ai les mains en l’air. Elles s’y plaisent.",
+
+
+
+
 "What even IS that? Do not show me.": "Mais c’est QUOI, ça ? Ne me montre pas.",
 "That thing in your hand has a mood.": "Ce truc dans ta main est de mauvaise humeur.",
 "Some people carry an umbrella.": "Il y a des gens qui portent un parapluie.",
@@ -12841,22 +12841,22 @@ LX.fr = {
 "Did you hear? There is a tear in the page. An actual tear.": "Tu as entendu ? Il y a une déchirure dans la page. Une vraie.",
 "Since that tear, I sleep with tape under my pillow.": "Depuis cette déchirure, je dors avec du scotch sous l’oreiller.",
 "They say someone fell through. You look like you know.": "On dit que quelqu’un est tombé dedans. Tu as l’air de savoir.",
-"All four gang bosses, one after another! I saw it from a bin.": "Les quatre chefs de gang, l’un après l’autre ! J’ai tout vu depuis une poubelle.",
-"The gangs say good morning now. It is creepy.": "Les gangs disent bonjour, maintenant. Ça fait froid dans le dos.",
-"Four corners of a page. In a pocket. Imagine the folds.": "Les quatre coins d’une page. Dans une poche. Imagine les plis.",
-"There was a light at the giant pencil. My cat stood up for it.": "Il y a eu une lumière au crayon géant. Mon chat s’est même levé.",
-"Somebody had a way out and stayed. I would like to shake that hand.": "Quelqu’un pouvait partir et a choisi de rester. J’aimerais lui serrer la main.",
-"Three old pages turned up. Everybody says they knew.": "Trois vieilles pages ont refait surface. Tout le monde dit qu’il le savait.",
-"My gran is on one of those pages. Second doodle from the left.": "Ma grand-mère est sur une de ces pages. Deuxième gribouillis en partant de la gauche.",
-"We stood in that plaza and he LEFT. Us! Standing!": "On était debout sur cette place et il est PARTI. Nous ! Debout !",
-"I shouted at the Critic. From behind you. But I shouted.": "J’ai crié sur le Critique. De derrière toi. Mais j’ai crié.",
-"Nobody says “needs work” any more. We have manners now.": "Plus personne ne dit « peut mieux faire ». On a des manières, maintenant.",
-"There is a name at the bottom of the page. I cried on it a bit.": "Il y a un nom en bas de la page. J’ai un peu pleuré dessus.",
-"Signed! That means nobody can throw us away.": "Signée ! Ça veut dire que personne ne peut nous jeter.",
-"They say there is another page under this one. I stamp softly now.": "Il paraît qu’il y a une autre page sous celle-ci. Je marche doucement, maintenant.",
-"If there is a page below, who is above?": "S’il y a une page en dessous, qui est au-dessus ?",
-"We all started from one line. I think it was the nice bit of the sofa.": "On vient tous d’un seul trait. Je crois que c’était le bon côté du canapé.",
-"The first line of all was wobbly. I feel so much better.": "Le tout premier trait était tremblé. Je me sens beaucoup mieux.",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "Is this you on the map? This dot?": "C’est toi, là, sur la carte ? Ce point ?",
 "I will ask the statue, then.": "Je vais demander à la statue, alors.",
 "Two minutes! One and a half!": "Deux minutes ! Une et demie !",
@@ -13113,12 +13113,12 @@ LX.fr = {
 "NO PARKING": "NE PAS STATIONNER",
 "DELIVERIES": "LIVRAISONS",
 "TREASURE": "TRÉSOR",
-"EGGS": "ŒUFS",
-"ASK HEN": "VOIR LA POULE",
-"LAST PIG LEFT": "LE DERNIER COCHON EST PARTI",
-"GREAT GUY": "UN CHIC TYPE",
-"THE ROUGH PATCH": "LE POTAGER BROUILLON",
-"please do not feed the soil jokes": "ne pas raconter de blagues à la terre",
+
+
+
+
+
+
 "WAIT HERE": "ATTENDS ICI",
 "or don't. trains don't mind": "ou pas. les trains s’en fichent",
 "CREW": "ÉQUIPAGE",
@@ -13131,40 +13131,40 @@ LX.fr = {
 "way out: yes, one": "sortie : oui, une",
 "MIND THE BEAR": "ATTENTION À L’OURS",
 "he minds you too": "lui aussi fait attention à toi",
-"NO NAPS": "PAS DE SIESTE",
-"IT FLOWS": "ÇA COULE",
+
+
 "NOT ON THE LIST": "PAS SUR LA LISTE",
 "NOT YOUR LEG": "PAS TA JAMBE",
 "YESTERDAY’S NEWS": "NOUVELLES D’HIER",
 "OOPS II": "OUPS II",
 "SORRY": "PARDON",
 "CHEDDAR & SONS": "CHEDDAR & FILS",
-"MINTS": "MENTHE",
-"SOUP? SOUP.": "SOUPE ? SOUPE.",
-"FRAGILE-ISH": "PRESQUE FRAGILE",
-"NOT WEAPONS": "PAS DES ARMES",
-"FELL OFF A LORRY": "TOMBÉ DU CAMION",
-"CURES (MOSTLY)": "REMÈDES (EN GÉNÉRAL)",
-"USED DAYLIGHT": "LUMIÈRE DU JOUR D’OCCASION",
-"WIPE YOUR TAIL": "ESSUIE TA QUEUE",
-"MIND THE GAP (IT MINDS YOU)": "ATTENTION À LA MARCHE (ELLE FAIT ATTENTION À TOI)",
-"Blinky": "Clignot",
-"Auntie Bog": "Tata Marais",
-"Next in line": "Au suivant",
-"After them": "Juste après",
-"Forgot why": "Ne sait plus pourquoi",
-"Blinky: second-hand light": "Clignot : lumière d’occasion",
-"These bulbs only had one owner. A lighthouse.": "Ces ampoules n’ont eu qu’un propriétaire. Un phare.",
-"I sell daylight. Never seen it myself. Is it any good?": "Je vends la lumière du jour. Jamais vue moi-même. C’est bien ?",
-"This one blinks. It is not broken, it is flirting.": "Celle-ci clignote. Elle n’est pas cassée, elle drague.",
-"Auntie Bog: what is in the soup?": "Tata Marais : il y a quoi dans la soupe ?",
-"Everything. That is why it is called soup.": "De tout. C’est pour ça que ça s’appelle une soupe.",
-"Yesterday’s fly. Today I am out of flies. Today it is soup of memory.": "La mouche d’hier. Aujourd’hui, plus de mouches. C’est une soupe de souvenirs.",
-"Stir it to the left. To the right it answers back.": "Remue vers la gauche. Vers la droite, elle répond.",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "BACK IN 5": "DE RETOUR DANS 5",
-"SUMMER": "ÉTÉ",
-"DO SHAKE": "À SECOUER",
-"SEE ME": "À REVOIR",
+
+
+
 "MIND THE HAIR": "ATTENTION AUX CHEVEUX",
 "MONDAY": "LUNDI",
 "SURGERY": "CHIRURGIE",
@@ -13187,23 +13187,23 @@ LX.fr = {
 "sorry about the eraser": "pardon pour la gomme",
 "you look thicker!": "tu as le trait plus épais !",
 "also you": "toi aussi",
-"no pain, no point": "pas de peine, pas de mine",
-"MOST EXPENSIVE (4 years running)": "LE PLUS CHER (4 ans de suite)",
+
+
 "who took it": "qui l’a pris",
 "YOUR CARS  {0} / {1}": "TES VOITURES  {0} / {1}",
 "DREAMS: PARKED HERE": "RÊVES : GARÉS ICI",
 "HONK IF YOU ARE THE DOOR": "KLAXONNE SI TU ES LA PORTE",
-"VIDEO RENTAL": "VIDÉOCLUB",
-"fax & soup": "fax et soupes",
-"one careful pigeon": "un seul pigeon, soigneux",
+
+
+
 "MON  beige": "LUN  beige",
 "TUE  beige (hot)": "MAR  beige (chaud)",
 "WED  yesterday’s beige": "MER  le beige d’hier",
 "FRI  surprise (beige)": "VEN  surprise (beige)",
 "it winked at me": "il m’a fait un clin d’œil",
-"no having fun near the deep end": "interdit de s’amuser côté grand bain",
+
 "ME": "MOI",
-"MUM": "MAMAN",
+
 "I left my umbrella inside another umbrella.": "J’ai oublié mon parapluie dans un autre parapluie.",
 "My plant won an argument today.": "Ma plante a eu le dernier mot aujourd’hui.",
 "I am saving up for a third dimension.": "J’économise pour une troisième dimension.",
@@ -13232,15 +13232,15 @@ LX.fr = {
 "HOW TO SLEEP": "COMMENT DORMIR",
 "INK": "ENCRE",
 "Down there, an old man is reading the paper. He does not look surprised.": "En bas, un vieil homme lit le journal. Il n’a pas l’air surpris.",
-"Tap the board button to hop on, then the jump one. Near a ramp, a ledge or a bench it turns into a real trick, and people find that charming.": "Touche le bouton du skate pour monter dessus, puis celui du saut. Près d’une rampe, d’un rebord ou d’un banc, ça devient une vraie figure, et les gens trouvent ça charmant.",
+
 "For ME? Wait. I need to sit down and look at it from every side.": "Pour MOI ? Attends. Il faut que je m’assoie et que je regarde ça sous tous les angles.",
 "The buttons hop, ring the bell and get you off.": "Les boutons font sauter, sonner et descendre.",
 "Hold ● to cast": "Maintiens ● pour lancer",
 "Pick up any piece, then tap a spot. The buttons turn it or store it.": "Prends un objet, puis touche un endroit. Les boutons le tournent ou le rangent.",
-"Tap a fire to put it out": "Touche un feu pour l’éteindre",
-"Tap when the needle crosses the gold mark.": "Touche quand l’aiguille passe sur la marque dorée.",
+
+
 "Four basements, different every time, and {0} at the bottom, sitting on the loot. If you fall, you wake up in hospital with empty pockets.": "Quatre sous-sols, différents à chaque fois, et tout au fond {0}, sur le butin. Si tu tombes, tu te réveilles à l’hôpital, les poches vides.",
-"Bonk! ● turns": "Boum ! ● tourne",
+
 "{0} rolled you out of their hideout in a rug and kept the {1} in your pockets. The bank money is safe.": "{0} : on t’a fait rouler hors de la planque dans un tapis, et les {1} de tes poches sont restés là-bas. L’argent de la banque est à l’abri.",
 "{0} rolled you out of their hideout in a rug. They checked your pockets and left you a button, out of pity.": "{0} : on t’a fait rouler hors de la planque dans un tapis. On a fouillé tes poches et on t’a laissé un bouton, par pitié.",
 "If found, feed": "Prière de nourrir",
@@ -13565,7 +13565,7 @@ LX.fr = {
 
 
 
-"LOST?": "COLIS PERDU ?",
+
 
 
 
@@ -13734,15 +13734,15 @@ LX.fr = {
 "THWACK!": "PAF !",
 "Arrows drive. Hit them from the side, at speed. A full tank and Space: turbo": "Flèches pour conduire. Percute de côté, à pleine vitesse. Réservoir plein et Espace : turbo",
 "Drag anywhere to drive. Hit them from the side, at speed. ⚡ is the turbo": "Glisse n’importe où pour conduire. Percute de côté, à pleine vitesse. ⚡ est le turbo",
-"LAST 10: DOUBLE POINTS": "10 DERNIÈRES : POINTS DOUBLÉS",
-"DOUBLE BUMP!": "DOUBLE CHOC !",
-"GOLD!": "OR !",
-"OUCH −20": "AÏE −20",
-"ONE WAY (NOBODY CARES)": "SENS UNIQUE (ON S’EN FICHE)",
-"NO BUMPING": "NE PAS PERCUTER",
+
+
+
+
+
+
 "BUMP": "BOUM",
-"TURBO READY": "TURBO PRÊT",
-"SPACE: TURBO": "ESPACE : TURBO",
+
+
 "Is that the pointy end?": "C’est ça, le bout pointu ?",
 "My cousin taught me. He lost too.": "C’est mon cousin qui m’a appris. Il perdait aussi.",
 "Oh! It went in! Did you see?": "Oh ! Elle est rentrée ! Tu as vu ?",
@@ -13777,8 +13777,8 @@ LX.fr = {
 "Too kind.": "Trop aimable.",
 "Thank you for the warm-up.": "Merci pour l’échauffement.",
 "At last. I can retire.": "Enfin. Je peux prendre ma retraite.",
-"NO DOODLING": "INTERDIT DE GRIBOUILLER",
-"Slide on the table to aim. Pull the amber knob and let go.": "Glisse sur la table pour viser. Tire le bouton ambré et lâche.",
+
+
 "High scores": "Records",
 "Press Space": "Appuie sur Espace",
 "© 1987 INKCORP. Winners do not erase": "© 1987 INKCORP. Un champion ne gomme pas",
@@ -13814,12 +13814,12 @@ LX.fr = {
 "(probably not)": "(sans doute pas)",
 "Round and round. Like my career.": "Ça tourne en rond. Comme ma carrière.",
 "Drag to aim, let go to throw. Nine darts. One pint steadies the hand. Three do not": "Glisse pour viser, lâche pour lancer. Neuf fléchettes. Une pinte stabilise la main. Trois, non",
-"NINE DARTS": "NEUF FLÉCHETTES",
+
 "LOST:": "PERDU :",
-"one eye (glass)": "un œil (de verre)",
-"mind heads": "gare à la tête",
+
+
 "LEGEND": "LÉGENDE",
-"next medal: {0}": "prochaine médaille : {0}",
+
 "● hits. ▼ ducks high punches, ◀ steps back from low and red ones, ▲ guards, ▶ spends a star": "● frappe. ▼ esquive les coups hauts, ◀ recule devant les bas et les rouges, ▲ pare, ▶ dépense une étoile",
 "Tap the lane when the note reaches the line. Eight in a row raises the multiplier": "Touche la piste quand la note atteint la ligne. Huit d’affilée font monter le multiplicateur",
 "Tap each spot. Flip when it is golden, then serve when the other side is golden too": "Touche chaque place. Retourne quand c’est doré, puis sers quand l’autre côté l’est aussi",
@@ -13831,7 +13831,7 @@ LX.fr = {
 "Hold ● for power, let go to shoot. ▲ ▼ change the angle": "Maintiens ● pour la force, relâche pour tirer. ▲ ▼ changent l’angle",
 "Hold ● to cast and let go. When the float sinks, press. Then hold to keep the fish inside the green bar": "Maintiens ● pour lancer et relâche. Quand le flotteur coule, appuie. Puis maintiens pour garder le poisson dans la barre verte",
 "Tap ◀ and ▶ in turn to run, ▲ jumps the hurdles": "Appuie sur ◀ et ▶ tour à tour pour courir, ▲ saute les haies",
-"Tap the ducks. Gold ones pay triple, bombs cost points": "Touche les canards. Les dorés paient triple, les bombes coûtent des points",
+
 "Hold ● for power, let go to throw. ◀ ▶ pick the lane. Far bottles pay more": "Maintiens ● pour la force, relâche pour lancer. ◀ ▶ choisissent la piste. Les bouteilles du fond paient plus",
 "◀ ▶ lean, ▼ ducks, 🙌 puts your hands up": "◀ ▶ penchent, ▼ baisse, 🙌 lève les mains",
 "◀ ▶ lean the pole. Stay upright to walk faster": "◀ ▶ penchent la perche. Reste à la verticale pour avancer plus vite",
@@ -13840,13 +13840,13 @@ LX.fr = {
 "Block where the sword comes from. When the guard opens, strike with ●": "Pare du côté d’où vient l’épée. Quand la garde s’ouvre, frappe avec ●",
 "Every drop asks for a pose: ● hands up, ◀ waves, ▶ flexes": "Chaque descente veut sa pose : ● mains en l’air, ◀ salue, ▶ montre les muscles",
 "Hold ● to stand up and reach the high rings, let go for the low ones. ◀ ▶ pick your ride": "Maintiens ● pour te lever et attraper les anneaux hauts, lâche pour les bas. ◀ ▶ choisissent la monture",
-"Hold ● to row, ◀ ▶ to turn. Pick up flowers and bottles, and mind the ducks": "Maintiens ● pour ramer, ◀ ▶ pour tourner. Ramasse fleurs et bouteilles, et gare aux canards",
+
 "Hold ● to push the bar up, let go to lower it. ◀ ▶ keep it level": "Maintiens ● pour monter la barre, relâche pour la descendre. ◀ ▶ l’équilibrent",
 "Coach HB shows four moves. Then it is your turn: same buttons, same beat": "Coach HB montre quatre mouvements. Puis à toi : mêmes boutons, même rythme",
 "Hit when the ring closes: ▲, ● or ▼. When the bag swings back, press ◀": "Frappe quand l’anneau se ferme : ▲, ● ou ▼. Si le sac revient, appuie sur ◀",
 "▲ jumps, ▼ ducks. If you get knocked off the back, you climb on again": "▲ saute, ▼ baisse. Si tu tombes à l’arrière, tu remontes",
-"Tap when the arrow lands": "Touche quand la flèche se pose",
-"Arrow keys, on the beat": "Touches fléchées, en rythme",
+
+
 "half price today": "moitié prix aujourd’hui",
 "stronger than yours": "plus forte que la tienne",
 "weaker than yours": "plus faible que la tienne",
@@ -13870,8 +13870,8 @@ LX.fr = {
 "That was a drink. Now it is a memory.": "C’était une boisson. C’est devenu un souvenir.",
 "Would you like that with more scribble?": "Avec un supplément gribouillis ?",
 "Mc-excellent. They make me say that.": "Mc-xcellent. On m’oblige à le dire.",
-"Mamma mia, what a nice line you have!": "Mamma mia, quel beau trait !",
-"Eat it by the ruler edge. Tradition.": "Ça se mange côté règle. C’est la tradition.",
+
+
 "I wrote “Gary” on the cup. It is never Gary.": "J’ai écrit « Gary » sur le gobelet. Ce n’est jamais Gary.",
 "Careful, it is hot. And a little bit wise.": "Attention, c’est chaud. Et un peu sage.",
 "On the house! No, wait. On you.": "C’est la maison qui offre ! Non, attends. C’est toi.",
@@ -13879,11 +13879,11 @@ LX.fr = {
 "Beep. That was me, the till is broken.": "Bip. C’était moi, la caisse est en panne.",
 "Do you have a loyalty card? Neither do we.": "Tu as une carte de fidélité ? Nous non plus.",
 "One a day. The rest is hope.": "Un par jour. Le reste, c’est l’espoir.",
-"Sign here. A cross is fine, everybody does crosses.": "Signe ici. Une croix suffit, tout le monde fait des croix.",
-"Somebody at home will love you for this. Again.": "Chez toi, on va t’adorer pour ça. Encore.",
+
+
 "It glows inside you too. For an hour.": "Ça brille aussi en toi. Pendant une heure.",
 "Sand is included.": "Le sable est compris.",
-"It had a life before you. Be gentle.": "Il a eu une vie avant toi. Vas-y doucement.",
+
 "Freshly drawn this morning.": "Dessiné frais de ce matin.",
 "The classic. Two lines, zero questions.": "Le classique. Deux traits, zéro question.",
 "The double! You will need both hands and a nap.": "Le double ! Il te faudra deux mains et une sieste.",
@@ -13891,7 +13891,7 @@ LX.fr = {
 "Run. It is already thinking about melting.": "Cours. Ça pense déjà à fondre.",
 "Shake it and I never met you.": "Si tu le secoues, on ne s’est jamais vus.",
 "Water. Bold. Classic. See-through.": "De l’eau. Audacieux. Classique. Transparent.",
-"One slice. The other seven say goodbye.": "Une part. Les sept autres te disent adieu.",
+
 "A whole one! Friends coming? No? Even better.": "Une entière ! Des amis arrivent ? Non ? Encore mieux.",
 "Small, strong and slightly angry. Like my boss.": "Petit, fort et un peu fâché. Comme mon boss.",
 "I drew you in the foam. You look tired.": "J’ai fait ton portrait dans la mousse. Tu as une mine fatiguée.",
@@ -13968,11 +13968,11 @@ LX.fr = {
 "The damp is original. People pay extra for original.": "L’humidité est d’origine. Il y a des gens qui paient plus pour ça.",
 "A real fireplace. The smoke usually finds the way out.": "Une vraie cheminée. La fumée trouve souvent la sortie.",
 "You can hear the whole square from the bed. I call that culture.": "Du lit, on entend toute la place. J’appelle ça la culture.",
-"The walls used to be a warehouse. The neon used to be cheaper.": "Les murs, avant, c’était un entrepôt. Le néon, avant, c’était moins cher.",
-"It has not sunk once. It is also not in the water.": "Il n’a jamais coulé. Il n’est pas dans l’eau non plus.",
-"Sea view, sea smell, sea in the kitchen on Tuesdays.": "Vue sur mer, odeur de mer et, le mardi, mer dans la cuisine.",
-"Fourteen people have cried in this hall. Eleven of happiness.": "Quatorze personnes ont pleuré dans cette salle. Onze de joie.",
-"Four walls, all of them metal. Very honest.": "Quatre murs, tous en métal. Très honnête.",
+
+
+
+
+
 "The bunk squeaks in two languages.": "Le lit superposé grince en deux langues.",
 "The main room": "La pièce principale",
 "Inside": "Intérieur",
@@ -14033,12 +14033,12 @@ LX.fr = {
 "The damp drew a face on the ceiling. It looks well.": "L’humidité a dessiné un visage au plafond. Il a bonne mine.",
 "It smells of wood and of a toast somebody forgot.": "Ça sent le bois et une tartine oubliée.",
 "The square is already arguing about parking.": "La place se dispute déjà pour le stationnement.",
-"The neon buzzed all night. In tune.": "Le néon a bourdonné toute la nuit. Juste.",
-"Good news: still floating. Or still parked.": "Bonne nouvelle : ça flotte encore. Ou c’est encore garé.",
-"There is sand in the bed. There is always sand.": "Il y a du sable dans le lit. Il y a toujours du sable.",
-"You got lost on the way to the bathroom. Twice.": "Tu as perdu ton chemin vers la salle de bains. Deux fois.",
-"The rooster asked permission before crowing.": "Le coq a demandé la permission avant de chanter.",
-"The rain on the roof played your favourite song.": "La pluie sur le toit a joué ta chanson préférée.",
+
+
+
+
+
+
 "Somebody studied until three. It was not you.": "Quelqu’un a étudié jusqu’à trois heures. Ce n’était pas toi.",
 "You only came home for the pillow. The pillow knows.": "Tu n’es là que pour l’oreiller. L’oreiller le sait.",
 "The city is still there. It asked about you.": "La ville est toujours là. Elle a demandé de tes nouvelles.",
@@ -14046,12 +14046,12 @@ LX.fr = {
 "Good morning": "Bonjour",
 "Good nap": "Bonne sieste",
 "Still up?": "Encore debout ?",
-"The doors open. Somebody unrolled the good carpet, the one for visitors.": "Les portes s’ouvrent. Quelqu’un a déroulé le beau tapis, celui des invités.",
-"Stand there. No, there. Forty years rowing and nobody ever asked me to crown anyone.": "Mets-toi là. Non, là. Quarante ans que je rame, et on ne m’a jamais demandé de couronner qui que ce soit.",
-"The crown comes down from the ceiling, because nobody could find a cushion.": "La couronne descend du plafond, car personne n’a trouvé de coussin.",
-"It is crooked. Do not straighten it. It only gets worse.": "Elle est de travers. Ne la redresse pas. C’est pire après.",
-"Long live {0}! The knights cheer. One cheers too early and has to do it again.": "Vive {0} ! Les chevaliers acclament. L’un d’eux part trop tôt et doit recommencer.",
-"First decree: longer lunch breaks.": "Premier décret : des pauses déjeuner plus longues.",
+
+
+
+
+
+
 "The ducks in the moat ask for a holiday. In writing. Badly.": "Les canards des douves demandent un jour férié. Par écrit. Avec des fautes.",
 "Duck Festival, with small crowns": "Fête du Canard, avec petites couronnes",
 "The ducks are parading. They are taking it very seriously.": "Les canards défilent. Ils prennent ça très au sérieux.",
@@ -14072,18 +14072,18 @@ LX.fr = {
 "Three of you now guard the village. The crows ask for autographs.": "Vous êtes maintenant trois à garder le village. Les corbeaux demandent des autographes.",
 "An army of gnomes with crowns": "Une armée de nains couronnés",
 "The gnomes have arrived. Nobody remembers ordering so many.": "Les nains sont arrivés. Personne ne se souvient d’en avoir commandé autant.",
-"The Royal Herald": "Le Héraut royal",
-"{0} The herald is waiting for your decision, at the throne or in the village. No hurry.": "{0} Le héraut attend ta décision, au trône ou au village. Rien ne presse.",
+
+
 "Royal Herald": "Héraut royal",
-"Nothing to decide today, Majesty. Tomorrow somebody will have a problem.": "Rien à décider aujourd’hui, Majesté. Demain, quelqu’un aura un problème.",
-"Nothing to decide for {0} days, Majesty. I recommend sitting.": "Rien à décider pendant {0} jours, Majesté. Je recommande de s’asseoir.",
-"DUCK DAY": "JOUR DU CANARD",
-"Soup queue": "File pour la soupe",
-"Is there turnip in this? I knew him.": "Il y a du navet là-dedans ? Je le connaissais.",
-"I came for seconds. I have not had firsts.": "Je viens me resservir. Je n’ai pas eu la première assiette.",
-"Nobody leaves until the pot is clean!": "Personne ne part tant que la marmite n’est pas propre !",
-"Hear ye! Actually, hear a bit less, I have a sore throat.": "Oyez, oyez ! Enfin, oyez un peu moins, j’ai mal à la gorge.",
-"I announced a duck today. It did not thank me.": "J’ai annoncé un canard aujourd’hui. Il ne m’a pas remercié.",
+
+
+
+
+
+
+
+
+
 
 "Royal decision": "Décision royale",
 "Talk: Royal Herald": "Parler : Héraut royal",
@@ -14097,7 +14097,7 @@ LX.fr = {
 
 "Sure? Once more.": "Vraiment ? Encore une fois.",
 "Trains you: +1 strength": "T’entraîne : +1 de force",
-"Eleven months of lunches, one after the other, very fast. He always cuts the sandwich badly, so that her half is bigger.": "Onze mois de déjeuners, l’un après l’autre, très vite. Il coupe toujours mal le sandwich, pour que sa moitié à elle soit plus grande.",
+
 "This browser has no room to save your game. Free some space, or your progress will be lost.": "Ce navigateur n’a plus de place pour sauvegarder. Libère de l’espace, ou ta progression sera perdue.",
 "Open in another tab": "Ouvert dans un autre onglet",
 "This save is being played in another tab. Two pens on one page only make a mess.": "Cette partie est ouverte dans un autre onglet. Deux plumes sur une page ne font que des taches.",
@@ -14110,9 +14110,9 @@ LX.fr = {
 "◀, ▶, ◀: pull when the ring closes. 🤿 dives under the toys and turns at the wall": "◀, ▶, ◀ : tire quand l’anneau se ferme. 🤿 plonge sous les jouets et tourne au mur",
 "Under it! +60": "Par-dessous ! +60",
 "Squeak!": "Pouic !",
-"No running. No diving. No sighing.": "Ne pas courir. Ne pas plonger. Ne pas soupirer.",
-"TURN!": "TOURNE !",
-"DIVE!": "PLONGE !",
+
+
+
 "Steer the bookworm. Eat the letters in the order of the word at the top. Biscuits are a bonus": "Guide le ver. Mange les lettres dans l’ordre du mot en haut. Les biscuits sont un bonus",
 "Touch where the bookworm should turn. Eat the letters in the order of the word at the top. Biscuits are a bonus": "Touche là où le ver doit tourner. Mange les lettres dans l’ordre du mot en haut. Les biscuits sont un bonus",
 "Biscuit! +60": "Biscuit ! +60",
@@ -14134,11 +14134,11 @@ LX.fr = {
 "There is no road here. Your car waits at the nearest one: follow the pink arrow.": "Pas de route ici. Ta voiture attend sur la plus proche : suis la flèche rose.",
 "FRIDAY ≠ THURSDAY + 1": "VENDREDI ≠ JEUDI + 1",
 "NOT FOR SALE": "PAS À VENDRE",
-"{0} gave up on the queue: more staff, or higher prices": "{0} ont quitté la file : plus de personnel, ou des prix plus hauts",
-"The prices scare people away. First get famous, then get expensive.": "Les prix font fuir les gens. D’abord la gloire, ensuite l’addition.",
-"Few people know the shop. Cheap prices would fill it.": "Peu de gens connaissent la boutique. Des prix bas la rempliraient.",
-"The team has time to spare for more customers.": "L’équipe a du temps pour plus de clients.",
-"Everything has a price, dear neighbour. Even your little counter. {0}, more than the bank would give you, and you never open on Sundays again.": "Tout a un prix, cher voisinage. Même ce petit comptoir. {0}, plus que la banque, et plus jamais ouvert le dimanche.",
+
+
+
+
+
 "Come back tomorrow": "Reviens demain",
 "{0} lives": "{0} vies",
 "Prize: {0}": "Prix : {0}",
@@ -14150,7 +14150,7 @@ LX.fr = {
 "NO STAIRS LEFT UNSKATED": "AUCUN ESCALIER N’Y ÉCHAPPE",
 "COFFEE": "CAFÉ",
 "MINE": "À MOI",
-"The page is free": "La page est libre",
+
 "EAT ME": "MANGE-MOI",
 "PROPERTY OF 3B": "PROPRIÉTÉ DE LA 3e B",
 "TO SENDER": "À L’EXPÉDITEUR",
