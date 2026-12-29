@@ -43,6 +43,9 @@ fieldset{border:0;margin:0 0 16px;padding:0}
 button:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .tabs button:focus-visible{outline-offset:-5px}
 .small{font-size:14px;color:#b9b9b5;margin:16px 0 0}
+.chat{margin:14px 0 22px}
+.chat a{color:#ffae00}
+.chat a:hover{color:#fff}
 #done:focus{outline:0}
 #reviews{margin-top:52px}
 .sf-review{padding:18px 0;border-top:1px solid #3a3b3d}
