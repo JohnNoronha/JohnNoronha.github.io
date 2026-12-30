@@ -1,5 +1,42 @@
 'use strict';
 LX.it = {
+"Early jogger": "Podista mattiniera",
+"You were asleep on that bench with your mouth open. I did three laps. You did not move once.": "Dormivi su quella panchina a bocca aperta. Ho fatto tre giri e non hai fatto una piega.",
+"Street sweeper": "Spazzino",
+"I nearly swept you up. Next time, faint a bit further from the bins.": "Per poco non ti spazzavo via. La prossima volta svieni un po’ più lontano dai bidoni.",
+"Gentleman with a newspaper": "Signore col giornale",
+"I covered you with the sports pages. You snored right through the football.": "Ti ho coperto con le pagine sportive. Hai russato per tutto il calcio.",
+"Lady with too many pigeons": "Signora dei piccioni",
+"The pigeons voted. They wanted to keep you.": "I piccioni hanno votato. Volevano tenerti.",
+"Student": "Studentessa",
+"Exam week? I slept in that exact spot on Tuesday.": "Settimana d’esami? Martedì ho dormito proprio in quel punto.",
+"Kid on the swing": "Bambino dell’altalena",
+"I poked you with a stick. Twice. It was for science.": "Ti ho toccato con un bastone. Due volte. Era per la scienza.",
+"Night watchman": "Guardiano notturno",
+"I watched you the whole time. I did not watch your pockets. Sorry.": "Ti ho tenuto d’occhio tutto il tempo. Le tasche no. Mi dispiace.",
+"Gardener": "Giardiniere",
+"The residents complained about the snoring. I said you were a fountain.": "I residenti si sono lamentati del russare. Ho detto che eri una fontana.",
+"Dock worker": "Portuale",
+"You were in a crate marked “fragile”. We thought it was nice of you to say so.": "Eri in una cassa con scritto «fragile». Gentile da parte tua avvisare.",
+"Flat battery, I see it all the time. Eat something.": "Batteria scarica, ne vedo tutti i giorni. Mangia qualcosa.",
+"Lifeguard": "Bagnina",
+"The tide brought you. The tide also took one look at you and left.": "Ti ha portato la marea. Poi ti ha guardato bene e se n’è andata.",
+"Mushroom picker": "Cercatrice di funghi",
+"I had you down as a very large mushroom. You nearly went into the basket.": "Ti avevo scambiato per un fungo enorme. Per poco non finivi nel cesto.",
+"Off-duty clown": "Pagliaccio fuori servizio",
+"People threw coins at you. Then somebody took the coins. It was a good show.": "La gente ti ha lanciato monete. Poi qualcuno ha preso le monete. Bello spettacolo.",
+"Lady with a watering can": "Signora con l’annaffiatoio",
+"I watered you a little. You looked dry.": "Ti ho annaffiato un pochino. Sembrava che ne avessi bisogno.",
+"Patient fisherman": "Pescatore paziente",
+"Shh. You scared the fish with your dreams.": "Sst. I tuoi sogni hanno spaventato i pesci.",
+"Your eyes are closing. Eat or sleep, or you will pass out on the street.": "Ti si chiudono gli occhi. Mangia o dormi, o svieni per strada.",
+"You are about to pass out! Eat something now.": "Stai per svenire! Mangia subito qualcosa.",
+"…": "…",
+"You fell asleep on the floor. The floor is not a bed, but it is free.": "Hai dormito sul pavimento. Non è un letto, ma è gratis.",
+"A patrol found you asleep between two monsters. They were too confused to eat you.": "Una pattuglia ti ha trovato a dormire fra due mostri. Erano troppo confusi per mangiarti.",
+"The money in the bank is safe.": "I soldi in banca sono al sicuro.",
+"Somebody went through your pockets, found nothing and left you a biscuit.": "Qualcuno ti ha frugato nelle tasche, non ha trovato niente e ti ha lasciato un biscotto.",
+"While you slept, somebody took {0} from your pockets.": "Mentre dormivi, qualcuno ti ha preso {0} dalle tasche.",
 
 
 
@@ -10156,7 +10193,7 @@ LX.it = {
 
 
 "{0} left": "Ne restano {0}",
-
+"Doctor Blotter": "Dott. Assorbente",
 
 
 

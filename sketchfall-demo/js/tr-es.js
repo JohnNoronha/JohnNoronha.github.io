@@ -1,5 +1,42 @@
 'use strict';
 LX.es = {
+"Early jogger": "Corredora madrugadora",
+"You were asleep on that bench with your mouth open. I did three laps. You did not move once.": "Dormías en ese banco con la boca abierta. Di tres vueltas y no te moviste ni una vez.",
+"Street sweeper": "Barrendero",
+"I nearly swept you up. Next time, faint a bit further from the bins.": "Casi te barro. La próxima vez, desmáyate un poco más lejos de la basura.",
+"Gentleman with a newspaper": "Señor del periódico",
+"I covered you with the sports pages. You snored right through the football.": "Te tapé con las páginas de deportes. Roncaste durante todo el fútbol.",
+"Lady with too many pigeons": "Señora de las palomas",
+"The pigeons voted. They wanted to keep you.": "Las palomas votaron. Querían quedarse contigo.",
+"Student": "Estudiante",
+"Exam week? I slept in that exact spot on Tuesday.": "¿Época de exámenes? El martes dormí justo en ese sitio.",
+"Kid on the swing": "Niño del columpio",
+"I poked you with a stick. Twice. It was for science.": "Te toqué con un palo. Dos veces. Fue por la ciencia.",
+"Night watchman": "Vigilante nocturno",
+"I watched you the whole time. I did not watch your pockets. Sorry.": "Te vigilé todo el rato. Tus bolsillos no. Lo siento.",
+"Gardener": "Jardinero",
+"The residents complained about the snoring. I said you were a fountain.": "Los vecinos se quejaron de los ronquidos. Les dije que eras una fuente.",
+"Dock worker": "Estibadora",
+"You were in a crate marked “fragile”. We thought it was nice of you to say so.": "Estabas en una caja que ponía «frágil». Nos pareció amable que avisaras.",
+"Flat battery, I see it all the time. Eat something.": "Batería descargada, lo veo todos los días. Come algo.",
+"Lifeguard": "Socorrista",
+"The tide brought you. The tide also took one look at you and left.": "Te trajo la marea. Te miró bien y se fue.",
+"Mushroom picker": "Recolectora de setas",
+"I had you down as a very large mushroom. You nearly went into the basket.": "Te tomé por una seta enorme. Casi acabas en la cesta.",
+"Off-duty clown": "Payaso en su día libre",
+"People threw coins at you. Then somebody took the coins. It was a good show.": "La gente te tiró monedas. Luego alguien se llevó las monedas. Fue un buen espectáculo.",
+"Lady with a watering can": "Señora de la regadera",
+"I watered you a little. You looked dry.": "Te regué un poquito. Parecías necesitarlo.",
+"Patient fisherman": "Pescador paciente",
+"Shh. You scared the fish with your dreams.": "Chis. Tus sueños me han asustado a los peces.",
+"Your eyes are closing. Eat or sleep, or you will pass out on the street.": "Se te cierran los ojos. Come o duerme, o te desmayarás en la calle.",
+"You are about to pass out! Eat something now.": "¡Te vas a desmayar! Come algo ya.",
+"…": "…",
+"You fell asleep on the floor. The floor is not a bed, but it is free.": "Te dormiste en el suelo. No es una cama, pero es gratis.",
+"A patrol found you asleep between two monsters. They were too confused to eat you.": "Una patrulla te encontró durmiendo entre dos monstruos. Estaban demasiado confundidos para comerte.",
+"The money in the bank is safe.": "El dinero del banco está a salvo.",
+"Somebody went through your pockets, found nothing and left you a biscuit.": "Alguien te registró los bolsillos, no encontró nada y te dejó una galleta.",
+"While you slept, somebody took {0} from your pockets.": "Mientras dormías, alguien te quitó {0} de los bolsillos.",
 
 
 
@@ -10200,7 +10237,7 @@ LX.es = {
 
 
 "{0} left": "Quedan {0}",
-
+"Doctor Blotter": "Dr. Secante",
 
 
 
