@@ -9,6 +9,70 @@ LX.de = {
 
 
 
+"Sign up": "Unterschreiben",
+
+
+
+
+
+
+
+
+
+
+"PASS": "PASS",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"Normal": "Normal",
+"Enemies are gentler and everything pays more.": "Gegner sind sanfter und alles bringt mehr Geld.",
+"Enemies block and answer back. Pick your moment to hit.": "Gegner blocken und schlagen zurück. Wähle den richtigen Moment.",
+"Enemies hit harder and everything pays less.": "Gegner schlagen härter zu und alles bringt weniger Geld.",
+"Difficulty: {0}": "Schwierigkeit: {0}",
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -9,6 +9,70 @@ LX.es = {
 
 
 
+"Sign up": "Firmar",
+
+
+
+
+
+
+
+
+
+
+"PASS": "PASE",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"Normal": "Normal",
+"Enemies are gentler and everything pays more.": "Los enemigos son más suaves y todo paga más.",
+"Enemies block and answer back. Pick your moment to hit.": "Los enemigos se cubren y responden. Elige el momento de pegar.",
+"Enemies hit harder and everything pays less.": "Los enemigos pegan más fuerte y todo paga menos.",
+"Difficulty: {0}": "Dificultad: {0}",
+
+
+
+
+
+
+
+
+
+
+
 
 
 

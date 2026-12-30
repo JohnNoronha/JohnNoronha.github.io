@@ -9,6 +9,70 @@ LX.fr = {
 
 
 
+"Sign up": "Signer",
+
+
+
+
+
+
+
+
+
+
+"PASS": "PASSE",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"Normal": "Normal",
+"Enemies are gentler and everything pays more.": "Les ennemis sont plus doux et tout rapporte plus.",
+"Enemies block and answer back. Pick your moment to hit.": "Les ennemis se protègent et ripostent. Choisis le bon moment pour frapper.",
+"Enemies hit harder and everything pays less.": "Les ennemis frappent plus fort et tout rapporte moins.",
+"Difficulty: {0}": "Difficulté : {0}",
+
+
+
+
+
+
+
+
+
+
+
 
 
 
