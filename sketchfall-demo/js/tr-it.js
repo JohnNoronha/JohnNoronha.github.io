@@ -9,6 +9,70 @@ LX.it = {
 
 
 
+"Sign up": "Firmare",
+
+
+
+
+
+
+
+
+
+
+"PASS": "PASSI",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"Normal": "Normale",
+"Enemies are gentler and everything pays more.": "I nemici sono più teneri e tutto paga di più.",
+"Enemies block and answer back. Pick your moment to hit.": "I nemici si difendono e rispondono. Scegli il momento per colpire.",
+"Enemies hit harder and everything pays less.": "I nemici picchiano più forte e tutto paga di meno.",
+"Difficulty: {0}": "Difficoltà: {0}",
+
+
+
+
+
+
+
+
+
+
+
 
 
 

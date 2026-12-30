@@ -1343,5 +1343,16 @@ body:not(.touch) #panel.ma37b .me dd:last-child{white-space:normal;grid-column:1
 #hud #pgo{left:172px;top:5px;width:60px;height:67px}body.tx37:not(.touch) #hud #pgo{left:calc(172px*var(--zt37))}
 @media(max-width:760px) and (orientation:portrait){#hud #stats{left:5px;padding-left:12px}#hud #goal{left:5px;padding-left:12px}#hud #pgo{left:128px;top:5px;width:50px;height:56px}}
 body.sem-stats37:not(.luta37) #hud #pgo{left:8px}
+/* v159: cartão de acesso da Guarda da Margem */
+.ca41{position:relative;display:flex;gap:14px;align-items:center;max-width:400px;margin:4px auto 12px;padding:14px 16px;background:linear-gradient(#6f7a56 0 30px,#f3ead6 30px);border:2.5px solid #17151a;border-radius:10px 13px 9px 12px;box-shadow:3px 4px 0 rgba(0,0,0,.3);color:#23212a;rotate:-1deg}
+.ca41 .face{flex:none;margin-top:14px;background:#fffaf0;border:2px solid #17151a;border-radius:6px}
+.ca41>div{display:flex;flex-direction:column;gap:2px;min-width:0;text-align:left}
+.ca41 small{color:#fff;font-weight:700;letter-spacing:.08em;margin:-7px 0 12px}
+.ca41 b{font-size:20px;line-height:1.1;overflow-wrap:anywhere}.ca41 em{font-size:12px;opacity:.75}
+.ca41>i{position:absolute;right:12px;bottom:12px;padding:2px 8px;border:2.5px solid #c8322f;border-radius:5px;color:#c8322f;font:700 17px Bangers,sans-serif;rotate:-9deg;opacity:.85}
+/* v159: numa luta com faixa, no telemóvel deitado, a faixa sobe para o lugar do calendário e fica fina, para não tapar cabeças */
+.touch.tiny:not(.tall) #setb{top:max(6px,env(safe-area-inset-top));width:min(300px,33vw);padding:4px 12px 7px;font-size:13px;line-height:1.15;background:rgba(16,17,18,.82)}
+.touch.tiny:not(.tall):has(#setb:not([hidden])) #cal{visibility:hidden}
+.dif41 .note{display:block;margin:2px 0 8px}
 
 .ttop{justify-content:flex-start!important}.ttop .lang{margin-left:auto!important}.sback{flex:none;display:inline-flex;align-items:center;gap:9px;height:36px;box-sizing:border-box;padding:0 15px 0 9px;background:#101112;border:1px solid #ffae00;border-radius:5px;color:#fff;font:700 14px/1 Play;text-decoration:none;white-space:nowrap;transition:background .15s,color .15s}.sback:before{content:"";flex:none;width:8px;height:8px;margin-left:3px;border:solid #ffae00;border-width:0 0 2.5px 2.5px;rotate:45deg}.sback img{display:block;width:22px;height:22px;filter:brightness(0) invert(1)}.sback .sbs{display:none}.sback:hover,.sback:focus-visible{background:#ffae00;color:#17151a}.sback:hover:before,.sback:focus-visible:before{border-color:#17151a}.sback:hover img,.sback:focus-visible img{filter:brightness(0)}@media(max-width:1000px){.sback{padding:0 12px 0 8px;font-size:13px}.sback .sbl{display:none}.sback .sbs{display:inline}}
