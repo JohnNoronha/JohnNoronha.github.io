@@ -1,5 +1,30 @@
 'use strict';
 LX.it = {
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "They learn. When one blocks, step back or roll, then hit again.": "Imparano. Quando uno si para, indietreggia o rotola, poi colpisci di nuovo.",
 "Your progress is saved. To take it to the full game, choose “Move saves” on the title screen.": "I tuoi progressi sono salvati. Per portarli nel gioco completo, scegli «Sposta salvataggi» nella schermata iniziale.",
 "Use the whole screen": "Usa tutto lo schermo",
