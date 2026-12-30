@@ -1,5 +1,6 @@
 'use strict';
 LX.fr = {
+"They learn. When one blocks, step back or roll, then hit again.": "Ils apprennent. Quand l’un d’eux se protège, recule ou fais une roulade, puis frappe de nouveau.",
 "Your progress is saved. To take it to the full game, choose “Move saves” on the title screen.": "Ta progression est sauvegardée. Pour l’emmener dans le jeu complet, choisis « Déplacer les sauvegardes » sur l’écran titre.",
 "Use the whole screen": "Utiliser tout l’écran",
 "F11 also works": "La touche F11 marche aussi",
