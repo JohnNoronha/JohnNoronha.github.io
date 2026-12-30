@@ -1,5 +1,42 @@
 'use strict';
 LX.fr = {
+"Early jogger": "Joggeuse matinale",
+"You were asleep on that bench with your mouth open. I did three laps. You did not move once.": "Tu dormais sur ce banc, la bouche ouverte. J’ai fait trois tours. Tu n’as pas bougé d’un poil.",
+"Street sweeper": "Balayeur",
+"I nearly swept you up. Next time, faint a bit further from the bins.": "J’ai failli te balayer. La prochaine fois, évanouis-toi un peu plus loin des poubelles.",
+"Gentleman with a newspaper": "Monsieur au journal",
+"I covered you with the sports pages. You snored right through the football.": "Je t’ai couvert avec les pages sport. Tu as ronflé pendant tout le foot.",
+"Lady with too many pigeons": "Dame aux pigeons",
+"The pigeons voted. They wanted to keep you.": "Les pigeons ont voté. Ils voulaient te garder.",
+"Student": "Étudiante",
+"Exam week? I slept in that exact spot on Tuesday.": "Semaine d’examens ? Mardi, j’ai dormi exactement au même endroit.",
+"Kid on the swing": "Gamin de la balançoire",
+"I poked you with a stick. Twice. It was for science.": "Je t’ai touché avec un bâton. Deux fois. C’était pour la science.",
+"Night watchman": "Veilleur de nuit",
+"I watched you the whole time. I did not watch your pockets. Sorry.": "Je t’ai surveillé tout le temps. Tes poches, non. Désolé.",
+"Gardener": "Jardinier",
+"The residents complained about the snoring. I said you were a fountain.": "Les résidents se sont plaints des ronflements. J’ai dit que tu étais une fontaine.",
+"Dock worker": "Docker",
+"You were in a crate marked “fragile”. We thought it was nice of you to say so.": "Tu étais dans une caisse marquée « fragile ». C’était gentil de prévenir.",
+"Flat battery, I see it all the time. Eat something.": "Batterie à plat, je vois ça tous les jours. Mange quelque chose.",
+"Lifeguard": "Maître-nageuse",
+"The tide brought you. The tide also took one look at you and left.": "C’est la marée qui t’a amené. Elle t’a regardé, et elle est repartie.",
+"Mushroom picker": "Cueilleuse de champignons",
+"I had you down as a very large mushroom. You nearly went into the basket.": "Je t’ai pris pour un énorme champignon. Tu as failli finir dans le panier.",
+"Off-duty clown": "Clown en congé",
+"People threw coins at you. Then somebody took the coins. It was a good show.": "Les gens t’ont jeté des pièces. Puis quelqu’un a pris les pièces. C’était un bon spectacle.",
+"Lady with a watering can": "Dame à l’arrosoir",
+"I watered you a little. You looked dry.": "Je t’ai un peu arrosé. Tu avais l’air d’en avoir besoin.",
+"Patient fisherman": "Pêcheur patient",
+"Shh. You scared the fish with your dreams.": "Chut. Tes rêves ont fait fuir les poissons.",
+"Your eyes are closing. Eat or sleep, or you will pass out on the street.": "Tes yeux se ferment. Mange ou dors, ou tu vas t’évanouir dans la rue.",
+"You are about to pass out! Eat something now.": "Tu vas t’évanouir ! Mange quelque chose tout de suite.",
+"…": "…",
+"You fell asleep on the floor. The floor is not a bed, but it is free.": "Tu as dormi par terre. Ce n’est pas un lit, mais c’est gratuit.",
+"A patrol found you asleep between two monsters. They were too confused to eat you.": "Une patrouille t’a trouvé en train de dormir entre deux monstres. Ils étaient trop perplexes pour te manger.",
+"The money in the bank is safe.": "L’argent à la banque est en sécurité.",
+"Somebody went through your pockets, found nothing and left you a biscuit.": "Quelqu’un a fouillé tes poches, n’a rien trouvé et t’a laissé un biscuit.",
+"While you slept, somebody took {0} from your pockets.": "Pendant que tu dormais, quelqu’un a pris {0} dans tes poches.",
 
 
 
@@ -10130,7 +10167,7 @@ LX.fr = {
 
 
 "{0} left": "Reste {0}",
-
+"Doctor Blotter": "Dr Buvard",
 
 
 

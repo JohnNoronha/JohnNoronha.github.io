@@ -1,5 +1,42 @@
 'use strict';
 LX.de = {
+"Early jogger": "Frühe Joggerin",
+"You were asleep on that bench with your mouth open. I did three laps. You did not move once.": "Du hast mit offenem Mund auf der Bank da geschlafen. Ich bin drei Runden gelaufen. Du hast dich kein einziges Mal bewegt.",
+"Street sweeper": "Straßenkehrer",
+"I nearly swept you up. Next time, faint a bit further from the bins.": "Fast hätte ich dich weggekehrt. Fall nächstes Mal etwas weiter weg vom Müll um.",
+"Gentleman with a newspaper": "Herr mit Zeitung",
+"I covered you with the sports pages. You snored right through the football.": "Ich habe dich mit dem Sportteil zugedeckt. Du hast den ganzen Fußball durchgeschnarcht.",
+"Lady with too many pigeons": "Dame mit zu vielen Tauben",
+"The pigeons voted. They wanted to keep you.": "Die Tauben haben abgestimmt. Sie wollten dich behalten.",
+"Student": "Studentin",
+"Exam week? I slept in that exact spot on Tuesday.": "Prüfungswoche? Am Dienstag habe ich genau dort geschlafen.",
+"Kid on the swing": "Kind von der Schaukel",
+"I poked you with a stick. Twice. It was for science.": "Ich habe dich mit einem Stock angestupst. Zweimal. Für die Wissenschaft.",
+"Night watchman": "Nachtwächter",
+"I watched you the whole time. I did not watch your pockets. Sorry.": "Ich habe die ganze Zeit auf dich aufgepasst. Auf deine Taschen nicht. Tut mir leid.",
+"Gardener": "Gärtner",
+"The residents complained about the snoring. I said you were a fountain.": "Die Anwohner haben sich über das Schnarchen beschwert. Ich habe gesagt, du bist ein Springbrunnen.",
+"Dock worker": "Hafenarbeiterin",
+"You were in a crate marked “fragile”. We thought it was nice of you to say so.": "Du lagst in einer Kiste mit der Aufschrift „zerbrechlich“. Nett von dir, uns zu warnen.",
+"Flat battery, I see it all the time. Eat something.": "Leere Batterie, das sehe ich jeden Tag. Iss etwas.",
+"Lifeguard": "Rettungsschwimmerin",
+"The tide brought you. The tide also took one look at you and left.": "Die Flut hat dich gebracht. Dann hat sie dich angesehen und ist wieder gegangen.",
+"Mushroom picker": "Pilzsammlerin",
+"I had you down as a very large mushroom. You nearly went into the basket.": "Ich hielt dich für einen sehr großen Pilz. Fast wärst du im Korb gelandet.",
+"Off-duty clown": "Clown außer Dienst",
+"People threw coins at you. Then somebody took the coins. It was a good show.": "Die Leute haben dir Münzen zugeworfen. Dann hat jemand die Münzen genommen. War eine gute Show.",
+"Lady with a watering can": "Dame mit Gießkanne",
+"I watered you a little. You looked dry.": "Ich habe dich ein bisschen gegossen. Du sahst trocken aus.",
+"Patient fisherman": "Geduldiger Angler",
+"Shh. You scared the fish with your dreams.": "Pst. Deine Träume haben die Fische verscheucht.",
+"Your eyes are closing. Eat or sleep, or you will pass out on the street.": "Dir fallen die Augen zu. Iss oder schlaf, sonst kippst du auf der Straße um.",
+"You are about to pass out! Eat something now.": "Du kippst gleich um! Iss sofort etwas.",
+"…": "…",
+"You fell asleep on the floor. The floor is not a bed, but it is free.": "Du bist auf dem Boden eingeschlafen. Kein Bett, aber kostenlos.",
+"A patrol found you asleep between two monsters. They were too confused to eat you.": "Eine Patrouille fand dich schlafend zwischen zwei Monstern. Sie waren zu verwirrt, um dich zu fressen.",
+"The money in the bank is safe.": "Das Geld auf der Bank ist sicher.",
+"Somebody went through your pockets, found nothing and left you a biscuit.": "Jemand hat deine Taschen durchsucht, nichts gefunden und dir einen Keks dagelassen.",
+"While you slept, somebody took {0} from your pockets.": "Während du geschlafen hast, hat dir jemand {0} aus den Taschen genommen.",
 
 
 
@@ -10129,7 +10166,7 @@ LX.de = {
 
 
 "{0} left": "Noch {0}",
-
+"Doctor Blotter": "Dr. Löschpapier",
 
 
 
