@@ -1,5 +1,364 @@
 'use strict';
 LX.de = {
+
+
+"{0}. +{1}": "{0}. +{1}",
+"Umlaut": "Umlaut",
+"I moved in on Tuesday. The roof moved in on Wednesday.": "Ich bin am Dienstag eingezogen. Das Dach am Mittwoch.",
+"See the note at the bottom of me.": "Siehe Fußnote, unten an mir.",
+"Cedilla": "Cedille",
+"My house has a view of your house. Your house is bigger.": "Mein Haus hat Blick auf dein Haus. Deins ist größer.",
+"Apostrophe": "Apostroph",
+"Somebody is always leaving me out.": "Irgendwer lässt mich immer weg.",
+"Ampersand": "Et-Zeichen",
+"Me & my neighbour & his goat.": "Ich & mein Nachbar & seine Ziege.",
+"Bracket": "Klammer",
+"(I speak quietly.)": "(Ich rede leise.)",
+"Hash, farmer": "Raute, vom Acker",
+"The carrots grow in alphabetical order.": "Die Karotten wachsen in alphabetischer Reihenfolge.",
+"I planted a full stop. Nothing else grew.": "Ich habe einen Punkt gepflanzt. Danach wuchs nichts mehr.",
+"Ellipsis, dockhand": "Auslassungspunkte, vom Steg",
+"The next balloon leaves… at some point…": "Der nächste Ballon fährt… irgendwann…",
+"Captain Semicolon": "Hauptfrau Semikolon",
+"Bandits from the margin were seen near the isle; they want the village cash box. Come home when you can; bring something heavy.": "Banditen vom Rand wurden nahe der Insel gesehen; sie wollen die Dorfkasse. Komm heim, wenn du kannst; bring etwas Schweres mit.",
+"Margin bandit": "Randbandit",
+"Bandits in the village!": "Banditen im Dorf!",
+"Your towers scared some of them away": "Deine Türme haben einige verscheucht",
+"A watchtower would help": "Ein Wachturm würde helfen",
+"The village is safe": "Das Dorf ist sicher",
+"Built!": "Gebaut!",
+"Mood steady": "Stimmung stabil",
+"people": "Leute",
+"not enough food": "zu wenig Essen",
+"not enough hands": "zu wenige Hände",
+"jobs filled": "Stellen besetzt",
+"Build": "Bauen",
+"Govern": "Regieren",
+"Finished. Tap to see it": "Fertig. Antippen zum Ansehen",
+"Jobs without hands pay less. Build homes.": "Arbeit ohne Hände bringt weniger. Bau Häuser.",
+"Hungry people get angry. Build the farm or the mill.": "Hungrige Leute werden böse. Bau den Hof oder die Mühle.",
+"There are bandits in the village. Go outside and throw them out.": "Im Dorf sind Banditen. Geh raus und wirf sie hinaus.",
+"Everything new needs more land first.": "Alles Neue braucht erst mehr Land.",
+"All is well, Majesty. Suspiciously well.": "Alles bestens, Majestät. Verdächtig gut.",
+"The Royal Accountant says": "Die königliche Buchhaltung sagt",
+"The Torn Isle, above the lake": "Die Zerrissene Insel, über dem See",
+"The accountant puts {0} in the bank": "Die Buchhaltung bringt {0} auf die Bank",
+"Bandits in the village: {0}": "Banditen im Dorf: {0}",
+"Mood {0}{1} a day": "Stimmung {0}{1} pro Tag",
+"It needs more land: level {0}.": "Braucht mehr Land: Stufe {0}.",
+"{0} (+{1} a day)": "{0} (+{1} pro Tag)",
+"Land {0}": "Land {0}",
+
+
+
+
+
+
+"{0} (extra)": "{0} (Extra)",
+
+
+"Level 2: the ink cellars": "Ebene 2: die Tintenkeller",
+"HALL": "SAAL",
+"Climb to the battlements": "Auf die Zinnen steigen",
+"Three chains lift this grate. Look in the side rooms.": "Drei Ketten heben dieses Gitter. Such in den Nebenräumen.",
+"Turn the crank": "Kurbel drehen",
+"Lifting the grate…": "Das Gitter hebt sich…",
+"The grate is open: climb!": "Das Gitter ist offen: hoch!",
+"The ink cellars": "Die Tintenkeller",
+"Watch the barrels": "Achtung, Fässer",
+"It smells of ink, and of something rolling.": "Es riecht nach Tinte und nach etwas, das rollt.",
+"The grate is up! More knights, of course.": "Das Gitter ist oben! Noch mehr Ritter, natürlich.",
+"Everybody heard that chain.": "Diese Kette haben alle gehört.",
+"Level 3: the battlements": "Ebene 3: die Zinnen",
+"CELLARS": "KELLER",
+"Back to the cellars": "Zurück in die Keller",
+"The way to the throne is open": "Der Weg zum Thron ist frei",
+"Enter the throne room": "Den Thronsaal betreten",
+"The battlements": "Die Zinnen",
+"Three waves, and then the captain": "Drei Wellen, dann die Hauptfrau",
+"Two hundred steps. You counted them out loud.": "Zweihundert Stufen. Du hast laut mitgezählt.",
+"She pauses. Then she continues.": "Sie macht eine Pause. Dann macht sie weiter.",
+"You got past the barrels; you will not get past me.": "An den Fässern kamst du vorbei; an mir nicht.",
+"Archers! The semicolon means there is more;": "Bogenschützen! Das Semikolon heißt, es kommt noch was;",
+"Dizzy!": "Schwindelig!",
+"Archers; fire!": "Bogenschützen; Feuer!",
+"The battlements are yours": "Die Zinnen gehören dir",
+"The big door behind you is open": "Das große Tor hinter dir ist offen",
+"The great hall": "Der große Saal",
+"Find the royal seal": "Finde das königliche Siegel",
+"Look at the chess board": "Das Schachbrett ansehen",
+"Dash has been playing against the wall. The wall is winning.": "Strichlein spielt gegen die Wand. Die Wand gewinnt.",
+"You wake up. Nobody asks what you were doing there.": "Du wachst auf. Niemand fragt, was du da gemacht hast.",
+"Only lie down": "Nur hinlegen",
+"It is not yours, but it is soft. How long?": "Nicht deins, aber weich. Wie lange?",
+"Just one hour": "Nur eine Stunde",
+"Sleep: choose how long": "Schlafen: Dauer wählen",
+"The grate is down ({0} of 3 chains)": "Das Gitter ist zu ({0} von 3 Ketten)",
+"Turn the cranks: {0} of 3": "Dreh die Kurbeln: {0} von 3",
+"Wave {0} of 3 · {1} left": "Welle {0} von 3 · noch {1}",
+"Three hours later. +{0} energy.": "Drei Stunden später. +{0} Energie.",
+
+
+
+
+
+
+"THE BOTTOM": "GANZ UNTEN",
+
+"Did you just close ME?": "Hast du MICH gerade weggeklickt?",
+"Rude. I was being polite about it.": "Unhöflich. Ich war doch so nett.",
+"Nobody skips my dialogue.": "Meinen Dialog überspringt keiner.",
+"Stop. You are making me like my victims.": "Hör auf. Sonst mag ich meine Opfer noch.",
+"Nobody ever asked how MY day was. Here, take this.": "Nach MEINEM Tag hat noch nie jemand gefragt. Hier, nimm das.",
+"You are right. I do have nice handwriting. I should use it.": "Stimmt. Ich habe eine schöne Handschrift. Ich sollte sie nutzen.",
+"Save it for the mirror.": "Spar dir das für den Spiegel.",
+"My mother tried that one too.": "Das hat meine Mutter auch versucht.",
+"She came for a fight and she got one.": "Sie wollte Streit und hat ihn bekommen.",
+"Good. I hate running.": "Gut. Ich hasse Rennen.",
+"…He did say you apologised nicely. In mime.": "…Er meinte schon, du hättest dich nett entschuldigt. Pantomimisch.",
+"Do not smile at me. Put your hands up.": "Lächle mich nicht an. Fäuste hoch.",
+"Do NOT turn your back on me.": "Dreh mir NICHT den Rücken zu.",
+"Turn on the charm ({0})": "Charme spielen lassen ({0})",
+"The thief gave YOU something: {0}. +1 charisma.": "Der Dieb hat DIR etwas geschenkt: {0}. +1 Charisma.",
+"Shield is bent!": "Der Schild ist verbogen!",
+"Keep your finger on it: nothing gets through while the white bar lasts. Raise it just before a hit to stun them.": "Finger drauflassen: Solange der weiße Balken reicht, kommt nichts durch. Kurz vor dem Treffer heben betäubt.",
+"Keep it held: nothing gets through while the white bar lasts. Raise it just before a hit to stun them.": "Gedrückt halten: Solange der weiße Balken reicht, kommt nichts durch. Kurz vor dem Treffer heben betäubt.",
+"Takes the place of rolling. Hold it up and nothing gets through while its guard lasts. Raise it just before a hit to stun whoever threw it.": "Ersetzt das Rollen. Halte ihn hoch, und solange die Deckung reicht, kommt nichts durch. Kurz vor dem Treffer heben betäubt den Angreifer.",
+"Heavier than it looks. Almost twice the guard, and it gives back half of what it takes.": "Schwerer, als er aussieht. Fast doppelte Deckung, und er gibt die Hälfte zurück.",
+"OUTSIDE": "DRAUSSEN",
+"Down the tunnel. The rock starts to hum…": "Den Tunnel hinab. Der Fels beginnt zu summen…",
+"The Humming Mountain": "Der Summende Berg",
+"Go back outside": "Wieder hinaus",
+"Talk to the hermit": "Mit dem Einsiedler reden",
+"Pet the bear (carefully)": "Den Bären streicheln (vorsichtig)",
+"Change the colour of the sabre": "Farbe des Säbels ändern",
+"Take the light": "Das Licht nehmen",
+"Sit by the lake (1h)": "Am See sitzen (1 Std.)",
+"Look at the light in the lake": "Das Licht im See ansehen",
+"The light is yours to take": "Das Licht gehört dir",
+"So this is where the light comes from": "Daher kommt also das Licht",
+"Stones rise from the lake": "Steine steigen aus dem See",
+"Somebody is waiting in the light": "Jemand wartet im Licht",
+"Strength: wake the bear": "Kraft: den Bären wecken",
+"Intelligence: bend the light": "Intelligenz: das Licht biegen",
+"Charisma: sing with the stones": "Charisma: mit den Steinen singen",
+"The bear opens one eye…": "Der Bär öffnet ein Auge…",
+"It gets dark…": "Es wird dunkel…",
+"Shhh. They are tuning…": "Pssst. Sie stimmen sich…",
+"It hums in your key now. Come back when you want another colour.": "Jetzt summt er in deiner Tonart. Komm wieder, wenn du eine andere Farbe willst.",
+"You walked into the dark with a line and a circle, and you came out. I never get tired of that one.": "Du gingst mit einem Strich und einem Kreis ins Dunkel und kamst heraus. Davon kriege ich nie genug.",
+"Fight your shadow again": "Noch mal gegen deinen Schatten",
+"What is this place?": "Was ist das für ein Ort?",
+"Every bright colour in the city starts as a drop here. That is the hum: ink that refuses to dry. An eraser can take a house, a street, a person. It cannot take this light.": "Jede leuchtende Farbe der Stadt beginnt hier als Tropfen. Das ist das Summen: Tinte, die nicht trocknen will. Ein Radiergummi kann ein Haus nehmen, eine Straße, einen Menschen. Dieses Licht nicht.",
+"And the sabre?": "Und der Säbel?",
+"Yours is asleep. Somebody gave it to you, or you answered a riddle; that is not the same as earning it. Do the three trials and it wakes up: it will hit a quarter harder.": "Deiner schläft. Er wurde dir geschenkt, oder du hast ein Rätsel gelöst; verdient ist das nicht. Besteh die drei Prüfungen, dann wacht er auf: Er trifft ein Viertel härter.",
+"It is the light with a handle. Three tunnels, three trials: the bear, the mirrors, the choir. Then somebody waits for you in the lake. Somebody you know.": "Es ist das Licht mit Griff. Drei Tunnel, drei Prüfungen: der Bär, die Spiegel, der Chor. Dann wartet jemand im See. Jemand, den du kennst.",
+"What do I do now?": "Was mache ich jetzt?",
+"Cross the stones. A line and a circle walk into the dark. Who comes out?": "Geh über die Steine. Ein Strich und ein Kreis gehen ins Dunkel. Wer kommt heraus?",
+"It hums louder near you. You already carry one of these, and it is asleep. Sit, there is tea.": "Neben dir summt es lauter. Du trägst schon so einen, und er schläft. Setz dich, es gibt Tee.",
+"Still in one piece, you are. Good. Tea?": "In einem Stück du noch bist. Gut. Tee?",
+"You followed the hum. Most people think it is the fridge. Sit, there is tea.": "Du bist dem Summen gefolgt. Die meisten halten es für den Kühlschrank. Setz dich, es gibt Tee.",
+"Italic leans on you. +30 life, +10 energy.": "Kursiv lehnt sich an dich. +30 Leben, +10 Energie.",
+"Snore.": "Schnarch.",
+"He turns over. The whole mountain turns over.": "Er dreht sich um. Der ganze Berg dreht sich um.",
+"His collar says “Italic”. He does lean a bit.": "Auf dem Halsband steht „Kursiv“. Er neigt sich wirklich etwas.",
+"There is a sabre of light in the middle. No way across yet.": "In der Mitte ist ein Lichtsäbel. Noch kein Weg hinüber.",
+"The water hums back. +25 energy, +1 intelligence.": "Das Wasser summt zurück. +25 Energie, +1 Intelligenz.",
+"Once a day is enough. You are starting to glow.": "Einmal am Tag reicht. Du fängst an zu leuchten.",
+"Cyan": "Cyan",
+"Dip it in the lake. Which colour?": "Tauch ihn in den See. Welche Farbe?",
+"Go back": "Zurück",
+"The Bear’s Room": "Der Raum des Bären",
+"He likes you": "Er mag dich",
+"Italic, the bear": "Kursiv, der Bär",
+"Italic": "Kursiv",
+"He charges. Stand in front of a crystal and roll away!": "Er stürmt. Stell dich vor einen Kristall und roll weg!",
+"He sits down": "Er setzt sich",
+"Strength is also knowing when to move": "Stärke heißt auch, zu wissen, wann man weicht",
+"The Room of Mirrors": "Der Raum der Spiegel",
+"The eye opens": "Das Auge öffnet sich",
+"The eye blinks. The mirrors move.": "Das Auge blinzelt. Die Spiegel bewegen sich.",
+"Light goes wherever you explain it": "Licht geht, wohin du es ihm erklärst",
+"Bend the light": "Bieg das Licht",
+"Turn the mirrors. A dotted line means one drags another.": "Dreh die Spiegel. Gepunktete Linie: einer zieht einen anderen mit.",
+"The Choir": "Der Chor",
+"They want an encore": "Sie wollen eine Zugabe",
+"Listen and watch…": "Hör und sieh zu…",
+"Out of tune. They start again.": "Schief. Sie fangen von vorn an.",
+"Standing ovation": "Stehende Ovationen",
+"They are stones. They were already standing.": "Es sind Steine. Die standen schon.",
+"They liked that one.": "Das hat ihnen gefallen.",
+"Somebody in the back is crying.": "Hinten weint jemand.",
+"Sing it back": "Sing es nach",
+"Repeat the notes in the same order": "Wiederhole die Töne in gleicher Folge",
+"A line and a circle walk into the dark. Who comes out?": "Ein Strich und ein Kreis gehen ins Dunkel. Wer kommt heraus?",
+"In the Light": "Im Licht",
+"Who comes out?": "Wer kommt heraus?",
+"Your Shadow": "Dein Schatten",
+"It knows everything you know": "Er weiß alles, was du weißt",
+"Hit the right one": "Triff den richtigen",
+"Me!": "Ich!",
+"Wrong!": "Falsch!",
+"Your shadow bows. +1 strength.": "Dein Schatten verbeugt sich. +1 Kraft.",
+"The sabre is awake": "Der Säbel ist wach",
+"It hits a quarter harder now": "Er trifft jetzt ein Viertel härter",
+"“Me.” That was the answer. Everybody says the line or the circle. The light is yours; nobody can rub it out.": "„Ich.“ Das war die Antwort. Alle sagen Strich oder Kreis. Das Licht gehört dir; niemand kann es ausradieren.",
+"The hermit carried you back. Tea is ready.": "Der Einsiedler trug dich zurück. Der Tee ist fertig.",
+"Cross the stones in the lake, inside the mountain, and take the light": "Geh im Berg über die Steine im See und nimm das Licht",
+"Something hums inside the mountain by the Lined Lake. Go in and see what it is": "Im Berg am Liniensee summt etwas. Geh hinein und sieh nach",
+"Three trials for the sabre: {0} of 3": "Drei Prüfungen für den Säbel: {0} von 3",
+"{0} (done)": "{0} (geschafft)",
+"Trial of {0}: needs 12 (you have {1})": "Prüfung {0}: braucht 12 (du hast {1})",
+"Not yet. This tunnel asks for 12 of {0} and you carry {1}. {2}": "Noch nicht. Dieser Tunnel verlangt 12 {0}, du hast {1}. {2}",
+"{0} to go. {1}{2}{3}Any order.": "Noch {0}. {1}{2}{3}Reihenfolge egal.",
+"+2 {0}. Seal {1} of 3.": "+2 {0}. Siegel {1} von 3.",
+"Make him hit the crystals: {0} of 4": "Lass ihn gegen die Kristalle rennen: {0} von 4",
+"Turn mirror {0} (it drags {1})": "Spiegel {0} drehen (zieht {1} mit)",
+"Turn mirror {0}": "Spiegel {0} drehen",
+"Room {0} of 2. Light every crystal and the eye: {1} of {2}": "Raum {0} von 2. Beleuchte alle Kristalle und das Auge: {1} von {2}",
+"Sing with stone {0}": "Mit Stein {0} singen",
+"Your turn: note {0} of {1} (song {2} of 4)": "Du bist dran: Ton {0} von {1} (Lied {2} von 4)",
+"Trials inside the mountain by the Lined Lake: {0} of 3 done": "Prüfungen im Berg am Liniensee: {0} von 3 geschafft",
+"Four chairs, one lamp, no clock. Two of you pay before seeing any cards: the small blind (SB) and the big blind (BB). Between hands you can get up and take your chips.": "Vier Stühle, eine Lampe, keine Uhr. Zwei zahlen, bevor sie Karten sehen: Small Blind (SB) und Big Blind (BB). Zwischen den Händen kannst du aufstehen und deine Chips mitnehmen.",
+"Small blind": "Small Blind",
+"Big blind": "Big Blind",
+"The humming mountain": "Der summende Berg",
+"Small blind {0}": "Small Blind {0}",
+"Big blind {0}": "Big Blind {0}",
+"You are the small blind: {0} goes in before the cards.": "Du bist Small Blind: {0} vor den Karten.",
+"You are the big blind: {0} goes in before the cards.": "Du bist Big Blind: {0} vor den Karten.",
+"{0} pays the small blind, {1} the big blind.": "{0} zahlt den Small Blind, {1} den Big Blind.",
+"Blinds {0} / {1}. They move one seat every hand.": "Blinds {0} / {1}. Sie wandern jede Hand einen Platz weiter.",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"best {0}": "Bestzeit {0}",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"Farm": "Hof",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"You need {0} in the bank.": "Du brauchst {0} auf der Bank.",
+
+"Pay {0} by card": "{0} mit Karte zahlen",
+
+
+"LB and RB change page. X puts a weapon on the first page.": "LB und RB blättern. X legt eine Waffe auf die erste Seite.",
+"Tap the arrows for more. Hold a weapon to put it on the first page.": "Pfeile antippen für mehr. Waffe gedrückt halten, um sie auf die erste Seite zu legen.",
+"Scroll for more. F puts a weapon on the first page.": "Scrollen für mehr. F legt eine Waffe auf die erste Seite.",
+"Put it away": "Wegstecken",
+"{0}: off the first page": "{0}: von der ersten Seite genommen",
+"{0} takes the place of {1}": "{0} nimmt den Platz von {1}",
+"{0}: on the first page": "{0}: auf der ersten Seite",
+"Guard {0}": "Deckung {0}",
+"Empty": "Leer",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"Tell Uncle Sketch": "Erzähl es Onkel Strich",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "There you are!": "Da bist du ja!",
 "Police! Nobody move the furniture!": "Polizei! Niemand bewegt die Möbel!",
 "You left the door open.": "Du hast die Tür offen gelassen.",
@@ -2804,7 +3163,7 @@ LX.de = {
 "Candy Floss": "Zuckerwatte",
 
 
-
+"Highlighter Sabre": "Textmarker-Säbel",
 "Duck, Duck, Ink": "Ente, Ente, Tinte",
 "RELOADING": "NACHLADEN",
 "Ring Toss": "Ringwurf",
@@ -2819,11 +3178,11 @@ LX.de = {
 "+14 energy": "+14 Energie",
 
 "A voice in the stone": "Eine Stimme im Stein",
-
-
+"The Hermit of the Cave": "Der Höhleneinsiedler",
+"Change the colour": "Farbe ändern",
 "The line": "Die Linie",
 "Me": "Ich",
-
+"The circle": "Der Kreis",
 "Scratched into the stone": "In den Stein geritzt",
 "Scratch Lane Lock-Up": "Garage Kratzergasse",
 "Motor Mile Unit 7": "Motormeile, Box 7",
@@ -3790,7 +4149,7 @@ LX.de = {
 "Boat to the Torn Isle": "Boot zur Zerrissenen Insel",
 "To my castle": "Zu meiner Burg",
 "To the Torn Isle": "Zur Zerrissenen Insel",
-
+"The Royal Accountant": "Die Königliche Buchhaltung",
 "Long live the you": "Lang lebe du",
 
 
@@ -3868,6 +4227,7 @@ LX.de = {
 
 
 
+"Semicolon": "Semikolon",
 
 
 
@@ -3884,8 +4244,7 @@ LX.de = {
 
 
 
-
-
+"Asterisk": "Sternchen",
 
 
 
@@ -4370,7 +4729,7 @@ LX.de = {
 "The Casino": "Das Casino",
 "Lost & Found": "Fundbüro",
 "Gym": "Fitnessstudio",
-"Something hums by the lake": "Am See summt etwas",
+
 "Poker face": "Pokerface",
 "Win 10 hands of poker": "Gewinne 10 Pokerhände",
 "Full of it": "Volles Haus",
@@ -5848,11 +6207,11 @@ LX.de = {
 
 
 
+"Click. New colour.": "Klick. Neue Farbe.",
 
 
 
-
-
+"An elegant marker, for a more civilised page": "Ein eleganter Filzstift für ein zivilisierteres Blatt",
 
 
 
@@ -7444,7 +7803,7 @@ LX.de = {
 "The statue has empty pockets now.": "Die Statue hat jetzt leere Taschen.",
 "Evidence. +1 police experience.": "Beweismittel. +1 Polizeierfahrung.",
 "Cash only, no names. The dust makes you fast, the red makes you angry, and tomorrow makes you sorry.": "Nur Bargeld, keine Namen. Der Staub macht schnell, das Rote macht wütend, und morgen macht reuig.",
-"Four chairs, one lamp, no clock. Take your chips with you whenever you like, between hands.": "Vier Stühle, eine Lampe, keine Uhr. Nimm deine Chips mit, wann du willst, zwischen den Händen.",
+
 "You leave with {0}.": "Du gehst mit {0}.",
 "You leave with {0}. The chair stays warm.": "Du gehst mit {0}. Der Stuhl bleibt warm.",
 
@@ -7526,7 +7885,7 @@ LX.de = {
 "Somebody stole the station’s sign again. If you find “ICE”, it goes after “POL”.": "Jemand hat wieder das Schild der Wache geklaut. Falls du „IZEI“ findest: Das gehört hinter „POL“.",
 "Your muscles called. They asked who you are.": "Deine Muskeln haben angerufen. Sie fragten, wer du bist.",
 "I am where the light is not. Cash only. Delete this. Delete me.": "Ich bin, wo das Licht nicht ist. Nur Bargeld. Lösch das. Lösch mich.",
-"A cave by the Lined Lake. It wants 12 strength, 12 intelligence and 12 charm. You have {0} of 3": "Eine Höhle am Linierten See. Sie will 12 Stärke, 12 Intelligenz und 12 Charme. Du hast {0} von 3",
+
 "Get a medal in the three new booths of Doodleland": "Hol an den drei neuen Buden im Kritzelland je eine Medaille",
 "It does not fit there that way. Pick another spot.": "So passt es da nicht hin. Such eine andere Stelle.",
 "Resting gives back energy, slowly. Move to get up.": "Ausruhen bringt langsam Energie zurück. Beweg dich, um aufzustehen.",
@@ -10491,14 +10850,14 @@ LX.de = {
 
 
 
-
+"My castle": "Meine Burg",
 "a day, straight to the bank": "am Tag, direkt auf die Bank",
 "Finished": "Fertig gebaut",
 "{0}: +{1} a day": "{0}: +{1} am Tag",
-
-
-
-
+"Village party · {0}": "Dorffest · {0}",
+"They are still sweeping up the last one.": "Sie fegen noch vom letzten Fest.",
+"The whole village danced. +2 respect.": "Das ganze Dorf hat getanzt. +2 Respekt.",
+"Colours": "Farben",
 "Up! Beautiful!": "Hoch! Wunderschön!",
 "Lock it out!": "Ganz durchstrecken!",
 "Same as me!": "Genau wie ich!",
@@ -10589,7 +10948,7 @@ LX.de = {
 
 
 
-
+"Back to the hall": "Zurück in die Halle",
 
 
 
@@ -11401,7 +11760,7 @@ LX.de = {
 "Your storage": "Dein Lager",
 "The {0} in the safe goes to your account.": "Die {0} aus dem Tresor gehen auf dein Konto.",
 "{0} from the safe is in your account.": "{0} aus dem Tresor: jetzt auf deinem Konto.",
-"You got up not long ago and you are not sleepy. A nap is always possible.": "Du bist noch nicht lange auf und gar nicht müde. Ein Nickerchen geht immer.",
+
 "Something": "Etwas",
 "You can no longer reach: {0}": "Nicht mehr erreichbar: {0}",
 "{0} to improve {1}. It earns 25% more from today. Shall we?": "{0} für den Ausbau: {1}. Bringt ab heute 25 % mehr ein. Machen wir’s?",
@@ -11634,8 +11993,8 @@ LX.de = {
 
 
 
-
-
+"CELL & BREAKFAST": "ZELLE MIT FRÜHSTÜCK",
+"soup was here": "Suppe war hier",
 
 "Go up to the royal chamber": "Zum königlichen Gemach",
 
@@ -11661,7 +12020,7 @@ LX.de = {
 
 "WHAM!": "WUMMS!",
 
-
+"Guard broken!": "Deckung offen!",
 
 
 
@@ -13817,7 +14176,7 @@ LX.de = {
 
 
 
-
+"Turn the mirror": "Spiegel drehen",
 
 "Climb down": "Hinabsteigen",
 
