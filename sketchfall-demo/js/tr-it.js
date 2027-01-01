@@ -1,5 +1,42 @@
 'use strict';
 LX.it = {
+"Natural": "Naturale",
+"Noir": "Noir",
+"Sunset": "Tramonto",
+"Dream": "Sogno",
+"Cold": "Freddo",
+"Old photo": "Foto d’epoca",
+"No frame": "Senza cornice",
+"Postcard": "Cartolina",
+"Instant": "Istantanea",
+"Cinema": "Cinema",
+"Square": "Quadrata",
+"Not now. Finish what you are doing first.": "Non ora. Finisci prima quello che stai facendo.",
+"Photo mode": "Modalità foto",
+"drag to move, pinch to zoom": "trascina per muovere, pizzica per lo zoom",
+"drag to move, wheel to zoom, Enter to shoot, Esc to leave": "trascina per muovere, rotellina per lo zoom, Invio per scattare, Esc per uscire",
+"Filter": "Filtro",
+"Frame": "Cornice",
+"Time of day": "Ora del giorno",
+"Logo": "Logo",
+"Grid": "Griglia",
+"Shown": "Visibile",
+"Hidden": "Nascosto",
+"Greetings from {0}": "Saluti da {0}",
+"The photo did not come out. Try again.": "La foto non è venuta. Riprova.",
+"Saved to your gallery": "Salvata nella galleria",
+"Saved to your downloads": "Salvata nei download",
+"Press and hold the photo to save it": "Tieni premuta la foto per salvarla",
+"Camera": "Fotocamera",
+"The Giant Pencil": "La Matita Gigante",
+"Postcard {0} of {1}": "Cartolina {0} di {1}",
+"Prize: {0} and +{1} charm": "Premio: {0} e +{1} di fascino",
+"Open the camera": "Apri la fotocamera",
+"Open the camera (O)": "Apri la fotocamera (O)",
+"Stop the world, move the camera, pick a filter and a frame, strike a pose. Photos are saved to your device.": "Ferma il mondo, muovi la fotocamera, scegli filtro e cornice, mettiti in posa. Le foto vengono salvate sul tuo dispositivo.",
+"Postcards: {0} of {1}": "Cartoline: {0} di {1}",
+"Photograph each landmark with the camera to keep its postcard. Prizes at 3, 6 and 12.": "Fotografa ogni monumento con la fotocamera per tenerne la cartolina. Premi a 3, 6 e 12.",
+"Marked on your map.": "Segnato sulla mappa.",
 
 
 "{0}. +{1}": "{0}. +{1}",
@@ -14180,7 +14217,7 @@ LX.it = {
 
 
 
-
+"Take the photo": "Scatta la foto",
 
 
 

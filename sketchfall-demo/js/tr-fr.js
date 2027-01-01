@@ -1,5 +1,42 @@
 'use strict';
 LX.fr = {
+"Natural": "Naturel",
+"Noir": "Noir",
+"Sunset": "Coucher de soleil",
+"Dream": "Rêve",
+"Cold": "Froid",
+"Old photo": "Vieille photo",
+"No frame": "Sans cadre",
+"Postcard": "Carte postale",
+"Instant": "Instantané",
+"Cinema": "Cinéma",
+"Square": "Carrée",
+"Not now. Finish what you are doing first.": "Pas maintenant. Termine d’abord ce que tu fais.",
+"Photo mode": "Mode photo",
+"drag to move, pinch to zoom": "fais glisser pour bouger, pince pour zoomer",
+"drag to move, wheel to zoom, Enter to shoot, Esc to leave": "fais glisser pour bouger, molette pour zoomer, Entrée pour déclencher, Échap pour quitter",
+"Filter": "Filtre",
+"Frame": "Cadre",
+"Time of day": "Heure du jour",
+"Logo": "Logo",
+"Grid": "Grille",
+"Shown": "Visible",
+"Hidden": "Caché",
+"Greetings from {0}": "Bons baisers de {0}",
+"The photo did not come out. Try again.": "La photo est ratée. Réessaie.",
+"Saved to your gallery": "Enregistrée dans ta galerie",
+"Saved to your downloads": "Enregistrée dans tes téléchargements",
+"Press and hold the photo to save it": "Appuie longuement sur la photo pour l’enregistrer",
+"Camera": "Appareil photo",
+"The Giant Pencil": "Le Crayon Géant",
+"Postcard {0} of {1}": "Carte postale {0} sur {1}",
+"Prize: {0} and +{1} charm": "Prix : {0} et +{1} de charme",
+"Open the camera": "Ouvrir l’appareil photo",
+"Open the camera (O)": "Ouvrir l’appareil photo (O)",
+"Stop the world, move the camera, pick a filter and a frame, strike a pose. Photos are saved to your device.": "Arrête le monde, déplace l’appareil, choisis un filtre et un cadre, prends la pose. Les photos sont enregistrées sur ton appareil.",
+"Postcards: {0} of {1}": "Cartes postales : {0} sur {1}",
+"Photograph each landmark with the camera to keep its postcard. Prizes at 3, 6 and 12.": "Photographie chaque monument avec l’appareil pour garder sa carte postale. Des prix à 3, 6 et 12.",
+"Marked on your map.": "C’est marqué sur ta carte.",
 
 
 "{0}. +{1}": "{0}. +{1}",
@@ -14150,7 +14187,7 @@ LX.fr = {
 
 
 
-
+"Take the photo": "Prendre la photo",
 
 
 

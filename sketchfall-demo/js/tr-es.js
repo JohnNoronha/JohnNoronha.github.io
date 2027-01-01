@@ -1,5 +1,42 @@
 'use strict';
 LX.es = {
+"Natural": "Natural",
+"Noir": "Noir",
+"Sunset": "Atardecer",
+"Dream": "Sueño",
+"Cold": "Frío",
+"Old photo": "Foto antigua",
+"No frame": "Sin marco",
+"Postcard": "Postal",
+"Instant": "Instantánea",
+"Cinema": "Cine",
+"Square": "Cuadrada",
+"Not now. Finish what you are doing first.": "Ahora no. Acaba primero lo que estás haciendo.",
+"Photo mode": "Modo foto",
+"drag to move, pinch to zoom": "arrastra para mover, pellizca para acercar",
+"drag to move, wheel to zoom, Enter to shoot, Esc to leave": "arrastra para mover, rueda para acercar, Intro para disparar, Esc para salir",
+"Filter": "Filtro",
+"Frame": "Marco",
+"Time of day": "Hora del día",
+"Logo": "Logo",
+"Grid": "Cuadrícula",
+"Shown": "Visible",
+"Hidden": "Oculto",
+"Greetings from {0}": "Saludos desde {0}",
+"The photo did not come out. Try again.": "La foto no ha salido. Inténtalo otra vez.",
+"Saved to your gallery": "Guardada en tu galería",
+"Saved to your downloads": "Guardada en tus descargas",
+"Press and hold the photo to save it": "Mantén pulsada la foto para guardarla",
+"Camera": "Cámara",
+"The Giant Pencil": "El Lápiz Gigante",
+"Postcard {0} of {1}": "Postal {0} de {1}",
+"Prize: {0} and +{1} charm": "Premio: {0} y +{1} de carisma",
+"Open the camera": "Abrir la cámara",
+"Open the camera (O)": "Abrir la cámara (O)",
+"Stop the world, move the camera, pick a filter and a frame, strike a pose. Photos are saved to your device.": "Detén el mundo, mueve la cámara, elige filtro y marco, haz una pose. Las fotos se guardan en tu dispositivo.",
+"Postcards: {0} of {1}": "Postales: {0} de {1}",
+"Photograph each landmark with the camera to keep its postcard. Prizes at 3, 6 and 12.": "Fotografía cada monumento con la cámara para quedarte con su postal. Hay premios a las 3, las 6 y las 12.",
+"Marked on your map.": "Marcado en tu mapa.",
 
 
 "{0}. +{1}": "{0}. +{1}",
@@ -14229,7 +14266,7 @@ LX.es = {
 
 
 
-
+"Take the photo": "Hacer la foto",
 
 
 
