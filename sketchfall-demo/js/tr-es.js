@@ -1,5 +1,364 @@
 'use strict';
 LX.es = {
+
+
+"{0}. +{1}": "{0}. +{1}",
+"Umlaut": "Diéresis",
+"I moved in on Tuesday. The roof moved in on Wednesday.": "Me mudé el martes. El tejado se mudó el miércoles.",
+"See the note at the bottom of me.": "Mira la nota al pie, a mis pies.",
+"Cedilla": "Cedilla",
+"My house has a view of your house. Your house is bigger.": "Mi casa tiene vistas a tu casa. Tu casa es más grande.",
+"Apostrophe": "Apóstrofo",
+"Somebody is always leaving me out.": "Siempre hay alguien que se olvida de mí.",
+"Ampersand": "Ampersand",
+"Me & my neighbour & his goat.": "Yo & mi vecino & su cabra.",
+"Bracket": "Paréntesis",
+"(I speak quietly.)": "(Hablo bajito.)",
+"Hash, farmer": "Almohadilla, del campo",
+"The carrots grow in alphabetical order.": "Las zanahorias crecen por orden alfabético.",
+"I planted a full stop. Nothing else grew.": "Planté un punto final. No creció nada más.",
+"Ellipsis, dockhand": "Puntos Suspensivos, del muelle",
+"The next balloon leaves… at some point…": "El próximo globo sale… en algún momento…",
+"Captain Semicolon": "Capitana Punto y Coma",
+"Bandits from the margin were seen near the isle; they want the village cash box. Come home when you can; bring something heavy.": "Se han visto bandidos del margen cerca de la isla; quieren la caja de la aldea. Ven a casa cuando puedas; trae algo pesado.",
+"Margin bandit": "Bandido del margen",
+"Bandits in the village!": "¡Bandidos en la aldea!",
+"Your towers scared some of them away": "Tus torres han espantado a algunos",
+"A watchtower would help": "Una torre de vigía ayudaría",
+"The village is safe": "La aldea está a salvo",
+"Built!": "¡Construido!",
+"Mood steady": "Ánimo estable",
+"people": "personas",
+"not enough food": "falta comida",
+"not enough hands": "faltan manos",
+"jobs filled": "puestos cubiertos",
+"Build": "Construir",
+"Govern": "Gobernar",
+"Finished. Tap to see it": "Terminado. Toca para verlo",
+"Jobs without hands pay less. Build homes.": "Los trabajos sin manos rinden menos. Construye casas.",
+"Hungry people get angry. Build the farm or the mill.": "La gente con hambre se enfada. Construye la granja o el molino.",
+"There are bandits in the village. Go outside and throw them out.": "Hay bandidos en la aldea. Sal y échalos.",
+"Everything new needs more land first.": "Todo lo nuevo necesita antes más tierra.",
+"All is well, Majesty. Suspiciously well.": "Todo va bien, Majestad. Sospechosamente bien.",
+"The Royal Accountant says": "Dice la contabilidad real",
+"The Torn Isle, above the lake": "La Isla Rasgada, sobre el lago",
+"The accountant puts {0} in the bank": "La contabilidad mete {0} en el banco",
+"Bandits in the village: {0}": "Bandidos en la aldea: {0}",
+"Mood {0}{1} a day": "Ánimo {0}{1} al día",
+"It needs more land: level {0}.": "Necesita más tierra: nivel {0}.",
+"{0} (+{1} a day)": "{0} (+{1} al día)",
+"Land {0}": "Tierra {0}",
+
+
+
+
+
+
+"{0} (extra)": "{0} (extra)",
+
+
+"Level 2: the ink cellars": "Nivel 2: los sótanos de tinta",
+"HALL": "SALÓN",
+"Climb to the battlements": "Subir a las almenas",
+"Three chains lift this grate. Look in the side rooms.": "Tres cadenas levantan esta reja. Busca en las salas laterales.",
+"Turn the crank": "Girar la manivela",
+"Lifting the grate…": "Levantando la reja…",
+"The grate is open: climb!": "La reja está abierta: ¡sube!",
+"The ink cellars": "Los sótanos de tinta",
+"Watch the barrels": "Cuidado con los barriles",
+"It smells of ink, and of something rolling.": "Huele a tinta, y a algo que rueda.",
+"The grate is up! More knights, of course.": "¡La reja está arriba! Más caballeros, claro.",
+"Everybody heard that chain.": "Esa cadena la ha oído todo el mundo.",
+"Level 3: the battlements": "Nivel 3: las almenas",
+"CELLARS": "SÓTANOS",
+"Back to the cellars": "Volver a los sótanos",
+"The way to the throne is open": "El camino al trono está abierto",
+"Enter the throne room": "Entrar en la sala del trono",
+"The battlements": "Las almenas",
+"Three waves, and then the captain": "Tres oleadas, y luego la capitana",
+"Two hundred steps. You counted them out loud.": "Doscientos escalones. Los has contado en voz alta.",
+"She pauses. Then she continues.": "Hace una pausa. Y luego sigue.",
+"You got past the barrels; you will not get past me.": "Has pasado los barriles; a mí no me pasas.",
+"Archers! The semicolon means there is more;": "¡Arqueros! El punto y coma significa que hay más;",
+"Dizzy!": "¡Qué mareo!",
+"Archers; fire!": "Arqueros; ¡fuego!",
+"The battlements are yours": "Las almenas son tuyas",
+"The big door behind you is open": "La puerta grande detrás de ti está abierta",
+"The great hall": "El gran salón",
+"Find the royal seal": "Encuentra el sello real",
+"Look at the chess board": "Mirar el tablero de ajedrez",
+"Dash has been playing against the wall. The wall is winning.": "Guion juega contra la pared. Va ganando la pared.",
+"You wake up. Nobody asks what you were doing there.": "Te despiertas. Nadie pregunta qué hacías ahí.",
+"Only lie down": "Solo tumbarse",
+"It is not yours, but it is soft. How long?": "No es tuya, pero es blanda. ¿Cuánto rato?",
+"Just one hour": "Solo una hora",
+"Sleep: choose how long": "Dormir: elige cuánto",
+"The grate is down ({0} of 3 chains)": "La reja está cerrada ({0} de 3 cadenas)",
+"Turn the cranks: {0} of 3": "Gira las manivelas: {0} de 3",
+"Wave {0} of 3 · {1} left": "Oleada {0} de 3 · quedan {1}",
+"Three hours later. +{0} energy.": "Tres horas después. +{0} de energía.",
+
+
+
+
+
+
+"THE BOTTOM": "EL FONDO",
+
+"Did you just close ME?": "¿Me acabas de cerrar A MÍ?",
+"Rude. I was being polite about it.": "Qué falta de modales. Y yo siendo amable.",
+"Nobody skips my dialogue.": "Mis diálogos no se los salta nadie.",
+"Stop. You are making me like my victims.": "Para. Al final me caerán bien mis víctimas.",
+"Nobody ever asked how MY day was. Here, take this.": "Nunca me habían preguntado cómo me ha ido A MÍ. Toma, llévate esto.",
+"You are right. I do have nice handwriting. I should use it.": "Tienes razón. Tengo buena letra. Debería usarla.",
+"Save it for the mirror.": "Guárdatelo para el espejo.",
+"My mother tried that one too.": "Mi madre también probó con eso.",
+"She came for a fight and she got one.": "Venía buscando pelea y la ha encontrado.",
+"Good. I hate running.": "Bien. Odio correr.",
+"…He did say you apologised nicely. In mime.": "…Ya dijo que te disculpaste muy bien. Con mímica.",
+"Do not smile at me. Put your hands up.": "No me sonrías. Levanta los puños.",
+"Do NOT turn your back on me.": "NO me des la espalda.",
+"Turn on the charm ({0})": "Usar tu encanto ({0})",
+"The thief gave YOU something: {0}. +1 charisma.": "Quien iba a robarte TE ha dado algo: {0}. +1 de carisma.",
+"Shield is bent!": "¡El escudo está doblado!",
+"Keep your finger on it: nothing gets through while the white bar lasts. Raise it just before a hit to stun them.": "Mantén el dedo: no pasa nada mientras dure la barra blanca. Súbelo justo antes del golpe para aturdir.",
+"Keep it held: nothing gets through while the white bar lasts. Raise it just before a hit to stun them.": "Mantenlo pulsado: no pasa nada mientras dure la barra blanca. Súbelo justo antes del golpe para aturdir.",
+"Takes the place of rolling. Hold it up and nothing gets through while its guard lasts. Raise it just before a hit to stun whoever threw it.": "Sustituye a rodar. Mantenlo alzado y no pasa nada mientras aguante la guardia. Súbelo justo antes del golpe para aturdir a quien lo dio.",
+"Heavier than it looks. Almost twice the guard, and it gives back half of what it takes.": "Más pesado de lo que parece. Casi el doble de guardia, y devuelve la mitad de lo que recibe.",
+"OUTSIDE": "FUERA",
+"Down the tunnel. The rock starts to hum…": "Túnel abajo. La roca empieza a zumbar…",
+"The Humming Mountain": "La Montaña que Zumba",
+"Go back outside": "Volver afuera",
+"Talk to the hermit": "Hablar con el ermitaño",
+"Pet the bear (carefully)": "Acariciar al oso (con cuidado)",
+"Change the colour of the sabre": "Cambiar el color del sable",
+"Take the light": "Coger la luz",
+"Sit by the lake (1h)": "Sentarse junto al lago (1 h)",
+"Look at the light in the lake": "Mirar la luz del lago",
+"The light is yours to take": "La luz es tuya",
+"So this is where the light comes from": "Así que de aquí viene la luz",
+"Stones rise from the lake": "Del lago surgen piedras",
+"Somebody is waiting in the light": "Alguien espera en la luz",
+"Strength: wake the bear": "Fuerza: despertar al oso",
+"Intelligence: bend the light": "Inteligencia: doblar la luz",
+"Charisma: sing with the stones": "Carisma: cantar con las piedras",
+"The bear opens one eye…": "El oso abre un ojo…",
+"It gets dark…": "Oscurece…",
+"Shhh. They are tuning…": "Chsss. Están afinando…",
+"It hums in your key now. Come back when you want another colour.": "Ahora zumba en tu tono. Vuelve cuando quieras otro color.",
+"You walked into the dark with a line and a circle, and you came out. I never get tired of that one.": "Entraste en la oscuridad con una línea y un círculo, y saliste. De esa no me canso nunca.",
+"Fight your shadow again": "Luchar otra vez con tu sombra",
+"What is this place?": "¿Qué es este sitio?",
+"Every bright colour in the city starts as a drop here. That is the hum: ink that refuses to dry. An eraser can take a house, a street, a person. It cannot take this light.": "Todo color vivo de la ciudad empieza aquí como una gota. Eso es el zumbido: tinta que se niega a secarse. Una goma puede llevarse una casa, una calle, una persona. Esta luz no.",
+"And the sabre?": "¿Y el sable?",
+"Yours is asleep. Somebody gave it to you, or you answered a riddle; that is not the same as earning it. Do the three trials and it wakes up: it will hit a quarter harder.": "El tuyo duerme. Te lo dieron, o acertaste un acertijo; no es lo mismo que ganárselo. Haz las tres pruebas y despertará: pegará un cuarto más fuerte.",
+"It is the light with a handle. Three tunnels, three trials: the bear, the mirrors, the choir. Then somebody waits for you in the lake. Somebody you know.": "Es la luz, con mango. Tres túneles, tres pruebas: el oso, los espejos, el coro. Luego alguien te espera en el lago. Alguien que conoces.",
+"What do I do now?": "¿Y ahora qué hago?",
+"Cross the stones. A line and a circle walk into the dark. Who comes out?": "Cruza las piedras. Una línea y un círculo entran en la oscuridad. ¿Quién sale?",
+"It hums louder near you. You already carry one of these, and it is asleep. Sit, there is tea.": "Zumba más fuerte a tu lado. Ya llevas uno de estos, y está dormido. Siéntate, hay té.",
+"Still in one piece, you are. Good. Tea?": "De una pieza sigues. Bien. ¿Té?",
+"You followed the hum. Most people think it is the fridge. Sit, there is tea.": "Has seguido el zumbido. Casi todos creen que es la nevera. Siéntate, hay té.",
+"Italic leans on you. +30 life, +10 energy.": "Cursiva se apoya en ti. +30 de vida, +10 de energía.",
+"Snore.": "Ronquido.",
+"He turns over. The whole mountain turns over.": "Se da la vuelta. La montaña entera se da la vuelta.",
+"His collar says “Italic”. He does lean a bit.": "En el collar pone «Cursiva». Un poco inclinado sí está.",
+"There is a sabre of light in the middle. No way across yet.": "Hay un sable de luz en medio. Aún no se puede cruzar.",
+"The water hums back. +25 energy, +1 intelligence.": "El agua te responde zumbando. +25 de energía, +1 de inteligencia.",
+"Once a day is enough. You are starting to glow.": "Una vez al día basta. Empiezas a brillar.",
+"Cyan": "Cian",
+"Dip it in the lake. Which colour?": "Mójalo en el lago. ¿Qué color?",
+"Go back": "Volver",
+"The Bear’s Room": "La Sala del Oso",
+"He likes you": "Le caes bien",
+"Italic, the bear": "Cursiva, el oso",
+"Italic": "Cursiva",
+"He charges. Stand in front of a crystal and roll away!": "Embiste. ¡Ponte delante de un cristal y rueda!",
+"He sits down": "Se sienta",
+"Strength is also knowing when to move": "La fuerza también es saber cuándo moverse",
+"The Room of Mirrors": "La Sala de los Espejos",
+"The eye opens": "El ojo se abre",
+"The eye blinks. The mirrors move.": "El ojo parpadea. Los espejos se mueven.",
+"Light goes wherever you explain it": "La luz va a donde se lo expliques",
+"Bend the light": "Dobla la luz",
+"Turn the mirrors. A dotted line means one drags another.": "Gira los espejos. Una línea de puntos significa que uno arrastra a otro.",
+"The Choir": "El Coro",
+"They want an encore": "Quieren un bis",
+"Listen and watch…": "Escucha y mira…",
+"Out of tune. They start again.": "Desafinado. Vuelven a empezar.",
+"Standing ovation": "Ovación en pie",
+"They are stones. They were already standing.": "Son piedras. Ya estaban de pie.",
+"They liked that one.": "Esa les ha gustado.",
+"Somebody in the back is crying.": "Alguien del fondo está llorando.",
+"Sing it back": "Repítela cantando",
+"Repeat the notes in the same order": "Repite las notas en el mismo orden",
+"A line and a circle walk into the dark. Who comes out?": "Una línea y un círculo entran en la oscuridad. ¿Quién sale?",
+"In the Light": "En la Luz",
+"Who comes out?": "¿Quién sale?",
+"Your Shadow": "Tu Sombra",
+"It knows everything you know": "Sabe todo lo que tú sabes",
+"Hit the right one": "Dale a la verdadera",
+"Me!": "¡Yo!",
+"Wrong!": "¡Mal!",
+"Your shadow bows. +1 strength.": "Tu sombra hace una reverencia. +1 de fuerza.",
+"The sabre is awake": "El sable ha despertado",
+"It hits a quarter harder now": "Ahora pega un cuarto más fuerte",
+"“Me.” That was the answer. Everybody says the line or the circle. The light is yours; nobody can rub it out.": "«Yo». Esa era la respuesta. Todos dicen la línea o el círculo. La luz es tuya; nadie puede borrarla.",
+"The hermit carried you back. Tea is ready.": "El ermitaño te trajo de vuelta. El té está listo.",
+"Cross the stones in the lake, inside the mountain, and take the light": "Cruza las piedras del lago, dentro de la montaña, y coge la luz",
+"Something hums inside the mountain by the Lined Lake. Go in and see what it is": "Algo zumba dentro de la montaña junto al Lago Rayado. Entra a ver qué es",
+"Three trials for the sabre: {0} of 3": "Tres pruebas para el sable: {0} de 3",
+"{0} (done)": "{0} (hecho)",
+"Trial of {0}: needs 12 (you have {1})": "Prueba de {0}: pide 12 (tienes {1})",
+"Not yet. This tunnel asks for 12 of {0} and you carry {1}. {2}": "Aún no. Este túnel pide 12 de {0} y llevas {1}. {2}",
+"{0} to go. {1}{2}{3}Any order.": "Faltan {0}. {1}{2}{3}En cualquier orden.",
+"+2 {0}. Seal {1} of 3.": "+2 de {0}. Sello {1} de 3.",
+"Make him hit the crystals: {0} of 4": "Haz que choque con los cristales: {0} de 4",
+"Turn mirror {0} (it drags {1})": "Girar el espejo {0} (arrastra el {1})",
+"Turn mirror {0}": "Girar el espejo {0}",
+"Room {0} of 2. Light every crystal and the eye: {1} of {2}": "Sala {0} de 2. Ilumina todos los cristales y el ojo: {1} de {2}",
+"Sing with stone {0}": "Cantar con la piedra {0}",
+"Your turn: note {0} of {1} (song {2} of 4)": "Te toca: nota {0} de {1} (canción {2} de 4)",
+"Trials inside the mountain by the Lined Lake: {0} of 3 done": "Pruebas dentro de la montaña del Lago Rayado: {0} de 3 hechas",
+"Four chairs, one lamp, no clock. Two of you pay before seeing any cards: the small blind (SB) and the big blind (BB). Between hands you can get up and take your chips.": "Cuatro sillas, una lámpara, ningún reloj. Dos de la mesa pagan antes de ver cartas: la ciega pequeña (SB) y la ciega grande (BB). Entre manos puedes levantarte y llevarte las fichas.",
+"Small blind": "Ciega pequeña",
+"Big blind": "Ciega grande",
+"The humming mountain": "La montaña que zumba",
+"Small blind {0}": "Ciega pequeña {0}",
+"Big blind {0}": "Ciega grande {0}",
+"You are the small blind: {0} goes in before the cards.": "Eres la ciega pequeña: {0} entran antes de las cartas.",
+"You are the big blind: {0} goes in before the cards.": "Eres la ciega grande: {0} entran antes de las cartas.",
+"{0} pays the small blind, {1} the big blind.": "{0} paga la ciega pequeña, {1} la grande.",
+"Blinds {0} / {1}. They move one seat every hand.": "Ciegas {0} / {1}. Avanzan un asiento en cada mano.",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"best {0}": "mejor {0}",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"Farm": "Granja",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"You need {0} in the bank.": "Necesitas {0} en el banco.",
+
+"Pay {0} by card": "Pagar {0} con tarjeta",
+
+
+"LB and RB change page. X puts a weapon on the first page.": "LB y RB cambian de página. X pone un arma en la primera página.",
+"Tap the arrows for more. Hold a weapon to put it on the first page.": "Toca las flechas para ver más. Mantén pulsada un arma para ponerla en la primera página.",
+"Scroll for more. F puts a weapon on the first page.": "Rueda para ver más. F pone un arma en la primera página.",
+"Put it away": "Guardar",
+"{0}: off the first page": "{0}: fuera de la primera página",
+"{0} takes the place of {1}": "{0} ocupa el lugar de {1}",
+"{0}: on the first page": "{0}: en la primera página",
+"Guard {0}": "Guardia {0}",
+"Empty": "Vacío",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"Tell Uncle Sketch": "Cuéntaselo al tío Trazo",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "There you are!": "¡Ahí estás!",
 "Police! Nobody move the furniture!": "¡Policía! ¡Que nadie mueva los muebles!",
 "You left the door open.": "Te dejaste la puerta abierta.",
@@ -2838,7 +3197,7 @@ LX.es = {
 "Candy Floss": "Algodón de Azúcar",
 
 
-
+"Highlighter Sabre": "Sable Fluorescente",
 "Duck, Duck, Ink": "Pato, Pato, Tinta",
 "RELOADING": "RECARGANDO",
 "Ring Toss": "Lanza Aros",
@@ -2854,11 +3213,11 @@ LX.es = {
 "+14 energy": "+14 de energía",
 
 "A voice in the stone": "Una voz en la piedra",
-
-
+"The Hermit of the Cave": "El Ermitaño de la Cueva",
+"Change the colour": "Cambiar el color",
 "The line": "La línea",
 "Me": "Yo",
-
+"The circle": "El círculo",
 "Scratched into the stone": "Rayado en la piedra",
 "Scratch Lane Lock-Up": "Garaje del Callejón Rayón",
 "Motor Mile Unit 7": "Nave 7 de Milla del Motor",
@@ -3831,7 +4190,7 @@ LX.es = {
 "Boat to the Torn Isle": "Barco a la Isla Rasgada",
 "To my castle": "A mi castillo",
 "To the Torn Isle": "A la Isla Rasgada",
-
+"The Royal Accountant": "Contabilidad Real",
 "Long live the you": "Larga vida a ti",
 
 
@@ -3909,6 +4268,7 @@ LX.es = {
 
 
 
+"Semicolon": "Punto y Coma",
 
 
 
@@ -3926,8 +4286,7 @@ LX.es = {
 
 
 
-
-
+"Asterisk": "Asterisco",
 
 
 
@@ -4417,7 +4776,7 @@ LX.es = {
 "The Casino": "El Casino",
 "Lost & Found": "Objetos Perdidos",
 "Gym": "Gimnasio",
-"Something hums by the lake": "Algo zumba junto al lago",
+
 "Poker face": "Cara de póker",
 "Win 10 hands of poker": "Gana 10 manos de póker",
 "Full of it": "A tope",
@@ -5906,11 +6265,11 @@ LX.es = {
 
 
 
+"Click. New colour.": "Clic. Color nuevo.",
 
 
 
-
-
+"An elegant marker, for a more civilised page": "Un rotulador elegante, para una hoja más civilizada",
 
 
 
@@ -7508,7 +7867,7 @@ LX.es = {
 "The statue has empty pockets now.": "La estatua tiene ahora los bolsillos vacíos.",
 "Evidence. +1 police experience.": "Pruebas. +1 de experiencia policial.",
 "Cash only, no names. The dust makes you fast, the red makes you angry, and tomorrow makes you sorry.": "Solo efectivo, sin nombres. El polvo te da prisa, el rojo te da rabia, y mañana te dará pena.",
-"Four chairs, one lamp, no clock. Take your chips with you whenever you like, between hands.": "Cuatro sillas, una lámpara, ningún reloj. Llévate tus fichas cuando quieras, entre manos.",
+
 "You leave with {0}.": "Te vas con {0}.",
 "You leave with {0}. The chair stays warm.": "Te vas con {0}. La silla sigue caliente.",
 
@@ -7591,7 +7950,7 @@ LX.es = {
 "Somebody stole the station’s sign again. If you find “ICE”, it goes after “POL”.": "Han vuelto a robar el letrero de la comisaría. Si encuentras «ICÍA», va detrás de «POL».",
 "Your muscles called. They asked who you are.": "Llamaron tus músculos. Preguntaron quién eres.",
 "I am where the light is not. Cash only. Delete this. Delete me.": "Estoy donde no está la luz. Solo efectivo. Borra esto. Bórrame.",
-"A cave by the Lined Lake. It wants 12 strength, 12 intelligence and 12 charm. You have {0} of 3": "Una cueva junto al Lago Rayado. Pide 12 de fuerza, 12 de inteligencia y 12 de carisma. Tienes {0} de 3",
+
 "Get a medal in the three new booths of Doodleland": "Consigue una medalla en las tres casetas nuevas de Garabatolandia",
 "It does not fit there that way. Pick another spot.": "Así no cabe ahí. Elige otro sitio.",
 "Resting gives back energy, slowly. Move to get up.": "Descansar devuelve energía, poco a poco. Muévete para levantarte.",
@@ -10492,7 +10851,7 @@ LX.es = {
 
 
 
-
+"Bonk!": "¡Pum!",
 
 "Everybody saw that.": "Lo ha visto todo el mundo.",
 "Get back on!": "¡Vuelve a subir!",
@@ -10565,14 +10924,14 @@ LX.es = {
 
 
 
-
+"My castle": "Mi castillo",
 "a day, straight to the bank": "al día, directo al banco",
 "Finished": "Obra terminada",
 "{0}: +{1} a day": "{0}: +{1} al día",
-
-
-
-
+"Village party · {0}": "Fiesta en la aldea · {0}",
+"They are still sweeping up the last one.": "Aún están barriendo la última.",
+"The whole village danced. +2 respect.": "Bailó toda la aldea. +2 de respeto.",
+"Colours": "Colores",
 "Up! Beautiful!": "¡Arriba! ¡Precioso!",
 "Lock it out!": "¡Estira del todo!",
 "Same as me!": "¡Igual que yo!",
@@ -10663,7 +11022,7 @@ LX.es = {
 
 
 
-
+"Back to the hall": "Volver al salón",
 
 
 
@@ -11477,7 +11836,7 @@ LX.es = {
 "Your storage": "Tu almacén",
 "The {0} in the safe goes to your account.": "Los {0} de la caja fuerte van a tu cuenta.",
 "{0} from the safe is in your account.": "{0} de la caja fuerte: ya en tu cuenta.",
-"You got up not long ago and you are not sleepy. A nap is always possible.": "Te levantaste hace poco y no tienes sueño. Una siesta siempre cabe.",
+
 "Something": "Algo",
 "You can no longer reach: {0}": "Ya no puedes llegar a: {0}",
 "{0} to improve {1}. It earns 25% more from today. Shall we?": "{0} por mejorar: {1}. Desde hoy gana un 25 % más. ¿Vamos?",
@@ -11711,8 +12070,8 @@ LX.es = {
 
 
 
-
-
+"CELL & BREAKFAST": "CELDA Y DESAYUNO",
+"soup was here": "aquí estuvo la sopa",
 
 "Go up to the royal chamber": "Subir a la cámara real",
 
@@ -11738,7 +12097,7 @@ LX.es = {
 
 "WHAM!": "¡CATAPUM!",
 
-
+"Guard broken!": "¡Guardia rota!",
 
 
 
@@ -13899,7 +14258,7 @@ LX.es = {
 
 
 
-
+"Turn the mirror": "Girar el espejo",
 
 "Climb down": "Bajar",
 
