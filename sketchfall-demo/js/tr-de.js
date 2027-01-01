@@ -1,5 +1,43 @@
 'use strict';
 LX.de = {
+"Natural": "Natürlich",
+"Noir": "Noir",
+"Sunset": "Sonnenuntergang",
+"Dream": "Traum",
+"Comic": "Comic",
+"Cold": "Kalt",
+"Old photo": "Altes Foto",
+"No frame": "Ohne Rahmen",
+"Postcard": "Postkarte",
+"Instant": "Sofortbild",
+"Cinema": "Kino",
+"Square": "Quadrat",
+"Not now. Finish what you are doing first.": "Jetzt nicht. Mach erst fertig, was du gerade tust.",
+"Photo mode": "Fotomodus",
+"drag to move, pinch to zoom": "ziehen zum Bewegen, zwei Finger zum Zoomen",
+"drag to move, wheel to zoom, Enter to shoot, Esc to leave": "ziehen zum Bewegen, Mausrad zum Zoomen, Enter zum Auslösen, Esc zum Verlassen",
+"Filter": "Filter",
+"Frame": "Rahmen",
+"Time of day": "Tageszeit",
+"Logo": "Logo",
+"Grid": "Raster",
+"Shown": "Sichtbar",
+"Hidden": "Versteckt",
+"Greetings from {0}": "Grüße aus {0}",
+"The photo did not come out. Try again.": "Das Foto ist nichts geworden. Versuch es noch einmal.",
+"Saved to your gallery": "In deiner Galerie gespeichert",
+"Saved to your downloads": "In deinen Downloads gespeichert",
+"Press and hold the photo to save it": "Halte das Foto gedrückt, um es zu speichern",
+"Camera": "Kamera",
+"The Giant Pencil": "Der Riesenbleistift",
+"Postcard {0} of {1}": "Postkarte {0} von {1}",
+"Prize: {0} and +{1} charm": "Preis: {0} und +{1} Charme",
+"Open the camera": "Kamera öffnen",
+"Open the camera (O)": "Kamera öffnen (O)",
+"Stop the world, move the camera, pick a filter and a frame, strike a pose. Photos are saved to your device.": "Halte die Welt an, bewege die Kamera, wähle Filter und Rahmen, wirf dich in Pose. Die Fotos werden auf deinem Gerät gespeichert.",
+"Postcards: {0} of {1}": "Postkarten: {0} von {1}",
+"Photograph each landmark with the camera to keep its postcard. Prizes at 3, 6 and 12.": "Fotografiere jedes Wahrzeichen mit der Kamera, um seine Postkarte zu behalten. Preise bei 3, 6 und 12.",
+"Marked on your map.": "Auf deiner Karte markiert.",
 
 
 "{0}. +{1}": "{0}. +{1}",
@@ -14147,7 +14185,7 @@ LX.de = {
 
 
 
-
+"Take the photo": "Foto machen",
 
 
 
