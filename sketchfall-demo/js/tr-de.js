@@ -1,5 +1,77 @@
 'use strict';
 LX.de = {
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"Egg": "Ei",
+
+
+
+
+
+"Mask": "Maske",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"a blank page": "eine leere Seite",
+
+
+
+
+
+
+
+
+
+
+"The end": "Ende",
+
+
+
+
+
+
+
+
+
+"The party is on": "Das Fest läuft",
+"Day {0} of {1}": "Tag {0} von {1}",
+"Three days, no shade, free ice cream. Here, before it melts.": "Drei Tage, kein Schatten, Eis umsonst. Hier, bevor es schmilzt.",
 "the city": "der Stadt",
 
 
@@ -86,20 +158,20 @@ LX.de = {
 "Nobody is themselves today. It is lovely. Take this, and dance a bit.": "Heute ist niemand er selbst. Herrlich. Nimm das und tanz ein bisschen.",
 "Summer Festival": "Sommerfest",
 "Sunny, of the ice cream cart": "Sunny vom Eiswagen",
-"Two days, no shade, free ice cream. Here, before it melts.": "Zwei Tage, kein Schatten, Eis umsonst. Hier, bevor es schmilzt.",
+
 "Jack, the lantern": "Jack, die Laterne",
 "Trick or treat? You look like a treat person. Mostly.": "Süßes oder Saures? Du siehst nach Süßem aus. Meistens.",
 "Christmas": "Weihnachten",
 "Father Christmas": "Weihnachtsmann",
 "Ho, ho, ho. I checked the list. You are on it, in pencil. Here.": "Ho, ho, ho. Ich habe auf der Liste nachgesehen. Du stehst drauf, mit Bleistift. Hier.",
-"Two days of it": "Zwei Tage lang",
+
 "Last day": "Letzter Tag",
 "The city is dressed up. Somebody special is in the plaza.": "Die Stadt ist geschmückt. Auf dem Platz wartet jemand Besonderes.",
 "One present a day. Come back tomorrow, if the party is still on.": "Ein Geschenk pro Tag. Komm morgen wieder, wenn das Fest noch läuft.",
 "Free ice cream: energy full, +40 life.": "Gratis-Eis: Energie voll, +40 Leben.",
 "Trick! You jumped (-15 energy), and found {0} in the pumpkin.": "Saures! Du bist erschrocken (-15 Energie) und hast {0} im Kürbis gefunden.",
 "A present: {0} and something sweet (+25 energy).": "Ein Geschenk: {0} und etwas Süßes (+25 Energie).",
-"Day {0} of 7": "Tag {0} von 7",
+
 "{0}: today": "{0}: heute",
 "{0} tomorrow": "{0} morgen",
 "{0} in {1} days": "{0} in {1} Tagen",

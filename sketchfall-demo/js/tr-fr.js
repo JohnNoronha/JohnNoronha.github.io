@@ -1,5 +1,77 @@
 'use strict';
 LX.fr = {
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"Egg": "Œuf",
+
+
+
+
+
+"Mask": "Masque",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"a blank page": "une page blanche",
+
+
+
+
+
+
+
+
+
+
+"The end": "Fin",
+
+
+
+
+
+
+
+
+
+"The party is on": "La fête a commencé",
+"Day {0} of {1}": "Jour {0} sur {1}",
+"Three days, no shade, free ice cream. Here, before it melts.": "Trois jours, pas d’ombre, glace gratuite. Tiens, avant qu’elle fonde.",
 "the city": "la ville",
 
 
@@ -86,20 +158,20 @@ LX.fr = {
 "Nobody is themselves today. It is lovely. Take this, and dance a bit.": "Aujourd’hui, personne n’est soi-même. C’est merveilleux. Tiens, et danse un peu.",
 "Summer Festival": "Festival d’été",
 "Sunny, of the ice cream cart": "Soleil, du chariot à glaces",
-"Two days, no shade, free ice cream. Here, before it melts.": "Deux jours, pas d’ombre, glace gratuite. Tiens, avant qu’elle fonde.",
+
 "Jack, the lantern": "Jack, la lanterne",
 "Trick or treat? You look like a treat person. Mostly.": "Des bonbons ou un sort ? Tu as une tête à bonbons. Enfin, presque.",
 "Christmas": "Noël",
 "Father Christmas": "Père Noël",
 "Ho, ho, ho. I checked the list. You are on it, in pencil. Here.": "Ho, ho, ho. J’ai vérifié la liste. Tu y es, au crayon. Tiens.",
-"Two days of it": "Deux jours de fête",
+
 "Last day": "Dernier jour",
 "The city is dressed up. Somebody special is in the plaza.": "La ville est décorée. Quelqu’un de spécial est sur la place.",
 "One present a day. Come back tomorrow, if the party is still on.": "Un cadeau par jour. Reviens demain, si la fête dure encore.",
 "Free ice cream: energy full, +40 life.": "Glace gratuite : énergie pleine, +40 de vie.",
 "Trick! You jumped (-15 energy), and found {0} in the pumpkin.": "Un sort ! Tu as sursauté (-15 d’énergie) et trouvé {0} dans la citrouille.",
 "A present: {0} and something sweet (+25 energy).": "Un cadeau : {0} et une douceur (+25 d’énergie).",
-"Day {0} of 7": "Jour {0} sur 7",
+
 "{0}: today": "{0} : aujourd’hui",
 "{0} tomorrow": "{0} demain",
 "{0} in {1} days": "{0} dans {1} jours",
