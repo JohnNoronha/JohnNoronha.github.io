@@ -1,5 +1,40 @@
 'use strict';
 LX.fr = {
+"the city": "la ville",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"There is an event in the tent every day of the week. The Calendar app says which.": "Il y a un événement sous le chapiteau chaque jour. L’appli Calendrier dit lequel.",
 "Street": "Rue",
 "Club": "Club",
 "Legend": "Légende",
@@ -9540,7 +9575,7 @@ LX.fr = {
 "Talk to the same person more than once and they become a friend. Friends help you.": "Parle plus d’une fois à la même personne et une amitié naît. Les amis t’aident.",
 "It is fun until you try to walk straight. Water and sleep fix the morning after.": "C’est drôle jusqu’à ce que tu essaies de marcher droit. L’eau et le sommeil réparent le lendemain.",
 "Every day something": "Chaque jour quelque chose",
-"There is an event in the tent every day of the week. The Week app says which.": "Il y a un événement sous le chapiteau chaque jour. L’appli Semaine dit lequel.",
+
 "Drag the left circle and take a few steps. You can also tap the ground.": "Fais glisser le cercle de gauche et fais quelques pas. Tu peux aussi toucher le sol.",
 "Take a few steps with WASD or the arrow keys. Clicking the ground works too.": "Fais quelques pas avec WASD ou les flèches. Cliquer au sol marche aussi.",
 
