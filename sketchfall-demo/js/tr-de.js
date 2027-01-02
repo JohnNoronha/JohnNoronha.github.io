@@ -24,6 +24,34 @@ LX.de = {
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "Egg": "Ei",
 
 
@@ -14033,7 +14061,7 @@ LX.de = {
 
 
 "BACK IN 5": "IN 5 ZURÜCK",
-
+"SUMMER": "SOMMER",
 
 
 "MIND THE HAIR": "ACHTUNG, HAARE",

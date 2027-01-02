@@ -24,6 +24,34 @@ LX.es = {
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "Egg": "Huevo",
 
 
@@ -14114,7 +14142,7 @@ LX.es = {
 
 
 "BACK IN 5": "VUELVO EN 5",
-
+"SUMMER": "VERANO",
 
 
 "MIND THE HAIR": "CUIDADO CON EL PELO",

@@ -25,6 +25,34 @@ LX.it = {
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "Egg": "Uovo",
 
 
@@ -14066,7 +14094,7 @@ LX.it = {
 
 
 "BACK IN 5": "TORNO TRA 5",
-
+"SUMMER": "ESTATE",
 
 
 "MIND THE HAIR": "ATTENTI AI CAPELLI",
