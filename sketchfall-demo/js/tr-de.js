@@ -1,5 +1,7 @@
 'use strict';
 LX.de = {
+
+"Collect": "Abholen",
 "every fourth hit is a home run": "jeder vierte Treffer ist ein Homerun",
 "mastery, +{0}% damage": "Meisterschaft, +{0}% Schaden",
 

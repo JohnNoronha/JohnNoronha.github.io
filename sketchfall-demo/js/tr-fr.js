@@ -1,5 +1,7 @@
 'use strict';
 LX.fr = {
+
+"Collect": "Encaisser",
 "every fourth hit is a home run": "un coup sur quatre est un home run",
 "mastery, +{0}% damage": "de maîtrise, +{0}% de dégâts",
 
