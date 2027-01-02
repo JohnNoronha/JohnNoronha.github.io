@@ -6526,19 +6526,19 @@ LX.es = {
 "Once a day, soldier.": "Una vez al día, soldado.",
 "{0} of {1} found. Prizes at 5, 12 and all of them.": "{0} de {1} encontrados. Premios con 5, 12 y todos.",
 "Not a code. Nice word, though.": "No es un código. Pero bonita palabra.",
-"Makes you grow. For a minute. Then trousers happen.": "Te hace crecer. Un minuto. Luego vienen los pantalones.",
+
 "99.1% sugar. He is very proud of it.": "99,1 % azúcar. Está orgullosísimo.",
 "No, we do not have grapes.": "No, no tenemos uvas.",
 "Longest reach of anything you hold in one hand. Mind the snakes.": "El mayor alcance de todo lo que cabe en una mano. Ojo con las serpientes.",
 "Whoso pulleth out this pencil… also has to sharpen it.": "Quien saque este lápiz… también tendrá que afilarlo.",
 "Stops bullets in another game. Here it makes a lovely sound.": "En otro juego para balas. Aquí hace un ruido precioso.",
 "Explain your problems to it. That is honestly how it works.": "Cuéntale tus problemas. De verdad que funciona así.",
-"You grow. Everything looks shorter, including the queue.": "Creces. Todo parece más bajo, incluida la cola.",
+
 "Quack. You found the bug yourself. +0 for the duck.": "Cuac. Encontraste el fallo tú. +0 para el pato.",
 "It listens better than most.": "Escucha mejor que la mayoría.",
 "It’s a me! …Sorry. Habit. I am on my day off.": "¡Soy yo! …Perdón. La costumbre. Hoy libro.",
 "Thirty-odd years down pipes and not one of them led to plumbing.": "Treinta y tantos años bajando por tuberías y ni una llevaba a la fontanería.",
-"Eat it standing up. And not indoors.": "Cómetela de pie. Y no en interiores.",
+
 "Ha! With those knees? Come back with 10 of strength.": "¡Ja! ¿Con esas rodillas? Vuelve con 10 de fuerza.",
 "Bellissimo! Take my spare cap. Never jump on a hedgehog.": "¡Bellissimo! Toma mi gorra de repuesto. Nunca saltes sobre un erizo.",
 "Did you find the princess?": "¿Encontraste a la princesa?",
@@ -6638,7 +6638,7 @@ LX.es = {
 "Where we are going there are roads. Badly drawn, but there are.": "A donde vamos sí hay carreteras. Mal dibujadas, pero hay.",
 "Can I sell you a hoverboard?": "¿Te vendo un aeropatín?",
 "The skate shop has the Hoverline. It took them long enough.": "La tienda de skate tiene el Hoverline. Ya era hora.",
-"Back to size.": "Otra vez a tu tamaño.",
+
 "Impressive. You may keep the helmet. I have eleven. The €3,000 is an inheritance. Do not ask from whom.": "Impresionante. Quédate el casco. Tengo once. Los 3000 € son una herencia. No preguntes de quién.",
 "The breathing fades behind you.": "La respiración se apaga a tu espalda.",
 "Hhhh… ksss. I have nothing more to teach you. Hhhh. Do you have an inhaler?": "Hhhh… ksss. No me queda nada que enseñarte. Hhhh. ¿Tienes un inhalador?",

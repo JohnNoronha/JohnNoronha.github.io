@@ -6469,19 +6469,19 @@ LX.de = {
 "Once a day, soldier.": "Einmal am Tag, Soldat.",
 "{0} of {1} found. Prizes at 5, 12 and all of them.": "{0} von {1} gefunden. Preise bei 5, 12 und allen.",
 "Not a code. Nice word, though.": "Kein Code. Aber ein schönes Wort.",
-"Makes you grow. For a minute. Then trousers happen.": "Lässt dich wachsen. Eine Minute. Dann kommt die Hose ins Spiel.",
+
 "99.1% sugar. He is very proud of it.": "99,1 % Zucker. Er ist sehr stolz drauf.",
 "No, we do not have grapes.": "Nein, wir haben keine Trauben.",
 "Longest reach of anything you hold in one hand. Mind the snakes.": "Die größte Reichweite von allem für eine Hand. Vorsicht, Schlangen.",
 "Whoso pulleth out this pencil… also has to sharpen it.": "Wer diesen Stift herauszieht… muss ihn auch spitzen.",
 "Stops bullets in another game. Here it makes a lovely sound.": "In einem anderen Spiel hält sie Kugeln auf. Hier klingt sie nur schön.",
 "Explain your problems to it. That is honestly how it works.": "Erklär ihr deine Probleme. So funktioniert das wirklich.",
-"You grow. Everything looks shorter, including the queue.": "Du wächst. Alles sieht kleiner aus, auch die Schlange.",
+
 "Quack. You found the bug yourself. +0 for the duck.": "Quak. Du hast den Fehler selbst gefunden. +0 für die Ente.",
 "It listens better than most.": "Sie hört besser zu als die meisten.",
 "It’s a me! …Sorry. Habit. I am on my day off.": "Ich bin’s! …Sorry. Gewohnheit. Ich hab heute frei.",
 "Thirty-odd years down pipes and not one of them led to plumbing.": "Über dreißig Jahre Rohre runter, und kein einziges führte zu einem Klempnerjob.",
-"Eat it standing up. And not indoors.": "Iss ihn im Stehen. Und nicht drinnen.",
+
 "Ha! With those knees? Come back with 10 of strength.": "Ha! Mit den Knien? Komm mit 10 Stärke wieder.",
 "Bellissimo! Take my spare cap. Never jump on a hedgehog.": "Bellissimo! Nimm meine Ersatzmütze. Spring nie auf einen Igel.",
 "Did you find the princess?": "Hast du die Prinzessin gefunden?",
@@ -6579,7 +6579,7 @@ LX.de = {
 "Where we are going there are roads. Badly drawn, but there are.": "Wo wir hinfahren, gibt es Straßen. Schlecht gezeichnet, aber es gibt welche.",
 "Can I sell you a hoverboard?": "Willst du ein Hoverboard kaufen?",
 "The skate shop has the Hoverline. It took them long enough.": "Der Skateshop hat das Hoverline. Hat ja lange genug gedauert.",
-"Back to size.": "Wieder normale Größe.",
+
 "Impressive. You may keep the helmet. I have eleven. The €3,000 is an inheritance. Do not ask from whom.": "Beeindruckend. Behalt den Helm. Ich hab elf. Die 3.000 € sind ein Erbe. Frag nicht, von wem.",
 "The breathing fades behind you.": "Das Atmen hinter dir wird leiser.",
 "Hhhh… ksss. I have nothing more to teach you. Hhhh. Do you have an inhaler?": "Hhhh… ksss. Ich kann dir nichts mehr beibringen. Hhhh. Hast du einen Inhalator?",
