@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="no-js" >
+<html lang="en">
 <head>
 
     <!-- Google tag (gtag.js) -->
@@ -12,30 +12,44 @@
         gtag('config', 'G-KCJ93YY7XZ');
     </script>
 
-    <!--- basic page needs
-    ================================================== -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>João Noronha Barros – Multimedia Designer &amp; Content Marketer, Utrecht</title>
-    <meta name="description" content="João Noronha Barros – Multimedia Designer &amp; Content Marketer, Utrecht">
+    <meta name="description" content="Portfolio of João Noronha Barros, multimedia designer and content marketer in Utrecht: brand identities, websites, video and content for VR Expert, 5CA, MAAT and more.">
     <meta name="author" content="João Noronha Barros">
+    <meta name="theme-color" content="#101112">
+    <link rel="canonical" href="https://www.joao-noronha.com/">
+
+    <!-- preview card when the link is shared (LinkedIn, WhatsApp, email) -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.joao-noronha.com/">
     <meta property="og:title" content="João Noronha Barros – Multimedia Designer &amp; Content Marketer, Utrecht">
-    <meta property="og:description" content="Portfolio of João Noronha Barros: branding, UI/UX, video and content marketing.">
+    <meta property="og:description" content="Portfolio of João Noronha Barros, multimedia designer and content marketer in Utrecht: brand identities, websites, video and content for VR Expert, 5CA, MAAT and more.">
+    <meta property="og:image" content="https://www.joao-noronha.com/images/share.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
 
-    <script>
-        document.documentElement.classList.remove('no-js');
-        document.documentElement.classList.add('js');
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "João Noronha Barros",
+        "jobTitle": "Multimedia Designer & Content Marketer",
+        "url": "https://www.joao-noronha.com/",
+        "image": "https://www.joao-noronha.com/images/share.jpg",
+        "address": { "@type": "PostalAddress", "addressLocality": "Utrecht", "addressCountry": "NL" },
+        "knowsLanguage": ["pt", "en", "es", "fr", "nl"],
+        "sameAs": ["https://www.linkedin.com/in/joaonoronhabarros/", "https://www.behance.net/joonoronha6", "https://www.youtube.com/@joaonoronhabarros"]
+    }
     </script>
 
-    <!-- CSS
-    ================================================== -->
-    <link rel="stylesheet" href="css/vendor.css">
-    <link rel="stylesheet" href="css/styles.css?v=20261228c">
+    <link rel="preload" href="images/hero-photo.webp" as="image" imagesrcset="images/hero-photo-800.webp 800w, images/hero-photo.webp 1398w" imagesizes="(max-width: 800px) 100vw, 50vw" fetchpriority="high">
+    <link rel="preload" href="images/hero-jn.webp" as="image" media="(min-width: 801px)">
+    <link rel="preload" href="fonts/play-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/play-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/site.css?v=4">
 
-    <!-- favicons
-    ================================================== -->
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
@@ -45,1050 +59,1075 @@
 
 <body id="top">
 
+    <a class="skip" href="#main">Skip to content</a>
 
-    <!-- preloader
+    <!-- # header
     ================================================== -->
-    <div id="preloader">
-        <div id="loader">
+    <header class="header">
+        <a class="header__logo" href="#top"><img src="images/JNlogo-96.webp" width="44" height="44" alt="João Noronha Barros, back to top"></a>
+
+        <button class="header__toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+
+        <div class="header__menu" id="menu">
+            <nav aria-label="Main">
+                <a href="#works">Portfolio</a>
+                <a href="https://www.youtube.com/watch?v=P57MPw_Dp7A" data-video="P57MPw_Dp7A" target="_blank" rel="noopener">Showreel</a>
+                <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#services">Services</a>
+                <a href="#sketchfall">Sketchfall</a>
+                <a href="vr-gallery/">VR Gallery</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <ul class="social">
+                <li><a href="https://www.linkedin.com/in/joaonoronhabarros/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.76 0-5 2.24-5 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5v-14c0-2.76-2.24-5-5-5zm-11 19h-3v-10h3v10zm-1.5-11.27c-.97 0-1.75-.79-1.75-1.76s.78-1.75 1.75-1.75 1.75.78 1.75 1.75-.78 1.76-1.75 1.76zm13.5 11.27h-3v-5.6c0-1.34-.03-3.07-1.87-3.07-1.87 0-2.16 1.46-2.16 2.96v5.71h-3v-10h2.88v1.36h.04c.4-.76 1.38-1.55 2.84-1.55 3.04 0 3.6 2 3.6 4.59v5.6z" /></svg></a></li>
+                <li><a href="https://www.behance.net/joonoronha6" target="_blank" rel="noopener" aria-label="Behance"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M22 7h-7v-2h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-1.729-5.564-5.675 0-3.91 2.325-5.92 5.466-5.92 3.082 0 4.964 1.782 5.375 4.426.078.506.109 1.188.095 2.14h-8.027c.13 3.211 3.483 3.312 4.588 2.029h3.168zm-7.686-4h4.965c-.105-1.547-1.136-2.219-2.477-2.219-1.466 0-2.277.768-2.488 2.219zm-9.574 6.988h-6.466v-14.967h6.953c5.476.081 5.58 5.444 2.72 6.906 3.461 1.26 3.577 8.061-3.207 8.061zm-3.466-8.988h3.584c2.508 0 2.906-3-.312-3h-3.272v3zm3.391 3h-3.391v3.016h3.341c3.055 0 2.868-3.016.05-3.016z" /></svg></a></li>
+                <li><a href="https://www.youtube.com/@joaonoronhabarros" target="_blank" rel="noopener" aria-label="YouTube"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a2.997 2.997 0 0 0-2.112-2.12C19.608 3.5 12 3.5 12 3.5s-7.608 0-9.386.566a2.997 2.997 0 0 0-2.112 2.12A31.53 31.53 0 0 0 0 12a31.53 31.53 0 0 0 .502 5.814 2.997 2.997 0 0 0 2.112 2.12c1.778.566 9.386.566 9.386.566s7.608 0 9.386-.566a2.997 2.997 0 0 0 2.112-2.12A31.53 31.53 0 0 0 24 12a31.53 31.53 0 0 0-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" /></svg></a></li>
+                <li><a href="https://www.instagram.com/oldschoolcartoon.noronha/" target="_blank" rel="noopener" aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M11.999,7.377c-2.554,0-4.623,2.07-4.623,4.623c0,2.554,2.069,4.624,4.623,4.624c2.552,0,4.623-2.07,4.623-4.624 C16.622,9.447,14.551,7.377,11.999,7.377L11.999,7.377z M11.999,15.004c-1.659,0-3.004-1.345-3.004-3.003 c0-1.659,1.345-3.003,3.004-3.003s3.002,1.344,3.002,3.003C15.001,13.659,13.658,15.004,11.999,15.004L11.999,15.004z"></path><circle cx="16.806" cy="7.207" r="1.078"></circle><path d="M20.533,6.111c-0.469-1.209-1.424-2.165-2.633-2.632c-0.699-0.263-1.438-0.404-2.186-0.42 c-0.963-0.042-1.268-0.054-3.71-0.054s-2.755,0-3.71,0.054C7.548,3.074,6.809,3.215,6.11,3.479C4.9,3.946,3.945,4.902,3.477,6.111 c-0.263,0.7-0.404,1.438-0.419,2.186c-0.043,0.962-0.056,1.267-0.056,3.71c0,2.442,0,2.753,0.056,3.71 c0.015,0.748,0.156,1.486,0.419,2.187c0.469,1.208,1.424,2.164,2.634,2.632c0.696,0.272,1.435,0.426,2.185,0.45 c0.963,0.042,1.268,0.055,3.71,0.055s2.755,0,3.71-0.055c0.747-0.015,1.486-0.157,2.186-0.419c1.209-0.469,2.164-1.424,2.633-2.633 c0.263-0.7,0.404-1.438,0.419-2.186c0.043-0.962,0.056-1.267,0.056-3.71s0-2.753-0.056-3.71C20.941,7.57,20.801,6.819,20.533,6.111z M19.315,15.643c-0.007,0.576-0.111,1.147-0.311,1.688c-0.305,0.787-0.926,1.409-1.712,1.711c-0.535,0.199-1.099,0.303-1.67,0.311 c-0.95,0.044-1.218,0.055-3.654,0.055c-2.438,0-2.687,0-3.655-0.055c-0.569-0.007-1.135-0.112-1.669-0.311 c-0.789-0.301-1.414-0.923-1.719-1.711c-0.196-0.534-0.302-1.099-0.311-1.669c-0.043-0.95-0.053-1.218-0.053-3.654 c0-2.437,0-2.686,0.053-3.655c0.007-0.576,0.111-1.146,0.311-1.687c0.305-0.789,0.93-1.41,1.719-1.712 c0.534-0.198,1.1-0.303,1.669-0.311c0.951-0.043,1.218-0.055,3.655-0.055c2.437,0,2.687,0,3.654,0.055 c0.571,0.007,1.135,0.112,1.67,0.311c0.786,0.303,1.407,0.925,1.712,1.712c0.196,0.534,0.302,1.099,0.311,1.669 c0.043,0.951,0.054,1.218,0.054,3.655c0,2.436,0,2.698-0.043,3.654H19.315z"></path></svg></a></li>
+            </ul>
         </div>
-    </div>
+    </header>
 
+    <main id="main">
 
-    <!-- page wrap
-    ================================================== -->
-    <div class="s-pagewrap">
-
-
-
-        <!-- # site header
-    ================================================== -->
-        <header class="s-header">
-
-            <div class="s-header__block">
-                <div class="s-header__logo">
-                    <a class="logo" href="index.html">
-                        <img src="images/JNlogo.png" width="34" height="34" alt="João Noronha Barros – home">
-                    </a>
-                </div>
-
-                <a class="s-header__menu-toggle" href="#0"><span>Menu</span></a>
-            </div> <!-- end s-header__block -->
-
-            <div class="row s-header__nav-wrap">
-                <nav class="s-header__nav">
-                    <ul>
-                        <li class="current"><a href="#intro" class="smoothscroll">Intro</a></li>
-                        <li><a href="#works" class="smoothscroll">Portfolio</a></li>
-                        <li><a href="vr-gallery/">VR Gallery</a></li>
-                        <li><a href="sketchfall-demo/">Sketchfall</a></li>
-                        <li><a href="#services" class="smoothscroll">Services & CV</a></li>
-                        <li><a href="#contact" class="smoothscroll">Get In Touch</a></li>
-                    </ul>
-                </nav>
-
-                <ul class="s-header__social">
-                    <li>
-                        <a href="https://www.behance.net/joonoronha6" target="_blank" >
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M22 7h-7v-2h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-1.729-5.564-5.675 0-3.91 2.325-5.92 5.466-5.92 3.082 0 4.964 1.782 5.375 4.426.078.506.109 1.188.095 2.14h-8.027c.13 3.211 3.483 3.312 4.588 2.029h3.168zm-7.686-4h4.965c-.105-1.547-1.136-2.219-2.477-2.219-1.466 0-2.277.768-2.488 2.219zm-9.574 6.988h-6.466v-14.967h6.953c5.476.081 5.58 5.444 2.72 6.906 3.461 1.26 3.577 8.061-3.207 8.061zm-3.466-8.988h3.584c2.508 0 2.906-3-.312-3h-3.272v3zm3.391 3h-3.391v3.016h3.341c3.055 0 2.868-3.016.05-3.016z" /></svg>                            <span class="screen-reader-text">Behance</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.youtube.com/@joaonoronhabarros" target="_blank" >
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a2.997 2.997 0 0 0-2.112-2.12C19.608 3.5 12 3.5 12 3.5s-7.608 0-9.386.566a2.997 2.997 0 0 0-2.112 2.12A31.53 31.53 0 0 0 0 12a31.53 31.53 0 0 0 .502 5.814 2.997 2.997 0 0 0 2.112 2.12c1.778.566 9.386.566 9.386.566s7.608 0 9.386-.566a2.997 2.997 0 0 0 2.112-2.12A31.53 31.53 0 0 0 24 12a31.53 31.53 0 0 0-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" /></svg>
-                            <span class="screen-reader-text">YouTube</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.instagram.com/oldschoolcartoon.noronha/" target="_blank" >
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill:rgba(0, 0, 0, 1)"><path d="M11.999,7.377c-2.554,0-4.623,2.07-4.623,4.623c0,2.554,2.069,4.624,4.623,4.624c2.552,0,4.623-2.07,4.623-4.624 C16.622,9.447,14.551,7.377,11.999,7.377L11.999,7.377z M11.999,15.004c-1.659,0-3.004-1.345-3.004-3.003 c0-1.659,1.345-3.003,3.004-3.003s3.002,1.344,3.002,3.003C15.001,13.659,13.658,15.004,11.999,15.004L11.999,15.004z"></path><circle cx="16.806" cy="7.207" r="1.078"></circle><path d="M20.533,6.111c-0.469-1.209-1.424-2.165-2.633-2.632c-0.699-0.263-1.438-0.404-2.186-0.42 c-0.963-0.042-1.268-0.054-3.71-0.054s-2.755,0-3.71,0.054C7.548,3.074,6.809,3.215,6.11,3.479C4.9,3.946,3.945,4.902,3.477,6.111 c-0.263,0.7-0.404,1.438-0.419,2.186c-0.043,0.962-0.056,1.267-0.056,3.71c0,2.442,0,2.753,0.056,3.71 c0.015,0.748,0.156,1.486,0.419,2.187c0.469,1.208,1.424,2.164,2.634,2.632c0.696,0.272,1.435,0.426,2.185,0.45 c0.963,0.042,1.268,0.055,3.71,0.055s2.755,0,3.71-0.055c0.747-0.015,1.486-0.157,2.186-0.419c1.209-0.469,2.164-1.424,2.633-2.633 c0.263-0.7,0.404-1.438,0.419-2.186c0.043-0.962,0.056-1.267,0.056-3.71s0-2.753-0.056-3.71C20.941,7.57,20.801,6.819,20.533,6.111z M19.315,15.643c-0.007,0.576-0.111,1.147-0.311,1.688c-0.305,0.787-0.926,1.409-1.712,1.711c-0.535,0.199-1.099,0.303-1.67,0.311 c-0.95,0.044-1.218,0.055-3.654,0.055c-2.438,0-2.687,0-3.655-0.055c-0.569-0.007-1.135-0.112-1.669-0.311 c-0.789-0.301-1.414-0.923-1.719-1.711c-0.196-0.534-0.302-1.099-0.311-1.669c-0.043-0.95-0.053-1.218-0.053-3.654 c0-2.437,0-2.686,0.053-3.655c0.007-0.576,0.111-1.146,0.311-1.687c0.305-0.789,0.93-1.41,1.719-1.712 c0.534-0.198,1.1-0.303,1.669-0.311c0.951-0.043,1.218-0.055,3.655-0.055c2.437,0,2.687,0,3.654,0.055 c0.571,0.007,1.135,0.112,1.67,0.311c0.786,0.303,1.407,0.925,1.712,1.712c0.196,0.534,0.302,1.099,0.311,1.669 c0.043,0.951,0.054,1.218,0.054,3.655c0,2.436,0,2.698-0.043,3.654H19.315z"></path></svg>
-                            <span class="screen-reader-text">Instagram</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.linkedin.com/in/joaonoronhabarros/" target="_blank" >
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.76 0-5 2.24-5 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5v-14c0-2.76-2.24-5-5-5zm-11 19h-3v-10h3v10zm-1.5-11.27c-.97 0-1.75-.79-1.75-1.76s.78-1.75 1.75-1.75 1.75.78 1.75 1.75-.78 1.76-1.75 1.76zm13.5 11.27h-3v-5.6c0-1.34-.03-3.07-1.87-3.07-1.87 0-2.16 1.46-2.16 2.96v5.71h-3v-10h2.88v1.36h.04c.4-.76 1.38-1.55 2.84-1.55 3.04 0 3.6 2 3.6 4.59v5.6z" /></svg>
-                            <span class="screen-reader-text">LinkedIn</span>
-                        </a>
-                    </li>
-                </ul>
-            </div> <!-- end s-header__nav-wrap -->
-
-        </header> <!-- end s-header -->
-        <!-- # intro
-    ================================================== -->
-        <div class="video-block" style="margin-top:70px">
-            <span class="video-block__bg-left"></span>
-            <span class="video-block__bg-right"></span>
-
-            <div class="video-block__content">
-                <a href="https://www.youtube.com/embed/P57MPw_Dp7A?autoplay=1&amp;rel=0" class="video-link" aria-label="Watch showreel">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill:rgba(0, 0, 0, 1);"><path d="M7 6L7 18 17 12z"></path></svg>
-                </a>
-                
-                <p class="video-caption">
-                    Watch Showreel
+        <!-- # hero
+        ================================================== -->
+        <section class="hero" aria-label="Introduction">
+            <div class="hero__text">
+                <h1>João <span>Noronha</span> Barros</h1>
+                <p class="hero__role">Multimedia Designer &amp; Content&nbsp;Marketer</p>
+                <p class="hero__line">I design brands, make content and cut video.</p>
+                <p class="hero__buttons">
+                    <a class="btn btn--primary" href="files/Joao_Noronha_Portfolio_2026.pdf" target="_blank" download="Joao_Noronha_Barros_Portfolio_2026.pdf">Portfolio PDF</a>
+                    <a class="btn" href="files/Joao_de_Barros_CV.pdf" target="_blank" download="Joao_Noronha_Barros_CV_2026.pdf">CV</a>
+                    <a class="btn" href="mailto:joaonoronhabarros@gmail.com">Email</a>
                 </p>
             </div>
-        </div>  <!--end video-block-->
-
-        <section id="intro" class="s-intro target-section">
-
-
-
-            <div class="row">
-                <div class="column">
-                    <div class="s-intro__top-block">
-                        <div class="s-intro__hero">
-                            <h1 class="s-intro__name">João <span>Noronha</span> Barros</h1>
-                            <p class="s-intro__role">Multimedia Designer &amp; Content Marketer</p>
-                            <div class="s-intro__buttons">
-                                <a class="btn btn--primary" href="files/Joao_Noronha_Portfolio_2026.pdf" target="_blank" download="Joao_Noronha_Barros_Portfolio_2026.pdf">Portfolio PDF</a>
-                                <a class="btn btn--stroke" href="files/Joao_de_Barros_CV.pdf" target="_blank" download="Joao_Noronha_Barros_CV_2026.pdf">CV</a>
-                                <a class="btn btn--stroke" href="mailto:joaonoronhabarros@gmail.com">Email</a>
-                            </div>
-                        </div>
-
-                        <!-- SHOWREEL
-                             Hidden until there is a real showreel. To show it: replace JRi2hqpb90g below
-                             with the showreel's YouTube video ID (the part after "watch?v=") and delete
-                             the word "hidden" from the <div class="s-intro__showreel" ...> line. -->
-                        <div class="s-intro__showreel" id="showreel" hidden>
-                            <h3 class="text-pretitle">Showreel</h3>
-                            <div class="s-intro__showreel-frame">
-                                <iframe src="https://www.youtube-nocookie.com/embed/JRi2hqpb90g" title="João Noronha Barros – showreel" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-                            </div>
-                        </div>
-
-                        <a href="#services" class="s-intro__scroll-down smoothscroll">
-                            <span>Scroll Down</span>
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill:rgba(0, 0, 0, 1);transform:rotate(180deg);-ms-filter:progid:DXImageTransform.Microsoft.BasicImage(rotation=2)"><path d="M21 11L6.414 11 11.707 5.707 10.293 4.293 2.586 12 10.293 19.707 11.707 18.293 6.414 13 21 13z"></path></svg>
-                        </a>
-
-                    </div>
-                </div>
-            </div>
-
-            <div class="row row-x-center s-intro__about-wrap">
-                <div class="column s-intro__about">
-                    <h2 class="s-intro__about-title">
-                        Hi there! I’m João Noronha Barros.
-                    </h2>
-
-                    <p>
-                        I’m a multimedia designer and content marketer based in Utrecht, Netherlands, with 6+ years of experience in tech, gaming, culture and TV.
-                        Most recently I was Content Marketer at VR Expert (2025–2027), where I built two new brands, Robot Expert and VR Expert AI, from identity and website to launch. I also created the product videos, website content and campaigns for VR Expert itself.
-
-                        <br>
-                        <br>
-
-                        Before that, I was Senior Designer at 5CA (2024–2025), where I led marketing visuals and the UX/UI design of the 5CA People platform. I ran social media at Pakhuis de Zwijger in Amsterdam during an internship, designed exhibition and campaign materials at MAAT in Lisbon, and worked on art production for Banijay France.
-
-                        <br>
-                        <br>
-
-                        I take ideas from concept to finished work: brand identities, websites, social campaigns, video and motion graphics. I speak Portuguese, English, Spanish, French and Dutch, and I love illustration, animation, VR and gaming.
-                    </p>
-
-                </div>
-            </div>
-        </section> <!-- end s-intro -->
-        
-        <!-- ## works
-    ================================================== -->
-   <section id="works" class="s-works target-section">
-
-    <div class="row section-header section-header--dark has-bottom-sep">
-        <div class="column lg-12">
-            <h3 class="text-pretitle">Portfolio</h3>
-            <h1 class="text-display-title">Here are some of my works. Feel free to check them out.</h1>
-            <a class="btn btn--stroke" href="files/Joao_Noronha_Portfolio_2026.pdf" target="_blank" download="Joao_Noronha_Barros_Portfolio_2026.pdf">Download Portfolio (PDF)</a>
-        </div>
-    </div> <!-- end section-header -->
-
-
-    <!-- Images go here (own row, OUTSIDE folio-list) -->
-<div class="row u-add-half-bottom images-block">
-
-    <div class="column lg-6 tab-12">
-        <h3 class="u-add-bottom"></h3>
-        <figure>
-            <img src="images/Mobile.gif" alt="Mobile preview">
-            <figcaption>
-        
-            </figcaption>
-        </figure>
-    </div>
-
-    <div class="column lg-6 tab-12">
-        <h3 class="u-add-bottom"></h3>
-        <figure>
-            <img src="images/Laptop.gif" alt="Laptop preview">
-            <figcaption>
-            
-            </figcaption>
-        </figure>
-    </div>
-
-</div> <!-- end images-block -->
-
-
-    <!-- folio tiles start AFTER the images -->
-    <div class="row folio-list block-lg-one-third block-tab-one-half block-stack-on-550 collapse" data-animate-block>
-
-            <!--VR Expert-->
-            <div class="column">
-                <div class="folio-item" data-animate-el>
-                    <div class="folio-item__thumb">
-                        <a class="folio-item__thumb-link" href="images/portfolio/gallery/g-VRE.jpg" title="VR Expert" data-size="1050x700">
-                            <img src="images/portfolio/VRE.jpg"
-                                 srcset="images/portfolio/VRE.jpg 1x, images/portfolio/VRE2x.jpg 2x" alt="VR Expert">
-                        </a>
-                    </div>
-                    <div class="folio-item__info">
-                        <div class="folio-item__cat">Content Marketing</div>
-                        <h4 class="folio-item__title">VR Expert</h4>
-                    </div>
-                    <a href="https://www.behance.net/gallery/259492361/VR-Expert-Content-Marketing-Website-Product-Video" target="_blank" title="Project Link" class="folio-item__project-link">Project Link</a>
-                    <div class="folio-item__caption">
-                        <p>
-                            At VR Expert, an enterprise VR/AR hardware distributor with offices across Europe and North America, I worked as a Content Marketer (2025–2027). I was responsible for the brand's content and marketing, working with the sales and product teams to present XR hardware from brands like Meta, PICO, HTC VIVE and Varjo to business customers.
-                            <br>
-                            Website Design: Designed and maintained the website and product pages, focusing on clear navigation and a smooth path from product discovery to quote request.
-                            <br>
-                            Social Media & Campaigns: Ran the LinkedIn channel and marketing campaigns, creating posts, banners and visuals for product launches and events.
-                            <br>
-                            Product Video: Managed VR Expert's YouTube channel and filmed, edited and animated its videos, from product launches and how-to guides (like the Plug &amp; Play VR Education Kit and the VR Casting Station) to event recaps from AWE USA and Immersive Tech Week.
-                            <br>
-                            New Brands: Built two new brands inside the company, VR Expert AI and Robot Expert, from identity to website to launch.
-                            <br>
-                            Designs Link: <a href="https://www.behance.net/gallery/259492361/VR-Expert-Content-Marketing-Website-Product-Video" target="_blank" title="VR Expert Designs">www.behance.net/gallery/VR-Expert-Content-Marketing-Website-Product-Video/</a>
-                            <br>
-                            Website Link: <a href="https://vr-expert.com/" target="_blank" title="VR Expert">www.vr-expert.com/</a>
-                        </p>
-                    </div>
-                </div>
-            </div> <!-- end column -->
-
-            <!--VR Expert AI-->
-            <div class="column">
-                <div class="folio-item" data-animate-el>
-                    <div class="folio-item__thumb">
-                        <a class="folio-item__thumb-link" href="images/portfolio/gallery/g-VREAI.jpg" title="VR Expert AI" data-size="1050x700">
-                            <img src="images/portfolio/VREAI.jpg"
-                                 srcset="images/portfolio/VREAI.jpg 1x, images/portfolio/VREAI2x.jpg 2x" alt="VR Expert AI">
-                        </a>
-                    </div>
-                    <div class="folio-item__info">
-                        <div class="folio-item__cat">Branding</div>
-                        <h4 class="folio-item__title">VR Expert AI</h4>
-                    </div>
-                    <a href="https://www.behance.net/gallery/259492423/VR-Expert-AI-Brand-Identity-E-commerce-Website" target="_blank" title="Project Link" class="folio-item__project-link">Project Link</a>
-                    <div class="folio-item__caption">
-                        <p>
-                            VR Expert AI is a spin-off brand of VR Expert for enterprise AI glasses, smart eyewear and assisted reality solutions. I created the brand from the ground up and designed its online store.
-                            <br>
-                            Brand Identity: Developed the visual identity, extending the VR Expert brand into a new, AI-focused look.
-                            <br>
-                            E-commerce Website Design: Designed the online store, from product pages and use-case stories for industries like logistics, healthcare and education to the quote and demo request flow.
-                            <br>
-                            Launch Content: Created the LinkedIn page and launch content to introduce the brand to business customers.
-                            <br>
-                            Designs Link: <a href="https://www.behance.net/gallery/259492423/VR-Expert-AI-Brand-Identity-E-commerce-Website" target="_blank" title="VR Expert AI Designs">www.behance.net/gallery/VR-Expert-AI-Brand-Identity-E-commerce-Website/</a>
-                            <br>
-                            Website Link: <a href="https://ai.vr-expert.com/" target="_blank" title="VR Expert AI">www.ai.vr-expert.com/</a>
-                        </p>
-                    </div>
-                </div>
-            </div> <!-- end column -->
-
-            <!--Robot Expert-->
-            <div class="column">
-                <div class="folio-item" data-animate-el>
-                    <div class="folio-item__thumb">
-                        <a class="folio-item__thumb-link" href="images/portfolio/gallery/g-RobotExpert.jpg" title="Robot Expert" data-size="1050x700">
-                            <img src="images/portfolio/RobotExpert.jpg"
-                                 srcset="images/portfolio/RobotExpert.jpg 1x, images/portfolio/RobotExpert2x.jpg 2x" alt="Robot Expert">
-                        </a>
-                    </div>
-                    <div class="folio-item__info">
-                        <div class="folio-item__cat">Branding</div>
-                        <h4 class="folio-item__title">Robot Expert</h4>
-                    </div>
-                    <a href="https://www.behance.net/gallery/259492481/Robot-Expert-Brand-Identity-Website" target="_blank" title="Project Link" class="folio-item__project-link">Project Link</a>
-                    <div class="folio-item__caption">
-                        <p>
-                            Robot Expert is a new brand, part of VR Expert, that rents humanoid robots and robot dogs for corporate events, trade shows, brand activations and parties. I built it from scratch, from the first logo sketch to launch.
-                            <br>
-                            Brand Identity: Designed the logo and visual identity, giving the brand its own look while keeping a clear link to VR Expert.
-                            <br>
-                            Website Design: Designed the multilingual website, presenting robot experiences, rentals and quote requests in a clear and engaging way.
-                            <br>
-                            LinkedIn & Social Content: Set up the LinkedIn page and created all launch posts, photos and videos of the robots at events.
-                            <br>
-                            Designs Link: <a href="https://www.behance.net/gallery/259492481/Robot-Expert-Brand-Identity-Website" target="_blank" title="Robot Expert Designs">www.behance.net/gallery/Robot-Expert-Brand-Identity-Website/</a>
-                            <br>
-                            Website Link: <a href="https://rental.robot-expert.com/" target="_blank" title="Robot Expert">www.rental.robot-expert.com/</a>
-                        </p>
-                    </div>
-                </div>
-            </div> <!-- end column -->
-
-            <!--Multimedia Designer-->
-            <div class="column">
-                <div class="folio-item" data-animate-el>
-                    <div class="folio-item__thumb">
-                        <a class="folio-item__thumb-link" href="images/portfolio/gallery/g-JN.jpg" title="Design Projects" data-size="1050x700">
-                            <img src="images/portfolio/JN.jpg"
-                                 srcset="images/portfolio/JN.jpg 1x, images/portfolio/JN2x.jpg 2x" alt="Design Projects">
-                        </a>
-                    </div>
-                    <div class="folio-item__info">
-                        <div class="folio-item__cat">Multimedia Designer</div>
-                        <h4 class="folio-item__title">Design Projects</h4>
-                    </div>
-                    <a href="https://www.behance.net/joonoronha6"  target="_blank"  title="Project Link" class="folio-item__project-link">Project Link</a>
-                    <div class="folio-item__caption">
-                        <p>
-                            A selection of independent projects developed for different companies and clients, ranging from video production and editing to graphic design, branding and content creation. These works reflect my versatility and ability to adapt to different industries, delivering creative solutions tailored to each client’s needs.
-                            <br>
-                            Link: <a href="https://www.behance.net/joonoronha6" target="_blank" title="Freelance Projects">www.behance.net/joonoronha6</a>
-                        </p>
-                    </div>
-                </div>
-            </div> <!-- end column -->
-
-            <!--5CA-->
-            <div class="column">
-                <div class="folio-item" data-animate-el>
-                    <div class="folio-item__thumb">
-                        <a class="folio-item__thumb-link" href="images/portfolio/gallery/g-5ca.jpg" title="5CA" data-size="1050x700">
-                            <img src="images/portfolio/5ca.png" width="600" height="650"
-                                 srcset="images/portfolio/5ca.png 1x, images/portfolio/5ca.png 2x" alt="5CA">
-                        </a>
-                    </div>
-                    <div class="folio-item__info">
-                        <div class="folio-item__cat">Branding</div>
-                        <h4 class="folio-item__title">5CA</h4>
-                    </div>
-                    <a href="https://www.behance.net/gallery/239500561/5CA" target="_blank"  title="5CA Link" class="folio-item__project-link">Project Link</a>
-                    <div class="folio-item__caption">
-                        <p>
-                            At 5CA, a remote-first customer experience company that works with many gaming clients, I worked as Senior Designer (2024–2025). I designed the company’s marketing and brand visuals across web, email and social media.
-                            <br>
-                            Brand & Marketing Visuals: Led the design of marketing visuals and kept the 5CA look consistent across every channel.
-                            <br>
-                            Web & Email: Designed web pages and email layouts in Figma and Adobe.
-                            <br>
-                            Social Media: Designed social media posts and campaigns for 5CA’s channels.
-                            <br>
-                            Video & Photography: Filmed and edited videos for the 5CA YouTube channel and photographed company events.
-                            <br>
-                            Image Editing: Retouched photos and prepared images for campaigns in Photoshop.
-                            <br>
-                            Presentations: Designed slide decks for client pitches and internal events.
-                            <br>
-                            Testing: Used A/B test results to improve the creative over time.
-                            <br>
-                            Designs Link: <a href="https://www.behance.net/gallery/239500561/5CA" target="_blank" title="5CA Designs">www.behance.net/gallery/5CA.com/</a>
-                            <br>
-                            Website Link: <a href="https://5ca.com/" target="_blank" title="5CA Link">www.5ca.com/</a>
-                        </p>
-                    </div>
-                </div>
-            </div> <!-- end column -->
-            
-            <!--5CA People-->
-            <div class="column">
-                <div class="folio-item" data-animate-el>
-                    <div class="folio-item__thumb">
-                        <a class="folio-item__thumb-link" href="images/portfolio/gallery/g-5capeople.jpg" title="5CA People" data-size="1050x700">
-                            <img src="images/portfolio/5capeople.jpg"
-                                 srcset="images/portfolio/5capeople.jpg 1x, images/portfolio/5capeople2x.jpg 2x" alt="5CA People">
-                        </a>
-                    </div>
-                    <div class="folio-item__info">
-                        <div class="folio-item__cat">UI/UX Design</div>
-                        <h4 class="folio-item__title">5CA People</h4>
-                    </div>
-                    <a href="https://www.behance.net/gallery/239502403/5CA-People"  target="_blank"  title="Project Link" class="folio-item__project-link">Project Link</a>
-                    <div class="folio-item__caption">
-                        <p>
-                            As Senior Designer at 5CA, I led the design of 5CA People, the company’s platform for hiring multilingual customer experience talent.
-                            <br>
-                            Website Design: Designed the website, from wireframes to the final pages.
-                            <br>
-                            UX/UI Design: Improved the structure, navigation and accessibility of the site on desktop and mobile.
-                            <br>
-                            Design System: Built a custom design system in Figma to keep pages and components consistent.
-                            <br>
-                            Social Media Campaigns: Designed social media campaigns to promote the platform.
-                            <br>
-                            Designs Link: <a href="https://www.behance.net/gallery/239502403/5CA-People" target="_blank" title="5CA People">https://www.behance.net/gallery/5CA-People/</a>
-                            <br>
-                            Website Link: <a href="https://people.5ca.com/" target="_blank" title="5CA People">www.people.5ca.com/</a>
-                        </p>
-                    </div>
-                </div>
-            </div> <!-- end column -->
-            
-            <!--Pakhuis de Zwijger-->
-            <div class="column">
-                <div class="folio-item" data-animate-el>
-                    <div class="folio-item__thumb">
-                        <a class="folio-item__thumb-link" href="images/portfolio/gallery/g-PDZ.gif" title="Pakhuis de Zwijger" data-size="1050x700">
-                            <img src="images/portfolio/PDZ.jpg"
-                                 srcset="images/portfolio/PDZ.jpg 1x, images/portfolio/PDZ2x.jpg 2x" alt="Pakhuis de Zwijger">
-                        </a>
-                    </div>
-                    <div class="folio-item__info">
-                        <div class="folio-item__cat">Content Creation</div>
-                        <h4 class="folio-item__title">Pakhuis de Zwijger</h4>
-                    </div>
-                    <a href="https://dezwijger.nl/"  target="_blank"  title="Project Link" class="folio-item__project-link">Project Link</a>
-                    <div class="folio-item__caption">
-                        <p>
-                            At Pakhuis de Zwijger I worked as a Social Media Marketer during an internship (2023–2024), creating and managing content to engage the online community. My role included photographing and filming events, designing visuals for digital campaigns, supporting website design, and producing video projects that highlighted the organisation’s cultural and social impact. This experience allowed me to combine creativity with communication while working in a vibrant and international environment.
-                             <br>
-                            Designs Link: <a href="https://www.behance.net/gallery/239503171/Pakhuis-de-Zwijger" target="_blank" title="Pakhuis de Zwijger">https://www.behance.net/gallery/Pakhuis-de-Zwijger/</a>
-                            <br>
-                            Website Link: <a href="https://dezwijger.nl/" target="_blank" title="Pakhuis de Zwijger">www.dezwijger.nl/</a>
-                        </p>
-                    </div>
-                </div>
-            </div> <!-- end column -->
-            <!--SVDS-->
-            <div class="column">
-                <div class="folio-item" data-animate-el>
-                    <div class="folio-item__thumb">
-                        <a class="folio-item__thumb-link" href="images/portfolio/gallery/g-SVDS.jpg" title="Stem van de Stad" data-size="1050x700">
-                            <img src="images/portfolio/SVDS.jpg"
-                                 srcset="images/portfolio/SVDS.jpg 1x, images/portfolio/SVDS2x.jpg 2x" alt="Stem van de Stad">
-                        </a>
-                    </div>
-                    <div class="folio-item__info">
-                        <div class="folio-item__cat">Video Project</div>
-                        <h4 class="folio-item__title">Stem van de Stad</h4>
-                    </div>
-                    <a href="https://youtube.com/playlist?list=PLshYN4bhPXaWW5-QdT7AKpABxRZztCluG&feature=shared"  target="_blank"  title="Project Link" class="folio-item__project-link">Project Link</a>
-                    <div class="folio-item__caption">
-                        <p>
-                            This is the sixth season of Stem van de Stad, a project that takes us through the heart of Amsterdam, capturing the voices of the city. Alongside participants, youth, and experts, we explore relevant topics that shape the city and its residents. Edited and produced this project for Pakhuis de Zwijger, shared in the website and social media platforms.
-                            <br>
-                            Link: <a href="https://youtube.com/playlist?list=PLshYN4bhPXaWW5-QdT7AKpABxRZztCluG&feature=shared" target="_blank" title="Stem van de Stad">Stem van de Stad</a>
-                        </p>
-                    </div>
-                </div>
-            </div> <!-- end column -->
-            <!--Les Marseillais-->
-            <div class="column">
-                <div class="folio-item" data-animate-el>
-                    <div class="folio-item__thumb">
-                        <a class="folio-item__thumb-link" href="images/portfolio/gallery/g-LMVLRDM.jpg" title="Les Marseillais vs le Reste du Monde 4" data-size="1050x700">
-                            <img src="images/portfolio/LMVLRDM.jpg"
-                                 srcset="images/portfolio/LMVLRDM.jpg 1x, images/portfolio/LMVLRDM2x.jpg 2x" alt="Les Marseillais vs le Reste du Monde 4">
-                        </a>
-                    </div>
-                    <div class="folio-item__info">
-                        <div class="folio-item__cat">Design & Content Creation</div>
-                        <h4 class="folio-item__title">Les Marseillais vs le Reste du Monde 4</h4>
-                    </div>
-                    <a href="https://www.canalplus.com/divertissement/les-marseillais-vs-le-reste-du-monde/h/8946019_50071/saison-4/"  target="_blank"  title="Project Link" class="folio-item__project-link">
-                        Project Link
-                    </a>
-                    <div class="folio-item__caption">
-                        <p>
-                            For Banijay France, I worked in the art production team of the reality TV series Les Marseillais vs le Reste du Monde 4. I was responsible for the set design and created original artwork for the filming location, and I helped produce the behind-the-scenes videos.
-                            <br>
-                            Link: <a href="https://www.canalplus.com/divertissement/les-marseillais-vs-le-reste-du-monde/h/8946019_50071/saison-4/" target="_blank" title="Les Marseillais vs le Reste du Monde 4">Les Marseillais vs le Reste du Monde 4</a>
-                        </p>
-                    </div>
-                </div>
-            </div> <!-- end column -->
-            <!--MAAT-->
-            <div class="column">
-                <div class="folio-item" data-animate-el>
-                    <div class="folio-item__thumb">
-                        <a class="folio-item__thumb-link" href="images/portfolio/gallery/g-MAAT.jpg" title="MAAT" data-size="1050x700">
-                            <img src="images/portfolio/MAAT.jpg"
-                                 srcset="images/portfolio/MAAT.jpg 1x, images/portfolio/MAAT2x.jpg 2x" alt="MAAT">
-                        </a>
-                    </div>
-                    <div class="folio-item__info">
-                        <div class="folio-item__cat">Branding</div>
-                        <h4 class="folio-item__title">MAAT</h4>
-                    </div>
-                    <a href="https://maat.pt/" target="_blank" title="Project Link" class="folio-item__project-link">Project Link</a>
-                    <div class="folio-item__caption">
-                        <p>
-                            At MAAT, I worked closely with the communication and curatorial teams, contributing to marketing and website design, as well as supporting the coordination of exhibitions together with the artists. I developed exhibition scripts, created content for social media, and collaborated on promotional materials to enhance the museum’s public presence. This role allowed me to combine design, communication and cultural production in a dynamic and international environment.
-                            <br>
-                            Link: <a href="https://maat.pt/" target="_blank" title="MAAT">www.maat.pt/</a>
-                        </p>
-                    </div>
-                </div>
-            </div> <!-- end column -->
-            <!--Match Worn Shirt-->
-            <div class="column">
-                <div class="folio-item" data-animate-el>
-                    <div class="folio-item__thumb">
-                        <a class="folio-item__thumb-link" href="images/portfolio/gallery/g-MWS.jpg" title="Match Worn Shirt" data-size="1050x700">
-                            <img src="images/portfolio/MWS.jpg"
-                                 srcset="images/portfolio/MWS.jpg 1x, images/portfolio/MWS2x.jpg 2x" alt="Match Worn Shirt">
-                        </a>
-                    </div>
-                    <div class="folio-item__info">
-                        <div class="folio-item__cat">Content Creation</div>
-                        <h4 class="folio-item__title">Match Worn Shirt</h4>
-                    </div>
-                    <a href="https://www.behance.net/gallery/235549963/Match-Worn-Shirt" target="_blank" title="Project Link" class="folio-item__project-link">Project Link</a>
-                    <div class="folio-item__caption">
-                        <p>
-                            At MatchWornShirt I filmed and edited a commercial promoting authentic match-worn and signed football shirts. I handled the full video production process — from shooting to post-production — to capture the spirit and authenticity of the brand. In addition I created social media content (short-form video and visuals) to support the brand’s online presence and engagement.                            <br>
-                            Link: <a href="https://www.behance.net/gallery/235549963/Match-Worn-Shirt" target="_blank" title="Match Worn Shirt">https://www.behance.net/gallery/Match-Worn-Shirt/</a>
-                        </p>
-                    </div>
-                </div>
-            </div> <!-- end column -->
-            <!--Photo-->
-            <div class="column">
-                <div class="folio-item" data-animate-el>
-                    <div class="folio-item__thumb">
-                        <a class="folio-item__thumb-link" href="images/portfolio/gallery/g-photo.jpg" title="Photography Projects" data-size="1050x700">
-                            <img src="images/portfolio/Photo.jpg"
-                                 srcset="images/portfolio/Photo.jpg 1x, images/portfolio/Photo2x.jpg 2x" alt="Photography Projects">
-                        </a>
-                    </div>
-                    <div class="folio-item__info">
-                        <div class="folio-item__cat">Photography</div>
-                        <h4 class="folio-item__title">Photography Projects</h4>
-                    </div>
-                    <a href="https://joaonoronha.pixieset.com/" target="_blank" title="Project Link" class="folio-item__project-link">Project Link</a>
-                    <div class="folio-item__caption">
-                        <p>
-                            A collection of moments, places and stories captured through my lens. My photography explores detail, atmosphere and emotion, often blending documentary perspectives with a creative approach. From portraits and events to urban landscapes and experimental projects, this page gathers the visual narratives I have created over the years.
-                            <br>
-                            Link: <a href="https://joaonoronha.pixieset.com/" target="_blank" title="Photography Projects">www.joaonoronha.pixieset.com/</a>
-                        </p>
-                    </div>
-                </div>
-            </div> <!-- end column -->
-            <!--Video-->
-            <div class="column">
-                <div class="folio-item" data-animate-el>
-                    <div class="folio-item__thumb">
-                        <a class="folio-item__thumb-link" href="images/portfolio/gallery/g-video.jpg" title="Video Projects" data-size="1050x700">
-                            <img src="images/portfolio/Video.jpg"
-                                 srcset="images/portfolio/Video.jpg 1x, images/portfolio/Video2x.jpg 2x" alt="Video Projects">
-                        </a>
-                    </div>
-                    <div class="folio-item__info">
-                        <div class="folio-item__cat">Video Editing</div>
-                        <h4 class="folio-item__title">Video Projects</h4>
-                    </div>
-                    <a href="https://youtube.com/playlist?list=PLshYN4bhPXaVWKQfCzXnysgyC3kwHi264&feature=shared" target="_blank" title="Project Link" class="folio-item__project-link">Project Link</a>
-                    <div class="folio-item__caption">
-                        <p>
-                            During my work experiences and the multimedia arts course, I undertook several experimental projects that allowed me to apply my video and audio editing skills using Adobe Premiere Pro and Audacity. I created captivating videos and combined them with 2D animations crafted in Adobe Animate. In one of my projects, I explored the creation of sound visuals by using sound waves from a song and a laser. The results were mesmerizing and underscored my creativity and technical proficiency in multimedia arts.
-                            <br>
-                            Link: <a href="https://youtube.com/playlist?list=PLshYN4bhPXaVWKQfCzXnysgyC3kwHi264&feature=shared" target="_blank" title="Video Projects">Project Link</a>
-                        </p>
-                    </div>
-                </div>
-            </div> <!-- end column -->
-            <!--Illustration-->
-            <div class="column">
-                <div class="folio-item" data-animate-el>
-                    <div class="folio-item__thumb">
-                        <a class="folio-item__thumb-link" href="images/portfolio/gallery/g-Illustration.jpg" title="Illustration" data-size="1050x700">
-                            <img src="images/portfolio/Illustration.jpg"
-                                 srcset="images/portfolio/Illustration.jpg 1x, images/portfolio/Illustration2x.jpg 2x" alt="Illustration">
-                        </a>
-                    </div>
-                    <div class="folio-item__info">
-                        <div class="folio-item__cat">Illustration</div>
-                        <h4 class="folio-item__title">Illustration</h4>
-                    </div>
-                    <a href="https://www.instagram.com/oldschoolcartoon.noronha/" target="_blank" title="Project Link" class="folio-item__project-link">Project Link</a>
-                    <div class="folio-item__caption">
-                        <p>
-                            Art has always been a central part of my life, particularly in the realm of cartoons, comic books, and digital drawing. From a young age, I discovered a natural talent for drawing and constantly honed my skills through practice and exploration. Initially, I worked primarily with graphite pencils, focusing on portraits and cartoon illustrations. In college, I had the opportunity to expand my skillset further by taking a course in digital drawing, where I familiarized myself with software such as Illustrator and Photoshop, allowing me to bring my creative vision to life in new and exciting ways.
-                            <br>
-                            Link: <a href="https://www.instagram.com/oldschoolcartoon.noronha/" target="_blank" title="Illustration">www.instagram.com/oldschoolcartoon.noronha/</a>
-                        </p>
-                    </div>
-                </div>
-            </div> <!-- end column -->
-
-
-        </div> <!-- folio-list -->
-
-        <div class="row folio-group-header">
-            <div class="column lg-12">
-                <h3 class="text-pretitle">Personal project</h3>
-            </div>
-        </div>
-
-        <!--SKETCHFALL: featured project-->
-        <div class="row sf-feature">
-            <div class="column lg-12">
-                <a class="sf-feature__art" href="sketchfall-demo/" title="Play the Sketchfall demo">
-                    <picture>
-                        <source media="(max-width: 600px)" srcset="images/portfolio/sketchfall-tall.jpg?v=6">
-                        <img src="images/portfolio/sketchfall-wide.jpg?v=6" width="2100" height="1050" alt="Sketchfall: the game logo over a city on floating islands">
-                    </picture>
+            <div class="hero__photo">
+                <img src="images/hero-photo.webp" srcset="images/hero-photo-800.webp 800w, images/hero-photo.webp 1398w" sizes="(max-width: 800px) 100vw, 50vw" width="1398" height="1250" alt="João smiling, lifting a mixed reality headset off his eyes" fetchpriority="high">
+                <!-- showreel: to change the video, replace the YouTube ID (P57MPw_Dp7A) -->
+                <a class="play" href="https://www.youtube.com/watch?v=P57MPw_Dp7A" data-video="P57MPw_Dp7A" target="_blank" rel="noopener">
+                    <span class="play__icon"><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></span>
+                    <span>Watch my showreel</span>
                 </a>
-                <div class="sf-feature__text">
+            </div>
+        </section>
+
+        <!-- results: same numbers as the CV and the portfolio PDF -->
+        <dl class="numbers">
+            <div><dt>years in tech, gaming, culture and TV</dt><dd>6+</dd></div>
+            <div><dt>brands built from scratch, from identity to launch</dt><dd>3+</dd></div>
+            <div><dt>Google clicks for vr-expert.com, October 2026 against October 2025</dt><dd>+87%</dd></div>
+            <div><dt>customer stories published in 2026, including CERN</dt><dd>26</dd></div>
+        </dl>
+
+        <!-- # portfolio
+             Each project is an <article>. The text and pictures inside "work__details"
+             open when someone clicks the card. To share one project, add its id to the
+             address, for example www.joao-noronha.com/#robot-expert
+        ================================================== -->
+        <section id="works" class="section" aria-labelledby="works-title">
+            <div class="section__head">
+                <h2 id="works-title">Selected work</h2>
+                <div class="filters" role="group" aria-label="Filter projects">
+                    <button type="button" data-filter="all" aria-pressed="true">All</button>
+                    <button type="button" data-filter="brand" aria-pressed="false">Brand and marketing</button>
+                    <button type="button" data-filter="web" aria-pressed="false">Web and UX/UI</button>
+                    <button type="button" data-filter="video" aria-pressed="false">Video</button>
+                    <button type="button" data-filter="print" aria-pressed="false">Print and events</button>
+                    <button type="button" data-filter="photo" aria-pressed="false">Photo and illustration</button>
+                </div>
+            </div>
+
+            <noscript><style>.work--more { display: block !important; } #show-all { display: none; }</style></noscript>
+            <div class="works is-short" id="works-list">
+            <!-- Robot Expert -->
+            <article class="work" id="robot-expert" data-tags="brand web print">
+                <a class="work__card" href="#robot-expert">
+                    <span class="work__media">
+                        <img src="images/work/robot-expert-s.webp" srcset="images/work/robot-expert-s.webp 720w, images/work/robot-expert.webp 1200w" sizes="(max-width: 760px) 46vw, 30vw" width="1200" height="800" alt="" loading="lazy">
+                    </span>
+                    <span class="work__title">Robot Expert</span>
+                    <span class="work__meta">Brand identity, website and launch</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>Robot Expert</h2>
+                        <p class="case__role">VR Expert, 2026</p>
+                        <p class="case__lead">A new brand, part of VR Expert, that rents humanoid robots and robot dogs for corporate events, trade shows, brand activations and parties. I built it from scratch, from the first logo sketch to launch.</p>
+                        <dl>
+                            <div><dt>Brand identity</dt><dd>Designed the logo and visual identity, giving the brand its own look while keeping a clear link to VR Expert.</dd></div>
+                            <div><dt>Website</dt><dd>Designed the multilingual website, presenting robot experiences, rentals and quote requests in a clear way.</dd></div>
+                            <div><dt>Print</dt><dd>Designed a 13-page rental catalogue in seven languages, three roll-ups, a flyer and business cards.</dd></div>
+                            <div><dt>LinkedIn and social</dt><dd>Set up the LinkedIn page and created all launch posts, photos and videos of the robots at events.</dd></div>
+                        </dl>
+                        <p class="case__tools"><b>Tools</b> Figma, Photoshop, Illustrator, After Effects</p>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="https://rental.robot-expert.com/" target="_blank" rel="noopener">Visit the website</a>
+                            <a class="btn" href="https://www.behance.net/gallery/259492481/Robot-Expert-Brand-Identity-Website" target="_blank" rel="noopener">See it on Behance</a>
+                            <a class="btn" href="https://www.linkedin.com/company/robot-expert-global/" target="_blank" rel="noopener">LinkedIn page</a>
+                        </p>
+                    </div>
+                    <div class="case__images">
+                        <img class="is-wide" src="images/work/robot-expert.webp" width="1200" height="800" alt="Robot Expert cover image" loading="lazy">
+                        <img src="images/work/robot-expert-2.webp" width="900" height="899" alt="Humanoid robot at the VR Expert office" loading="lazy">
+                        <img src="images/work/robot-expert-3.webp" width="990" height="660" alt="Robot dog and humanoid robot dancing on stage at Festivak" loading="lazy">
+                    </div>
+                </div>
+            </article>
+            <!-- Trade shows and events -->
+            <article class="work" id="trade-shows" data-tags="print brand">
+                <a class="work__card" href="#trade-shows">
+                    <span class="work__media">
+                        <img src="images/work/trade-shows-s.webp" srcset="images/work/trade-shows-s.webp 720w, images/work/trade-shows.webp 1200w" sizes="(max-width: 760px) 46vw, 30vw" width="1200" height="800" alt="" loading="lazy">
+                    </span>
+                    <span class="work__title">Trade shows and events</span>
+                    <span class="work__meta">Stand design and event campaigns</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>Trade shows and events</h2>
+                        <p class="case__role">VR Expert, 2025–2027</p>
+                        <p class="case__lead">Stands and campaigns for the trade shows VR Expert attended, from the wall behind the team to the post that invites people to come and meet them.</p>
+                        <dl>
+                            <div><dt>Stands</dt><dd>Designed stand walls and roll-ups, including a shared wall for VR Expert and ArborXR at UnitedXR Europe in Brussels.</dd></div>
+                            <div><dt>Event campaigns</dt><dd>Gave each show its own visual with the date, the place and the booth, used on LinkedIn.</dd></div>
+                            <div><dt>On the day</dt><dd>Covered events such as AWE USA and Immersive Tech Week on video.</dd></div>
+                        </dl>
+                        <p class="case__result">Stands and campaigns for 7+ trade shows in 2026, including UnitedXR and XR DAYS.</p>
+                        <p class="case__tools"><b>Tools</b> Figma, Photoshop, Premiere Pro, After Effects</p>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="https://www.behance.net/gallery/259492361/VR-Expert-Content-Marketing-Website-Product-Video" target="_blank" rel="noopener">See it on Behance</a>
+                        </p>
+                    </div>
+                    <div class="case__images">
+                        <img class="is-wide" src="images/work/trade-shows.webp" width="1200" height="800" alt="Trade shows and events cover image" loading="lazy">
+                        <img src="images/work/trade-shows-1.webp" width="973" height="749" alt="Visitors at the stand at UnitedXR Europe, Brussels" loading="lazy">
+                        <img src="images/work/trade-shows-2.webp" width="1200" height="652" alt="Flat design of the VR Expert and ArborXR stand wall" loading="lazy">
+                        <img src="images/work/trade-shows-3.webp" width="990" height="658" alt="Red and orange VR Expert stand at LEARNTEC, Karlsruhe" loading="lazy">
+                        <img src="images/work/trade-shows-4.webp" width="990" height="658" alt="Branded headset on the VR Expert booth at AWE USA, Long Beach" loading="lazy">
+                        <img src="images/work/trade-shows-5.webp" width="990" height="658" alt="Welcome banner at the PICO Enterprise Summit 2026, Barcelona" loading="lazy">
+                        <img src="images/work/trade-shows-6.webp" width="700" height="700" alt="Campaign visual for UnitedXR Europe" loading="lazy">
+                        <img src="images/work/trade-shows-7.webp" width="700" height="700" alt="Campaign visual for the NYVR meetup in New York" loading="lazy">
+                        <img src="images/work/trade-shows-8.webp" width="700" height="700" alt="Campaign visual for IAAPA Expo in Orlando" loading="lazy">
+                        <img src="images/work/trade-shows-9.webp" width="700" height="700" alt="Campaign visual for MatchXR in Helsinki" loading="lazy">
+                        <img src="images/work/trade-shows-10.webp" width="687" height="687" alt="Campaign visual for Immersive Tech Week in Rotterdam" loading="lazy">
+                        <img src="images/work/trade-shows-11.webp" width="687" height="858" alt="Campaign visual for XR Connect Brussels" loading="lazy">
+                        <img src="images/work/trade-shows-12.webp" width="687" height="418" alt="Campaign visual for LEARNTEC" loading="lazy">
+                        <img src="images/work/trade-shows-13.webp" width="687" height="419" alt="Campaign visual for ATD26 in Los Angeles" loading="lazy">
+                        <img src="images/work/trade-shows-14.webp" width="687" height="419" alt="Campaign visual for AWE USA" loading="lazy">
+                    </div>
+                </div>
+            </article>
+            <!-- 5CA People -->
+            <article class="work" id="5ca-people" data-tags="web brand">
+                <a class="work__card" href="#5ca-people">
+                    <span class="work__media">
+                        <video src="images/work/5ca-people.mp4" poster="images/work/5ca-people-s.webp" width="1680" height="800" muted loop playsinline preload="none" aria-hidden="true"></video>
+                    </span>
+                    <span class="work__title">5CA People</span>
+                    <span class="work__meta">UX/UI design, design system and campaigns</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>5CA People</h2>
+                        <p class="case__role">Senior Designer at 5CA, 2024–2025</p>
+                        <p class="case__lead">I led the design of 5CA People, the company’s platform for hiring multilingual customer experience talent.</p>
+                        <dl>
+                            <div><dt>Website</dt><dd>Designed the website, from wireframes to the final pages.</dd></div>
+                            <div><dt>UX/UI</dt><dd>Improved the structure, navigation and accessibility of the site on desktop and mobile.</dd></div>
+                            <div><dt>Design system</dt><dd>Built a custom design system in Figma to keep pages and components consistent.</dd></div>
+                            <div><dt>Social campaigns</dt><dd>Designed the weekly social campaigns that promoted the platform.</dd></div>
+                        </dl>
+                        <p class="case__result">Clearer structure, better accessibility and longer sessions on the platform.</p>
+                        <p class="case__tools"><b>Tools</b> Figma, Photoshop, Illustrator</p>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="https://people.5ca.com/" target="_blank" rel="noopener">Visit the website</a>
+                            <a class="btn" href="https://www.behance.net/gallery/239502403/5CA-People" target="_blank" rel="noopener">See it on Behance</a>
+                        </p>
+                    </div>
+                    <div class="case__images">
+                        <img class="is-wide" src="images/work/5ca-people.webp" width="1680" height="800" alt="5CA People cover image" loading="lazy">
+                        <img src="images/work/5ca-people-1.webp" width="1200" height="790" alt="5CA People job search page" loading="lazy">
+                        <img src="images/work/5ca-people-2.webp" width="900" height="901" alt="Mayhem Monday social post" loading="lazy">
+                        <img src="images/work/5ca-people-3.webp" width="900" height="900" alt="Talent Spotlight Tuesday social post" loading="lazy">
+                    </div>
+                </div>
+            </article>
+            <!-- Robot Expert in print -->
+            <article class="work" id="robot-expert-print" data-tags="print brand">
+                <a class="work__card" href="#robot-expert-print">
+                    <span class="work__media">
+                        <img src="images/work/robot-expert-print-s.webp" srcset="images/work/robot-expert-print-s.webp 720w, images/work/robot-expert-print.webp 1200w" sizes="(max-width: 760px) 46vw, 30vw" width="1200" height="800" alt="" loading="lazy">
+                    </span>
+                    <span class="work__title">Robot Expert in print</span>
+                    <span class="work__meta">Roll-ups, flyer, catalogue and cards</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>Robot Expert in print</h2>
+                        <p class="case__role">VR Expert, 2026</p>
+                        <p class="case__lead">The Robot Expert brand off screen. Everything is built from the same logo, blue and photography, so it reads as one set on a stand or a table.</p>
+                        <dl>
+                            <div><dt>Roll-ups</dt><dd>Three designs for trade shows and events, 85 × 205 cm.</dd></div>
+                            <div><dt>Flyer</dt><dd>An A4 flyer with one real photo, one message and one QR code.</dd></div>
+                            <div><dt>Rental catalogue</dt><dd>13 pages, one for each robot and experience, in seven languages.</dd></div>
+                            <div><dt>Business cards</dt><dd>Two-sided cards, 85 × 55 mm, with a QR code to the robots.</dd></div>
+                        </dl>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="https://www.behance.net/gallery/259492481/Robot-Expert-Brand-Identity-Website" target="_blank" rel="noopener">See it on Behance</a>
+                            <a class="btn" href="https://rental.robot-expert.com/" target="_blank" rel="noopener">Visit the website</a>
+                        </p>
+                    </div>
+                    <div class="case__images">
+                        <img class="is-wide" src="images/work/robot-expert-print.webp" width="1200" height="800" alt="Robot Expert in print cover image" loading="lazy">
+                        <img src="images/work/robot-expert-print-1.webp" width="1200" height="866" alt="Roll-up, flyer, catalogue and business cards together" loading="lazy">
+                        <img src="images/work/robot-expert-print-2.webp" width="1200" height="960" alt="Three roll-up banners" loading="lazy">
+                        <img src="images/work/robot-expert-print-3.webp" width="1200" height="909" alt="A4 flyer with a robot handshake" loading="lazy">
+                        <img src="images/work/robot-expert-print-4.webp" width="1200" height="1020" alt="Two inside pages of the rental catalogue" loading="lazy">
+                        <img src="images/work/robot-expert-print-5.webp" width="1200" height="703" alt="Business card, front and back" loading="lazy">
+                    </div>
+                </div>
+            </article>
+            <!-- VR Expert -->
+            <article class="work" id="vr-expert" data-tags="brand web">
+                <a class="work__card" href="#vr-expert">
+                    <span class="work__media">
+                        <img src="images/work/vr-expert-s.webp" srcset="images/work/vr-expert-s.webp 720w, images/work/vr-expert.webp 1200w" sizes="(max-width: 760px) 46vw, 30vw" width="1200" height="800" alt="" loading="lazy">
+                    </span>
+                    <span class="work__title">VR Expert</span>
+                    <span class="work__meta">Content, website, campaigns and events</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>VR Expert</h2>
+                        <p class="case__role">Content Marketer, 2025–2027</p>
+                        <p class="case__lead">VR Expert is an enterprise VR/AR hardware distributor with offices across Europe and North America. I was responsible for the brand’s content and marketing, working with the sales and product teams to present XR hardware from brands like Meta, PICO, HTC VIVE and Varjo to business customers.</p>
+                        <dl>
+                            <div><dt>Content</dt><dd>Wrote about 70 blog articles and published 26 customer stories in 2026, including CERN.</dd></div>
+                            <div><dt>Website</dt><dd>Designed and maintained the website and product pages, with a smooth path from product discovery to quote request.</dd></div>
+                            <div><dt>Trade shows</dt><dd>Designed the stands and campaigns for 7+ trade shows in 2026, including UnitedXR and XR DAYS.</dd></div>
+                            <div><dt>Social media</dt><dd>Ran the LinkedIn channel: 86 posts by October 2026 and 1,725 new followers in the year.</dd></div>
+                        </dl>
+                        <p class="case__result">87% more Google clicks than a year earlier in October 2026, the best month ever for vr-expert.com.</p>
+                        <p class="case__tools"><b>Tools</b> Figma, Photoshop, Premiere Pro, After Effects</p>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="https://vr-expert.com/" target="_blank" rel="noopener">Visit the website</a>
+                            <a class="btn" href="https://www.behance.net/gallery/259492361/VR-Expert-Content-Marketing-Website-Product-Video" target="_blank" rel="noopener">See it on Behance</a>
+                            <a class="btn" href="https://www.linkedin.com/company/vr-expert" target="_blank" rel="noopener">LinkedIn page</a>
+                        </p>
+                    </div>
+                    <div class="case__images">
+                        <img class="is-wide" src="images/work/vr-expert.webp" width="1200" height="800" alt="VR Expert cover image" loading="lazy">
+                        <img src="images/work/vr-expert-2.webp" width="900" height="506" alt="Customer trying a VR headset" loading="lazy">
+                        <img class="is-wide" src="images/work/vr-expert-3.webp" width="900" height="349" alt="Customer success stories on the website" loading="lazy">
+                    </div>
+                </div>
+            </article>
+            <!-- VR Expert AI -->
+            <article class="work" id="vr-expert-ai" data-tags="brand web">
+                <a class="work__card" href="#vr-expert-ai">
+                    <span class="work__media">
+                        <img src="images/work/vr-expert-ai-s.webp" srcset="images/work/vr-expert-ai-s.webp 720w, images/work/vr-expert-ai.webp 1200w" sizes="(max-width: 760px) 46vw, 30vw" width="1200" height="800" alt="" loading="lazy">
+                    </span>
+                    <span class="work__title">VR Expert AI</span>
+                    <span class="work__meta">Brand identity and online store</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>VR Expert AI</h2>
+                        <p class="case__role">VR Expert, 2026</p>
+                        <p class="case__lead">A spin-off brand of VR Expert for enterprise AI glasses, smart eyewear and assisted reality. I created the brand from the ground up and designed its online store.</p>
+                        <dl>
+                            <div><dt>Brand identity</dt><dd>Extended the VR Expert brand into a new, AI-focused look.</dd></div>
+                            <div><dt>Online store</dt><dd>Designed the store, from product pages and use-case stories for logistics, healthcare and education to the quote and demo request flow.</dd></div>
+                            <div><dt>Launch content</dt><dd>Created the LinkedIn page and launch content to introduce the brand to business customers.</dd></div>
+                        </dl>
+                        <p class="case__tools"><b>Tools</b> Figma, Photoshop, Illustrator</p>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="https://ai.vr-expert.com/" target="_blank" rel="noopener">Visit the website</a>
+                            <a class="btn" href="https://www.behance.net/gallery/259492423/VR-Expert-AI-Brand-Identity-E-commerce-Website" target="_blank" rel="noopener">See it on Behance</a>
+                        </p>
+                    </div>
+                    <div class="case__images">
+                        <img class="is-wide" src="images/work/vr-expert-ai.webp" width="1200" height="800" alt="VR Expert AI cover image" loading="lazy">
+                        <img class="is-wide" src="images/work/vr-expert-ai-2.webp" width="806" height="403" alt="Surgeon wearing a headset in an operating room" loading="lazy">
+                        <img src="images/work/vr-expert-ai-3.webp" width="900" height="624" alt="Smart glasses and a headset on a stand" loading="lazy">
+                    </div>
+                </div>
+            </article>
+            <!-- Sketchfall -->
+            <article class="work" id="sketchfall-game" data-tags="brand">
+                <a class="work__card" href="#sketchfall-game">
+                    <span class="work__media">
+                        <img src="images/work/sketchfall-game-s.webp" srcset="images/work/sketchfall-game-s.webp 720w, images/work/sketchfall-game.webp 1080w" sizes="(max-width: 760px) 46vw, 30vw" width="1080" height="720" alt="" loading="lazy">
+                    </span>
+                    <span class="work__title">Sketchfall</span>
+                    <span class="work__meta">My own game</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>Sketchfall</h2>
+                        <p class="case__role">Personal project</p>
+                        <p class="case__lead">A life simulator set in a cartoon city on floating islands. You fall out of the sky with nothing. Find a job, study, get a home, make friends, and work out why you fell.</p>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="sketchfall-demo/">Play the free demo</a>
+                            <a class="btn" href="trailer/">Watch the trailer</a>
+                            <a class="btn" href="https://joaonoronha.itch.io/sketchfall" target="_blank" rel="noopener">Buy the game</a>
+                        </p>
+                    </div>
+                    <div class="case__images">
+                        <img class="is-wide" src="images/work/sketchfall-game.webp" width="1080" height="720" alt="Sketchfall cover image" loading="lazy">
+                        <img src="images/work/sketchfall-game-1.webp" width="1200" height="675" alt="The main square, with a giant pencil monument" loading="lazy">
+                        <img src="images/work/sketchfall-game-2.webp" width="1200" height="675" alt="Driving under the train line" loading="lazy">
+                        <img src="images/work/sketchfall-game-3.webp" width="1200" height="675" alt="Making coffee at the café job" loading="lazy">
+                        <img src="images/work/sketchfall-game-4.webp" width="1200" height="675" alt="Running from the police on a skateboard" loading="lazy">
+                    </div>
+                </div>
+            </article>
+            <!-- 5CA -->
+            <article class="work" id="5ca" data-tags="brand web">
+                <a class="work__card" href="#5ca">
+                    <span class="work__media">
+                        <img src="images/work/5ca-s.webp" srcset="images/work/5ca-s.webp 720w, images/work/5ca.webp 1200w" sizes="(max-width: 760px) 46vw, 30vw" width="1200" height="800" alt="" loading="lazy">
+                    </span>
+                    <span class="work__title">5CA</span>
+                    <span class="work__meta">Brand and marketing design</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>5CA</h2>
+                        <p class="case__role">Senior Designer, 2024–2025</p>
+                        <p class="case__lead">5CA is a remote-first customer experience company that works with many gaming clients. I designed its marketing and brand visuals across web, email and social media.</p>
+                        <dl>
+                            <div><dt>Brand and marketing</dt><dd>Led the design of marketing visuals and kept the 5CA look consistent across every channel.</dd></div>
+                            <div><dt>Web and email</dt><dd>Designed web pages and email layouts in Figma and Adobe.</dd></div>
+                            <div><dt>Social media</dt><dd>Designed posts and campaigns for 5CA’s channels, and used A/B test results to improve them over time.</dd></div>
+                            <div><dt>Presentations</dt><dd>Designed slide decks for client pitches and internal events.</dd></div>
+                        </dl>
+                        <p class="case__tools"><b>Tools</b> Figma, Photoshop, Illustrator, After Effects, Premiere Pro</p>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="https://www.behance.net/gallery/239500561/5CA" target="_blank" rel="noopener">See it on Behance</a>
+                            <a class="btn" href="https://5ca.com/" target="_blank" rel="noopener">Visit the website</a>
+                        </p>
+                    </div>
+                    <div class="case__images">
+                        <img class="is-wide" src="images/work/5ca.webp" width="1200" height="800" alt="5CA cover image" loading="lazy">
+                        <img src="images/work/5ca-2.webp" width="900" height="900" alt="LinkedIn post about AI in customer service" loading="lazy">
+                    </div>
+                </div>
+            </article>
+            <!-- VR Expert product videos -->
+            <article class="work" id="vr-expert-videos" data-tags="video">
+                <a class="work__card" href="#vr-expert-videos">
+                    <span class="work__media">
+                        <img src="images/work/vr-expert-videos-s.webp" srcset="images/work/vr-expert-videos-s.webp 720w, images/work/vr-expert-videos.webp 1200w" sizes="(max-width: 760px) 46vw, 30vw" width="1200" height="800" alt="" loading="lazy">
+                    </span>
+                    <span class="work__title">VR Expert product videos</span>
+                    <span class="work__meta">Filming, editing and motion graphics</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>VR Expert product videos</h2>
+                        <p class="case__role">VR Expert, 2025–2027</p>
+                        <p class="case__lead">Product launches, how-to guides and event recaps for VR Expert’s YouTube channel, which I managed.</p>
+                        <dl>
+                            <div><dt>Product videos</dt><dd>Filmed, edited and animated launches and guides, like the Plug &amp; Play VR Education Kit and the VR Casting Station.</dd></div>
+                            <div><dt>Event recaps</dt><dd>Covered events such as AWE USA and Immersive Tech Week.</dd></div>
+                        </dl>
+                        <p class="case__tools"><b>Tools</b> Premiere Pro, After Effects, Photoshop</p>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="https://www.youtube.com/@VR.Expert" target="_blank" rel="noopener">Watch on YouTube</a>
+                        </p>
+                    </div>
+                    <div class="case__images">
+                        <img class="is-wide" src="images/work/vr-expert-videos.webp" width="1200" height="800" alt="VR Expert product videos cover image" loading="lazy">
+                        <img src="images/work/vr-expert-videos-1.webp" width="900" height="506" alt="VR Education Kit video" loading="lazy">
+                        <img src="images/work/vr-expert-videos-2.webp" width="900" height="506" alt="VR Casting Station video" loading="lazy">
+                        <img src="images/work/vr-expert-videos-3.webp" width="900" height="506" alt="LBE Partner Program video" loading="lazy">
+                        <img src="images/work/vr-expert-videos-4.webp" width="900" height="506" alt="Meta Quest 3 setup guide" loading="lazy">
+                        <img src="images/work/vr-expert-videos-5.webp" width="900" height="506" alt="AWE USA 2026 video" loading="lazy">
+                    </div>
+                </div>
+            </article>
+            <!-- Pakhuis de Zwijger -->
+            <article class="work work--more" id="pakhuis-de-zwijger" data-tags="brand photo print">
+                <a class="work__card" href="#pakhuis-de-zwijger">
+                    <span class="work__media">
+                        <img src="images/work/pakhuis-de-zwijger-s.webp" srcset="images/work/pakhuis-de-zwijger-s.webp 720w, images/work/pakhuis-de-zwijger.webp 1200w" sizes="(max-width: 760px) 46vw, 30vw" width="1200" height="800" alt="" loading="lazy">
+                    </span>
+                    <span class="work__title">Pakhuis de Zwijger</span>
+                    <span class="work__meta">Social media, photo and campaign visuals</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>Pakhuis de Zwijger</h2>
+                        <p class="case__role">Internship, Amsterdam, 2023–2024</p>
+                        <p class="case__lead">Pakhuis de Zwijger is Amsterdam’s platform for culture and debate. I ran its daily social media across Instagram, LinkedIn, Facebook and X.</p>
+                        <dl>
+                            <div><dt>Social media</dt><dd>Wrote copy and visual stories for weekly programmes and live events.</dd></div>
+                            <div><dt>Photo and film</dt><dd>Photographed and filmed events for fast live and post-event content.</dd></div>
+                            <div><dt>Campaign visuals</dt><dd>Designed visuals for digital campaigns and print for the building, and supported the website design.</dd></div>
+                        </dl>
+                        <p class="case__result">Event reach and engagement grew by about 25%.</p>
+                        <p class="case__tools"><b>Tools</b> Photoshop, Illustrator, Premiere Pro, Lightroom</p>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="https://www.behance.net/gallery/239503171/Pakhuis-de-Zwijger" target="_blank" rel="noopener">See it on Behance</a>
+                            <a class="btn" href="https://dezwijger.nl/" target="_blank" rel="noopener">Visit the website</a>
+                        </p>
+                    </div>
+                    <div class="case__images">
+                        <img class="is-wide" src="images/work/pakhuis-de-zwijger.webp" width="1200" height="800" alt="Pakhuis de Zwijger cover image" loading="lazy">
+                        <img src="images/work/pakhuis-de-zwijger-2.webp" width="900" height="900" alt="Programme post for Ballroom 101" loading="lazy">
+                        <img src="images/work/pakhuis-de-zwijger-3.webp" width="900" height="507" alt="Event photography: two speakers on stage" loading="lazy">
+                    </div>
+                </div>
+            </article>
+            <!-- MAAT Museum -->
+            <article class="work work--more" id="maat" data-tags="brand print">
+                <a class="work__card" href="#maat">
+                    <span class="work__media">
+                        <img src="images/work/maat-s.webp" srcset="images/work/maat-s.webp 720w, images/work/maat.webp 1200w" sizes="(max-width: 760px) 46vw, 30vw" width="1200" height="800" alt="" loading="lazy">
+                    </span>
+                    <span class="work__title">MAAT Museum</span>
+                    <span class="work__meta">Exhibition and campaign design</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>MAAT Museum</h2>
+                        <p class="case__role">EDP Foundation, Lisbon, 2020–2021</p>
+                        <p class="case__lead">I worked with the communication and curatorial teams of Lisbon’s Museum of Art, Architecture and Technology.</p>
+                        <dl>
+                            <div><dt>Campaigns</dt><dd>Designed posters, social content and marketing materials for exhibitions and cultural events.</dd></div>
+                            <div><dt>Exhibitions</dt><dd>Wrote exhibition scripts and supported the coordination of exhibitions with the artists.</dd></div>
+                            <div><dt>Languages</dt><dd>Adapted content for multilingual audiences.</dd></div>
+                        </dl>
+                        <p class="case__tools"><b>Tools</b> Photoshop, Illustrator, InDesign, Premiere Pro</p>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="https://www.maat.pt/en" target="_blank" rel="noopener">Visit the website</a>
+                            <a class="btn" href="https://www.instagram.com/maatmuseum/" target="_blank" rel="noopener">Instagram</a>
+                        </p>
+                        <p class="case__credit">Exhibitions from the programme during my time. Photos courtesy of MAAT (Iwan Baan, Attilio Maranzano).</p>
+                    </div>
+                    <div class="case__images">
+                        <img class="is-wide" src="images/work/maat.webp" width="1200" height="800" alt="MAAT Museum cover image" loading="lazy">
+                        <img src="images/work/maat-2.webp" width="900" height="526" alt="maat Mode 2020 in Beeline, SO – IL" loading="lazy">
+                        <img src="images/work/maat-3.webp" width="900" height="600" alt="DAY, Carsten Höller, 2021" loading="lazy">
+                    </div>
+                </div>
+            </article>
+            <!-- Gaming events at 5CA -->
+            <article class="work work--more" id="gaming-events" data-tags="print brand video">
+                <a class="work__card" href="#gaming-events">
+                    <span class="work__media">
+                        <img src="images/work/gaming-events-s.webp" srcset="images/work/gaming-events-s.webp 720w, images/work/gaming-events.webp 1050w" sizes="(max-width: 760px) 46vw, 30vw" width="1050" height="700" alt="" loading="lazy">
+                    </span>
+                    <span class="work__title">Gaming events at 5CA</span>
+                    <span class="work__meta">Event design, campaigns and webinars</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>Gaming events at 5CA</h2>
+                        <p class="case__role">Senior Designer at 5CA, 2024–2025</p>
+                        <p class="case__lead">Visuals for 5CA’s own meetups and webinars for the games industry, and for its presence at Game Quality Forum.</p>
+                        <dl>
+                            <div><dt>Player Support Meetup</dt><dd>Designed the visuals for the 2024 edition in Amsterdam and the campaign for the 2025 edition in San Francisco.</dd></div>
+                            <div><dt>Game Quality Forum Global</dt><dd>Designed the banner for the 2024 edition, shown here in a mockup.</dd></div>
+                            <div><dt>Webinars</dt><dd>Designed the campaign visuals for the 5CA webinar series.</dd></div>
+                        </dl>
+                        <p class="case__tools"><b>Tools</b> Figma, Photoshop, Illustrator, After Effects</p>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="https://www.behance.net/gallery/239500561/5CA" target="_blank" rel="noopener">See 5CA on Behance</a>
+                        </p>
+                    </div>
+                    <div class="case__images">
+                        <img class="is-wide" src="images/work/gaming-events.webp" width="1050" height="700" alt="Gaming events at 5CA cover image" loading="lazy">
+                        <img src="images/work/gaming-events-1.webp" width="1100" height="733" alt="Speaker presenting 5CA at the Player Support Meetup in Amsterdam" loading="lazy">
+                        <img src="images/work/gaming-events-2.webp" width="1100" height="734" alt="Game Quality Forum banner design in a bus stop mockup" loading="lazy">
+                        <img src="images/work/gaming-events-3.webp" width="900" height="506" alt="Campaign visual for the Player Support Meetup 2024 in Amsterdam" loading="lazy">
+                        <img src="images/work/gaming-events-4.webp" width="900" height="506" alt="Campaign visual for the Player Support Meetup 2025 in San Francisco" loading="lazy">
+                        <img src="images/work/gaming-events-5.webp" width="900" height="506" alt="Webinar visual: State of Player Support" loading="lazy">
+                    </div>
+                </div>
+            </article>
+            <!-- Photography -->
+            <article class="work work--more" id="photography" data-tags="photo">
+                <a class="work__card" href="#photography">
+                    <span class="work__media">
+                        <img src="images/work/photography-s.webp" srcset="images/work/photography-s.webp 720w, images/work/photography.webp 1200w" sizes="(max-width: 760px) 46vw, 30vw" width="1200" height="800" alt="" loading="lazy">
+                    </span>
+                    <span class="work__title">Photography</span>
+                    <span class="work__meta">Events, portraits and streets</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>Photography</h2>
+                        <p class="case__role">Ongoing</p>
+                        <p class="case__lead">From live debates and performances at Pakhuis de Zwijger to Lisbon’s worn façades and long-exposure light drawings. I look for atmosphere, detail and real moments.</p>
+                        <p class="case__tools"><b>Tools</b> Lightroom, Photoshop</p>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="https://joaonoronha.pixieset.com/" target="_blank" rel="noopener">See the galleries</a>
+                        </p>
+                    </div>
+                    <div class="case__images">
+                        <img class="is-wide" src="images/work/photography.webp" width="1200" height="800" alt="Photography cover image" loading="lazy">
+                        <img src="images/work/photography-1.webp" width="900" height="1345" alt="Tiled façade in Lisbon" loading="lazy">
+                        <img src="images/work/photography-2.webp" width="900" height="603" alt="Light drawing: spiral" loading="lazy">
+                        <img src="images/work/photography-3.webp" width="900" height="506" alt="Panel debate on stage" loading="lazy">
+                        <img src="images/work/photography-4.webp" width="900" height="603" alt="Balcony with tiles in Lisbon" loading="lazy">
+                        <img src="images/work/photography-5.webp" width="900" height="600" alt="Audience at an event" loading="lazy">
+                        <img src="images/work/photography-6.webp" width="900" height="603" alt="Light drawing: cloud" loading="lazy">
+                        <img src="images/work/photography-7.webp" width="900" height="603" alt="Graffiti on an old building" loading="lazy">
+                    </div>
+                </div>
+            </article>
+            <!-- Illustration -->
+            <article class="work work--more" id="illustration" data-tags="photo">
+                <a class="work__card" href="#illustration">
+                    <span class="work__media">
+                        <img src="images/work/illustration-s.webp" srcset="images/work/illustration-s.webp 720w, images/work/illustration.webp 1200w" sizes="(max-width: 760px) 46vw, 30vw" width="1200" height="800" alt="" loading="lazy">
+                    </span>
+                    <span class="work__title">Illustration</span>
+                    <span class="work__meta">Graphite, ink and digital drawing</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>Illustration</h2>
+                        <p class="case__role">Personal, ongoing</p>
+                        <p class="case__lead">Drawing is where it all started for me: portraits, cartoons and comics in graphite and ink, and digital work in Illustrator and Photoshop. My classic-cartoon recreations live on Instagram.</p>
+                        <p class="case__tools"><b>Tools</b> Graphite, ink, Illustrator, Photoshop</p>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="https://www.instagram.com/oldschoolcartoon.noronha/" target="_blank" rel="noopener">See more on Instagram</a>
+                        </p>
+                    </div>
+                    <div class="case__images">
+                        <img src="images/work/illustration-1.webp" width="900" height="990" alt="Colour portrait of Fernando Pessoa" loading="lazy">
+                        <img src="images/work/illustration-2.webp" width="508" height="635" alt="Pencil portrait" loading="lazy">
+                        <img src="images/work/illustration-3.webp" width="613" height="613" alt="Drawing of old trainers" loading="lazy">
+                        <img src="images/work/illustration-4.webp" width="522" height="634" alt="Ink drawing of Donald Duck" loading="lazy">
+                        <img src="images/work/illustration-5.webp" width="507" height="634" alt="Ink drawing of Darth Vader" loading="lazy">
+                        <img src="images/work/illustration-6.webp" width="900" height="674" alt="Two children eating ramen, in colour" loading="lazy">
+                        <img src="images/work/illustration-7.webp" width="640" height="488" alt="Digital drawing of Dobby" loading="lazy">
+                    </div>
+                </div>
+            </article>
+            <!-- 5CA event and campaign films -->
+            <article class="work work--more" id="5ca-films" data-tags="video">
+                <a class="work__card" href="#5ca-films">
+                    <span class="work__media">
+                        <img src="images/work/5ca-films-s.webp" srcset="images/work/5ca-films-s.webp 720w, images/work/5ca-films.webp 1200w" sizes="(max-width: 760px) 46vw, 30vw" width="1200" height="800" alt="" loading="lazy">
+                    </span>
+                    <span class="work__title">5CA event and campaign films</span>
+                    <span class="work__meta">Filming, editing and motion graphics</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>5CA event and campaign films</h2>
+                        <p class="case__role">5CA, 2024–2025</p>
+                        <p class="case__lead">Event teasers and recaps, campaign films like State of Player Support 2025, and the Global Community interview series. All filmed, edited and animated in-house.</p>
+                        <p class="case__tools"><b>Tools</b> Premiere Pro, After Effects</p>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="https://youtube.com/playlist?list=PLshYN4bhPXaVWKQfCzXnysgyC3kwHi264" target="_blank" rel="noopener">Watch the films</a>
+                        </p>
+                    </div>
+                    <div class="case__images">
+                        <img class="is-wide" src="images/work/5ca-films.webp" width="1200" height="800" alt="5CA event and campaign films cover image" loading="lazy">
+                        <img src="images/work/5ca-films-1.webp" width="900" height="506" alt="State of Player Support 2025" loading="lazy">
+                        <img src="images/work/5ca-films-2.webp" width="900" height="506" alt="Event teaser" loading="lazy">
+                        <img src="images/work/5ca-films-3.webp" width="900" height="506" alt="5CA webinar series: AI in support" loading="lazy">
+                        <img src="images/work/5ca-films-4.webp" width="900" height="506" alt="5CA webinar series: the German queue dilemma" loading="lazy">
+                    </div>
+                </div>
+            </article>
+            <!-- Stem van de Stad -->
+            <article class="work work--more" id="stem-van-de-stad" data-tags="video">
+                <a class="work__card" href="#stem-van-de-stad">
+                    <span class="work__media">
+                        <img src="images/work/stem-van-de-stad-s.webp" srcset="images/work/stem-van-de-stad-s.webp 720w, images/work/stem-van-de-stad.webp 1200w" sizes="(max-width: 760px) 46vw, 30vw" width="1200" height="800" alt="" loading="lazy">
+                    </span>
+                    <span class="work__title">Stem van de Stad</span>
+                    <span class="work__meta">Editing and production, season 6</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>Stem van de Stad</h2>
+                        <p class="case__role">Pakhuis de Zwijger, 2023</p>
+                        <p class="case__lead">A street series that takes the camera through Amsterdam to hear the voices of the city. With residents, young people and experts, each of the six episodes explores a topic that shapes the city. I edited and produced the season for the website and social channels.</p>
+                        <p class="case__tools"><b>Tools</b> Premiere Pro, After Effects, Audition</p>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="https://youtube.com/playlist?list=PLshYN4bhPXaWW5-QdT7AKpABxRZztCluG" target="_blank" rel="noopener">Watch the season</a>
+                        </p>
+                    </div>
+                    <div class="case__images">
+                        <img class="is-wide" src="images/work/stem-van-de-stad.webp" width="1200" height="800" alt="Stem van de Stad cover image" loading="lazy">
+                        <img src="images/work/stem-van-de-stad-1.webp" width="800" height="450" alt="Episode 1: Indigenous Liberation" loading="lazy">
+                        <img src="images/work/stem-van-de-stad-2.webp" width="800" height="450" alt="Episode 3: Kiesquiz" loading="lazy">
+                    </div>
+                </div>
+            </article>
+            <!-- MatchWornShirt -->
+            <article class="work work--more" id="match-worn-shirt" data-tags="video">
+                <a class="work__card" href="#match-worn-shirt">
+                    <span class="work__media">
+                        <img src="images/work/match-worn-shirt-s.webp" srcset="images/work/match-worn-shirt-s.webp 720w, images/work/match-worn-shirt.webp 1200w" sizes="(max-width: 760px) 46vw, 30vw" width="1200" height="800" alt="" loading="lazy">
+                    </span>
+                    <span class="work__title">MatchWornShirt</span>
+                    <span class="work__meta">Commercial and social content</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>MatchWornShirt</h2>
+                        <p class="case__role">Freelance</p>
+                        <p class="case__lead">A commercial for a marketplace of authentic match-worn and signed football shirts.</p>
+                        <dl>
+                            <div><dt>Commercial</dt><dd>Handled the full production, from shooting to post-production.</dd></div>
+                            <div><dt>Social content</dt><dd>Made short-form videos and visuals for the brand’s social channels.</dd></div>
+                        </dl>
+                        <p class="case__tools"><b>Tools</b> Premiere Pro, After Effects, Photoshop</p>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="https://www.youtube.com/watch?v=qbyqsU6J98Q" target="_blank" rel="noopener">Watch the commercial</a>
+                            <a class="btn" href="https://www.behance.net/gallery/235549963/Match-Worn-Shirt" target="_blank" rel="noopener">See it on Behance</a>
+                        </p>
+                    </div>
+                    <div class="case__images">
+                        <img class="is-wide" src="images/work/match-worn-shirt.webp" width="1200" height="800" alt="MatchWornShirt cover image" loading="lazy">
+                        <img src="images/work/match-worn-shirt-1.webp" width="700" height="875" alt="Manchester United shirt visual" loading="lazy">
+                        <img src="images/work/match-worn-shirt-2.webp" width="700" height="875" alt="Paris Saint-Germain shirt visual" loading="lazy">
+                        <img src="images/work/match-worn-shirt-3.webp" width="700" height="875" alt="Framed Paris Saint-Germain shirt" loading="lazy">
+                    </div>
+                </div>
+            </article>
+            <!-- Freelance design projects -->
+            <article class="work work--more" id="freelance" data-tags="brand video">
+                <a class="work__card" href="#freelance">
+                    <span class="work__media">
+                        <img src="images/work/freelance-s.webp" srcset="images/work/freelance-s.webp 720w, images/work/freelance.webp 1400w" sizes="(max-width: 760px) 46vw, 30vw" width="1400" height="933" alt="" loading="lazy">
+                    </span>
+                    <span class="work__title">Freelance design projects</span>
+                    <span class="work__meta">Branding, graphic design and video</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>Freelance design projects</h2>
+                        <p class="case__role">2022–present</p>
+                        <p class="case__lead">Independent projects for companies in different industries, from video production and editing to graphic design, branding and content creation.</p>
+                        <p class="case__tools"><b>Tools</b> Figma, Photoshop, Illustrator, Premiere Pro</p>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="https://www.behance.net/joonoronha6" target="_blank" rel="noopener">See them on Behance</a>
+                        </p>
+                    </div>
+                    <div class="case__images">
+                        <img class="is-wide" src="images/work/freelance.webp" width="1400" height="933" alt="Design work for Avincis, Salle Privée and Agriplace" loading="lazy">
+                    </div>
+                </div>
+            </article>
+            <!-- Les Marseillais vs le Reste du Monde 4 -->
+            <article class="work work--more" id="les-marseillais" data-tags="video brand">
+                <a class="work__card" href="#les-marseillais">
+                    <span class="work__media">
+                        <img src="images/work/les-marseillais-s.webp" srcset="images/work/les-marseillais-s.webp 720w, images/work/les-marseillais.webp 1200w" sizes="(max-width: 760px) 46vw, 30vw" width="1200" height="800" alt="" loading="lazy">
+                    </span>
+                    <span class="work__title">Les Marseillais vs le Reste du Monde 4</span>
+                    <span class="work__meta">Set design and art production</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>Les Marseillais vs le Reste du Monde 4</h2>
+                        <p class="case__role">Banijay France, 2019–2020</p>
+                        <p class="case__lead">I worked in the art production team of this international reality series.</p>
+                        <dl>
+                            <div><dt>Set design</dt><dd>Designed and dressed the sets for the filming location.</dd></div>
+                            <div><dt>Artwork</dt><dd>Created original artwork for the sets.</dd></div>
+                            <div><dt>Video</dt><dd>Helped produce the behind-the-scenes videos.</dd></div>
+                        </dl>
+                        <p class="case__tools"><b>Tools</b> Premiere Pro, Photoshop, Lightroom</p>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="https://www.canalplus.com/divertissement/les-marseillais-vs-le-reste-du-monde/h/8946019_50071/saison-4/" target="_blank" rel="noopener">About the show</a>
+                        </p>
+                    </div>
+                    <div class="case__images">
+                        <img class="is-wide" src="images/work/les-marseillais.webp" width="1200" height="800" alt="Les Marseillais vs le Reste du Monde 4 cover image" loading="lazy">
+                        <img src="images/work/les-marseillais-1.webp" width="900" height="828" alt="Original paintings on set" loading="lazy">
+                        <img src="images/work/les-marseillais-2.webp" width="900" height="493" alt="Bedroom set" loading="lazy">
+                        <img src="images/work/les-marseillais-3.webp" width="900" height="600" alt="The show" loading="lazy">
+                    </div>
+                </div>
+            </article>
+            </div>
+            <p class="works__more">
+                <button class="btn btn--primary" type="button" id="show-all">Show all 19 projects</button>
+                <a class="btn" href="files/Joao_Noronha_Portfolio_2026.pdf" target="_blank" download="Joao_Noronha_Barros_Portfolio_2026.pdf">Download the portfolio (PDF)</a>
+            </p>
+        </section>
+
+        <!-- # about
+        ================================================== -->
+        <section id="about" class="section about">
+            <h2>Hi there! I’m João.</h2>
+            <div class="about__text">
+                <p class="about__lead">I’m a multimedia designer and content marketer based in Utrecht, Netherlands, with 6+ years of experience in tech, gaming, culture and TV.</p>
+                <p>Most recently I was Content Marketer at VR Expert, where I built two new brands, Robot Expert and VR Expert AI, from identity and website to launch. Before that, I was Senior Designer at 5CA, where I led marketing visuals and the UX/UI design of the 5CA People platform.</p>
+                <p>I take ideas from concept to finished work: brand identities, websites, social campaigns, video and motion graphics. I also love illustration, animation, VR and gaming.</p>
+            </div>
+        </section>
+
+        <!-- # experience
+        ================================================== -->
+        <section id="experience" class="section experience">
+            <div class="experience__side">
+                <h2>Experience</h2>
+                <p><a class="btn btn--primary" href="files/Joao_de_Barros_CV.pdf" target="_blank" download="Joao_Noronha_Barros_CV_2026.pdf">Download CV</a></p>
+                <h3>Education</h3>
+                <p>Master’s in Art and Multimedia<br><small>Faculty of Fine Arts, University of Lisbon, 2020–2022</small></p>
+                <p>Bachelor’s in Art and Multimedia<br><small>Faculty of Fine Arts, University of Lisbon, 2017–2020</small></p>
+                <p>Google UX Design Certificate<br><small>Google / Coursera, 2025</small></p>
+                <h3>Languages</h3>
+                <p>Portuguese <small>native</small><br>English <small>fluent</small><br>Spanish <small>fluent</small><br>French <small>B2</small><br>Dutch <small>B1</small></p>
+            </div>
+            <ol class="jobs">
+                <li class="job">
+                    <p class="job__date">2025–2027</p>
                     <div>
-                        <h2 class="sf-feature__title">Sketchfall</h2>
-                        <div class="folio-item__cat">Game design</div>
+                        <h3>VR Expert</h3>
+                        <p class="job__role">Content Marketer</p>
+                        <ul><li>Launched Robot Expert from scratch and built VR Expert AI alongside it.</li><li>Wrote about 70 articles and 26 customer stories in 2026, and designed stands and campaigns for 7+ trade shows.</li><li>Led SEO to the best month ever in Google clicks for vr-expert.com, up 87% year on year.</li></ul>
                     </div>
-                    <p>My own game: a life simulator set in a cartoon city on floating islands. You fall out of the sky with nothing. Find a job, study, get a home, make friends, and work out why you fell. The demo is free and plays in the browser, on a computer or a phone.</p>
-                    <div class="sf-feature__btns">
-                        <a href="https://joaonoronha.itch.io/sketchfall" class="btn btn--primary">Buy the game</a>
-                        <a href="sketchfall-demo/" class="btn btn--stroke">Play the demo</a>
-                        <a href="trailer/" class="btn btn--stroke">Watch the trailer</a>
+                </li>
+                <li class="job">
+                    <p class="job__date">2024–2025</p>
+                    <div>
+                        <h3>5CA</h3>
+                        <p class="job__role">Senior Designer</p>
+                        <ul><li>Led brand and marketing visuals for a customer experience company with 3,000+ employees.</li><li>Led the UX/UI design of the 5CA People platform, from wireframes to a custom Figma design system.</li><li>Produced videos for the 5CA YouTube channel.</li></ul>
                     </div>
-                </div>
+                </li>
+                <li class="job">
+                    <p class="job__date">2023–2024</p>
+                    <div>
+                        <h3>Pakhuis de Zwijger</h3>
+                        <p class="job__role">Social Media Marketer, internship, Amsterdam</p>
+                        <ul><li>Ran daily social media on four channels and grew event reach and engagement by about 25%.</li><li>Photographed and filmed live events.</li></ul>
+                    </div>
+                </li>
+                <li class="job">
+                    <p class="job__date">2022–present</p>
+                    <div>
+                        <h3>Freelance</h3>
+                        <p class="job__role">Designer, video editor and content creator, alongside employment</p>
+                        <ul><li>Social content, video, photography and digital assets for clients across industries.</li></ul>
+                    </div>
+                </li>
+                <li class="job">
+                    <p class="job__date">2020–2021</p>
+                    <div>
+                        <h3>MAAT Museum, EDP Foundation</h3>
+                        <p class="job__role">Designer and social media marketer, Lisbon</p>
+                        <ul><li>Posters, social content and campaign materials for exhibitions and cultural events.</li></ul>
+                    </div>
+                </li>
+                <li class="job">
+                    <p class="job__date">2019–2020</p>
+                    <div>
+                        <h3>Banijay France</h3>
+                        <p class="job__role">Producer and designer</p>
+                        <ul><li>Sets and original artwork for the reality series Les Marseillais vs le Reste du Monde 4.</li></ul>
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <!-- # recommendations: word for word from letters of recommendation
+        ================================================== -->
+        <section class="section" aria-labelledby="quotes-title">
+            <h2 id="quotes-title">What colleagues say</h2>
+            <div class="quotes">
+                <figure class="quote">
+                    <blockquote>“During his time at VR Expert, João demonstrated creativity and a good understanding of content marketing. He brought creative ideas and his own perspective to his work, contributing to our marketing activities.”</blockquote>
+                    <figcaption><b>Alex Janmaat</b> CEO, VR Expert</figcaption>
+                </figure>
+                <figure class="quote">
+                    <blockquote>“His deep understanding of our products and market made him a reliable resource and a valued collaborator for colleagues across the company.”</blockquote>
+                    <figcaption><b>Geraldo Zampieri Neto</b> SEO &amp; Web Operations Manager, VR Expert</figcaption>
+                </figure>
+                <figure class="quote">
+                    <blockquote>“João consistently delivered high-quality work, collaborated seamlessly with colleagues, and contributed greatly to a positive team environment.”</blockquote>
+                    <figcaption><b>Lisa van Hesteren</b> Marketing &amp; Solutions Manager, 5CA</figcaption>
+                </figure>
             </div>
-        </div> <!-- end sf-feature -->
-
-        <!--SKETCHFALL: reviews, from sketchfall-feedback/reviews.json-->
-        <div class="row sf-feedback">
-            <div class="column lg-12">
-                <div class="sf-feedback__list" hidden>
-                    <h3>What players say</h3>
-                    <div class="sf-reviews" data-reviews="sketchfall-feedback/reviews.json" data-max="6"></div>
-                </div>
-                <div class="sf-feedback__ask">
-                    <p>Played it? Tell me what you think, or what broke. No account needed.</p>
-                    <div class="sf-feature__btns">
-                        <a href="sketchfall-feedback/?t=review" class="btn btn--stroke">Write a review</a>
-                        <a href="sketchfall-feedback/?t=bug" class="btn btn--stroke">Report a bug</a>
-                        <a href="https://discord.gg/CPgRBBJXKQ" class="btn btn--stroke" target="_blank" rel="noopener">Discord</a>
-                    </div>
-                </div>
-            </div>
-        </div> <!-- end sf-feedback -->
-
-        <div class="row folio-group-header">
-            <div class="column lg-12">
-                <h3 class="text-pretitle">Student &amp; experimental work</h3>
-            </div>
-        </div>
-
-        <div class="row folio-list folio-list--small folio-list--featured collapse" data-animate-block>
-
-            <!--VR-->
-            <div class="column folio-featured">
-                <div class="folio-item" data-animate-el>
-                    <div class="folio-item__thumb">
-                        <a class="folio-item__thumb-link" href="images/portfolio/gallery/g-VR.jpg" title="The VR Gallery" data-size="1050x700">
-                            <img src="images/portfolio/VR.jpg"
-                                 srcset="images/portfolio/VR.jpg 1x, images/portfolio/VR2x.jpg 2x" alt="The VR Gallery">
-                        </a>
-                    </div>
-                    <div class="folio-item__info">
-                        <div class="folio-item__cat">Programming & 3D Design</div>
-                        <h4 class="folio-item__title">The VR Gallery</h4>
-                    </div>
-                    <a href="vr-gallery/" class="btn btn--primary folio-featured__play">Play in browser</a>
-                    <div class="folio-item__caption">
-                        <p>
-                            In this project, I brought together various previous experiences and projects from my art and multimedia studies, combining curation techniques, virtual modeling, and model-making to create a virtual and physical exhibition. My portfolio of work served as the theme for the show, as it showcases my growth and development as an artist over the course of my studies. I chose to present the exhibition in Virtual Reality, as it is a technology that I find both fascinating and underutilized. To add a human element and maintain a sense of physicality, I also created a reduced scale physical model of the exhibition space. Overall, this project allowed me to demonstrate my skills in curation, modeling, and exhibition design in both virtual and physical realms.
-                            <br>
-                            Play in your browser: <a href="vr-gallery/" title="Play The VR Gallery">www.joao-noronha.com/vr-gallery/</a>
-                            <br>
-                            Download: <a href="https://joaonoronha.itch.io/the-vr-gallery" target="_blank" title="The VR Gallery">www.joaonoronha.itch.io/the-vr-gallery</a>
-                        </p>
-                    </div>
-                </div>
-            </div> <!-- end column -->
-            <!--ARC-->
-            <div class="column">
-                <div class="folio-item" data-animate-el>
-                    <div class="folio-item__thumb">
-                        <a class="folio-item__thumb-link" href="images/portfolio/gallery/g-ARC.jpg" title="ARC Watch" data-size="1050x700">
-                            <img src="images/portfolio/ARC.jpg"
-                                 srcset="images/portfolio/ARC.jpg 1x, images/portfolio/ARC2x.jpg 2x" alt="ARC Watch">
-                        </a>
-                    </div>
-                    <div class="folio-item__info">
-                        <div class="folio-item__cat">Animation</div>
-                        <h4 class="folio-item__title">ARC Watch</h4>
-                    </div>
-                    <a href="https://ei2018.wordpress.com/2018/11/07/projecto-experiencia-da-interaccao/"  target="_blank"  title="Project Link" class="folio-item__project-link">Project Link</a>
-                    <div class="folio-item__caption">
-                        <p>
-                            Through this animation project, I was able to showcase a marketing concept for a product called @ARC watch - Automatic Rescue Caller and demonstrate the capabilities of human-machine interaction. The animation features a scenario in which a smartwatch is able to detect a cardiac emergency in a patient and immediately call for help by contacting an emergency contact. Developing this project allowed me to utilize Adobe Animate and create a compelling and informative piece that highlights the potential of technology to improve and save lives.
-                            <br>
-                            Link: <a href="https://ei2018.wordpress.com/2018/11/07/projecto-experiencia-da-interaccao/" target="_blank" title="ARC Watch">Project Link</a>
-                        </p>
-                    </div>
-                </div>
-            </div> <!-- end column -->
-            <!--Alien-->
-            <div class="column">
-                <div class="folio-item" data-animate-el>
-                    <div class="folio-item__thumb">
-                        <a class="folio-item__thumb-link" href="images/portfolio/gallery/g-alien.jpg" title="Alien Invasion" data-size="1050x700">
-                            <img src="images/portfolio/Alien.jpg"
-                                 srcset="images/portfolio/Alien.jpg 1x, images/portfolio/Alien2x.jpg 2x" alt="Alien Invasion">
-                        </a>
-                    </div>
-                    <div class="folio-item__info">
-                        <div class="folio-item__cat">Programming & Design</div>
-                        <h4 class="folio-item__title">Alien Invasion</h4>
-                    </div>
-                    <a href="https://joaonoronha.itch.io/alien-invasion" target="_blank" title="Project Link" class="folio-item__project-link">Project Link</a>
-                    <div class="folio-item__caption">
-                        <p>
-                            For this project, I created a single-level arcade-inspired game that is meant to evoke a sense of nostalgia. Using the Unity game engine and assets such as Sunny Land and Warped Caves, I developed a game that pays homage to a beloved childhood character with its choice of background music, Sonic: After the Sequel. The result is a nostalgically charged game that is sure to bring back memories for players of all ages.
-                            <br>
-                            Link: <a href="https://joaonoronha.itch.io/alien-invasion" target="_blank" title="Alien Invasion">www.joaonoronha.itch.io/alien-invasion</a>
-                        </p>
-                    </div>
-                </div>
-            </div> <!-- end column -->
-            <!--Mobi-->
-            <div class="column">
-                <div class="folio-item" data-animate-el>
-                    <div class="folio-item__thumb">
-                        <a class="folio-item__thumb-link" href="images/portfolio/gallery/g-Mobi.jpg" title="Mobigreen" data-size="1050x700">
-                            <img src="images/portfolio/Mobi.jpg"
-                                 srcset="images/portfolio/Mobi.jpg 1x, images/portfolio/Mobi2x.jpg 2x" alt="Mobigreen">
-                        </a>
-                    </div>
-                    <div class="folio-item__info">
-                        <div class="folio-item__cat">Programming</div>
-                        <h4 class="folio-item__title">Mobigreen</h4>
-                    </div>
-                    <a href="https://om202122.wordpress.com/2022/01/09/mobigreen-artigo-final/" target="_blank" title="Project Link" class="folio-item__project-link">Project Link</a>
-                    <div class="folio-item__caption">
-                        <p>
-                            As a part of the Workshop and Multimedia course, I worked on a project that involved creating a mobile "Plant" that interacts with its surroundings and competes for access to the highly sought-after resource of light. Using Arduino programming, I brought this concept to life and developed a unique and engaging interactive installation. This project challenged me to think creatively and work with new technology, resulting in a dynamic and memorable piece.
-                            <br>
-                            Link: <a href="https://om202122.wordpress.com/2022/01/09/mobigreen-artigo-final/" target="_blank" title="Mobigreen">Project Link</a>
-                        </p>
-                    </div>
-                </div>
-            </div> <!-- end column -->
-            <!--Pravda-->
-            <div class="column">
-                <div class="folio-item" data-animate-el>
-                    <div class="folio-item__thumb">
-                        <a class="folio-item__thumb-link" href="images/portfolio/gallery/g-pravda.jpg" title="Pravda" data-size="1050x700">
-                            <img src="images/portfolio/Pravda.jpg"
-                                 srcset="images/portfolio/Pravda.jpg 1x, images/portfolio/Pravda2x.jpg 2x" alt="Pravda">
-                        </a>
-                    </div>
-                    <div class="folio-item__info">
-                        <div class="folio-item__cat">Programming & 3D Design</div>
-                        <h4 class="folio-item__title">Pravda</h4>
-                    </div>
-                    <a href="https://joaonoronha.itch.io/pravda" target="_blank" title="Project Link" class="folio-item__project-link">Project Link</a>
-                    <div class="folio-item__caption">
-                        <p>
-                            For the Systems course, I created “PRAVDA”, an interactive installation that utilizes a playful system of conflict interaction between truth and lies to engage the participants. Using Twitter feeds as a starting point, their mission is to identify the truth and expose the lies in the media, working together to combat disinformation. In order to effectively do so, the participants must develop critical thinking skills and strategize their actions, ultimately striving for a ‘liberating truth’. To bring this project to life, I utilized a range of tools including Blender, Unity, and Virtual Reality software.
-                            <br>
-                            Link: <a href="https://joaonoronha.itch.io/pravda" target="_blank" title="Pravda">www.joaonoronha.itch.io/pravda</a>
-                        </p>
-                    </div>
-                </div>
-            </div> <!-- end column -->
-
-        </div> <!-- folio-list--small -->
-
-        <div class="row clients-outer" data-animate-block>
-            <div class="column lg-12">
-
-                <h3 class="text-clients-title" data-animate-el>
-                    Tools and software  <br>
-                    I use in my work
-                </h3>
-
-                <div class="swiper-container clients" data-animate-el>
-                    <div class="swiper-wrapper clients__content">
-                        <a href="https://www.adobe.com/products/aftereffects.html" target="_blank" title="After Effects" class="swiper-slide clients__slide"><img src="images/icons/clients/After Effects.svg"  alt="After Effects"/></a>
-                        <a href="https://www.adobe.com/products/animate.html" target="_blank" title="Animate" class="swiper-slide clients__slide"><img src="images/icons/clients/Animate.svg" alt="Animate"/></a>
-                        <a href="https://www.adobe.com/products/illustrator.html" target="_blank" title="Illustrator" class="swiper-slide clients__slide"><img src="images/icons/clients/Illustrator.svg" alt="Illustrator"/></a>
-                        <a href="https://www.adobe.com/products/indesign.html" target="_blank" title="InDesign" class="swiper-slide clients__slide"><img src="images/icons/clients/Indesign.svg" alt="InDesign"/></a>
-                        <a href="https://www.adobe.com/products/photoshop-lightroom-classic.html" target="_blank" title="Lightroom Classic" class="swiper-slide clients__slide"><img src="images/icons/clients/Lightroom Classic.svg" alt="Lightroom Classic"/></a>
-                        <a href="https://www.adobe.com/products/photoshop.html" target="_blank" title="Photoshop" class="swiper-slide clients__slide"><img src="images/icons/clients/Photoshop.svg" alt="Photoshop"/></a>
-                        <a href="https://www.adobe.com/products/premiere.html" target="_blank" title="Premiere Pro" class="swiper-slide clients__slide"><img src="images/icons/clients/Premiere Pro.svg" alt="Premiere Pro"/></a>
-                        <a href="https://www.figma.com/" target="_blank" title="Figma" class="swiper-slide clients__slide"><img src="images/icons/clients/Figma.svg" alt="Figma"/></a>
-                        <a href="https://www.w3.org/Style/CSS/" target="_blank" title="CSS" class="swiper-slide clients__slide"><img src="images/icons/clients/Css.svg" alt="CSS"/></a>
-                        <a href="https://html.spec.whatwg.org/" target="_blank" title="HTML" class="swiper-slide clients__slide"><img src="images/icons/clients/Html.svg" alt="HTML"/></a>
-                        <a href="https://www.unrealengine.com/" target="_blank" title="Unreal Engine" class="swiper-slide clients__slide"><img src="images/icons/clients/Unreal.svg" alt="Unreal Engine"/></a>
-                        <a href="https://www.blender.org/" target="_blank" title="Blender" class="swiper-slide clients__slide"><img src="images/icons/clients/Blender.svg" alt="Blender"/></a>
-                        <a href="https://claude.ai/" target="_blank" title="Claude" class="swiper-slide clients__slide"><img src="images/icons/clients/Claude.svg" alt="Claude"/></a>
-
-                    </div>
-
-                    <div class="swiper-pagination"></div>
-                </div> <!-- end clients -->
-
-            </div> <!-- end column -->
-        </div> <!-- end clients-outer -->
-
-
-        <!-- recommendations: word for word from letters of recommendation -->
-        <div class="testimonials-outer">
-            <div class="row">
-                <div class="column lg-12">
-                    <h3 class="text-pretitle">Recommendations</h3>
-                    <h2 class="testimonials-title">What colleagues say</h2>
-                </div>
-            </div>
-            <div class="row testimonials block-lg-one-third block-tab-whole">
-
-                <blockquote class="column testimonials__item">
-                    <p>“During his time at VR Expert, João demonstrated creativity and a good understanding of content marketing. He brought creative ideas and his own perspective to his work, contributing to our marketing activities.”</p>
-                    <cite class="testimonial-slider__cite">
-                        <strong>Alex Janmaat</strong>
-                        <span>CEO, VR Expert</span>
-                    </cite>
-                </blockquote>
-
-                <blockquote class="column testimonials__item">
-                    <p>“His deep understanding of our products and market made him a reliable resource and a valued collaborator for colleagues across the company.”</p>
-                    <cite class="testimonial-slider__cite">
-                        <strong>Geraldo Zampieri Neto</strong>
-                        <span>SEO &amp; Web Operations Manager, VR Expert</span>
-                    </cite>
-                </blockquote>
-
-                <blockquote class="column testimonials__item">
-                    <p>“João consistently delivered high-quality work, collaborated seamlessly with colleagues, and contributed greatly to a positive team environment.”</p>
-                    <cite class="testimonial-slider__cite">
-                        <strong>Lisa van Hesteren</strong>
-                        <span>Marketing &amp; Solutions Manager, 5CA</span>
-                    </cite>
-                </blockquote>
-
-            </div>
-        </div> <!-- end testimonials -->
-        
-    </section> <!-- end s-works -->
-
+        </section>
 
         <!-- # services
+        ================================================== -->
+        <section id="services" class="services">
+            <h2>What I can do for you</h2>
+            <div class="services__list">
+                <div class="service">
+                    <img src="images/icons/services/UX.svg" width="36" height="36" alt="" loading="lazy">
+                    <h3>UI/UX Design</h3>
+                    <p>I design websites and digital products that are clear and easy to use, from wireframes and prototypes to a finished design system in Figma.</p>
+                </div>
+                <div class="service">
+                    <img src="images/icons/services/Branding.svg" width="36" height="36" alt="" loading="lazy">
+                    <h3>Branding</h3>
+                    <p>I create brand identities that show what a business stands for, from logo and colour palette to typography and templates.</p>
+                </div>
+                <div class="service">
+                    <img src="images/icons/services/Videoediting.svg" width="36" height="36" alt="" loading="lazy">
+                    <h3>Video Editing</h3>
+                    <p>I film, edit and animate video, from product videos and how-to guides to event recaps and short-form social content.</p>
+                </div>
+                <div class="service">
+                    <img src="images/icons/services/Design.svg" width="36" height="36" alt="" loading="lazy">
+                    <h3>Content Marketing</h3>
+                    <p>I turn complex products into clear content: website copy, product pages, case studies, newsletters and social media posts.</p>
+                </div>
+                <div class="service">
+                    <img src="images/icons/services/Illustration.svg" width="36" height="36" alt="" loading="lazy">
+                    <h3>Illustration</h3>
+                    <p>I create original illustrations for branding, social media and digital projects.</p>
+                </div>
+                <div class="service">
+                    <img src="images/icons/services/AI.svg" width="36" height="36" alt="" loading="lazy">
+                    <h3>AI</h3>
+                    <p>I use AI tools like ChatGPT and Claude to work faster, from brainstorming ideas and drafting copy to planning content.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section tools" aria-labelledby="tools-title">
+            <h2 id="tools-title">Tools I use in my work</h2>
+            <ul>
+                <li><a href="https://www.adobe.com/products/aftereffects.html" target="_blank" rel="noopener"><img src="images/icons/clients/After Effects.svg" width="64" height="52" alt="" loading="lazy"><span>After Effects</span></a></li>
+                <li><a href="https://www.adobe.com/products/animate.html" target="_blank" rel="noopener"><img src="images/icons/clients/Animate.svg" width="64" height="52" alt="" loading="lazy"><span>Animate</span></a></li>
+                <li><a href="https://www.adobe.com/products/illustrator.html" target="_blank" rel="noopener"><img src="images/icons/clients/Illustrator.svg" width="64" height="52" alt="" loading="lazy"><span>Illustrator</span></a></li>
+                <li><a href="https://www.adobe.com/products/indesign.html" target="_blank" rel="noopener"><img src="images/icons/clients/Indesign.svg" width="64" height="52" alt="" loading="lazy"><span>InDesign</span></a></li>
+                <li><a href="https://www.adobe.com/products/photoshop-lightroom-classic.html" target="_blank" rel="noopener"><img src="images/icons/clients/Lightroom Classic.svg" width="64" height="52" alt="" loading="lazy"><span>Lightroom Classic</span></a></li>
+                <li><a href="https://www.adobe.com/products/photoshop.html" target="_blank" rel="noopener"><img src="images/icons/clients/Photoshop.svg" width="64" height="52" alt="" loading="lazy"><span>Photoshop</span></a></li>
+                <li><a href="https://www.adobe.com/products/premiere.html" target="_blank" rel="noopener"><img src="images/icons/clients/Premiere Pro.svg" width="64" height="52" alt="" loading="lazy"><span>Premiere Pro</span></a></li>
+                <li><a href="https://www.figma.com/" target="_blank" rel="noopener"><img src="images/icons/clients/Figma.svg" width="64" height="52" alt="" loading="lazy"><span>Figma</span></a></li>
+                <li><a href="https://www.w3.org/Style/CSS/" target="_blank" rel="noopener"><img src="images/icons/clients/Html.svg" width="64" height="52" alt="" loading="lazy"><span>CSS</span></a></li>
+                <li><a href="https://html.spec.whatwg.org/" target="_blank" rel="noopener"><img src="images/icons/clients/Css.svg" width="64" height="52" alt="" loading="lazy"><span>HTML</span></a></li>
+                <li><a href="https://www.unrealengine.com/" target="_blank" rel="noopener"><img src="images/icons/clients/Unreal.svg" width="64" height="52" alt="" loading="lazy"><span>Unreal Engine</span></a></li>
+                <li><a href="https://www.blender.org/" target="_blank" rel="noopener"><img src="images/icons/clients/Blender.svg" width="64" height="52" alt="" loading="lazy"><span>Blender</span></a></li>
+                <li><a href="https://claude.ai/" target="_blank" rel="noopener"><img src="images/icons/clients/Claude.svg" width="64" height="52" alt="" loading="lazy"><span>Claude</span></a></li>
+            </ul>
+        </section>
+
+        <!-- # personal and student work
+        ================================================== -->
+        <section id="sketchfall" class="section" aria-labelledby="sketchfall-title">
+            <div class="game">
+                <a class="game__art" href="sketchfall-demo/" title="Play the Sketchfall demo">
+                    <img src="images/sketchfall-wide-1200.webp" width="1200" height="600" loading="lazy" alt="Sketchfall: the game logo over a city on floating islands">
+                </a>
+                <div class="game__text">
+                    <h2 id="sketchfall-title">Sketchfall, my own game</h2>
+                    <p>A life simulator set in a cartoon city on floating islands. You fall out of the sky with nothing, and work out why you fell. The demo is free and plays in the browser, on a computer or a phone.</p>
+                    <p class="game__buttons">
+                        <a href="sketchfall-demo/" class="btn btn--primary">Play the demo</a>
+                        <a href="https://joaonoronha.itch.io/sketchfall" class="btn">Buy the game</a>
+                        <a href="trailer/" class="btn">Watch the trailer</a>
+                    </p>
+                    <p class="game__links">Played it?
+                        <a href="sketchfall-feedback/?t=review">Write a review</a>
+                        <a href="sketchfall-feedback/?t=bug">Report a bug</a>
+                        <a href="https://discord.gg/CPgRBBJXKQ" target="_blank" rel="noopener">Discord</a>
+                    </p>
+                </div>
+            </div>
+
+            <!-- reviews, from sketchfall-feedback/reviews.json. Hidden until there is one -->
+            <div class="sf-feedback__list" hidden>
+                <h3>What players say</h3>
+                <div class="sf-reviews" data-reviews="sketchfall-feedback/reviews.json" data-max="6"></div>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="student-title">
+            <h2 id="student-title">Student and experimental work</h2>
+            <div class="works works--small">
+            <!-- The VR Gallery -->
+            <article class="work" id="vr-gallery" data-tags="lab">
+                <a class="work__card" href="#vr-gallery">
+                    <span class="work__media">
+                        <img src="images/work/vr-gallery-s.webp" srcset="images/work/vr-gallery-s.webp 720w, images/work/vr-gallery.webp 1400w" sizes="(max-width: 760px) 30vw, 15vw" width="1400" height="933" alt="" loading="lazy">
+                    </span>
+                    <span class="work__title">The VR Gallery</span>
+                    <span class="work__meta">Curation, 3D design and programming</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>The VR Gallery</h2>
+                        <p class="case__role">University project</p>
+                        <p class="case__lead">A virtual and physical exhibition of my own portfolio. I curated and modelled the space, built it for virtual reality, and made a reduced scale model of it to keep a sense of physicality.</p>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="vr-gallery/">Play in your browser</a>
+                            <a class="btn" href="https://joaonoronha.itch.io/the-vr-gallery" target="_blank" rel="noopener">Download on itch.io</a>
+                        </p>
+                    </div>
+                    <div class="case__images">
+                        <img class="is-wide" src="images/work/vr-gallery.webp" width="1400" height="933" alt="The VR Gallery cover image" loading="lazy">
+                    </div>
+                </div>
+            </article>
+            <!-- Pravda -->
+            <article class="work" id="pravda" data-tags="lab">
+                <a class="work__card" href="#pravda">
+                    <span class="work__media">
+                        <img src="images/work/pravda-s.webp" srcset="images/work/pravda-s.webp 720w, images/work/pravda.webp 1400w" sizes="(max-width: 760px) 30vw, 15vw" width="1400" height="933" alt="" loading="lazy">
+                    </span>
+                    <span class="work__title">Pravda</span>
+                    <span class="work__meta">Interactive installation and 3D design</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>Pravda</h2>
+                        <p class="case__role">University project</p>
+                        <p class="case__lead">An interactive installation about truth and lies in the media. Starting from Twitter feeds, participants work together to spot the truth, expose the lies and fight disinformation.</p>
+                        <p class="case__tools"><b>Tools</b> Blender, Unity, virtual reality</p>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="https://joaonoronha.itch.io/pravda" target="_blank" rel="noopener">See it on itch.io</a>
+                        </p>
+                    </div>
+                    <div class="case__images">
+                        <img class="is-wide" src="images/work/pravda.webp" width="1400" height="933" alt="Pravda cover image" loading="lazy">
+                    </div>
+                </div>
+            </article>
+            <!-- Alien Invasion -->
+            <article class="work" id="alien-invasion" data-tags="lab">
+                <a class="work__card" href="#alien-invasion">
+                    <span class="work__media">
+                        <img src="images/work/alien-invasion-s.webp" srcset="images/work/alien-invasion-s.webp 720w, images/work/alien-invasion.webp 1400w" sizes="(max-width: 760px) 30vw, 15vw" width="1400" height="933" alt="" loading="lazy">
+                    </span>
+                    <span class="work__title">Alien Invasion</span>
+                    <span class="work__meta">Game design and programming</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>Alien Invasion</h2>
+                        <p class="case__role">University project</p>
+                        <p class="case__lead">A single-level, arcade-inspired game made to bring back memories. Built in Unity with the Sunny Land and Warped Caves assets, and music from Sonic: After the Sequel.</p>
+                        <p class="case__tools"><b>Tools</b> Unity</p>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="https://joaonoronha.itch.io/alien-invasion" target="_blank" rel="noopener">See it on itch.io</a>
+                        </p>
+                    </div>
+                    <div class="case__images">
+                        <img class="is-wide" src="images/work/alien-invasion.webp" width="1400" height="933" alt="Alien Invasion cover image" loading="lazy">
+                    </div>
+                </div>
+            </article>
+            <!-- Mobigreen -->
+            <article class="work" id="mobigreen" data-tags="lab">
+                <a class="work__card" href="#mobigreen">
+                    <span class="work__media">
+                        <img src="images/work/mobigreen-s.webp" srcset="images/work/mobigreen-s.webp 720w, images/work/mobigreen.webp 1400w" sizes="(max-width: 760px) 30vw, 15vw" width="1400" height="933" alt="" loading="lazy">
+                    </span>
+                    <span class="work__title">Mobigreen</span>
+                    <span class="work__meta">Programming and robotics</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>Mobigreen</h2>
+                        <p class="case__role">University project</p>
+                        <p class="case__lead">A mobile “plant” that reacts to its surroundings and competes for light, programmed with Arduino.</p>
+                        <p class="case__tools"><b>Tools</b> Arduino</p>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="https://om202122.wordpress.com/2022/01/09/mobigreen-artigo-final/" target="_blank" rel="noopener">Read about the project</a>
+                        </p>
+                    </div>
+                    <div class="case__images">
+                        <img class="is-wide" src="images/work/mobigreen.webp" width="1400" height="933" alt="Mobigreen cover image" loading="lazy">
+                    </div>
+                </div>
+            </article>
+            <!-- ARC Watch -->
+            <article class="work" id="arc-watch" data-tags="lab">
+                <a class="work__card" href="#arc-watch">
+                    <span class="work__media">
+                        <img src="images/work/arc-watch-s.webp" srcset="images/work/arc-watch-s.webp 720w, images/work/arc-watch.webp 1400w" sizes="(max-width: 760px) 30vw, 15vw" width="1400" height="933" alt="" loading="lazy">
+                    </span>
+                    <span class="work__title">ARC Watch</span>
+                    <span class="work__meta">Animation</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>ARC Watch</h2>
+                        <p class="case__role">University project</p>
+                        <p class="case__lead">An animated concept for the Automatic Rescue Caller, a smartwatch that detects a cardiac emergency and calls an emergency contact right away.</p>
+                        <p class="case__tools"><b>Tools</b> Adobe Animate</p>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="https://ei2018.wordpress.com/2018/11/07/projecto-experiencia-da-interaccao/" target="_blank" rel="noopener">Read about the project</a>
+                        </p>
+                    </div>
+                    <div class="case__images">
+                        <img class="is-wide" src="images/work/arc-watch.webp" width="1400" height="933" alt="ARC Watch cover image" loading="lazy">
+                    </div>
+                </div>
+            </article>
+            <!-- Video experiments -->
+            <article class="work" id="video-experiments" data-tags="lab">
+                <a class="work__card" href="#video-experiments">
+                    <span class="work__media">
+                        <img src="images/work/video-experiments-s.webp" srcset="images/work/video-experiments-s.webp 720w, images/work/video-experiments.webp 1400w" sizes="(max-width: 760px) 30vw, 15vw" width="1400" height="933" alt="" loading="lazy">
+                    </span>
+                    <span class="work__title">Video experiments</span>
+                    <span class="work__meta">Video, sound and 2D animation</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>Video experiments</h2>
+                        <p class="case__role">University and work projects</p>
+                        <p class="case__lead">Experiments with video and sound editing, mixed with 2D animation. One of them turns the sound waves of a song into visuals with a laser.</p>
+                        <p class="case__tools"><b>Tools</b> Premiere Pro, Audacity, Adobe Animate</p>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="https://youtube.com/playlist?list=PLshYN4bhPXaVWKQfCzXnysgyC3kwHi264" target="_blank" rel="noopener">Watch on YouTube</a>
+                        </p>
+                    </div>
+                    <div class="case__images">
+                        <img class="is-wide" src="images/work/video-experiments.webp" width="1400" height="933" alt="Video experiments cover image" loading="lazy">
+                    </div>
+                </div>
+            </article>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- # contact
     ================================================== -->
-        <section id="services" class="s-services target-section">
-
-            <div class="row section-header has-bottom-sep">
-                <div class="column lg-12">
-                    <h3 class="text-pretitle">What I Do</h3>
-                    <h1 class="text-display-title">
-                        Here are some of <br>
-                        the key areas <br>
-                        I specialize in
-                    </h1>
-                    <a class="btn btn--stroke" href="files/Joao_de_Barros_CV.pdf" target="_blank" download="Joao_Noronha_Barros_CV_2026.pdf">Download CV</a>
-                </div>
-            </div> <!-- end section-header -->
-
-            <div class="row services-list block-lg-one-half block-tab-whole" data-animate-block>
-
-                <div class="column service-item" data-animate-el>
-                    <div class="service-icon-block">
-                        <span class="service-icon service-icon--research"></span>
-                    </div>
-                    <div class="service-text">
-                        <h3 class="h4">UI/UX Design</h3>
-                        <p>
-                            I design websites and digital products that are clear and easy to use, from wireframes and prototypes to a finished
-                            design system in Figma. I hold the Google UX Design Certificate, and I’ve used it on projects like the 5CA People platform
-                            and the Robot Expert and VR Expert AI websites.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="column service-item" data-animate-el>
-                    <div class="service-icon-block">
-                        <span class="service-icon service-icon--branding"></span>
-                    </div>
-                    <div class="service-text">
-                        <h3 class="h4">Branding</h3>
-                        <p>
-                            I create brand identities that show what a business stands for, from logo and colour palette to typography and templates. I recently built two brands from scratch, Robot Expert and VR Expert AI. I work in Illustrator, Photoshop and InDesign, and set up assets in Canva so teams can use them every day.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="column service-item" data-animate-el>
-                    <div class="service-icon-block">
-                        <span class="service-icon service-icon--frontend"></span>
-                    </div>
-                    <div class="service-text">
-                        <h3 class="h4">Video Editing</h3>
-                        <p>
-                            I film, edit and animate video, from product videos and how-to guides to event recaps and short-form social content. My process covers editing, sound and motion graphics, using Premiere Pro, After Effects, Audition and CapCut.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="column service-item" data-animate-el>
-                    <div class="service-icon-block">
-                        <span class="service-icon service-icon--product-design"></span>
-                    </div>
-                    <div class="service-text">
-                        <h3 class="h4">Content Marketing</h3>
-                        <p>
-                            I turn complex products into clear content: website copy, product pages, case studies, newsletters and social media posts. I run LinkedIn channels and campaigns, and keep company websites up to date in WordPress and HTML/CSS.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="column service-item" data-animate-el>
-                    <div class="service-icon-block">
-                        <span class="service-icon service-icon--illustration"></span>
-                    </div>
-                    <div class="service-text">
-                        <h3 class="h4">Illustration</h3>
-                        <p>
-                            I create original illustrations for branding, social media and digital projects. My style adapts to each project, from expressive drawings to clean vector artwork, made in Photoshop and Illustrator.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="column service-item" data-animate-el>
-                    <div class="service-icon-block">
-                        <span class="service-icon service-icon--ecommerce"></span>
-                    </div>
-                    <div class="service-text">
-                        <h3 class="h4">AI</h3>
-                        <p>
-                            I use AI tools like ChatGPT and Claude to work faster, from brainstorming ideas and drafting copy to planning content. I always finish the work myself in Photoshop, Premiere Pro or Figma, so the result stays on brand.
-                        </p>
-                    </div>
-                </div>
-            </div> <!-- end services-list -->
-
-        </section> <!-- end s-services -->
-
-        <!-- ## contact
-    ================================================== -->
-        <section id="contact" class="s-contact target-section">
-
-            <div class="row section-header section-header--dark">
-                <div class="column lg-12">
-                    <h3 class="text-pretitle">Get In Touch</h3>
-                    <h1 class="text-display-title">
-                        Do you have an idea or an epic project in mind? Let’s work together.
-                    </h1>
-                </div>
-            </div>
-
-            <div class="row row-x-center text-center s-contact__content">
-                <div class="column lg-12">
-                  
-                    <div class="btn-wrap">
-                        <a href="mailto:joaonoronhabarros@gmail.com" class="btn btn--primary">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" ><path d="M20,4H4C2.897,4,2,4.897,2,6v12c0,1.103,0.897,2,2,2h16c1.103,0,2-0.897,2-2V6C22,4.897,21.103,4,20,4z M20,6v0.511 l-8,6.223L4,6.512V6H20z M4,18V9.044l7.386,5.745C11.566,14.93,11.783,15,12,15s0.434-0.07,0.614-0.211L20,9.044L20.002,18H4z"></path></svg>
-                            Write An Email
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <footer class="s-footer">
-
-                <div class="row s-footer__top">
-                    <div class="column lg-5 md-8 stack-on-700 s-footer__block contact-address">
-                        <h4 class="h6">Where to Find Me</h4>
-
-                        <p>
-                            Utrecht, Netherlands
-                        </p>
-                    </div>
-
-                    <div class="column lg-3 md-4 stack-on-700 s-footer__block contact-social">
-                        <h4 class="h6">Follow Me</h4>
-
-                        <ul class="contact-list">
-                            <li><a href="https://www.linkedin.com/in/joaonoronhabarros/" target="_blank" >LinkedIn</a></li>
-                            <li><a href="https://www.youtube.com/@joaonoronhabarros" target="_blank" >Youtube</a></li>
-                            <li><a href="https://www.instagram.com/oldschoolcartoon.noronha/" target="_blank" >Instagram</a></li>
-                        </ul>
-                    </div>
-
-                    <div class="column lg-3 md-12 s-footer__block contact-number">
-                        <h4 class="h6">Contact Me</h4>
-
-                        <ul class="contact-list">
-                            <li><a href="mailto:joaonoronhabarros@gmail.com">joaonoronhabarros@gmail.com</a></li>
-                            <li><a href="tel:+351911974856">+351 911 974 856</a></li>
-                                                    </ul>
-                    </div>
-                </div> <!-- end s-footer__top -->
-
-                <div class="row s-footer__bottom">
-                    <div class="column ss-copyright">
-                        <span>© 2026 João Noronha Barros</span>
-                        <span>Design by <a href="https://www.styleshout.com/" target="_blank" >StyleShout</a></span>
-                    </div>
-
-                    <div class="ss-go-top">
-                        <a class="smoothscroll" title="Back to Top" href="#top">
-                            <span class="ss-go-top__icon">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill:rgba(0, 0, 0, 1);transform:rotate(90deg);-ms-filter:progid:DXImageTransform.Microsoft.BasicImage(rotation=1)"><path d="M6 4H18V6H6zM11 14L11 20 13 20 13 14 18 14 12 8 6 14z"></path></svg>
-                            </span>
-                            <span class="ss-go-top__text">Back to Top</span>
-                        </a>
-                    </div>
-                </div> <!-- end s-footer__top -->
-
-            </footer>
-
-        </section> <!-- end s-contact -->
-
-    </div> <!-- end -s-pagewrap -->
-
-
-    <!-- photoswipe background
-    ================================================== -->
-    <div aria-hidden="true" class="pswp" role="dialog" tabindex="-1">
-
-        <div class="pswp__bg"></div>
-        <div class="pswp__scroll-wrap">
-
-            <div class="pswp__container">
-                <div class="pswp__item"></div>
-                <div class="pswp__item"></div>
-                <div class="pswp__item"></div>
-            </div>
-
-            <div class="pswp__ui pswp__ui--hidden">
-                <div class="pswp__top-bar">
-                    <div class="pswp__counter"></div><button class="pswp__button pswp__button--close" title="Close (Esc)"></button> <button class="pswp__button pswp__button--share" title=
-                    "Share"></button> <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button> <button class="pswp__button pswp__button--zoom" title=
-                    "Zoom in/out"></button>
-                    <div class="pswp__preloader">
-                        <div class="pswp__preloader__icn">
-                            <div class="pswp__preloader__cut">
-                                <div class="pswp__preloader__donut"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
-                    <div class="pswp__share-tooltip"></div>
-                </div><button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)"></button> <button class="pswp__button pswp__button--arrow--right" title=
-                "Next (arrow right)"></button>
-                <div class="pswp__caption">
-                    <div class="pswp__caption__center"></div>
-                </div>
-            </div>
-
+    <footer id="contact" class="contact">
+        <h2>Do you have a role, an idea or an epic project in mind? <span>Let’s work together.</span></h2>
+        <p class="contact__main">
+            <a class="contact__mail" href="mailto:joaonoronhabarros@gmail.com">joaonoronhabarros@gmail.com</a>
+            <button class="btn" type="button" data-copy="joaonoronhabarros@gmail.com" hidden>Copy email</button>
+        </p>
+        <div class="contact__rows">
+            <p><a href="tel:+351911974856">+351 911 974 856</a><br>Utrecht, Netherlands</p>
+            <p><a href="https://www.linkedin.com/in/joaonoronhabarros/" target="_blank" rel="noopener">LinkedIn</a><br><a href="https://www.behance.net/joonoronha6" target="_blank" rel="noopener">Behance</a></p>
+            <p><a href="https://www.youtube.com/@joaonoronhabarros" target="_blank" rel="noopener">YouTube</a><br><a href="https://www.instagram.com/oldschoolcartoon.noronha/" target="_blank" rel="noopener">Instagram</a></p>
+            <p><a href="files/Joao_de_Barros_CV.pdf" target="_blank" download="Joao_Noronha_Barros_CV_2026.pdf">Download CV</a><br><a href="files/Joao_Noronha_Portfolio_2026.pdf" target="_blank" download="Joao_Noronha_Barros_Portfolio_2026.pdf">Download portfolio</a></p>
         </div>
+        <p class="contact__legal">© 2027 João Noronha Barros. Design by <a href="https://www.styleshout.com/" target="_blank" rel="noopener">StyleShout</a>. <a href="#top">Back to top</a></p>
+    </footer>
 
-    </div> <!-- end photoSwipe background -->
+    <!-- project window, filled in by js/site.js -->
+    <dialog class="case" id="case" aria-label="Project">
+        <div class="case__bar">
+            <button type="button" data-case="prev">Previous</button>
+            <button type="button" data-case="next">Next</button>
+            <button type="button" data-case="close">Close</button>
+        </div>
+        <div class="case__body" tabindex="-1"></div>
+    </dialog>
 
+    <dialog class="video" id="video" aria-label="Showreel">
+        <button type="button" class="btn">Close</button>
+        <div></div>
+    </dialog>
 
-    <!-- Java Script
-    ================================================== -->
-    <script src="js/plugins.js"></script>
-    <script src="js/main.js"></script>
+    <script src="js/site.js?v=3"></script>
     <script src="sketchfall-feedback/reviews.js?v=1"></script>
 
 </body>
