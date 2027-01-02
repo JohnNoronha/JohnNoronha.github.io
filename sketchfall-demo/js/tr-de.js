@@ -1,5 +1,83 @@
 'use strict';
 LX.de = {
+"Street": "Straße",
+"Club": "Club",
+"Legend": "Legende",
+
+
+
+
+
+"{0}, bet {1}": "{0}, Einsatz {1}",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"You won": "Du hast gewonnen",
+
+
+
+
+
+
+"Not a scratch. That one counts for the Untouchable goal.": "Kein Kratzer. Das zählt für das Ziel Unberührbar.",
+"Untouchable": "Unberührbar",
+"Win 5 fights without taking a hit": "Gewinne 5 Kämpfe ohne einen Treffer",
+"Three in ten": "Drei in zehn",
+"Knock out 3 enemies in 10 seconds": "Schlage 3 Gegner in 10 Sekunden k. o.",
+"Bare knuckles": "Blanke Fäuste",
+"Knock out 25 enemies with your fists": "Schlage 25 Gegner mit den Fäusten k. o.",
+"Out of the park": "Aus dem Stadion",
+"Hit 15 home runs with the baseball bat": "Schlage 15 Homeruns mit dem Baseballschläger",
+"Ghost": "Geist",
+"Lose the police 5 times with 2 stars or more": "Häng die Polizei 5-mal mit 2 Sternen oder mehr ab",
+"Reach 3 stars of mastery with 3 weapons": "Erreiche 3 Sterne Meisterschaft mit 3 Waffen",
+"Spring": "Frühling",
+"Summer": "Sommer",
+"Autumn": "Herbst",
+"Winter": "Winter",
+"Carnival": "Karneval",
+"King Confetti": "König Konfetti",
+"Nobody is themselves today. It is lovely. Take this, and dance a bit.": "Heute ist niemand er selbst. Herrlich. Nimm das und tanz ein bisschen.",
+"Summer Festival": "Sommerfest",
+"Sunny, of the ice cream cart": "Sunny vom Eiswagen",
+"Two days, no shade, free ice cream. Here, before it melts.": "Zwei Tage, kein Schatten, Eis umsonst. Hier, bevor es schmilzt.",
+"Jack, the lantern": "Jack, die Laterne",
+"Trick or treat? You look like a treat person. Mostly.": "Süßes oder Saures? Du siehst nach Süßem aus. Meistens.",
+"Christmas": "Weihnachten",
+"Father Christmas": "Weihnachtsmann",
+"Ho, ho, ho. I checked the list. You are on it, in pencil. Here.": "Ho, ho, ho. Ich habe auf der Liste nachgesehen. Du stehst drauf, mit Bleistift. Hier.",
+"Two days of it": "Zwei Tage lang",
+"Last day": "Letzter Tag",
+"The city is dressed up. Somebody special is in the plaza.": "Die Stadt ist geschmückt. Auf dem Platz wartet jemand Besonderes.",
+"One present a day. Come back tomorrow, if the party is still on.": "Ein Geschenk pro Tag. Komm morgen wieder, wenn das Fest noch läuft.",
+"Free ice cream: energy full, +40 life.": "Gratis-Eis: Energie voll, +40 Leben.",
+"Trick! You jumped (-15 energy), and found {0} in the pumpkin.": "Saures! Du bist erschrocken (-15 Energie) und hast {0} im Kürbis gefunden.",
+"A present: {0} and something sweet (+25 energy).": "Ein Geschenk: {0} und etwas Süßes (+25 Energie).",
+"Day {0} of 7": "Tag {0} von 7",
+"{0}: today": "{0}: heute",
+"{0} tomorrow": "{0} morgen",
+"{0} in {1} days": "{0} in {1} Tagen",
+"Christmas Tree": "Weihnachtsbaum",
+"Sheds needles all year. Worth it.": "Nadelt das ganze Jahr. Ist es wert.",
+"Jack-o’-lanterns": "Halloween-Kürbisse",
+"They smile at night. Do not ask why.": "Sie lächeln nachts. Frag nicht, warum.",
+"Carnival Pole": "Karnevalsmast",
+"Ribbons, balloons and no excuses.": "Bänder, Ballons und keine Ausreden.",
+"Beach Parasol": "Strandschirm",
+"Shade indoors. Ambitious.": "Schatten im Haus. Ehrgeizig.",
+"Collections": "Sammlungen",
+"Everything you collect, in one place.": "Alles, was du sammelst, an einem Ort.",
 
 "Collect": "Abholen",
 "every fourth hit is a home run": "jeder vierte Treffer ist ein Homerun",
@@ -6469,19 +6547,19 @@ LX.de = {
 "Once a day, soldier.": "Einmal am Tag, Soldat.",
 "{0} of {1} found. Prizes at 5, 12 and all of them.": "{0} von {1} gefunden. Preise bei 5, 12 und allen.",
 "Not a code. Nice word, though.": "Kein Code. Aber ein schönes Wort.",
-
+"Makes you grow. For a minute. Then trousers happen.": "Lässt dich wachsen. Eine Minute. Dann kommt die Hose ins Spiel.",
 "99.1% sugar. He is very proud of it.": "99,1 % Zucker. Er ist sehr stolz drauf.",
 "No, we do not have grapes.": "Nein, wir haben keine Trauben.",
 "Longest reach of anything you hold in one hand. Mind the snakes.": "Die größte Reichweite von allem für eine Hand. Vorsicht, Schlangen.",
 "Whoso pulleth out this pencil… also has to sharpen it.": "Wer diesen Stift herauszieht… muss ihn auch spitzen.",
 "Stops bullets in another game. Here it makes a lovely sound.": "In einem anderen Spiel hält sie Kugeln auf. Hier klingt sie nur schön.",
 "Explain your problems to it. That is honestly how it works.": "Erklär ihr deine Probleme. So funktioniert das wirklich.",
-
+"You grow. Everything looks shorter, including the queue.": "Du wächst. Alles sieht kleiner aus, auch die Schlange.",
 "Quack. You found the bug yourself. +0 for the duck.": "Quak. Du hast den Fehler selbst gefunden. +0 für die Ente.",
 "It listens better than most.": "Sie hört besser zu als die meisten.",
 "It’s a me! …Sorry. Habit. I am on my day off.": "Ich bin’s! …Sorry. Gewohnheit. Ich hab heute frei.",
 "Thirty-odd years down pipes and not one of them led to plumbing.": "Über dreißig Jahre Rohre runter, und kein einziges führte zu einem Klempnerjob.",
-
+"Eat it standing up. And not indoors.": "Iss ihn im Stehen. Und nicht drinnen.",
 "Ha! With those knees? Come back with 10 of strength.": "Ha! Mit den Knien? Komm mit 10 Stärke wieder.",
 "Bellissimo! Take my spare cap. Never jump on a hedgehog.": "Bellissimo! Nimm meine Ersatzmütze. Spring nie auf einen Igel.",
 "Did you find the princess?": "Hast du die Prinzessin gefunden?",
@@ -6579,7 +6657,7 @@ LX.de = {
 "Where we are going there are roads. Badly drawn, but there are.": "Wo wir hinfahren, gibt es Straßen. Schlecht gezeichnet, aber es gibt welche.",
 "Can I sell you a hoverboard?": "Willst du ein Hoverboard kaufen?",
 "The skate shop has the Hoverline. It took them long enough.": "Der Skateshop hat das Hoverline. Hat ja lange genug gedauert.",
-
+"Back to size.": "Wieder normale Größe.",
 "Impressive. You may keep the helmet. I have eleven. The €3,000 is an inheritance. Do not ask from whom.": "Beeindruckend. Behalt den Helm. Ich hab elf. Die 3.000 € sind ein Erbe. Frag nicht, von wem.",
 "The breathing fades behind you.": "Das Atmen hinter dir wird leiser.",
 "Hhhh… ksss. I have nothing more to teach you. Hhhh. Do you have an inhaler?": "Hhhh… ksss. Ich kann dir nichts mehr beibringen. Hhhh. Hast du einen Inhalator?",
@@ -8923,7 +9001,7 @@ LX.de = {
 "Blue belt": "Blauer Gürtel",
 "Purple belt": "Lila Gürtel",
 
-
+"Black belt": "Schwarzer Gürtel",
 "the action button": "die Aktionstaste",
 
 
@@ -14173,7 +14251,7 @@ LX.de = {
 
 
 
-
+"Species": "Arten",
 "New species: {0}": "Neue Art: {0}",
 
 

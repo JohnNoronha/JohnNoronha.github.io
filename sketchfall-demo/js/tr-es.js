@@ -1,5 +1,83 @@
 'use strict';
 LX.es = {
+"Street": "Calle",
+"Club": "Club",
+"Legend": "Leyenda",
+
+
+
+
+
+"{0}, bet {1}": "{0}, apuesta de {1}",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"You won": "Has ganado",
+
+
+
+
+
+
+"Not a scratch. That one counts for the Untouchable goal.": "Ni un rasguño. Esta cuenta para el objetivo Intocable.",
+"Untouchable": "Intocable",
+"Win 5 fights without taking a hit": "Gana 5 peleas sin recibir un golpe",
+"Three in ten": "Tres en diez",
+"Knock out 3 enemies in 10 seconds": "Tumba a 3 enemigos en 10 segundos",
+"Bare knuckles": "A puño limpio",
+"Knock out 25 enemies with your fists": "Tumba a 25 enemigos con los puños",
+"Out of the park": "Fuera del estadio",
+"Hit 15 home runs with the baseball bat": "Haz 15 home runs con el bate de béisbol",
+"Ghost": "Fantasma",
+"Lose the police 5 times with 2 stars or more": "Despista a la policía 5 veces con 2 estrellas o más",
+"Reach 3 stars of mastery with 3 weapons": "Llega a 3 estrellas de maestría con 3 armas",
+"Spring": "Primavera",
+"Summer": "Verano",
+"Autumn": "Otoño",
+"Winter": "Invierno",
+"Carnival": "Carnaval",
+"King Confetti": "Rey Confeti",
+"Nobody is themselves today. It is lovely. Take this, and dance a bit.": "Hoy nadie es quien es. Es una maravilla. Toma, y baila un poco.",
+"Summer Festival": "Festival de Verano",
+"Sunny, of the ice cream cart": "Solete, del carrito de helados",
+"Two days, no shade, free ice cream. Here, before it melts.": "Dos días, ninguna sombra, helado gratis. Toma, antes de que se derrita.",
+"Jack, the lantern": "Jack, el farol",
+"Trick or treat? You look like a treat person. Mostly.": "¿Truco o trato? Tienes cara de trato. Casi siempre.",
+"Christmas": "Navidad",
+"Father Christmas": "Papá Noel",
+"Ho, ho, ho. I checked the list. You are on it, in pencil. Here.": "Jo, jo, jo. He mirado la lista. Estás en ella, a lápiz. Toma.",
+"Two days of it": "Dos días de fiesta",
+"Last day": "Último día",
+"The city is dressed up. Somebody special is in the plaza.": "La ciudad está engalanada. Hay alguien especial en la plaza.",
+"One present a day. Come back tomorrow, if the party is still on.": "Un regalo al día. Vuelve mañana, si la fiesta sigue.",
+"Free ice cream: energy full, +40 life.": "Helado gratis: energía llena, +40 de vida.",
+"Trick! You jumped (-15 energy), and found {0} in the pumpkin.": "¡Truco! Has dado un salto (-15 de energía) y has encontrado {0} en la calabaza.",
+"A present: {0} and something sweet (+25 energy).": "Un regalo: {0} y algo dulce (+25 de energía).",
+"Day {0} of 7": "Día {0} de 7",
+"{0}: today": "{0}: hoy",
+"{0} tomorrow": "{0} mañana",
+"{0} in {1} days": "{0} en {1} días",
+"Christmas Tree": "Árbol de Navidad",
+"Sheds needles all year. Worth it.": "Suelta agujas todo el año. Merece la pena.",
+"Jack-o’-lanterns": "Calabazas de Halloween",
+"They smile at night. Do not ask why.": "Sonríen de noche. No preguntes por qué.",
+"Carnival Pole": "Mástil de Carnaval",
+"Ribbons, balloons and no excuses.": "Cintas, globos y ninguna excusa.",
+"Beach Parasol": "Sombrilla de playa",
+"Shade indoors. Ambitious.": "Sombra dentro de casa. Ambicioso.",
+"Collections": "Colecciones",
+"Everything you collect, in one place.": "Todo lo que coleccionas, en un solo sitio.",
 
 "Collect": "Cobrar",
 "every fourth hit is a home run": "cada cuarto golpe es un home run",
@@ -6526,19 +6604,19 @@ LX.es = {
 "Once a day, soldier.": "Una vez al día, soldado.",
 "{0} of {1} found. Prizes at 5, 12 and all of them.": "{0} de {1} encontrados. Premios con 5, 12 y todos.",
 "Not a code. Nice word, though.": "No es un código. Pero bonita palabra.",
-
+"Makes you grow. For a minute. Then trousers happen.": "Te hace crecer. Un minuto. Luego vienen los pantalones.",
 "99.1% sugar. He is very proud of it.": "99,1 % azúcar. Está orgullosísimo.",
 "No, we do not have grapes.": "No, no tenemos uvas.",
 "Longest reach of anything you hold in one hand. Mind the snakes.": "El mayor alcance de todo lo que cabe en una mano. Ojo con las serpientes.",
 "Whoso pulleth out this pencil… also has to sharpen it.": "Quien saque este lápiz… también tendrá que afilarlo.",
 "Stops bullets in another game. Here it makes a lovely sound.": "En otro juego para balas. Aquí hace un ruido precioso.",
 "Explain your problems to it. That is honestly how it works.": "Cuéntale tus problemas. De verdad que funciona así.",
-
+"You grow. Everything looks shorter, including the queue.": "Creces. Todo parece más bajo, incluida la cola.",
 "Quack. You found the bug yourself. +0 for the duck.": "Cuac. Encontraste el fallo tú. +0 para el pato.",
 "It listens better than most.": "Escucha mejor que la mayoría.",
 "It’s a me! …Sorry. Habit. I am on my day off.": "¡Soy yo! …Perdón. La costumbre. Hoy libro.",
 "Thirty-odd years down pipes and not one of them led to plumbing.": "Treinta y tantos años bajando por tuberías y ni una llevaba a la fontanería.",
-
+"Eat it standing up. And not indoors.": "Cómetela de pie. Y no en interiores.",
 "Ha! With those knees? Come back with 10 of strength.": "¡Ja! ¿Con esas rodillas? Vuelve con 10 de fuerza.",
 "Bellissimo! Take my spare cap. Never jump on a hedgehog.": "¡Bellissimo! Toma mi gorra de repuesto. Nunca saltes sobre un erizo.",
 "Did you find the princess?": "¿Encontraste a la princesa?",
@@ -6638,7 +6716,7 @@ LX.es = {
 "Where we are going there are roads. Badly drawn, but there are.": "A donde vamos sí hay carreteras. Mal dibujadas, pero hay.",
 "Can I sell you a hoverboard?": "¿Te vendo un aeropatín?",
 "The skate shop has the Hoverline. It took them long enough.": "La tienda de skate tiene el Hoverline. Ya era hora.",
-
+"Back to size.": "Otra vez a tu tamaño.",
 "Impressive. You may keep the helmet. I have eleven. The €3,000 is an inheritance. Do not ask from whom.": "Impresionante. Quédate el casco. Tengo once. Los 3000 € son una herencia. No preguntes de quién.",
 "The breathing fades behind you.": "La respiración se apaga a tu espalda.",
 "Hhhh… ksss. I have nothing more to teach you. Hhhh. Do you have an inhaler?": "Hhhh… ksss. No me queda nada que enseñarte. Hhhh. ¿Tienes un inhalador?",
@@ -8988,7 +9066,7 @@ LX.es = {
 "Blue belt": "Cinturón azul",
 "Purple belt": "Cinturón morado",
 
-
+"Black belt": "Cinturón negro",
 "the action button": "el botón de acción",
 
 
@@ -14254,7 +14332,7 @@ LX.es = {
 
 
 
-
+"Species": "Especies",
 "New species: {0}": "Especie nueva: {0}",
 
 
