@@ -1,5 +1,40 @@
 'use strict';
 LX.it = {
+"the city": "la città",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"There is an event in the tent every day of the week. The Calendar app says which.": "Nel tendone c’è un evento ogni giorno. L’app Calendario dice quale.",
 "Street": "Strada",
 "Club": "Club",
 "Legend": "Leggenda",
@@ -9567,7 +9602,7 @@ LX.it = {
 "Talk to the same person more than once and they become a friend. Friends help you.": "Parla più volte con la stessa persona e nasce un’amicizia. Gli amici ti aiutano.",
 "It is fun until you try to walk straight. Water and sleep fix the morning after.": "È divertente finché non provi a camminare dritto. Acqua e sonno sistemano la mattina dopo.",
 "Every day something": "Ogni giorno qualcosa",
-"There is an event in the tent every day of the week. The Week app says which.": "Nel tendone c’è un evento ogni giorno. L’app Settimana dice quale.",
+
 "Drag the left circle and take a few steps. You can also tap the ground.": "Trascina il cerchio a sinistra e fai qualche passo. Puoi anche toccare il suolo.",
 "Take a few steps with WASD or the arrow keys. Clicking the ground works too.": "Fai qualche passo con WASD o le frecce. Va bene anche cliccare sul suolo.",
 
