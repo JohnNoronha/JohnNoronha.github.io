@@ -44,8 +44,11 @@
     }
     </script>
 
+    <link rel="preload" href="images/hero-photo.webp" as="image" imagesrcset="images/hero-photo-800.webp 800w, images/hero-photo.webp 1398w" imagesizes="(max-width: 800px) 100vw, 50vw" fetchpriority="high">
+    <link rel="preload" href="images/hero-jn.webp" as="image" media="(min-width: 801px)">
+    <link rel="preload" href="fonts/play-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="fonts/play-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="css/site.css?v=3">
+    <link rel="stylesheet" href="css/site.css?v=4">
 
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
@@ -220,7 +223,7 @@
             <article class="work" id="5ca-people" data-tags="web brand">
                 <a class="work__card" href="#5ca-people">
                     <span class="work__media">
-                        <video src="images/work/5ca-people.mp4" poster="images/work/5ca-people.webp" width="1680" height="800" muted loop playsinline preload="none" aria-hidden="true"></video>
+                        <video src="images/work/5ca-people.mp4" poster="images/work/5ca-people-s.webp" width="1680" height="800" muted loop playsinline preload="none" aria-hidden="true"></video>
                     </span>
                     <span class="work__title">5CA People</span>
                     <span class="work__meta">UX/UI design, design system and campaigns</span>
@@ -915,7 +918,7 @@
         <section id="sketchfall" class="section" aria-labelledby="sketchfall-title">
             <div class="game">
                 <a class="game__art" href="sketchfall-demo/" title="Play the Sketchfall demo">
-                    <img src="images/portfolio/sketchfall-wide.jpg?v=6" width="2100" height="1050" loading="lazy" alt="Sketchfall: the game logo over a city on floating islands">
+                    <img src="images/sketchfall-wide-1200.webp" width="1200" height="600" loading="lazy" alt="Sketchfall: the game logo over a city on floating islands">
                 </a>
                 <div class="game__text">
                     <h2 id="sketchfall-title">Sketchfall, my own game</h2>
