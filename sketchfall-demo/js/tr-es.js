@@ -1,5 +1,77 @@
 'use strict';
 LX.es = {
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"Egg": "Huevo",
+
+
+
+
+
+"Mask": "Máscara",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"a blank page": "una hoja en blanco",
+
+
+
+
+
+
+
+
+
+
+"The end": "Fin",
+
+
+
+
+
+
+
+
+
+"The party is on": "La fiesta ha empezado",
+"Day {0} of {1}": "Día {0} de {1}",
+"Three days, no shade, free ice cream. Here, before it melts.": "Tres días, ninguna sombra, helado gratis. Toma, antes de que se derrita.",
 "the city": "la ciudad",
 
 
@@ -86,20 +158,20 @@ LX.es = {
 "Nobody is themselves today. It is lovely. Take this, and dance a bit.": "Hoy nadie es quien es. Es una maravilla. Toma, y baila un poco.",
 "Summer Festival": "Festival de Verano",
 "Sunny, of the ice cream cart": "Solete, del carrito de helados",
-"Two days, no shade, free ice cream. Here, before it melts.": "Dos días, ninguna sombra, helado gratis. Toma, antes de que se derrita.",
+
 "Jack, the lantern": "Jack, el farol",
 "Trick or treat? You look like a treat person. Mostly.": "¿Truco o trato? Tienes cara de trato. Casi siempre.",
 "Christmas": "Navidad",
 "Father Christmas": "Papá Noel",
 "Ho, ho, ho. I checked the list. You are on it, in pencil. Here.": "Jo, jo, jo. He mirado la lista. Estás en ella, a lápiz. Toma.",
-"Two days of it": "Dos días de fiesta",
+
 "Last day": "Último día",
 "The city is dressed up. Somebody special is in the plaza.": "La ciudad está engalanada. Hay alguien especial en la plaza.",
 "One present a day. Come back tomorrow, if the party is still on.": "Un regalo al día. Vuelve mañana, si la fiesta sigue.",
 "Free ice cream: energy full, +40 life.": "Helado gratis: energía llena, +40 de vida.",
 "Trick! You jumped (-15 energy), and found {0} in the pumpkin.": "¡Truco! Has dado un salto (-15 de energía) y has encontrado {0} en la calabaza.",
 "A present: {0} and something sweet (+25 energy).": "Un regalo: {0} y algo dulce (+25 de energía).",
-"Day {0} of 7": "Día {0} de 7",
+
 "{0}: today": "{0}: hoy",
 "{0} tomorrow": "{0} mañana",
 "{0} in {1} days": "{0} en {1} días",

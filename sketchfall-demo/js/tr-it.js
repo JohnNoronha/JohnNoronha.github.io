@@ -1,5 +1,78 @@
 'use strict';
 LX.it = {
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"Egg": "Uovo",
+
+
+
+
+
+"Mask": "Maschera",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"a blank page": "una pagina bianca",
+
+
+
+
+
+
+
+
+
+
+"The end": "Fine",
+
+
+
+
+
+
+
+
+
+"The party is on": "La festa è iniziata",
+"Day {0} of {1}": "Giorno {0} di {1}",
+"Three days, no shade, free ice cream. Here, before it melts.": "Tre giorni, niente ombra, gelato gratis. Tieni, prima che si sciolga.",
 "the city": "la città",
 
 
@@ -86,20 +159,20 @@ LX.it = {
 "Nobody is themselves today. It is lovely. Take this, and dance a bit.": "Oggi nessuno è se stesso. È bellissimo. Tieni, e balla un po’.",
 "Summer Festival": "Festa d’estate",
 "Sunny, of the ice cream cart": "Solleone, del carretto dei gelati",
-"Two days, no shade, free ice cream. Here, before it melts.": "Due giorni, niente ombra, gelato gratis. Tieni, prima che si sciolga.",
+
 "Jack, the lantern": "Jack, la lanterna",
 "Trick or treat? You look like a treat person. Mostly.": "Dolcetto o scherzetto? Hai la faccia da dolcetto. Quasi sempre.",
 "Christmas": "Natale",
 "Father Christmas": "Babbo Natale",
 "Ho, ho, ho. I checked the list. You are on it, in pencil. Here.": "Oh, oh, oh. Ho controllato la lista. Ci sei, a matita. Tieni.",
-"Two days of it": "Due giorni di festa",
+
 "Last day": "Ultimo giorno",
 "The city is dressed up. Somebody special is in the plaza.": "La città è addobbata. C’è qualcuno di speciale in piazza.",
 "One present a day. Come back tomorrow, if the party is still on.": "Un regalo al giorno. Torna domani, se la festa continua.",
 "Free ice cream: energy full, +40 life.": "Gelato gratis: energia piena, +40 vita.",
 "Trick! You jumped (-15 energy), and found {0} in the pumpkin.": "Scherzetto! Hai fatto un salto (-15 energia) e trovato {0} nella zucca.",
 "A present: {0} and something sweet (+25 energy).": "Un regalo: {0} e qualcosa di dolce (+25 energia).",
-"Day {0} of 7": "Giorno {0} di 7",
+
 "{0}: today": "{0}: oggi",
 "{0} tomorrow": "{0} domani",
 "{0} in {1} days": "{0} tra {1} giorni",
