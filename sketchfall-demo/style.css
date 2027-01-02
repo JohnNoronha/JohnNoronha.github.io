@@ -1399,5 +1399,10 @@ body.sem-stats37:not(.luta37) #hud #pgo{left:8px}
 .tiny:not(.tall) #hud #goal.en42 .gr26{margin:0;flex:none}
 
 @media(max-height:370px){#panel .apps:not(.dock){transform:scale(.88);transform-origin:50% 45%}}
+/* 170: no telemóvel deitado, o tempo da corrida é uma tira fina junto ao topo, para não tapar o carro a meio do ecrã */
+.touch.tiny:not(.tall) #hud #race:not([hidden]){top:calc(max(6px,env(safe-area-inset-top)) + 46px);zoom:1;padding:3px 14px 4px;display:flex;align-items:baseline;gap:9px;background:rgba(16,17,18,.82)}
+.touch.tiny:not(.tall) #hud #race small{display:none}
+.touch.tiny:not(.tall) #hud #race b{font-size:22px;display:inline}
+.touch.tiny:not(.tall) #hud #race span{font-size:13px}
 
 .ttop{justify-content:flex-start!important}.ttop .lang{margin-left:auto!important}.sback{flex:none;display:inline-flex;align-items:center;gap:9px;height:36px;box-sizing:border-box;padding:0 15px 0 9px;background:#101112;border:1px solid #ffae00;border-radius:5px;color:#fff;font:700 14px/1 Play;text-decoration:none;white-space:nowrap;transition:background .15s,color .15s}.sback:before{content:"";flex:none;width:8px;height:8px;margin-left:3px;border:solid #ffae00;border-width:0 0 2.5px 2.5px;rotate:45deg}.sback img{display:block;width:22px;height:22px;filter:brightness(0) invert(1)}.sback .sbs{display:none}.sback:hover,.sback:focus-visible{background:#ffae00;color:#17151a}.sback:hover:before,.sback:focus-visible:before{border-color:#17151a}.sback:hover img,.sback:focus-visible img{filter:brightness(0)}@media(max-width:1000px){.sback{padding:0 12px 0 8px;font-size:13px}.sback .sbl{display:none}.sback .sbs{display:inline}}
