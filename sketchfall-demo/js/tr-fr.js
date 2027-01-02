@@ -24,6 +24,34 @@ LX.fr = {
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 "Egg": "Œuf",
 
 
@@ -14037,7 +14065,7 @@ LX.fr = {
 
 
 "BACK IN 5": "DE RETOUR DANS 5",
-
+"SUMMER": "ÉTÉ",
 
 
 "MIND THE HAIR": "ATTENTION AUX CHEVEUX",
