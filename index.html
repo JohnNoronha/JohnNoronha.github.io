@@ -48,7 +48,7 @@
     <link rel="preload" href="images/hero-jn.webp" as="image" media="(min-width: 801px)">
     <link rel="preload" href="fonts/play-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="fonts/play-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="css/site.css?v=5">
+    <link rel="stylesheet" href="css/site.css?v=6">
 
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
@@ -842,7 +842,7 @@
         ================================================== -->
         <section class="section" aria-labelledby="quotes-title">
             <h2 id="quotes-title">What colleagues say</h2>
-            <div class="quotes">
+            <div class="quotes" id="quotes">
                 <figure class="quote">
                     <blockquote>“During his time at VR Expert, João demonstrated creativity and a good understanding of content marketing. He brought creative ideas and his own perspective to his work, contributing to our marketing activities.”</blockquote>
                     <figcaption><b>Alex Janmaat</b> CEO, VR Expert</figcaption>
@@ -855,6 +855,12 @@
                     <blockquote>“João consistently delivered high-quality work, collaborated seamlessly with colleagues, and contributed greatly to a positive team environment.”</blockquote>
                     <figcaption><b>Lisa van Hesteren</b> Marketing &amp; Solutions Manager, 5CA</figcaption>
                 </figure>
+            </div>
+            <!-- only on phones and tablets, where the recommendations slide sideways -->
+            <div class="quotes__nav" hidden>
+                <button type="button" data-quote="-1" aria-label="Previous recommendation" aria-controls="quotes"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M20 12H5m7-7-7 7 7 7"/></svg></button>
+                <span aria-live="polite">1 of 3</span>
+                <button type="button" data-quote="1" aria-label="Next recommendation" aria-controls="quotes"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 12h15m-7-7 7 7-7 7"/></svg></button>
             </div>
         </section>
 
@@ -1129,7 +1135,7 @@
         <div></div>
     </dialog>
 
-    <script src="js/site.js?v=3"></script>
+    <script src="js/site.js?v=4"></script>
     <script src="sketchfall-feedback/reviews.js?v=1"></script>
 
 </body>
