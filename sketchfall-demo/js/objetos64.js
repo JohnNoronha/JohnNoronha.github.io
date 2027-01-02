@@ -1,0 +1,1 @@
+(function(){const t=talker;talker=function(){const n=ents;if(!n.some(t=>t.obj||t.k==="prop"))return t();ents=n.filter(t=>!(t.obj||t.k==="prop"));try{return t()}finally{ents=n}}})();
