@@ -1,5 +1,7 @@
 'use strict';
 LX.it = {
+
+"Collect": "Incassa",
 "every fourth hit is a home run": "ogni quarto colpo è un fuoricampo",
 "mastery, +{0}% damage": "di maestria, +{0}% di danno",
 

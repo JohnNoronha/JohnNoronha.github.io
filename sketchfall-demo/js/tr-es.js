@@ -1,5 +1,7 @@
 'use strict';
 LX.es = {
+
+"Collect": "Cobrar",
 "every fourth hit is a home run": "cada cuarto golpe es un home run",
 "mastery, +{0}% damage": "de maestría, +{0}% de daño",
 
