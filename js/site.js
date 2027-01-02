@@ -132,6 +132,30 @@
     video.addEventListener('click', e => { if (e.target === video) video.close(); });
     video.addEventListener('close', () => $('div', video).replaceChildren());
 
+    /* recommendations slide sideways on phones and tablets: arrows and "1 of 3" */
+    const quotes = $('#quotes');
+    const quoteNav = $('.quotes__nav');
+    const quoteButtons = $$('button', quoteNav);
+    const quoteStep = () => quotes.children[1].offsetLeft - quotes.children[0].offsetLeft;
+    function quoteAt() {
+        const end = quotes.scrollLeft + quotes.clientWidth >= quotes.scrollWidth - 4;
+        return end ? quotes.children.length - 1 : Math.round(quotes.scrollLeft / quoteStep());
+    }
+    function quoteUpdate() {
+        const text = quoteAt() + 1 + ' of ' + quotes.children.length;
+        const label = $('span', quoteNav);
+        if (label.textContent !== text) label.textContent = text;
+        quoteButtons[0].disabled = quotes.scrollLeft < 4;
+        quoteButtons[1].disabled = quoteAt() === quotes.children.length - 1;
+    }
+    quoteNav.hidden = false;
+    quoteButtons.forEach(b => b.addEventListener('click', () => {
+        quotes.scrollTo({ left: (quoteAt() + Number(b.dataset.quote)) * quoteStep(), behavior: calm ? 'auto' : 'smooth' });
+    }));
+    quotes.addEventListener('scroll', quoteUpdate, { passive: true });
+    addEventListener('resize', quoteUpdate);
+    quoteUpdate();
+
     /* copy the email address */
     const copy = $('[data-copy]');
     if (navigator.clipboard) {
