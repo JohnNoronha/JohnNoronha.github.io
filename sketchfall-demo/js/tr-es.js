@@ -1,6 +1,8 @@
 'use strict';
 LX.es = {
-"every third hit is a home run": "cada tercer golpe es un home run",
+"every fourth hit is a home run": "cada cuarto golpe es un home run",
+"mastery, +{0}% damage": "de maestría, +{0}% de daño",
+
 "one hit in four cuts deep": "uno de cada cuatro golpes corta hondo",
 "Deep cut!": "¡Corte profundo!",
 "goes through: hits whoever stands behind": "atraviesa: golpea a quien esté detrás",

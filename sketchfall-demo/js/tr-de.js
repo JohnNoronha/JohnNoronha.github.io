@@ -1,6 +1,8 @@
 'use strict';
 LX.de = {
-"every third hit is a home run": "jeder dritte Schlag ist ein Homerun",
+"every fourth hit is a home run": "jeder vierte Treffer ist ein Homerun",
+"mastery, +{0}% damage": "Meisterschaft, +{0}% Schaden",
+
 "one hit in four cuts deep": "jeder vierte Treffer schneidet tief",
 "Deep cut!": "Tiefer Schnitt!",
 "goes through: hits whoever stands behind": "geht durch: trifft, wer dahinter steht",

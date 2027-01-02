@@ -1,6 +1,8 @@
 'use strict';
 LX.it = {
-"every third hit is a home run": "ogni terzo colpo è un fuoricampo",
+"every fourth hit is a home run": "ogni quarto colpo è un fuoricampo",
+"mastery, +{0}% damage": "di maestria, +{0}% di danno",
+
 "one hit in four cuts deep": "un colpo su quattro taglia a fondo",
 "Deep cut!": "Taglio profondo!",
 "goes through: hits whoever stands behind": "trapassa: colpisce chi sta dietro",

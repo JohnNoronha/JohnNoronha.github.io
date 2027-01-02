@@ -1,6 +1,8 @@
 'use strict';
 LX.fr = {
-"every third hit is a home run": "un coup sur trois est un home run",
+"every fourth hit is a home run": "un coup sur quatre est un home run",
+"mastery, +{0}% damage": "de maîtrise, +{0}% de dégâts",
+
 "one hit in four cuts deep": "un coup sur quatre entaille profondément",
 "Deep cut!": "Entaille profonde !",
 "goes through: hits whoever stands behind": "traverse : touche ceux qui sont derrière",
