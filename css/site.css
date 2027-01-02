@@ -301,9 +301,9 @@ dialog::backdrop { background: rgba(0, 0, 0, .8); }
 
 /* ---------- 6 about and experience ---------- */
 .about, .experience { display: grid; grid-template-columns: 1fr 2fr; gap: 2rem var(--gap); }
-.about__text { max-width: 46rem; }
-.about__text p + p { margin-top: 1.25rem; }
-.about__lead { color: #fff; font-size: clamp(1.1875rem, 1.6vw, 1.5rem); line-height: 1.45; }
+.about { grid-template-columns: 1fr 1fr; gap: 1rem clamp(2rem, 5vw, 5rem); align-items: start; }
+.about__text p + p { margin-top: .9rem; }
+.about__lead { margin-top: .9rem; color: #fff; font-size: clamp(1.1875rem, 1.6vw, 1.5rem); line-height: 1.45; }
 
 .experience__side h3 { margin-top: 2.5rem; }
 .experience__side h2 + p { margin-top: 1.5rem; }
