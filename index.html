@@ -45,7 +45,7 @@
     </script>
 
     <link rel="preload" href="fonts/play-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="css/site.css?v=1">
+    <link rel="stylesheet" href="css/site.css?v=2">
 
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
@@ -68,10 +68,11 @@
         <div class="header__menu" id="menu">
             <nav aria-label="Main">
                 <a href="#works">Portfolio</a>
+                <a href="https://www.youtube.com/watch?v=P57MPw_Dp7A" data-video="P57MPw_Dp7A" target="_blank" rel="noopener">Showreel</a>
                 <a href="#about">About</a>
                 <a href="#experience">Experience</a>
                 <a href="#services">Services</a>
-                <a href="sketchfall-demo/">Sketchfall</a>
+                <a href="#sketchfall">Sketchfall</a>
                 <a href="vr-gallery/">VR Gallery</a>
                 <a href="#contact">Contact</a>
             </nav>
@@ -103,8 +104,8 @@
                 <img src="images/hero-photo.webp" srcset="images/hero-photo-800.webp 800w, images/hero-photo.webp 1398w" sizes="(max-width: 800px) 100vw, 50vw" width="1398" height="1250" alt="João smiling, lifting a mixed reality headset off his eyes" fetchpriority="high">
                 <!-- showreel: to change the video, replace the YouTube ID (P57MPw_Dp7A) -->
                 <a class="play" href="https://www.youtube.com/watch?v=P57MPw_Dp7A" data-video="P57MPw_Dp7A" target="_blank" rel="noopener">
-                    <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M7 5v14l12-7z"/></svg>
-                    Watch showreel
+                    <span class="play__icon"><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></span>
+                    <span>Watch my showreel</span>
                 </a>
             </div>
         </section>
@@ -130,16 +131,18 @@
                     <button type="button" data-filter="brand" aria-pressed="false">Brand and marketing</button>
                     <button type="button" data-filter="web" aria-pressed="false">Web and UX/UI</button>
                     <button type="button" data-filter="video" aria-pressed="false">Video</button>
+                    <button type="button" data-filter="print" aria-pressed="false">Print and events</button>
                     <button type="button" data-filter="photo" aria-pressed="false">Photo and illustration</button>
                 </div>
             </div>
 
-            <div class="works" id="works-list">
+            <noscript><style>.work--more { display: block !important; } #show-all { display: none; }</style></noscript>
+            <div class="works is-short" id="works-list">
             <!-- Robot Expert -->
-            <article class="work work--full" id="robot-expert" data-tags="brand web">
+            <article class="work work--lead" id="robot-expert" data-tags="brand web print">
                 <a class="work__card" href="#robot-expert">
                     <span class="work__media">
-                        <img src="images/work/robot-expert.webp" width="1680" height="800" alt="" loading="lazy">
+                        <img src="images/work/robot-expert-s.webp" srcset="images/work/robot-expert-s.webp 720w, images/work/robot-expert.webp 1200w" sizes="(max-width: 760px) 92vw, 30vw" width="1200" height="800" alt="" loading="lazy">
                     </span>
                     <span class="work__title">Robot Expert</span>
                     <span class="work__meta">Brand identity, website and launch</span>
@@ -163,92 +166,58 @@
                         </p>
                     </div>
                     <div class="case__images">
-                        <img class="is-wide" src="images/work/robot-expert.webp" width="1680" height="800" alt="Robot Expert cover image" loading="lazy">
+                        <img class="is-wide" src="images/work/robot-expert.webp" width="1200" height="800" alt="Robot Expert cover image" loading="lazy">
                         <img src="images/work/robot-expert-2.webp" width="900" height="899" alt="Humanoid robot at the VR Expert office" loading="lazy">
-                        <img src="images/work/robot-expert-3.webp" width="700" height="1687" alt="Roll-up with event photo" loading="lazy">
-                        <img src="images/work/robot-expert-4.webp" width="700" height="1687" alt="Roll-up with humanoid robot and robot dog" loading="lazy">
-                        <img src="images/work/robot-expert-5.webp" width="700" height="1687" alt="Roll-up with robot range" loading="lazy">
-                        <img src="images/work/robot-expert-6.webp" width="1000" height="1414" alt="A4 flyer: Robots make your event unforgettable" loading="lazy">
-                        <img src="images/work/robot-expert-7.webp" width="1100" height="778" alt="Cover of the rental catalogue" loading="lazy">
-                        <img src="images/work/robot-expert-8.webp" width="1300" height="920" alt="Inside page of the rental catalogue" loading="lazy">
-                        <img src="images/work/robot-expert-9.webp" width="700" height="454" alt="Business card" loading="lazy">
+                        <img src="images/work/robot-expert-3.webp" width="990" height="660" alt="Robot dog and humanoid robot dancing on stage at Festivak" loading="lazy">
                     </div>
                 </div>
             </article>
-            <!-- VR Expert AI -->
-            <article class="work work--half" id="vr-expert-ai" data-tags="brand web">
-                <a class="work__card" href="#vr-expert-ai">
+            <!-- Trade shows and events -->
+            <article class="work work--lead" id="trade-shows" data-tags="print brand">
+                <a class="work__card" href="#trade-shows">
                     <span class="work__media">
-                        <img src="images/work/vr-expert-ai.webp" width="1200" height="800" alt="" loading="lazy">
+                        <img src="images/work/trade-shows-s.webp" srcset="images/work/trade-shows-s.webp 720w, images/work/trade-shows.webp 1200w" sizes="(max-width: 760px) 92vw, 30vw" width="1200" height="800" alt="" loading="lazy">
                     </span>
-                    <span class="work__title">VR Expert AI</span>
-                    <span class="work__meta">Brand identity and online store</span>
+                    <span class="work__title">Trade shows and events</span>
+                    <span class="work__meta">Stand design and event campaigns</span>
                 </a>
                 <div class="work__details" hidden>
                     <div class="case__text">
-                        <h2>VR Expert AI</h2>
-                        <p class="case__role">VR Expert, 2026</p>
-                        <p class="case__lead">A spin-off brand of VR Expert for enterprise AI glasses, smart eyewear and assisted reality. I created the brand from the ground up and designed its online store.</p>
+                        <h2>Trade shows and events</h2>
+                        <p class="case__role">VR Expert, 2025–2027</p>
+                        <p class="case__lead">Stands and campaigns for the trade shows VR Expert attended, from the wall behind the team to the post that invites people to come and meet them.</p>
                         <dl>
-                            <div><dt>Brand identity</dt><dd>Extended the VR Expert brand into a new, AI-focused look.</dd></div>
-                            <div><dt>Online store</dt><dd>Designed the store, from product pages and use-case stories for logistics, healthcare and education to the quote and demo request flow.</dd></div>
-                            <div><dt>Launch content</dt><dd>Created the LinkedIn page and launch content to introduce the brand to business customers.</dd></div>
+                            <div><dt>Stands</dt><dd>Designed stand walls and roll-ups, including a shared wall for VR Expert and ArborXR at UnitedXR Europe in Brussels.</dd></div>
+                            <div><dt>Event campaigns</dt><dd>Gave each show its own visual with the date, the place and the booth, used on LinkedIn.</dd></div>
+                            <div><dt>On the day</dt><dd>Covered events such as AWE USA and Immersive Tech Week on video.</dd></div>
                         </dl>
-                        <p class="case__tools"><b>Tools</b> Figma, Photoshop, Illustrator</p>
-                        <p class="case__links">
-                            <a class="btn btn--primary" href="https://ai.vr-expert.com/" target="_blank" rel="noopener">Visit the website</a>
-                            <a class="btn" href="https://www.behance.net/gallery/259492423/VR-Expert-AI-Brand-Identity-E-commerce-Website" target="_blank" rel="noopener">See it on Behance</a>
-                        </p>
-                    </div>
-                    <div class="case__images">
-                        <img class="is-wide" src="images/work/vr-expert-ai.webp" width="1200" height="800" alt="VR Expert AI cover image" loading="lazy">
-                        <img class="is-wide" src="images/work/vr-expert-ai-2.webp" width="806" height="403" alt="Surgeon wearing a headset in an operating room" loading="lazy">
-                        <img src="images/work/vr-expert-ai-3.webp" width="900" height="624" alt="Smart glasses and a headset on a stand" loading="lazy">
-                    </div>
-                </div>
-            </article>
-            <!-- VR Expert -->
-            <article class="work work--half" id="vr-expert" data-tags="brand web">
-                <a class="work__card" href="#vr-expert">
-                    <span class="work__media">
-                        <img src="images/work/vr-expert.webp" width="1200" height="800" alt="" loading="lazy">
-                    </span>
-                    <span class="work__title">VR Expert</span>
-                    <span class="work__meta">Content, website, campaigns and events</span>
-                </a>
-                <div class="work__details" hidden>
-                    <div class="case__text">
-                        <h2>VR Expert</h2>
-                        <p class="case__role">Content Marketer, 2025–2027</p>
-                        <p class="case__lead">VR Expert is an enterprise VR/AR hardware distributor with offices across Europe and North America. I was responsible for the brand’s content and marketing, working with the sales and product teams to present XR hardware from brands like Meta, PICO, HTC VIVE and Varjo to business customers.</p>
-                        <dl>
-                            <div><dt>Content</dt><dd>Wrote about 70 blog articles and published 26 customer stories in 2026, including CERN.</dd></div>
-                            <div><dt>Website</dt><dd>Designed and maintained the website and product pages, with a smooth path from product discovery to quote request.</dd></div>
-                            <div><dt>Trade shows</dt><dd>Designed the stands and campaigns for 7+ trade shows in 2026, including UnitedXR and XR DAYS.</dd></div>
-                            <div><dt>Social media</dt><dd>Ran the LinkedIn channel: 86 posts by October 2026 and 1,725 new followers in the year.</dd></div>
-                        </dl>
-                        <p class="case__result">87% more Google clicks than a year earlier in October 2026, the best month ever for vr-expert.com.</p>
+                        <p class="case__result">Stands and campaigns for 7+ trade shows in 2026, including UnitedXR and XR DAYS.</p>
                         <p class="case__tools"><b>Tools</b> Figma, Photoshop, Premiere Pro, After Effects</p>
                         <p class="case__links">
-                            <a class="btn btn--primary" href="https://vr-expert.com/" target="_blank" rel="noopener">Visit the website</a>
-                            <a class="btn" href="https://www.behance.net/gallery/259492361/VR-Expert-Content-Marketing-Website-Product-Video" target="_blank" rel="noopener">See it on Behance</a>
-                            <a class="btn" href="https://www.linkedin.com/company/vr-expert" target="_blank" rel="noopener">LinkedIn page</a>
+                            <a class="btn btn--primary" href="https://www.behance.net/gallery/259492361/VR-Expert-Content-Marketing-Website-Product-Video" target="_blank" rel="noopener">See it on Behance</a>
                         </p>
                     </div>
                     <div class="case__images">
-                        <img class="is-wide" src="images/work/vr-expert.webp" width="1200" height="800" alt="VR Expert cover image" loading="lazy">
-                        <img src="images/work/vr-expert-2.webp" width="900" height="506" alt="Customer trying a VR headset" loading="lazy">
-                        <img class="is-wide" src="images/work/vr-expert-3.webp" width="900" height="349" alt="Customer success stories on the website" loading="lazy">
-                        <img class="is-wide" src="images/work/vr-expert-4.webp" width="1300" height="361" alt="Wall design for a trade show stand" loading="lazy">
-                        <img src="images/work/vr-expert-5.webp" width="973" height="749" alt="Visitors at the stand at UnitedXR Europe, Brussels" loading="lazy">
-                        <img src="images/work/vr-expert-6.webp" width="640" height="460" alt="VR Expert stand at XR DAYS, Lyon" loading="lazy">
-                        <img src="images/work/vr-expert-7.webp" width="700" height="700" alt="LinkedIn announcement for MatchXR" loading="lazy">
-                        <img src="images/work/vr-expert-8.webp" width="700" height="700" alt="LinkedIn announcement for IAAPA Expo" loading="lazy">
+                        <img class="is-wide" src="images/work/trade-shows.webp" width="1200" height="800" alt="Trade shows and events cover image" loading="lazy">
+                        <img src="images/work/trade-shows-1.webp" width="973" height="749" alt="Visitors at the stand at UnitedXR Europe, Brussels" loading="lazy">
+                        <img src="images/work/trade-shows-2.webp" width="1200" height="652" alt="Flat design of the VR Expert and ArborXR stand wall" loading="lazy">
+                        <img src="images/work/trade-shows-3.webp" width="990" height="658" alt="Red and orange VR Expert stand at LEARNTEC, Karlsruhe" loading="lazy">
+                        <img src="images/work/trade-shows-4.webp" width="990" height="658" alt="Branded headset on the VR Expert booth at AWE USA, Long Beach" loading="lazy">
+                        <img src="images/work/trade-shows-5.webp" width="990" height="658" alt="Welcome banner at the PICO Enterprise Summit 2026, Barcelona" loading="lazy">
+                        <img src="images/work/trade-shows-6.webp" width="700" height="700" alt="Campaign visual for UnitedXR Europe" loading="lazy">
+                        <img src="images/work/trade-shows-7.webp" width="700" height="700" alt="Campaign visual for the NYVR meetup in New York" loading="lazy">
+                        <img src="images/work/trade-shows-8.webp" width="700" height="700" alt="Campaign visual for IAAPA Expo in Orlando" loading="lazy">
+                        <img src="images/work/trade-shows-9.webp" width="700" height="700" alt="Campaign visual for MatchXR in Helsinki" loading="lazy">
+                        <img src="images/work/trade-shows-10.webp" width="687" height="687" alt="Campaign visual for Immersive Tech Week in Rotterdam" loading="lazy">
+                        <img src="images/work/trade-shows-11.webp" width="687" height="858" alt="Campaign visual for XR Connect Brussels" loading="lazy">
+                        <img src="images/work/trade-shows-12.webp" width="687" height="418" alt="Campaign visual for LEARNTEC" loading="lazy">
+                        <img src="images/work/trade-shows-13.webp" width="687" height="419" alt="Campaign visual for ATD26 in Los Angeles" loading="lazy">
+                        <img src="images/work/trade-shows-14.webp" width="687" height="419" alt="Campaign visual for AWE USA" loading="lazy">
                     </div>
                 </div>
             </article>
             <!-- 5CA People -->
-            <article class="work work--full" id="5ca-people" data-tags="web brand">
+            <article class="work work--lead" id="5ca-people" data-tags="web brand">
                 <a class="work__card" href="#5ca-people">
                     <span class="work__media">
                         <video src="images/work/5ca-people.mp4" poster="images/work/5ca-people.webp" width="1680" height="800" muted loop playsinline preload="none" aria-hidden="true"></video>
@@ -282,11 +251,142 @@
                     </div>
                 </div>
             </article>
+            <!-- Robot Expert in print -->
+            <article class="work" id="robot-expert-print" data-tags="print brand">
+                <a class="work__card" href="#robot-expert-print">
+                    <span class="work__media">
+                        <img src="images/work/robot-expert-print-s.webp" srcset="images/work/robot-expert-print-s.webp 720w, images/work/robot-expert-print.webp 1200w" sizes="(max-width: 760px) 46vw, 22vw" width="1200" height="800" alt="" loading="lazy">
+                    </span>
+                    <span class="work__title">Robot Expert in print</span>
+                    <span class="work__meta">Roll-ups, flyer, catalogue and cards</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>Robot Expert in print</h2>
+                        <p class="case__role">VR Expert, 2026</p>
+                        <p class="case__lead">The Robot Expert brand off screen. Everything is built from the same logo, blue and photography, so it reads as one set on a stand or a table.</p>
+                        <dl>
+                            <div><dt>Roll-ups</dt><dd>Three designs for trade shows and events, 85 × 205 cm.</dd></div>
+                            <div><dt>Flyer</dt><dd>An A4 flyer with one real photo, one message and one QR code.</dd></div>
+                            <div><dt>Rental catalogue</dt><dd>13 pages, one for each robot and experience, in seven languages.</dd></div>
+                            <div><dt>Business cards</dt><dd>Two-sided cards, 85 × 55 mm, with a QR code to the robots.</dd></div>
+                        </dl>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="https://www.behance.net/gallery/259492481/Robot-Expert-Brand-Identity-Website" target="_blank" rel="noopener">See it on Behance</a>
+                            <a class="btn" href="https://rental.robot-expert.com/" target="_blank" rel="noopener">Visit the website</a>
+                        </p>
+                    </div>
+                    <div class="case__images">
+                        <img class="is-wide" src="images/work/robot-expert-print.webp" width="1200" height="800" alt="Robot Expert in print cover image" loading="lazy">
+                        <img src="images/work/robot-expert-print-1.webp" width="1200" height="866" alt="Roll-up, flyer, catalogue and business cards together" loading="lazy">
+                        <img src="images/work/robot-expert-print-2.webp" width="1200" height="960" alt="Three roll-up banners" loading="lazy">
+                        <img src="images/work/robot-expert-print-3.webp" width="1200" height="909" alt="A4 flyer with a robot handshake" loading="lazy">
+                        <img src="images/work/robot-expert-print-4.webp" width="1200" height="1020" alt="Two inside pages of the rental catalogue" loading="lazy">
+                        <img src="images/work/robot-expert-print-5.webp" width="1200" height="703" alt="Business card, front and back" loading="lazy">
+                    </div>
+                </div>
+            </article>
+            <!-- VR Expert -->
+            <article class="work" id="vr-expert" data-tags="brand web">
+                <a class="work__card" href="#vr-expert">
+                    <span class="work__media">
+                        <img src="images/work/vr-expert-s.webp" srcset="images/work/vr-expert-s.webp 720w, images/work/vr-expert.webp 1200w" sizes="(max-width: 760px) 46vw, 22vw" width="1200" height="800" alt="" loading="lazy">
+                    </span>
+                    <span class="work__title">VR Expert</span>
+                    <span class="work__meta">Content, website, campaigns and events</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>VR Expert</h2>
+                        <p class="case__role">Content Marketer, 2025–2027</p>
+                        <p class="case__lead">VR Expert is an enterprise VR/AR hardware distributor with offices across Europe and North America. I was responsible for the brand’s content and marketing, working with the sales and product teams to present XR hardware from brands like Meta, PICO, HTC VIVE and Varjo to business customers.</p>
+                        <dl>
+                            <div><dt>Content</dt><dd>Wrote about 70 blog articles and published 26 customer stories in 2026, including CERN.</dd></div>
+                            <div><dt>Website</dt><dd>Designed and maintained the website and product pages, with a smooth path from product discovery to quote request.</dd></div>
+                            <div><dt>Trade shows</dt><dd>Designed the stands and campaigns for 7+ trade shows in 2026, including UnitedXR and XR DAYS.</dd></div>
+                            <div><dt>Social media</dt><dd>Ran the LinkedIn channel: 86 posts by October 2026 and 1,725 new followers in the year.</dd></div>
+                        </dl>
+                        <p class="case__result">87% more Google clicks than a year earlier in October 2026, the best month ever for vr-expert.com.</p>
+                        <p class="case__tools"><b>Tools</b> Figma, Photoshop, Premiere Pro, After Effects</p>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="https://vr-expert.com/" target="_blank" rel="noopener">Visit the website</a>
+                            <a class="btn" href="https://www.behance.net/gallery/259492361/VR-Expert-Content-Marketing-Website-Product-Video" target="_blank" rel="noopener">See it on Behance</a>
+                            <a class="btn" href="https://www.linkedin.com/company/vr-expert" target="_blank" rel="noopener">LinkedIn page</a>
+                        </p>
+                    </div>
+                    <div class="case__images">
+                        <img class="is-wide" src="images/work/vr-expert.webp" width="1200" height="800" alt="VR Expert cover image" loading="lazy">
+                        <img src="images/work/vr-expert-2.webp" width="900" height="506" alt="Customer trying a VR headset" loading="lazy">
+                        <img class="is-wide" src="images/work/vr-expert-3.webp" width="900" height="349" alt="Customer success stories on the website" loading="lazy">
+                    </div>
+                </div>
+            </article>
+            <!-- VR Expert AI -->
+            <article class="work" id="vr-expert-ai" data-tags="brand web">
+                <a class="work__card" href="#vr-expert-ai">
+                    <span class="work__media">
+                        <img src="images/work/vr-expert-ai-s.webp" srcset="images/work/vr-expert-ai-s.webp 720w, images/work/vr-expert-ai.webp 1200w" sizes="(max-width: 760px) 46vw, 22vw" width="1200" height="800" alt="" loading="lazy">
+                    </span>
+                    <span class="work__title">VR Expert AI</span>
+                    <span class="work__meta">Brand identity and online store</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>VR Expert AI</h2>
+                        <p class="case__role">VR Expert, 2026</p>
+                        <p class="case__lead">A spin-off brand of VR Expert for enterprise AI glasses, smart eyewear and assisted reality. I created the brand from the ground up and designed its online store.</p>
+                        <dl>
+                            <div><dt>Brand identity</dt><dd>Extended the VR Expert brand into a new, AI-focused look.</dd></div>
+                            <div><dt>Online store</dt><dd>Designed the store, from product pages and use-case stories for logistics, healthcare and education to the quote and demo request flow.</dd></div>
+                            <div><dt>Launch content</dt><dd>Created the LinkedIn page and launch content to introduce the brand to business customers.</dd></div>
+                        </dl>
+                        <p class="case__tools"><b>Tools</b> Figma, Photoshop, Illustrator</p>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="https://ai.vr-expert.com/" target="_blank" rel="noopener">Visit the website</a>
+                            <a class="btn" href="https://www.behance.net/gallery/259492423/VR-Expert-AI-Brand-Identity-E-commerce-Website" target="_blank" rel="noopener">See it on Behance</a>
+                        </p>
+                    </div>
+                    <div class="case__images">
+                        <img class="is-wide" src="images/work/vr-expert-ai.webp" width="1200" height="800" alt="VR Expert AI cover image" loading="lazy">
+                        <img class="is-wide" src="images/work/vr-expert-ai-2.webp" width="806" height="403" alt="Surgeon wearing a headset in an operating room" loading="lazy">
+                        <img src="images/work/vr-expert-ai-3.webp" width="900" height="624" alt="Smart glasses and a headset on a stand" loading="lazy">
+                    </div>
+                </div>
+            </article>
+            <!-- Sketchfall -->
+            <article class="work" id="sketchfall-game" data-tags="brand">
+                <a class="work__card" href="#sketchfall-game">
+                    <span class="work__media">
+                        <img src="images/work/sketchfall-game-s.webp" srcset="images/work/sketchfall-game-s.webp 720w, images/work/sketchfall-game.webp 1080w" sizes="(max-width: 760px) 46vw, 22vw" width="1080" height="720" alt="" loading="lazy">
+                    </span>
+                    <span class="work__title">Sketchfall</span>
+                    <span class="work__meta">My own game</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>Sketchfall</h2>
+                        <p class="case__role">Personal project</p>
+                        <p class="case__lead">A life simulator set in a cartoon city on floating islands. You fall out of the sky with nothing. Find a job, study, get a home, make friends, and work out why you fell.</p>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="sketchfall-demo/">Play the free demo</a>
+                            <a class="btn" href="trailer/">Watch the trailer</a>
+                            <a class="btn" href="https://joaonoronha.itch.io/sketchfall" target="_blank" rel="noopener">Buy the game</a>
+                        </p>
+                    </div>
+                    <div class="case__images">
+                        <img class="is-wide" src="images/work/sketchfall-game.webp" width="1080" height="720" alt="Sketchfall cover image" loading="lazy">
+                        <img src="images/work/sketchfall-game-1.webp" width="1200" height="675" alt="The main square, with a giant pencil monument" loading="lazy">
+                        <img src="images/work/sketchfall-game-2.webp" width="1200" height="675" alt="Driving under the train line" loading="lazy">
+                        <img src="images/work/sketchfall-game-3.webp" width="1200" height="675" alt="Making coffee at the café job" loading="lazy">
+                        <img src="images/work/sketchfall-game-4.webp" width="1200" height="675" alt="Running from the police on a skateboard" loading="lazy">
+                    </div>
+                </div>
+            </article>
             <!-- 5CA -->
-            <article class="work work--third" id="5ca" data-tags="brand web">
+            <article class="work" id="5ca" data-tags="brand web">
                 <a class="work__card" href="#5ca">
                     <span class="work__media">
-                        <img src="images/work/5ca.webp" width="1200" height="800" alt="" loading="lazy">
+                        <img src="images/work/5ca-s.webp" srcset="images/work/5ca-s.webp 720w, images/work/5ca.webp 1200w" sizes="(max-width: 760px) 46vw, 22vw" width="1200" height="800" alt="" loading="lazy">
                     </span>
                     <span class="work__title">5CA</span>
                     <span class="work__meta">Brand and marketing design</span>
@@ -311,15 +411,47 @@
                     <div class="case__images">
                         <img class="is-wide" src="images/work/5ca.webp" width="1200" height="800" alt="5CA cover image" loading="lazy">
                         <img src="images/work/5ca-2.webp" width="900" height="900" alt="LinkedIn post about AI in customer service" loading="lazy">
-                        <img src="images/work/5ca-3.webp" width="900" height="600" alt="Out-of-home campaign at a bus stop" loading="lazy">
+                    </div>
+                </div>
+            </article>
+            <!-- VR Expert product videos -->
+            <article class="work" id="vr-expert-videos" data-tags="video">
+                <a class="work__card" href="#vr-expert-videos">
+                    <span class="work__media">
+                        <img src="images/work/vr-expert-videos-s.webp" srcset="images/work/vr-expert-videos-s.webp 720w, images/work/vr-expert-videos.webp 1200w" sizes="(max-width: 760px) 46vw, 22vw" width="1200" height="800" alt="" loading="lazy">
+                    </span>
+                    <span class="work__title">VR Expert product videos</span>
+                    <span class="work__meta">Filming, editing and motion graphics</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>VR Expert product videos</h2>
+                        <p class="case__role">VR Expert, 2025–2027</p>
+                        <p class="case__lead">Product launches, how-to guides and event recaps for VR Expert’s YouTube channel, which I managed.</p>
+                        <dl>
+                            <div><dt>Product videos</dt><dd>Filmed, edited and animated launches and guides, like the Plug &amp; Play VR Education Kit and the VR Casting Station.</dd></div>
+                            <div><dt>Event recaps</dt><dd>Covered events such as AWE USA and Immersive Tech Week.</dd></div>
+                        </dl>
+                        <p class="case__tools"><b>Tools</b> Premiere Pro, After Effects, Photoshop</p>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="https://www.youtube.com/@VR.Expert" target="_blank" rel="noopener">Watch on YouTube</a>
+                        </p>
+                    </div>
+                    <div class="case__images">
+                        <img class="is-wide" src="images/work/vr-expert-videos.webp" width="1200" height="800" alt="VR Expert product videos cover image" loading="lazy">
+                        <img src="images/work/vr-expert-videos-1.webp" width="900" height="506" alt="VR Education Kit video" loading="lazy">
+                        <img src="images/work/vr-expert-videos-2.webp" width="900" height="506" alt="VR Casting Station video" loading="lazy">
+                        <img src="images/work/vr-expert-videos-3.webp" width="900" height="506" alt="LBE Partner Program video" loading="lazy">
+                        <img src="images/work/vr-expert-videos-4.webp" width="900" height="506" alt="Meta Quest 3 setup guide" loading="lazy">
+                        <img src="images/work/vr-expert-videos-5.webp" width="900" height="506" alt="AWE USA 2026 video" loading="lazy">
                     </div>
                 </div>
             </article>
             <!-- Pakhuis de Zwijger -->
-            <article class="work work--third" id="pakhuis-de-zwijger" data-tags="brand photo">
+            <article class="work" id="pakhuis-de-zwijger" data-tags="brand photo print">
                 <a class="work__card" href="#pakhuis-de-zwijger">
                     <span class="work__media">
-                        <img src="images/work/pakhuis-de-zwijger.webp" width="1200" height="800" alt="" loading="lazy">
+                        <img src="images/work/pakhuis-de-zwijger-s.webp" srcset="images/work/pakhuis-de-zwijger-s.webp 720w, images/work/pakhuis-de-zwijger.webp 1200w" sizes="(max-width: 760px) 46vw, 22vw" width="1200" height="800" alt="" loading="lazy">
                     </span>
                     <span class="work__title">Pakhuis de Zwijger</span>
                     <span class="work__meta">Social media, photo and campaign visuals</span>
@@ -349,10 +481,10 @@
                 </div>
             </article>
             <!-- MAAT Museum -->
-            <article class="work work--third" id="maat" data-tags="brand">
+            <article class="work" id="maat" data-tags="brand print">
                 <a class="work__card" href="#maat">
                     <span class="work__media">
-                        <img src="images/work/maat.webp" width="1200" height="800" alt="" loading="lazy">
+                        <img src="images/work/maat-s.webp" srcset="images/work/maat-s.webp 720w, images/work/maat.webp 1200w" sizes="(max-width: 760px) 46vw, 22vw" width="1200" height="800" alt="" loading="lazy">
                     </span>
                     <span class="work__title">MAAT Museum</span>
                     <span class="work__meta">Exhibition and campaign design</span>
@@ -381,186 +513,45 @@
                     </div>
                 </div>
             </article>
-            <!-- VR Expert product videos -->
-            <article class="work work--third" id="vr-expert-videos" data-tags="video">
-                <a class="work__card" href="#vr-expert-videos">
+            <!-- Gaming events at 5CA -->
+            <article class="work work--more" id="gaming-events" data-tags="print brand video">
+                <a class="work__card" href="#gaming-events">
                     <span class="work__media">
-                        <img src="images/work/vr-expert-videos.webp" width="1200" height="800" alt="" loading="lazy">
+                        <img src="images/work/gaming-events-s.webp" srcset="images/work/gaming-events-s.webp 720w, images/work/gaming-events.webp 1050w" sizes="(max-width: 760px) 46vw, 22vw" width="1050" height="700" alt="" loading="lazy">
                     </span>
-                    <span class="work__title">VR Expert product videos</span>
-                    <span class="work__meta">Filming, editing and motion graphics</span>
+                    <span class="work__title">Gaming events at 5CA</span>
+                    <span class="work__meta">Event design, campaigns and webinars</span>
                 </a>
                 <div class="work__details" hidden>
                     <div class="case__text">
-                        <h2>VR Expert product videos</h2>
-                        <p class="case__role">VR Expert, 2025–2027</p>
-                        <p class="case__lead">Product launches, how-to guides and event recaps for VR Expert’s YouTube channel, which I managed.</p>
+                        <h2>Gaming events at 5CA</h2>
+                        <p class="case__role">Senior Designer at 5CA, 2024–2025</p>
+                        <p class="case__lead">Visuals for 5CA’s own meetups and webinars for the games industry, and for its presence at Game Quality Forum.</p>
                         <dl>
-                            <div><dt>Product videos</dt><dd>Filmed, edited and animated launches and guides, like the Plug &amp; Play VR Education Kit and the VR Casting Station.</dd></div>
-                            <div><dt>Event recaps</dt><dd>Covered events such as AWE USA and Immersive Tech Week.</dd></div>
+                            <div><dt>Player Support Meetup</dt><dd>Designed the visuals for the 2024 edition in Amsterdam and the campaign for the 2025 edition in San Francisco.</dd></div>
+                            <div><dt>Game Quality Forum Global</dt><dd>Designed the banner for the 2024 edition, shown here in a mockup.</dd></div>
+                            <div><dt>Webinars</dt><dd>Designed the campaign visuals for the 5CA webinar series.</dd></div>
                         </dl>
-                        <p class="case__tools"><b>Tools</b> Premiere Pro, After Effects, Photoshop</p>
+                        <p class="case__tools"><b>Tools</b> Figma, Photoshop, Illustrator, After Effects</p>
                         <p class="case__links">
-                            <a class="btn btn--primary" href="https://www.youtube.com/@VR.Expert" target="_blank" rel="noopener">Watch on YouTube</a>
+                            <a class="btn btn--primary" href="https://www.behance.net/gallery/239500561/5CA" target="_blank" rel="noopener">See 5CA on Behance</a>
                         </p>
                     </div>
                     <div class="case__images">
-                        <img class="is-wide" src="images/work/vr-expert-videos.webp" width="1200" height="800" alt="VR Expert product videos cover image" loading="lazy">
-                        <img src="images/work/vr-expert-videos-1.webp" width="900" height="506" alt="VR Education Kit video" loading="lazy">
-                        <img src="images/work/vr-expert-videos-2.webp" width="900" height="506" alt="VR Casting Station video" loading="lazy">
-                        <img src="images/work/vr-expert-videos-3.webp" width="900" height="506" alt="LBE Partner Program video" loading="lazy">
-                        <img src="images/work/vr-expert-videos-4.webp" width="900" height="506" alt="Meta Quest 3 setup guide" loading="lazy">
-                        <img src="images/work/vr-expert-videos-5.webp" width="900" height="506" alt="AWE USA 2026 video" loading="lazy">
-                    </div>
-                </div>
-            </article>
-            <!-- 5CA event and campaign films -->
-            <article class="work work--third" id="5ca-films" data-tags="video">
-                <a class="work__card" href="#5ca-films">
-                    <span class="work__media">
-                        <img src="images/work/5ca-films.webp" width="1200" height="800" alt="" loading="lazy">
-                    </span>
-                    <span class="work__title">5CA event and campaign films</span>
-                    <span class="work__meta">Filming, editing and motion graphics</span>
-                </a>
-                <div class="work__details" hidden>
-                    <div class="case__text">
-                        <h2>5CA event and campaign films</h2>
-                        <p class="case__role">5CA, 2024–2025</p>
-                        <p class="case__lead">Event teasers and recaps, campaign films like State of Player Support 2025, and the Global Community interview series. All filmed, edited and animated in-house.</p>
-                        <p class="case__tools"><b>Tools</b> Premiere Pro, After Effects</p>
-                        <p class="case__links">
-                            <a class="btn btn--primary" href="https://youtube.com/playlist?list=PLshYN4bhPXaVWKQfCzXnysgyC3kwHi264" target="_blank" rel="noopener">Watch the films</a>
-                        </p>
-                    </div>
-                    <div class="case__images">
-                        <img class="is-wide" src="images/work/5ca-films.webp" width="1200" height="800" alt="5CA event and campaign films cover image" loading="lazy">
-                        <img src="images/work/5ca-films-1.webp" width="900" height="506" alt="State of Player Support 2025" loading="lazy">
-                        <img src="images/work/5ca-films-2.webp" width="900" height="506" alt="Event teaser" loading="lazy">
-                        <img src="images/work/5ca-films-3.webp" width="900" height="506" alt="5CA webinar series: AI in support" loading="lazy">
-                        <img src="images/work/5ca-films-4.webp" width="900" height="506" alt="5CA webinar series: the German queue dilemma" loading="lazy">
-                    </div>
-                </div>
-            </article>
-            <!-- Stem van de Stad -->
-            <article class="work work--third" id="stem-van-de-stad" data-tags="video">
-                <a class="work__card" href="#stem-van-de-stad">
-                    <span class="work__media">
-                        <img src="images/work/stem-van-de-stad.webp" width="1200" height="800" alt="" loading="lazy">
-                    </span>
-                    <span class="work__title">Stem van de Stad</span>
-                    <span class="work__meta">Editing and production, season 6</span>
-                </a>
-                <div class="work__details" hidden>
-                    <div class="case__text">
-                        <h2>Stem van de Stad</h2>
-                        <p class="case__role">Pakhuis de Zwijger, 2023</p>
-                        <p class="case__lead">A street series that takes the camera through Amsterdam to hear the voices of the city. With residents, young people and experts, each of the six episodes explores a topic that shapes the city. I edited and produced the season for the website and social channels.</p>
-                        <p class="case__tools"><b>Tools</b> Premiere Pro, After Effects, Audition</p>
-                        <p class="case__links">
-                            <a class="btn btn--primary" href="https://youtube.com/playlist?list=PLshYN4bhPXaWW5-QdT7AKpABxRZztCluG" target="_blank" rel="noopener">Watch the season</a>
-                        </p>
-                    </div>
-                    <div class="case__images">
-                        <img class="is-wide" src="images/work/stem-van-de-stad.webp" width="1200" height="800" alt="Stem van de Stad cover image" loading="lazy">
-                        <img src="images/work/stem-van-de-stad-1.webp" width="800" height="450" alt="Episode 1: Indigenous Liberation" loading="lazy">
-                        <img src="images/work/stem-van-de-stad-2.webp" width="800" height="450" alt="Episode 3: Kiesquiz" loading="lazy">
-                    </div>
-                </div>
-            </article>
-            <!-- MatchWornShirt -->
-            <article class="work work--third" id="match-worn-shirt" data-tags="video">
-                <a class="work__card" href="#match-worn-shirt">
-                    <span class="work__media">
-                        <img src="images/work/match-worn-shirt.webp" width="1200" height="800" alt="" loading="lazy">
-                    </span>
-                    <span class="work__title">MatchWornShirt</span>
-                    <span class="work__meta">Commercial and social content</span>
-                </a>
-                <div class="work__details" hidden>
-                    <div class="case__text">
-                        <h2>MatchWornShirt</h2>
-                        <p class="case__role">Freelance</p>
-                        <p class="case__lead">A commercial for a marketplace of authentic match-worn and signed football shirts.</p>
-                        <dl>
-                            <div><dt>Commercial</dt><dd>Handled the full production, from shooting to post-production.</dd></div>
-                            <div><dt>Social content</dt><dd>Made short-form videos and visuals for the brand’s social channels.</dd></div>
-                        </dl>
-                        <p class="case__tools"><b>Tools</b> Premiere Pro, After Effects, Photoshop</p>
-                        <p class="case__links">
-                            <a class="btn btn--primary" href="https://www.youtube.com/watch?v=qbyqsU6J98Q" target="_blank" rel="noopener">Watch the commercial</a>
-                            <a class="btn" href="https://www.behance.net/gallery/235549963/Match-Worn-Shirt" target="_blank" rel="noopener">See it on Behance</a>
-                        </p>
-                    </div>
-                    <div class="case__images">
-                        <img class="is-wide" src="images/work/match-worn-shirt.webp" width="1200" height="800" alt="MatchWornShirt cover image" loading="lazy">
-                        <img src="images/work/match-worn-shirt-1.webp" width="700" height="875" alt="Manchester United shirt visual" loading="lazy">
-                        <img src="images/work/match-worn-shirt-2.webp" width="700" height="875" alt="Paris Saint-Germain shirt visual" loading="lazy">
-                        <img src="images/work/match-worn-shirt-3.webp" width="700" height="875" alt="Framed Paris Saint-Germain shirt" loading="lazy">
-                    </div>
-                </div>
-            </article>
-            <!-- Les Marseillais vs le Reste du Monde 4 -->
-            <article class="work work--third" id="les-marseillais" data-tags="video brand">
-                <a class="work__card" href="#les-marseillais">
-                    <span class="work__media">
-                        <img src="images/work/les-marseillais.webp" width="1200" height="800" alt="" loading="lazy">
-                    </span>
-                    <span class="work__title">Les Marseillais vs le Reste du Monde 4</span>
-                    <span class="work__meta">Set design and art production</span>
-                </a>
-                <div class="work__details" hidden>
-                    <div class="case__text">
-                        <h2>Les Marseillais vs le Reste du Monde 4</h2>
-                        <p class="case__role">Banijay France, 2019–2020</p>
-                        <p class="case__lead">I worked in the art production team of this international reality series.</p>
-                        <dl>
-                            <div><dt>Set design</dt><dd>Designed and dressed the sets for the filming location.</dd></div>
-                            <div><dt>Artwork</dt><dd>Created original artwork for the sets.</dd></div>
-                            <div><dt>Video</dt><dd>Helped produce the behind-the-scenes videos.</dd></div>
-                        </dl>
-                        <p class="case__tools"><b>Tools</b> Premiere Pro, Photoshop, Lightroom</p>
-                        <p class="case__links">
-                            <a class="btn btn--primary" href="https://www.canalplus.com/divertissement/les-marseillais-vs-le-reste-du-monde/h/8946019_50071/saison-4/" target="_blank" rel="noopener">About the show</a>
-                        </p>
-                    </div>
-                    <div class="case__images">
-                        <img class="is-wide" src="images/work/les-marseillais.webp" width="1200" height="800" alt="Les Marseillais vs le Reste du Monde 4 cover image" loading="lazy">
-                        <img src="images/work/les-marseillais-1.webp" width="900" height="828" alt="Original paintings on set" loading="lazy">
-                        <img src="images/work/les-marseillais-2.webp" width="900" height="493" alt="Bedroom set" loading="lazy">
-                        <img src="images/work/les-marseillais-3.webp" width="900" height="600" alt="The show" loading="lazy">
-                    </div>
-                </div>
-            </article>
-            <!-- Freelance design projects -->
-            <article class="work work--third" id="freelance" data-tags="brand video">
-                <a class="work__card" href="#freelance">
-                    <span class="work__media">
-                        <img src="images/work/freelance.webp" width="1400" height="933" alt="" loading="lazy">
-                    </span>
-                    <span class="work__title">Freelance design projects</span>
-                    <span class="work__meta">Branding, graphic design and video</span>
-                </a>
-                <div class="work__details" hidden>
-                    <div class="case__text">
-                        <h2>Freelance design projects</h2>
-                        <p class="case__role">2022–present</p>
-                        <p class="case__lead">Independent projects for companies in different industries, from video production and editing to graphic design, branding and content creation.</p>
-                        <p class="case__tools"><b>Tools</b> Figma, Photoshop, Illustrator, Premiere Pro</p>
-                        <p class="case__links">
-                            <a class="btn btn--primary" href="https://www.behance.net/joonoronha6" target="_blank" rel="noopener">See them on Behance</a>
-                        </p>
-                    </div>
-                    <div class="case__images">
-                        <img class="is-wide" src="images/work/freelance.webp" width="1400" height="933" alt="Design work for Avincis, Salle Privée and Agriplace" loading="lazy">
+                        <img class="is-wide" src="images/work/gaming-events.webp" width="1050" height="700" alt="Gaming events at 5CA cover image" loading="lazy">
+                        <img src="images/work/gaming-events-1.webp" width="1100" height="733" alt="Speaker presenting 5CA at the Player Support Meetup in Amsterdam" loading="lazy">
+                        <img src="images/work/gaming-events-2.webp" width="1100" height="734" alt="Game Quality Forum banner design in a bus stop mockup" loading="lazy">
+                        <img src="images/work/gaming-events-3.webp" width="900" height="506" alt="Campaign visual for the Player Support Meetup 2024 in Amsterdam" loading="lazy">
+                        <img src="images/work/gaming-events-4.webp" width="900" height="506" alt="Campaign visual for the Player Support Meetup 2025 in San Francisco" loading="lazy">
+                        <img src="images/work/gaming-events-5.webp" width="900" height="506" alt="Webinar visual: State of Player Support" loading="lazy">
                     </div>
                 </div>
             </article>
             <!-- Photography -->
-            <article class="work work--half" id="photography" data-tags="photo">
+            <article class="work work--more" id="photography" data-tags="photo">
                 <a class="work__card" href="#photography">
                     <span class="work__media">
-                        <img src="images/work/photography.webp" width="1200" height="800" alt="" loading="lazy">
+                        <img src="images/work/photography-s.webp" srcset="images/work/photography-s.webp 720w, images/work/photography.webp 1200w" sizes="(max-width: 760px) 46vw, 22vw" width="1200" height="800" alt="" loading="lazy">
                     </span>
                     <span class="work__title">Photography</span>
                     <span class="work__meta">Events, portraits and streets</span>
@@ -588,10 +579,10 @@
                 </div>
             </article>
             <!-- Illustration -->
-            <article class="work work--half" id="illustration" data-tags="photo">
+            <article class="work work--more" id="illustration" data-tags="photo">
                 <a class="work__card" href="#illustration">
                     <span class="work__media">
-                        <img src="images/work/illustration.webp" width="1200" height="800" alt="" loading="lazy">
+                        <img src="images/work/illustration-s.webp" srcset="images/work/illustration-s.webp 720w, images/work/illustration.webp 1200w" sizes="(max-width: 760px) 46vw, 22vw" width="1200" height="800" alt="" loading="lazy">
                     </span>
                     <span class="work__title">Illustration</span>
                     <span class="work__meta">Graphite, ink and digital drawing</span>
@@ -617,8 +608,153 @@
                     </div>
                 </div>
             </article>
+            <!-- 5CA event and campaign films -->
+            <article class="work work--more" id="5ca-films" data-tags="video">
+                <a class="work__card" href="#5ca-films">
+                    <span class="work__media">
+                        <img src="images/work/5ca-films-s.webp" srcset="images/work/5ca-films-s.webp 720w, images/work/5ca-films.webp 1200w" sizes="(max-width: 760px) 46vw, 22vw" width="1200" height="800" alt="" loading="lazy">
+                    </span>
+                    <span class="work__title">5CA event and campaign films</span>
+                    <span class="work__meta">Filming, editing and motion graphics</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>5CA event and campaign films</h2>
+                        <p class="case__role">5CA, 2024–2025</p>
+                        <p class="case__lead">Event teasers and recaps, campaign films like State of Player Support 2025, and the Global Community interview series. All filmed, edited and animated in-house.</p>
+                        <p class="case__tools"><b>Tools</b> Premiere Pro, After Effects</p>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="https://youtube.com/playlist?list=PLshYN4bhPXaVWKQfCzXnysgyC3kwHi264" target="_blank" rel="noopener">Watch the films</a>
+                        </p>
+                    </div>
+                    <div class="case__images">
+                        <img class="is-wide" src="images/work/5ca-films.webp" width="1200" height="800" alt="5CA event and campaign films cover image" loading="lazy">
+                        <img src="images/work/5ca-films-1.webp" width="900" height="506" alt="State of Player Support 2025" loading="lazy">
+                        <img src="images/work/5ca-films-2.webp" width="900" height="506" alt="Event teaser" loading="lazy">
+                        <img src="images/work/5ca-films-3.webp" width="900" height="506" alt="5CA webinar series: AI in support" loading="lazy">
+                        <img src="images/work/5ca-films-4.webp" width="900" height="506" alt="5CA webinar series: the German queue dilemma" loading="lazy">
+                    </div>
+                </div>
+            </article>
+            <!-- Stem van de Stad -->
+            <article class="work work--more" id="stem-van-de-stad" data-tags="video">
+                <a class="work__card" href="#stem-van-de-stad">
+                    <span class="work__media">
+                        <img src="images/work/stem-van-de-stad-s.webp" srcset="images/work/stem-van-de-stad-s.webp 720w, images/work/stem-van-de-stad.webp 1200w" sizes="(max-width: 760px) 46vw, 22vw" width="1200" height="800" alt="" loading="lazy">
+                    </span>
+                    <span class="work__title">Stem van de Stad</span>
+                    <span class="work__meta">Editing and production, season 6</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>Stem van de Stad</h2>
+                        <p class="case__role">Pakhuis de Zwijger, 2023</p>
+                        <p class="case__lead">A street series that takes the camera through Amsterdam to hear the voices of the city. With residents, young people and experts, each of the six episodes explores a topic that shapes the city. I edited and produced the season for the website and social channels.</p>
+                        <p class="case__tools"><b>Tools</b> Premiere Pro, After Effects, Audition</p>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="https://youtube.com/playlist?list=PLshYN4bhPXaWW5-QdT7AKpABxRZztCluG" target="_blank" rel="noopener">Watch the season</a>
+                        </p>
+                    </div>
+                    <div class="case__images">
+                        <img class="is-wide" src="images/work/stem-van-de-stad.webp" width="1200" height="800" alt="Stem van de Stad cover image" loading="lazy">
+                        <img src="images/work/stem-van-de-stad-1.webp" width="800" height="450" alt="Episode 1: Indigenous Liberation" loading="lazy">
+                        <img src="images/work/stem-van-de-stad-2.webp" width="800" height="450" alt="Episode 3: Kiesquiz" loading="lazy">
+                    </div>
+                </div>
+            </article>
+            <!-- MatchWornShirt -->
+            <article class="work work--more" id="match-worn-shirt" data-tags="video">
+                <a class="work__card" href="#match-worn-shirt">
+                    <span class="work__media">
+                        <img src="images/work/match-worn-shirt-s.webp" srcset="images/work/match-worn-shirt-s.webp 720w, images/work/match-worn-shirt.webp 1200w" sizes="(max-width: 760px) 46vw, 22vw" width="1200" height="800" alt="" loading="lazy">
+                    </span>
+                    <span class="work__title">MatchWornShirt</span>
+                    <span class="work__meta">Commercial and social content</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>MatchWornShirt</h2>
+                        <p class="case__role">Freelance</p>
+                        <p class="case__lead">A commercial for a marketplace of authentic match-worn and signed football shirts.</p>
+                        <dl>
+                            <div><dt>Commercial</dt><dd>Handled the full production, from shooting to post-production.</dd></div>
+                            <div><dt>Social content</dt><dd>Made short-form videos and visuals for the brand’s social channels.</dd></div>
+                        </dl>
+                        <p class="case__tools"><b>Tools</b> Premiere Pro, After Effects, Photoshop</p>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="https://www.youtube.com/watch?v=qbyqsU6J98Q" target="_blank" rel="noopener">Watch the commercial</a>
+                            <a class="btn" href="https://www.behance.net/gallery/235549963/Match-Worn-Shirt" target="_blank" rel="noopener">See it on Behance</a>
+                        </p>
+                    </div>
+                    <div class="case__images">
+                        <img class="is-wide" src="images/work/match-worn-shirt.webp" width="1200" height="800" alt="MatchWornShirt cover image" loading="lazy">
+                        <img src="images/work/match-worn-shirt-1.webp" width="700" height="875" alt="Manchester United shirt visual" loading="lazy">
+                        <img src="images/work/match-worn-shirt-2.webp" width="700" height="875" alt="Paris Saint-Germain shirt visual" loading="lazy">
+                        <img src="images/work/match-worn-shirt-3.webp" width="700" height="875" alt="Framed Paris Saint-Germain shirt" loading="lazy">
+                    </div>
+                </div>
+            </article>
+            <!-- Freelance design projects -->
+            <article class="work work--more" id="freelance" data-tags="brand video">
+                <a class="work__card" href="#freelance">
+                    <span class="work__media">
+                        <img src="images/work/freelance-s.webp" srcset="images/work/freelance-s.webp 720w, images/work/freelance.webp 1400w" sizes="(max-width: 760px) 46vw, 22vw" width="1400" height="933" alt="" loading="lazy">
+                    </span>
+                    <span class="work__title">Freelance design projects</span>
+                    <span class="work__meta">Branding, graphic design and video</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>Freelance design projects</h2>
+                        <p class="case__role">2022–present</p>
+                        <p class="case__lead">Independent projects for companies in different industries, from video production and editing to graphic design, branding and content creation.</p>
+                        <p class="case__tools"><b>Tools</b> Figma, Photoshop, Illustrator, Premiere Pro</p>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="https://www.behance.net/joonoronha6" target="_blank" rel="noopener">See them on Behance</a>
+                        </p>
+                    </div>
+                    <div class="case__images">
+                        <img class="is-wide" src="images/work/freelance.webp" width="1400" height="933" alt="Design work for Avincis, Salle Privée and Agriplace" loading="lazy">
+                    </div>
+                </div>
+            </article>
+            <!-- Les Marseillais vs le Reste du Monde 4 -->
+            <article class="work work--more" id="les-marseillais" data-tags="video brand">
+                <a class="work__card" href="#les-marseillais">
+                    <span class="work__media">
+                        <img src="images/work/les-marseillais-s.webp" srcset="images/work/les-marseillais-s.webp 720w, images/work/les-marseillais.webp 1200w" sizes="(max-width: 760px) 46vw, 22vw" width="1200" height="800" alt="" loading="lazy">
+                    </span>
+                    <span class="work__title">Les Marseillais vs le Reste du Monde 4</span>
+                    <span class="work__meta">Set design and art production</span>
+                </a>
+                <div class="work__details" hidden>
+                    <div class="case__text">
+                        <h2>Les Marseillais vs le Reste du Monde 4</h2>
+                        <p class="case__role">Banijay France, 2019–2020</p>
+                        <p class="case__lead">I worked in the art production team of this international reality series.</p>
+                        <dl>
+                            <div><dt>Set design</dt><dd>Designed and dressed the sets for the filming location.</dd></div>
+                            <div><dt>Artwork</dt><dd>Created original artwork for the sets.</dd></div>
+                            <div><dt>Video</dt><dd>Helped produce the behind-the-scenes videos.</dd></div>
+                        </dl>
+                        <p class="case__tools"><b>Tools</b> Premiere Pro, Photoshop, Lightroom</p>
+                        <p class="case__links">
+                            <a class="btn btn--primary" href="https://www.canalplus.com/divertissement/les-marseillais-vs-le-reste-du-monde/h/8946019_50071/saison-4/" target="_blank" rel="noopener">About the show</a>
+                        </p>
+                    </div>
+                    <div class="case__images">
+                        <img class="is-wide" src="images/work/les-marseillais.webp" width="1200" height="800" alt="Les Marseillais vs le Reste du Monde 4 cover image" loading="lazy">
+                        <img src="images/work/les-marseillais-1.webp" width="900" height="828" alt="Original paintings on set" loading="lazy">
+                        <img src="images/work/les-marseillais-2.webp" width="900" height="493" alt="Bedroom set" loading="lazy">
+                        <img src="images/work/les-marseillais-3.webp" width="900" height="600" alt="The show" loading="lazy">
+                    </div>
+                </div>
+            </article>
             </div>
-            <p class="works__more"><a class="btn" href="files/Joao_Noronha_Portfolio_2026.pdf" target="_blank" download="Joao_Noronha_Barros_Portfolio_2026.pdf">Download the full portfolio (PDF)</a></p>
+            <p class="works__more">
+                <button class="btn btn--primary" type="button" id="show-all">Show all 19 projects</button>
+                <a class="btn" href="files/Joao_Noronha_Portfolio_2026.pdf" target="_blank" download="Joao_Noronha_Barros_Portfolio_2026.pdf">Download the portfolio (PDF)</a>
+            </p>
         </section>
 
         <!-- # about
@@ -723,34 +859,34 @@
             <h2>What I can do for you</h2>
             <div class="services__list">
                 <div class="service">
-                    <img src="images/icons/services/UX.svg" width="44" height="44" alt="" loading="lazy">
+                    <img src="images/icons/services/UX.svg" width="36" height="36" alt="" loading="lazy">
                     <h3>UI/UX Design</h3>
-                    <p>I design websites and digital products that are clear and easy to use, from wireframes and prototypes to a finished design system in Figma. I hold the Google UX Design Certificate, and I’ve used it on projects like the 5CA People platform and the Robot Expert and VR Expert AI websites.</p>
+                    <p>I design websites and digital products that are clear and easy to use, from wireframes and prototypes to a finished design system in Figma.</p>
                 </div>
                 <div class="service">
-                    <img src="images/icons/services/Branding.svg" width="44" height="44" alt="" loading="lazy">
+                    <img src="images/icons/services/Branding.svg" width="36" height="36" alt="" loading="lazy">
                     <h3>Branding</h3>
-                    <p>I create brand identities that show what a business stands for, from logo and colour palette to typography and templates. I recently built two brands from scratch, Robot Expert and VR Expert AI. I work in Illustrator, Photoshop and InDesign, and set up assets in Canva so teams can use them every day.</p>
+                    <p>I create brand identities that show what a business stands for, from logo and colour palette to typography and templates.</p>
                 </div>
                 <div class="service">
-                    <img src="images/icons/services/Videoediting.svg" width="44" height="44" alt="" loading="lazy">
+                    <img src="images/icons/services/Videoediting.svg" width="36" height="36" alt="" loading="lazy">
                     <h3>Video Editing</h3>
-                    <p>I film, edit and animate video, from product videos and how-to guides to event recaps and short-form social content. My process covers editing, sound and motion graphics, using Premiere Pro, After Effects, Audition and CapCut.</p>
+                    <p>I film, edit and animate video, from product videos and how-to guides to event recaps and short-form social content.</p>
                 </div>
                 <div class="service">
-                    <img src="images/icons/services/Design.svg" width="44" height="44" alt="" loading="lazy">
+                    <img src="images/icons/services/Design.svg" width="36" height="36" alt="" loading="lazy">
                     <h3>Content Marketing</h3>
-                    <p>I turn complex products into clear content: website copy, product pages, case studies, newsletters and social media posts. I run LinkedIn channels and campaigns, and keep company websites up to date in WordPress and HTML/CSS.</p>
+                    <p>I turn complex products into clear content: website copy, product pages, case studies, newsletters and social media posts.</p>
                 </div>
                 <div class="service">
-                    <img src="images/icons/services/Illustration.svg" width="44" height="44" alt="" loading="lazy">
+                    <img src="images/icons/services/Illustration.svg" width="36" height="36" alt="" loading="lazy">
                     <h3>Illustration</h3>
-                    <p>I create original illustrations for branding, social media and digital projects. My style adapts to each project, from expressive drawings to clean vector artwork, made in Photoshop and Illustrator.</p>
+                    <p>I create original illustrations for branding, social media and digital projects.</p>
                 </div>
                 <div class="service">
-                    <img src="images/icons/services/AI.svg" width="44" height="44" alt="" loading="lazy">
+                    <img src="images/icons/services/AI.svg" width="36" height="36" alt="" loading="lazy">
                     <h3>AI</h3>
-                    <p>I use AI tools like ChatGPT and Claude to work faster, from brainstorming ideas and drafting copy to planning content. I always finish the work myself in Photoshop, Premiere Pro or Figma, so the result stays on brand.</p>
+                    <p>I use AI tools like ChatGPT and Claude to work faster, from brainstorming ideas and drafting copy to planning content.</p>
                 </div>
             </div>
         </section>
@@ -776,60 +912,42 @@
 
         <!-- # personal and student work
         ================================================== -->
-        <section id="sketchfall" class="section" aria-labelledby="personal-title">
-            <h2 id="personal-title">Personal project: my own game</h2>
-
-        <!--SKETCHFALL: featured project-->
-        <div class="sf-feature">
-            <div>
-                <a class="sf-feature__art" href="sketchfall-demo/" title="Play the Sketchfall demo">
-                    <picture>
-                        <source media="(max-width: 600px)" srcset="images/portfolio/sketchfall-tall.jpg?v=6">
-                        <img src="images/portfolio/sketchfall-wide.jpg?v=6" width="2100" height="1050" loading="lazy" alt="Sketchfall: the game logo over a city on floating islands">
-                    </picture>
+        <section id="sketchfall" class="section" aria-labelledby="sketchfall-title">
+            <div class="game">
+                <a class="game__art" href="sketchfall-demo/" title="Play the Sketchfall demo">
+                    <img src="images/portfolio/sketchfall-wide.jpg?v=6" width="2100" height="1050" loading="lazy" alt="Sketchfall: the game logo over a city on floating islands">
                 </a>
-                <div class="sf-feature__text">
-                    <div>
-                        <h2 class="sf-feature__title">Sketchfall</h2>
-                        <div class="sf-feature__cat">Game design</div>
-                    </div>
-                    <p>My own game: a life simulator set in a cartoon city on floating islands. You fall out of the sky with nothing. Find a job, study, get a home, make friends, and work out why you fell. The demo is free and plays in the browser, on a computer or a phone.</p>
-                    <div class="sf-feature__btns">
-                        <a href="https://joaonoronha.itch.io/sketchfall" class="btn btn--primary">Buy the game</a>
-                        <a href="sketchfall-demo/" class="btn">Play the demo</a>
+                <div class="game__text">
+                    <h2 id="sketchfall-title">Sketchfall, my own game</h2>
+                    <p>A life simulator set in a cartoon city on floating islands. You fall out of the sky with nothing, and work out why you fell. The demo is free and plays in the browser, on a computer or a phone.</p>
+                    <p class="game__buttons">
+                        <a href="sketchfall-demo/" class="btn btn--primary">Play the demo</a>
+                        <a href="https://joaonoronha.itch.io/sketchfall" class="btn">Buy the game</a>
                         <a href="trailer/" class="btn">Watch the trailer</a>
-                    </div>
+                    </p>
+                    <p class="game__links">Played it?
+                        <a href="sketchfall-feedback/?t=review">Write a review</a>
+                        <a href="sketchfall-feedback/?t=bug">Report a bug</a>
+                        <a href="https://discord.gg/CPgRBBJXKQ" target="_blank" rel="noopener">Discord</a>
+                    </p>
                 </div>
             </div>
-        </div> <!-- end sf-feature -->
 
-        <!--SKETCHFALL: reviews, from sketchfall-feedback/reviews.json-->
-        <div class="sf-feedback">
-            <div>
-                <div class="sf-feedback__list" hidden>
-                    <h3>What players say</h3>
-                    <div class="sf-reviews" data-reviews="sketchfall-feedback/reviews.json" data-max="6"></div>
-                </div>
-                <div class="sf-feedback__ask">
-                    <p>Played it? Tell me what you think, or what broke. No account needed.</p>
-                    <div class="sf-feature__btns">
-                        <a href="sketchfall-feedback/?t=review" class="btn">Write a review</a>
-                        <a href="sketchfall-feedback/?t=bug" class="btn">Report a bug</a>
-                        <a href="https://discord.gg/CPgRBBJXKQ" class="btn" target="_blank" rel="noopener">Discord</a>
-                    </div>
-                </div>
+            <!-- reviews, from sketchfall-feedback/reviews.json. Hidden until there is one -->
+            <div class="sf-feedback__list" hidden>
+                <h3>What players say</h3>
+                <div class="sf-reviews" data-reviews="sketchfall-feedback/reviews.json" data-max="6"></div>
             </div>
-        </div> <!-- end sf-feedback -->
         </section>
 
         <section class="section" aria-labelledby="student-title">
             <h2 id="student-title">Student and experimental work</h2>
             <div class="works works--small">
             <!-- The VR Gallery -->
-            <article class="work work--third" id="vr-gallery" data-tags="lab">
+            <article class="work" id="vr-gallery" data-tags="lab">
                 <a class="work__card" href="#vr-gallery">
                     <span class="work__media">
-                        <img src="images/work/vr-gallery.webp" width="1400" height="933" alt="" loading="lazy">
+                        <img src="images/work/vr-gallery-s.webp" srcset="images/work/vr-gallery-s.webp 720w, images/work/vr-gallery.webp 1400w" sizes="(max-width: 760px) 30vw, 15vw" width="1400" height="933" alt="" loading="lazy">
                     </span>
                     <span class="work__title">The VR Gallery</span>
                     <span class="work__meta">Curation, 3D design and programming</span>
@@ -850,10 +968,10 @@
                 </div>
             </article>
             <!-- Pravda -->
-            <article class="work work--third" id="pravda" data-tags="lab">
+            <article class="work" id="pravda" data-tags="lab">
                 <a class="work__card" href="#pravda">
                     <span class="work__media">
-                        <img src="images/work/pravda.webp" width="1400" height="933" alt="" loading="lazy">
+                        <img src="images/work/pravda-s.webp" srcset="images/work/pravda-s.webp 720w, images/work/pravda.webp 1400w" sizes="(max-width: 760px) 30vw, 15vw" width="1400" height="933" alt="" loading="lazy">
                     </span>
                     <span class="work__title">Pravda</span>
                     <span class="work__meta">Interactive installation and 3D design</span>
@@ -874,10 +992,10 @@
                 </div>
             </article>
             <!-- Alien Invasion -->
-            <article class="work work--third" id="alien-invasion" data-tags="lab">
+            <article class="work" id="alien-invasion" data-tags="lab">
                 <a class="work__card" href="#alien-invasion">
                     <span class="work__media">
-                        <img src="images/work/alien-invasion.webp" width="1400" height="933" alt="" loading="lazy">
+                        <img src="images/work/alien-invasion-s.webp" srcset="images/work/alien-invasion-s.webp 720w, images/work/alien-invasion.webp 1400w" sizes="(max-width: 760px) 30vw, 15vw" width="1400" height="933" alt="" loading="lazy">
                     </span>
                     <span class="work__title">Alien Invasion</span>
                     <span class="work__meta">Game design and programming</span>
@@ -898,10 +1016,10 @@
                 </div>
             </article>
             <!-- Mobigreen -->
-            <article class="work work--third" id="mobigreen" data-tags="lab">
+            <article class="work" id="mobigreen" data-tags="lab">
                 <a class="work__card" href="#mobigreen">
                     <span class="work__media">
-                        <img src="images/work/mobigreen.webp" width="1400" height="933" alt="" loading="lazy">
+                        <img src="images/work/mobigreen-s.webp" srcset="images/work/mobigreen-s.webp 720w, images/work/mobigreen.webp 1400w" sizes="(max-width: 760px) 30vw, 15vw" width="1400" height="933" alt="" loading="lazy">
                     </span>
                     <span class="work__title">Mobigreen</span>
                     <span class="work__meta">Programming and robotics</span>
@@ -922,10 +1040,10 @@
                 </div>
             </article>
             <!-- ARC Watch -->
-            <article class="work work--third" id="arc-watch" data-tags="lab">
+            <article class="work" id="arc-watch" data-tags="lab">
                 <a class="work__card" href="#arc-watch">
                     <span class="work__media">
-                        <img src="images/work/arc-watch.webp" width="1400" height="933" alt="" loading="lazy">
+                        <img src="images/work/arc-watch-s.webp" srcset="images/work/arc-watch-s.webp 720w, images/work/arc-watch.webp 1400w" sizes="(max-width: 760px) 30vw, 15vw" width="1400" height="933" alt="" loading="lazy">
                     </span>
                     <span class="work__title">ARC Watch</span>
                     <span class="work__meta">Animation</span>
@@ -946,10 +1064,10 @@
                 </div>
             </article>
             <!-- Video experiments -->
-            <article class="work work--third" id="video-experiments" data-tags="lab">
+            <article class="work" id="video-experiments" data-tags="lab">
                 <a class="work__card" href="#video-experiments">
                     <span class="work__media">
-                        <img src="images/work/video-experiments.webp" width="1400" height="933" alt="" loading="lazy">
+                        <img src="images/work/video-experiments-s.webp" srcset="images/work/video-experiments-s.webp 720w, images/work/video-experiments.webp 1400w" sizes="(max-width: 760px) 30vw, 15vw" width="1400" height="933" alt="" loading="lazy">
                     </span>
                     <span class="work__title">Video experiments</span>
                     <span class="work__meta">Video, sound and 2D animation</span>
@@ -1006,7 +1124,7 @@
         <div></div>
     </dialog>
 
-    <script src="js/site.js?v=1"></script>
+    <script src="js/site.js?v=2"></script>
     <script src="sketchfall-feedback/reviews.js?v=1"></script>
 
 </body>

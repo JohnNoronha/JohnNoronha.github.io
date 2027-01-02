@@ -32,10 +32,20 @@
     /* project filters */
     const list = $('#works-list');
     const filters = $$('[data-filter]');
+    const all = $('#show-all');
+    function showAll() {
+        list.classList.remove('is-short');
+        all.hidden = true;
+    }
+    all.addEventListener('click', () => {
+        showAll();
+        $('.work--more .work__card', list).focus({ preventScroll: true });
+    });
     filters.forEach(button => button.addEventListener('click', () => {
         const tag = button.dataset.filter;
         filters.forEach(b => b.setAttribute('aria-pressed', b === button));
         list.classList.toggle('is-filtered', tag !== 'all');
+        showAll();
         $$('.work', list).forEach(w => { w.hidden = tag !== 'all' && !w.dataset.tags.split(' ').includes(tag); });
     }));
 
@@ -92,6 +102,7 @@
             if (history.state && history.state.project) history.back();
             else history.replaceState(null, '', home);
         }
+        if (current.matches('.work--more')) showAll();
         const card = $('.work__card', current);
         card.focus({ preventScroll: true });
         const r = card.getBoundingClientRect();
@@ -106,7 +117,7 @@
 
     /* showreel */
     const video = $('#video');
-    $('[data-video]').addEventListener('click', e => {
+    $$('[data-video]').forEach(link => link.addEventListener('click', e => {
         if (e.ctrlKey || e.metaKey || e.shiftKey) return;
         e.preventDefault();
         const frame = document.createElement('iframe');
@@ -116,7 +127,7 @@
         frame.allowFullscreen = true;
         $('div', video).replaceChildren(frame);
         video.showModal();
-    });
+    }));
     $('button', video).addEventListener('click', () => video.close());
     video.addEventListener('click', e => { if (e.target === video) video.close(); });
     video.addEventListener('close', () => $('div', video).replaceChildren());
